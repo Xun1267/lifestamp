@@ -37,7 +37,7 @@ node scripts/build-world-food.mjs --fetch
 
 ## 日常维护、数据更新、版本回退与自动部署
 
-本项目已接入 **GitHub 私有仓库（`Xun1267/lifestamp`）+ Netlify 持续部署（站点 `xun-reading-time-shelf`，域名 `https://lifestamp.top`）**。常规 `npm run build` 仅执行 TypeScript 检查与 Vite 打包，不请求外部 API，也不重编静态图片或改写时间戳，确保内容未变的静态资源在多次构建间保持相同的 SHA-256 摘要。
+本项目已接入 **GitHub 私有仓库（[`Xun1267/lifestamp`](https://github.com/Xun1267/lifestamp)）+ Netlify 持续部署（站点 `xun-reading-time-shelf`，域名 `https://lifestamp.top`）**。常规 `npm run build` 仅执行 TypeScript 检查与 Vite 打包，不请求外部 API，也不重编静态图片或改写时间戳，确保内容未变的静态资源在多次构建间保持相同的 SHA-256 摘要。
 
 1. **代码与菜谱修改（自动部署）**
    - 在本地修改代码或菜谱 Markdown 后，先运行 `npm run build` 与 `node tests/food-unit.mjs` 验证。
