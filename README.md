@@ -35,6 +35,37 @@ npm run build
 node scripts/build-world-food.mjs --fetch
 ```
 
+## 日常维护、数据更新、版本回退与自动部署
+
+本项目已接入 **GitHub 私有仓库（`Xun1267/lifestamp`）+ Netlify 持续部署（站点 `xun-reading-time-shelf`，域名 `https://lifestamp.top`）**。常规 `npm run build` 仅执行 TypeScript 检查与 Vite 打包，不请求外部 API，也不重编静态图片或改写时间戳，确保内容未变的静态资源在多次构建间保持相同的 SHA-256 摘要。
+
+1. **代码与菜谱修改（自动部署）**
+   - 在本地修改代码或菜谱 Markdown 后，先运行 `npm run build` 与 `node tests/food-unit.mjs` 验证。
+   - 提交并推送到 `main` 分支，GitHub Webhook 会自动触发 Netlify 云端构建与发布，无需再使用本地全量 CLI 上传：
+     ```bash
+     git add <修改文件>
+     git commit -m "说明本次修改"
+     git push origin main
+     ```
+2. **外部数据与图鉴更新（按需显式执行）**
+   - 更新世界风味开放数据集快照（仅在需要同步上游数据时运行）：
+     ```bash
+     node scripts/build-world-food.mjs --fetch
+     ```
+     若仅基于本地快照重新整理索引，可运行 `node scripts/build-world-food.mjs`（数据无实质变动时会保留原 `generatedAt`，不会产生无效文件变更）。
+   - 更新香料百科快照：
+     ```bash
+     node scripts/update-spice-wiki.mjs
+     ```
+   - 确认改动后按上述 Git 提交流程推送至 `main` 即可触发线上增量部署。
+3. **版本回退（向前修复原则）**
+   - 若已发布的线上版本存在问题，不要在控制台手动回滚历史部署（会被下一次 `main` 推送覆盖）。请在本地用 `git revert` 生成回退提交并推送，由 Netlify 自动重新构建上线：
+     ```bash
+     git log --oneline -n 10
+     git revert <需要回退的提交哈希>
+     git push origin main
+     ```
+
 ## 浏览器回归测试
 
 启动开发服务器后，在第二个终端运行下列命令。测试使用 Playwright 和 Chromium。可通过 `PLAYWRIGHT_MODULE` 指定已安装的 Playwright 模块路径，通过 `CHROME_PATH` 指定本机 Chrome。

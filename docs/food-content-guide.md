@@ -1,6 +1,8 @@
 # A Larder of Sorts（美食模块）内容维护说明
 
-美食模块采用**站主通过源文件维护 + Git 提交 + Netlify 部署**的静态发布流程，不设在线新增/编辑/删除后台，且数据与书籍/影视模块的 `localStorage` 及 Supabase 云同步完全隔离。
+美食模块采用**站主通过源文件维护 + GitHub（`Xun1267/lifestamp`）推送 + Netlify 自动构建部署**的静态发布流程，不设在线新增/编辑/删除后台，且数据与书籍/影视模块的 `localStorage` 及 Supabase 云同步完全隔离。
+
+> 发布与回退约定：日常仅需 `git commit` 后 `git push origin main` 即可触发 Netlify 云端自动构建；外部数据更新脚本（`build-world-food.mjs --fetch`、`update-spice-wiki.mjs`）仅在明确需要更新数据源时手动执行，不随常规 `npm run build` 运行；如需回退已上线变更，请使用 `git revert <commit>` 并推送 `main` 触发重部署。
 
 ---
 
