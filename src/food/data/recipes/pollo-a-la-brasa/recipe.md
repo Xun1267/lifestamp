@@ -6,12 +6,6 @@ countryCode: PE
 photo: images/cover.webp
 photoAttribution:
   caption: 菜品参考图
-  author: Manuel González Olaechea
-  sourceName: Wikimedia Commons
-  sourceUrl: https://commons.wikimedia.org/wiki/File:Pollo_a_la_brasa_peruano.jpg
-  license: CC BY-SA 3.0
-  licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-  modifications: 下载原始图片并转换为本地 WebP（宽度缩放至 1200px）。
 categories: [烤制]
 cookingMethod: 烤箱烤制
 flavorTags: [焦香, 草本香, 咸鲜, 酸辣]

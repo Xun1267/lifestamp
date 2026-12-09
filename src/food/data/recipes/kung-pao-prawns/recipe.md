@@ -8,8 +8,10 @@ categories: [炸制, 快炒]
 flavorTags: [酸甜, 咸鲜, 麻辣]
 difficulty: 简单
 cookingMethod: 炸制、快炒
+photo: images/cover.webp
+photoAttribution:
+  caption: 菜品参考图
 summary: 虾仁经过腌制和裹粉后快速炸制，再与干辣椒、花椒、大葱及糖醋料汁翻炒，成品外层微脆，虾肉鲜嫩，具有酸甜、咸鲜和麻辣风味。
-featured: true
 servings: 2
 times:
   preparation: 约 15 分钟
