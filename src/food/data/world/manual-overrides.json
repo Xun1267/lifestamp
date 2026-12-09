@@ -1,0 +1,229 @@
+{
+  "_comment": "Manual verified overrides for World Dishes keyed by dish ID (copper:... or forkue:...). Automated enrichment scripts MUST preserve entries here without overwriting.",
+  "dishes": {
+    "copper:kw-machboos": {
+      "manual": true,
+      "enTitle": "Kabsa",
+      "nameZh": "科威特香料焖饭（Machboos）",
+      "originNotes": "海湾地区广为流传的香料焖饭，常以陈年黑青柠（Loomi）、肉桂、豆蔻与米饭同焖，科威特版多称 Machboos。"
+    },
+    "copper:bh-machboos": {
+      "manual": true,
+      "enTitle": "Kabsa",
+      "nameZh": "巴林香料焖饭（Machboos）"
+    },
+    "copper:qa-machboos": {
+      "manual": true,
+      "enTitle": "Kabsa",
+      "nameZh": "卡塔尔香料焖饭（Machboos）"
+    },
+    "copper:ae-machboos": {
+      "manual": true,
+      "enTitle": "Kabsa",
+      "nameZh": "阿联酋香料焖饭（Machboos）"
+    },
+    "copper:na-pap": {
+      "manual": true,
+      "enTitle": "Ugali",
+      "nameZh": "纳米比亚玉米粥（Oshifima / Pap）",
+      "originNotes": "注意：Copper 原始参考文献曾误连至发酵饮品 Oshikundu，纳米比亚传统主食玉米/珍珠小米粥应为 Oshifima（亦称 Pap）。"
+    },
+    "copper:bw-pap": {
+      "manual": true,
+      "enTitle": "Ugali",
+      "nameZh": "博茨瓦纳玉米糊（Bogobe / Pap）"
+    },
+    "copper:ls-pap": {
+      "manual": true,
+      "enTitle": "Ugali",
+      "nameZh": "莱索托硬玉米粥（Papa）"
+    },
+    "copper:st-feijoada": {
+      "manual": true,
+      "enTitle": "Feijoada",
+      "nameZh": "圣多美黑豆炖肉（Feijoada à São-tomense）",
+      "originNotes": "虽与巴西黑豆饭（Feijoada brasileira）同源于葡语饮食传统，但圣多美版本常融入当地棕榈油、面包果及熏鱼风味。"
+    },
+    "copper:br-feijoada": {
+      "manual": true,
+      "enTitle": "Feijoada (Brazilian dish)",
+      "nameZh": "巴西黑豆炖肉饭"
+    },
+    "copper:gn-jollof-rice": {
+      "manual": true,
+      "enTitle": "Riz gras",
+      "nameZh": "几内亚番茄香米焖饭（Riz gras）"
+    },
+    "copper:ml-jollof-rice": {
+      "manual": true,
+      "enTitle": "Riz gras",
+      "nameZh": "马里番茄香米焖饭（Riz gras）"
+    },
+    "copper:ng-jollof-rice": {
+      "manual": true,
+      "enTitle": "Jollof rice",
+      "nameZh": "尼日利亚乔洛夫番茄焖饭"
+    },
+    "copper:sl-jollof-rice": {
+      "manual": true,
+      "enTitle": "Jollof rice",
+      "nameZh": "塞拉利昂乔洛夫焖饭"
+    },
+    "copper:gw-jollof-rice": {
+      "manual": true,
+      "enTitle": "Jollof rice",
+      "nameZh": "几内亚比绍乔洛夫焖饭"
+    },
+    "copper:lr-jollof-rice": {
+      "manual": true,
+      "enTitle": "Jollof rice",
+      "nameZh": "利比里亚乔洛夫焖饭"
+    },
+    "copper:ag-pepperpot": {
+      "manual": true,
+      "enTitle": "Pepperpot",
+      "nameZh": "安提瓜浓菜炖肉锅（Pepperpot）",
+      "originNotes": "加勒比海东部的蔬菜炖肉杂烩（含秋葵、南瓜与茄子），不同于圭亚那以木薯黑酱（Cassareep）焖制的 Pepperpot。"
+    },
+    "copper:gy-pepperpot": {
+      "manual": true,
+      "enTitle": "Guyanese pepperpot",
+      "nameZh": "圭亚那木薯黑酱炖肉"
+    },
+    "copper:bb-pepperpot": {
+      "manual": true,
+      "enTitle": "Guyanese pepperpot",
+      "nameZh": "巴巴多斯黑酱炖肉（Pepperpot）"
+    },
+    "copper:bh-samosa": {
+      "manual": true,
+      "enTitle": "Samosa",
+      "nameZh": "巴林炸三角饺（Samboosa）"
+    },
+    "copper:tj-samosa": {
+      "manual": true,
+      "enTitle": "Samsa (food)",
+      "nameZh": "塔吉克烤包子（Samsa）"
+    },
+    "copper:uz-samsa": {
+      "manual": true,
+      "enTitle": "Samsa (food)",
+      "nameZh": "乌兹别克烤包子（Samsa）"
+    },
+    "copper:kg-samsa": {
+      "manual": true,
+      "enTitle": "Samsa (food)",
+      "nameZh": "吉尔吉斯烤包子（Samsa）"
+    },
+    "copper:az-plov": {
+      "manual": true,
+      "enTitle": "Pilaf",
+      "nameZh": "阿塞拜疆藏红花抓饭（Plov）"
+    },
+    "copper:kz-plov": {
+      "manual": true,
+      "enTitle": "Uzbek plov",
+      "nameZh": "哈萨克抓饭（Plov）"
+    },
+    "copper:kg-plov": {
+      "manual": true,
+      "enTitle": "Uzbek plov",
+      "nameZh": "吉尔吉斯抓饭（Plov）"
+    },
+    "copper:tj-plov": {
+      "manual": true,
+      "enTitle": "Tajik pilaf",
+      "nameZh": "塔吉克手抓饭（Osh）"
+    },
+    "copper:tm-plov": {
+      "manual": true,
+      "enTitle": "Pilaf",
+      "nameZh": "土库曼抓饭（Palow）"
+    },
+    "copper:ao-muamba-de-galinha": {
+      "manual": true,
+      "enTitle": "Moambe chicken",
+      "nameZh": "安哥拉棕榈果炖鸡（Muamba de Galinha）"
+    },
+    "copper:st-muamba-de-galinha": {
+      "manual": true,
+      "enTitle": "Moambe chicken",
+      "nameZh": "圣多美棕榈果炖鸡"
+    },
+    "copper:cg-fufu": {
+      "manual": true,
+      "enTitle": "Fufu",
+      "nameZh": "刚果（布）木薯团（Fufu）"
+    },
+    "copper:cd-fufu": {
+      "manual": true,
+      "enTitle": "Fufu",
+      "nameZh": "刚果（金）木薯玉米团（Fufu）"
+    },
+    "copper:bj-fufu": {
+      "manual": true,
+      "enTitle": "Fufu",
+      "nameZh": "贝宁山药团（Fufu / Pounded Yam）"
+    },
+    "copper:gq-fufu": {
+      "manual": true,
+      "enTitle": "Fufu",
+      "nameZh": "赤道几内亚木薯团（Fufu）"
+    },
+    "copper:ga-fufu": {
+      "manual": true,
+      "enTitle": "Fufu",
+      "nameZh": "加蓬芭蕉木薯团（Fufu）"
+    },
+    "copper:gn-fufu": {
+      "manual": true,
+      "enTitle": "Fufu",
+      "nameZh": "几内亚木薯团（Fufu）"
+    },
+    "copper:tg-fufu": {
+      "manual": true,
+      "enTitle": "Fufu",
+      "nameZh": "多哥山药团（Fufu）"
+    },
+    "copper:ly-couscous": {
+      "manual": true,
+      "enTitle": "Couscous",
+      "nameZh": "利比亚古斯米焖菜"
+    },
+    "copper:mr-couscous": {
+      "manual": true,
+      "enTitle": "Couscous",
+      "nameZh": "毛里塔尼亚小米古斯米"
+    },
+    "copper:fj-kokoda": {
+      "manual": true,
+      "enTitle": "'Ota 'ika",
+      "nameZh": "斐济椰汁青柠腌生鱼（Kokoda）"
+    },
+    "copper:vu-tuna-kokoda": {
+      "manual": true,
+      "enTitle": "'Ota 'ika",
+      "nameZh": "瓦努阿图青柠椰奶金枪鱼"
+    },
+    "copper:co-arepas": {
+      "manual": true,
+      "enTitle": "Arepa",
+      "nameZh": "哥伦比亚煎玉米饼"
+    },
+    "copper:ge-khachapuri-adjaruli": {
+      "manual": true,
+      "enTitle": "Khachapuri",
+      "nameZh": "阿扎尔船形拉丝奶酪温泉蛋烤饼"
+    },
+    "copper:cl-empanadas-de-pino": {
+      "manual": true,
+      "enTitle": "Empanada",
+      "nameZh": "智利牛肉洋葱橄榄烤馅饼"
+    },
+    "copper:kw-jireesh": {
+      "manual": true,
+      "enTitle": "Harees",
+      "nameZh": "科威特碎麦番茄酸酪炖肉粥"
+    }
+  }
+}
