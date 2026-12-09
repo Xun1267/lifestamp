@@ -40,6 +40,7 @@ node scripts/build-world-food.mjs --fetch
 本项目已接入 **GitHub 私有仓库（[`Xun1267/lifestamp`](https://github.com/Xun1267/lifestamp)）+ Netlify 持续部署（站点 `xun-reading-time-shelf`，域名 `https://lifestamp.top`）**。常规 `npm run build` 仅执行 TypeScript 检查与 Vite 打包，不请求外部 API，也不重编静态图片或改写时间戳，确保内容未变的静态资源在多次构建间保持相同的 SHA-256 摘要。
 
 1. **代码与菜谱修改（自动部署）**
+   - 本仓库已将提交邮箱配置为与 Netlify 团队账号一致的 `unx44419@gmail.com`（确保私有仓库自动构建权限校验通过）。
    - 在本地修改代码或菜谱 Markdown 后，先运行 `npm run build` 与 `node tests/food-unit.mjs` 验证。
    - 提交并推送到 `main` 分支，GitHub Webhook 会自动触发 Netlify 云端构建与发布，无需再使用本地全量 CLI 上传：
      ```bash
