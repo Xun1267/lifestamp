@@ -1,0 +1,49 @@
+{
+  "language": "zh",
+  "title": "荷蘭小鬆餅",
+  "revisionId": 89994135,
+  "revisionAt": "2025-11-14T21:28:14Z",
+  "url": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E8%98%AD%E5%B0%8F%E9%AC%86%E9%A4%85",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:11:18.100Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "荷兰小松饼（荷兰语：Poffertjes），松饼的一种，为荷兰常见的传统甜食，由酵母和荞麦粉制成，通常不加任何馅料，口感与台湾的鸡蛋糕类似，可再加上巧克力酱、鲜奶油、新鲜水果或者冰淇淋等食用。大小刚好一口一个，通常在市集或是闹区的街边贩售。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "荷兰小松饼（荷兰语：Poffertjes），松饼的一种，为荷兰常见的传统甜食，由酵母和荞麦粉制成，通常不加任何馅料，口感与台湾的鸡蛋糕类似，可再加上巧克力酱、鲜奶油、新鲜水果或者冰淇淋等食用。大小刚好一口一个，通常在市集或是闹区的街边贩售。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "薄烤饼食品列表"
+    },
+    {
+      "type": "list",
+      "text": "鸡蛋糕"
+    },
+    {
+      "type": "list",
+      "text": "松饼球（Æbleskiver）"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q283740",
+  "zhTitle": "荷蘭小鬆餅",
+  "enTitle": "Poffertjes",
+  "entityDescription": "food"
+}

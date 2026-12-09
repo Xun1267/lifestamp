@@ -1,0 +1,52 @@
+{
+  "language": "en",
+  "title": "Bajan pepper sauce",
+  "revisionId": 1306553795,
+  "revisionAt": "2025-08-18T11:17:36Z",
+  "url": "https://en.wikipedia.org/wiki/Bajan_pepper_sauce",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T12:44:41.195Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Bajan pepper sauce is a Barbadian-style hot sauce condiment made from hot peppers. It is similar to Cajun-style hot sauce and is traditionally applied in local Barbadian cuisine including meat, poultry, and fish."
+    },
+    {
+      "type": "paragraph",
+      "text": "The principal traditional ingredients of Bajan pepper sauce are Scotch bonnet peppers, mustard, and vinegar, with smaller amounts of cooking oil, onions, hot peppers, black pepper, and turmeric. Other varieties contain a small amount of sea water or alcohol for taste variety."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Bajan pepper sauce is a Barbadian-style hot sauce condiment made from hot peppers. It is similar to Cajun-style hot sauce and is traditionally applied in local Barbadian cuisine including meat, poultry, and fish."
+    },
+    {
+      "type": "paragraph",
+      "text": "The principal traditional ingredients of Bajan pepper sauce are Scotch bonnet peppers, mustard, and vinegar, with smaller amounts of cooking oil, onions, hot peppers, black pepper, and turmeric. Other varieties contain a small amount of sea water or alcohol for taste variety."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Scoville scale"
+    },
+    {
+      "type": "list",
+      "text": "Mustard (condiment)"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q4848845",
+  "enTitle": "Bajan pepper sauce",
+  "entityDescription": "type of condiment"
+}

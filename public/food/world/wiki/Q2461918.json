@@ -1,0 +1,85 @@
+{
+  "language": "en",
+  "title": "Pamonha",
+  "revisionId": 1387028743,
+  "revisionAt": "2026-11-22T02:06:01Z",
+  "url": "https://en.wikipedia.org/wiki/Pamonha",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:13:04.598Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Pamonha (Portuguese pronunciation: [pɐˈmõɲɐ]) is a traditional Brazilian food. It is a boiled paste made from sweet corn whisked in coconut milk, typically served wrapped in corn husks."
+    },
+    {
+      "type": "paragraph",
+      "text": "The dish is said to have been introduced to Brazil by enslaved Africans. It is popularly served at the midwinter Festas Juninas. It can be presented as a sweet dish or with savory accompaniments, including cheese or sausage."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Pamonha (Portuguese pronunciation: [pɐˈmõɲɐ]) is a traditional Brazilian food. It is a boiled paste made from sweet corn whisked in coconut milk, typically served wrapped in corn husks."
+    },
+    {
+      "type": "paragraph",
+      "text": "The dish is said to have been introduced to Brazil by enslaved Africans. It is popularly served at the midwinter Festas Juninas. It can be presented as a sweet dish or with savory accompaniments, including cheese or sausage."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Bollos (Panamanian cuisine)"
+    },
+    {
+      "type": "list",
+      "text": "Chimaki, from Japan"
+    },
+    {
+      "type": "list",
+      "text": "Humita"
+    },
+    {
+      "type": "list",
+      "text": "List of Brazilian dishes"
+    },
+    {
+      "type": "list",
+      "text": "Tamales, a similar dish made from a type of dry corn flour"
+    },
+    {
+      "type": "list",
+      "text": "Zongzi, from China"
+    },
+    {
+      "type": "list",
+      "text": "Koba akondro"
+    },
+    {
+      "type": "list",
+      "text": "Hallacas, from Venezuela"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Pamonha on the Portuguese Wikipedia"
+    }
+  ],
+  "wikidataId": "Q2461918",
+  "enTitle": "Pamonha",
+  "entityDescription": "traditional Brazilian food"
+}

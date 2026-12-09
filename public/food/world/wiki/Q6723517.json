@@ -1,0 +1,39 @@
+{
+  "language": "en",
+  "title": "Machh bhaja",
+  "revisionId": 1341629489,
+  "revisionAt": "2026-03-04T04:51:10Z",
+  "url": "https://en.wikipedia.org/wiki/Machh_bhaja",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T12:44:26.774Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "In West Bengal, Odisha, Assam and Bangladesh, fried fish or māchh bhājā is a common delicacy. Riverine fish like bhetki, topshey, aarh and pābdā (Ompok pābdā), and anadromous fish such as hilsa are commonly fried in Bengali cuisine, Odia cuisine and Assamese cuisine."
+    },
+    {
+      "type": "paragraph",
+      "text": "In the process of frying it in oil, a hilsa will release additional oil. The oil mixture is valued as a flavouring agent for rice or vegetables."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "In West Bengal, Odisha, Assam and Bangladesh, fried fish or māchh bhājā is a common delicacy. Riverine fish like bhetki, topshey, aarh and pābdā (Ompok pābdā), and anadromous fish such as hilsa are commonly fried in Bengali cuisine, Odia cuisine and Assamese cuisine."
+    },
+    {
+      "type": "paragraph",
+      "text": "In the process of frying it in oil, a hilsa will release additional oil. The oil mixture is valued as a flavouring agent for rice or vegetables."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q6723517",
+  "enTitle": "Machh bhaja",
+  "entityDescription": "Bengali-style fish fry"
+}

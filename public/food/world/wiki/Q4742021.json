@@ -1,0 +1,70 @@
+{
+  "language": "en",
+  "title": "Ambuyat",
+  "revisionId": 1371477585,
+  "revisionAt": "2026-08-26T17:56:21Z",
+  "url": "https://en.wikipedia.org/wiki/Ambuyat",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T12:55:11.039Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Ambuyat is a dish derived from the interior trunk of the sago palm. It is a starchy, bland substance similar to tapioca. Ambuyat is the national dish of Brunei, and it is also popular in the Malaysian states of Sarawak and Sabah as well as the federal territory of Labuan, where it is sometimes known as linut or pinantung."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Ambuyat is a dish derived from the interior trunk of the sago palm. It is a starchy, bland substance similar to tapioca. Ambuyat is the national dish of Brunei, and it is also popular in the Malaysian states of Sarawak and Sabah as well as the federal territory of Labuan, where it is sometimes known as linut or pinantung."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Background"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ambuyat is the traditional food of the Bruneian Malay, Bisaya, Bajau, Kadazan-Dusun, and Lundayeh/Lun Bawang people in both the Interior Division and West Coast Division of Sabah and the Limbang Division of Sarawak, as well as the Malaysian federal territory of Labuan and the sultanate of Brunei, where it is considered the national dish."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ambuyat is eaten with a linked pair of bamboo chopsticks called chandas, by rolling the starch around the prongs and then dipping it into a sauce, of which there are many varieties, including shrimp paste (sambal belacan), sambal tempoyak (chilli and fermented durian paste), sambal cincalok (chilli and fermented shrimp paste), and sambal binjai (a type of wild mango). In the past, it was a dietary staple for the indigenous people of the region."
+    },
+    {
+      "type": "paragraph",
+      "text": "In parts of Eastern Indonesia, there is a similar dish called papeda, which is usually served with stir-fried water spinach (kangkung), papaya flower buds, and a turmeric-tinged fish curry called kuah ikan kuning, flavoured with green chillies, lemongrass, and bay leaves."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Bruneian cuisine"
+    },
+    {
+      "type": "list",
+      "text": "Malay cuisine"
+    },
+    {
+      "type": "list",
+      "text": "Malaysian cuisine"
+    },
+    {
+      "type": "list",
+      "text": "Indonesian cuisine"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q4742021",
+  "zhTitle": "西米糕",
+  "enTitle": "Ambuyat",
+  "entityDescription": "traditional Brunei, Sabah and Sarawak dish"
+}

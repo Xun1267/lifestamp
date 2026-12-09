@@ -1,0 +1,88 @@
+{
+  "language": "en",
+  "title": "Saka saka",
+  "revisionId": 1382370887,
+  "revisionAt": "2026-10-28T10:21:06Z",
+  "url": "https://en.wikipedia.org/wiki/Saka_saka",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:12:12.468Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Saka saka is a dish from Central Africa, West Africa, and the Comoros (East Africa) made from cassava leaves that are pounded and then boiled. The name of the dish varies from country to country and from one African language to another."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Saka saka is a dish from Central Africa, West Africa, and the Comoros (East Africa) made from cassava leaves that are pounded and then boiled. The name of the dish varies from country to country and from one African language to another."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "The way saka saka is prepared varies by country and even by ethnic group. The dish may be made with palm oil, peanut paste, ground peanuts, oil, maize, papaya, or coconut milk, and may be eaten with cassava, bread, plantain, yam, or rice."
+    },
+    {
+      "type": "paragraph",
+      "text": "In Madagascar, each ethnic group has its own characteristic way of cooking it, but it is commonly prepared with pork or beef, coconut milk, plenty of garlic and ginger, and Bambara groundnuts, and served with rice alongside a tomato-and-onion achard and/or a tomato rougail."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Other names"
+    },
+    {
+      "type": "paragraph",
+      "text": "In the Democratic Republic of the Congo and the Republic of the Congo, saka saka is called pondu, a Lingala word. In the Comoros archipelago it is known as mataba."
+    },
+    {
+      "type": "paragraph",
+      "text": "In Madagascar it is called ravitoto (pronounced roughly \"ravitootoo\"). The name derives from ravina (\"leaf\") and toto, the root of mitoto (\"to pound\"), and literally means \"pounded leaf\"."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Gallery"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "African cuisine"
+    },
+    {
+      "type": "list",
+      "text": "Congolese cuisine"
+    },
+    {
+      "type": "list",
+      "text": "Ravitoto"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "\"Saka saka, feuilles de manioc\". cuisine.journaldesfemmes.fr (in French). Retrieved 19 March 2025."
+    }
+  ],
+  "wikidataId": "Q3469334",
+  "enTitle": "Saka saka",
+  "entityDescription": "cassava leaves cooked with peanut butter"
+}

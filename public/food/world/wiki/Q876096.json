@@ -1,0 +1,27 @@
+{
+  "language": "zh",
+  "title": "安吉拉捲",
+  "revisionId": 87434258,
+  "revisionAt": "2025-05-25T04:39:00Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%AE%89%E5%90%89%E6%8B%89%E6%8D%B2",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:02:54.011Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "安吉拉卷（Enchilada /ˌɛntʃɪˈlɑːdə/, 西班牙语：[entʃiˈlaða]）或称辣肉馅卷饼，为一种墨西哥食品。基本上是墨西哥玉米饼(corn tortilla) 卷上咸的馅料，上头淋上辣椒酱，再用配料（可为西生菜、起司、肉、海鲜、马铃薯等）点缀。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "安吉拉卷（Enchilada /ˌɛntʃɪˈlɑːdə/, 西班牙语：[entʃiˈlaða]）或称辣肉馅卷饼，为一种墨西哥食品。基本上是墨西哥玉米饼(corn tortilla) 卷上咸的馅料，上头淋上辣椒酱，再用配料（可为西生菜、起司、肉、海鲜、马铃薯等）点缀。"
+    }
+  ],
+  "wikidataId": "Q876096",
+  "zhTitle": "安吉拉捲",
+  "enTitle": "Enchilada",
+  "entityDescription": "墨西哥食物"
+}

@@ -1,0 +1,84 @@
+{
+  "language": "en",
+  "title": "Sklandrausis",
+  "revisionId": 1274709378,
+  "revisionAt": "2025-02-08T20:47:47Z",
+  "url": "https://en.wikipedia.org/wiki/Sklandrausis",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:12:57.065Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Sklandrausis (pl.: sklandrauši; Livonian dialect: sklandrouš, from Curonian: sklanda – 'fence-post, wattle fence, slope, declivity'; Livonian: sūrkak, pl.: sūr kakūd), žograusis (pl.: žograuši) or dižrausis (pl.: dižrauši) is a traditional Latvian dish of Livonian origin. It is a sweet pie, made of rye dough and filled with potato and carrot paste and caraway."
+    },
+    {
+      "type": "paragraph",
+      "text": "In 2013, European Commission designated sklandrausis with a Traditional speciality guaranteed status. A festival dedicated to sklandrauši has been organized in Dundaga, Talsi Municipality since 2013."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Sklandrausis (pl.: sklandrauši; Livonian dialect: sklandrouš, from Curonian: sklanda – 'fence-post, wattle fence, slope, declivity'; Livonian: sūrkak, pl.: sūr kakūd), žograusis (pl.: žograuši) or dižrausis (pl.: dižrauši) is a traditional Latvian dish of Livonian origin. It is a sweet pie, made of rye dough and filled with potato and carrot paste and caraway."
+    },
+    {
+      "type": "paragraph",
+      "text": "In 2013, European Commission designated sklandrausis with a Traditional speciality guaranteed status. A festival dedicated to sklandrauši has been organized in Dundaga, Talsi Municipality since 2013."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Ingredients"
+    },
+    {
+      "type": "paragraph",
+      "text": "The dough of sklandrausis is made from rye flour, butter, and water. The potato filling consists of potatoes, sour cream, egg, butter, and salt. The carrot filling consists of carrots, butter, sour cream, egg, and sugar."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "Traditionally, the dough is cut in 10–20 centimetres (3.9–7.9 in) rounds, then the edges of the dough are turned up. The dough is filled with a thin layer of potato filling, topped with a thicker layer of carrot filling, then baked. Sklandrausis is served with milk and honey or with skābputra (a fermented milk-and-barley gruel)."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Reception"
+    },
+    {
+      "type": "paragraph",
+      "text": "In 2023, sklandrausis was ranked the 5th worst rated dish on the website TasteAtlas after dishes such as hákarl, Yerushalmi Kugel, and kalvsylta, making waves in the Latvian media."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Karjalanpiirakka"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Sklandrausis Traditional Speciality Guaranteed specification (in English). Official Journal of the European Union"
+    }
+  ],
+  "wikidataId": "Q2087110",
+  "enTitle": "Sklandrausis",
+  "entityDescription": "traditional Latvian dish"
+}

@@ -1,0 +1,87 @@
+{
+  "language": "en",
+  "title": "Cazuela",
+  "revisionId": 1371027347,
+  "revisionAt": "2026-08-24T05:04:03Z",
+  "url": "https://en.wikipedia.org/wiki/Cazuela",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:12:13.903Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Cazuela (pronounced [kaˈθwela] or [kaˈswela]) is the common name given to a variety of dishes, especially from South America. It receives its name from the cazuela (Spanish for 'cooking pot')—traditionally, an often shallow pot made of unglazed earthenware used for cooking. The ingredients and preparation vary from region to region, but it is usually a mid-thick flavoured stock obtained from cooking several kinds of meats and vegetables mixed together."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Cazuela (pronounced [kaˈθwela] or [kaˈswela]) is the common name given to a variety of dishes, especially from South America. It receives its name from the cazuela (Spanish for 'cooking pot')—traditionally, an often shallow pot made of unglazed earthenware used for cooking. The ingredients and preparation vary from region to region, but it is usually a mid-thick flavoured stock obtained from cooking several kinds of meats and vegetables mixed together."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Chilean cazuelas"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cazuela is a typical dish of Chile. The most common types are made of chicken or beef, but there are also other types made from pork, lamb and turkey."
+    },
+    {
+      "type": "paragraph",
+      "text": "A notable characteristic of Chilean cazuela is that it is made by cooking all the ingredients separately and uniting them when serving on the plate. A typical dish of Chilean cazuela is made by boiling the meat (normally beef or chicken) with chopped onions and carrots. All the rest of the ingredients are boiled separately in individual pots, but the stock from the meat is complemented with the stock from the boiling of the vegetables; the plate is served accompanied of a piece of squash or zapallo camote in Spanish, one big potato or a couple of small potatoes, green beans, previously cooked rice and a piece of sweetcorn. It is normally topped with a bit of fresh coriander, parsley or ají verde."
+    },
+    {
+      "type": "paragraph",
+      "text": "Cazuela is typically eaten by consuming the liquid stock first, then eating the meat and larger vegetables (e.g. potatoes, large piece of squash or carrot) last. However, the meat and larger vegetables can also be sliced up within the liquid stock and can be eaten simultaneously with the liquid stock. Normally the leftovers are chopped, mixed with green peas and made into another stew called carbonada."
+    },
+    {
+      "type": "paragraph",
+      "text": "The Chilean cazuela  shares roots with a Mapuche stock called \"korrü\"."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Puerto Rican cazuela"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cazuela is a beloved holiday dessert from Puerto Rico, known for its unique crustless style. This treat combines calabaza (Caribbean pumpkin), white sweet potato (batata), and creamy coconut milk. With a texture that hints at both pumpkin pie and bread pudding, it’s typically baked within banana leaves, adding an extra layer of flavor. The recipe includes butter, eggs, sugar, vanilla, and an assortment of warm spices, along with a starch source such as rice flour, all-purpose flour, or leftover bread. They are many variations with some including lard, bread crums, sweet plantains, raisins, cassava, or other types of squash and sweet potato."
+    },
+    {
+      "type": "paragraph",
+      "text": "Dating back to at least the 19th century, cazuela is deeply embedded in Puerto Rican culture, especially in towns like Loíza. Its rich history showcases a blend of Taíno, Spanish, and African influences. Traditionally made outdoors on a wood-burning stove known as a fogón, it’s wrapped in banana or plantain leaves, which give the dessert a distinctive smoky flavor that enhances its deliciousness."
+    },
+    {
+      "type": "paragraph",
+      "text": "Cazuela has become a part of a Puerto Rican Thanksgiving. The Americanized version replaces banana leaves for a pie crust and typically served with whipped cream or ice cream."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Other regional variations"
+    },
+    {
+      "type": "paragraph",
+      "text": "In southern Arizona, cazuela (sometimes spelled casuela) is generally made with carne seca or machaca (two varieties of dried beef) with potatoes, garlic, green chiles, and herbs."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of soups"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q2943475",
+  "enTitle": "Cazuela",
+  "entityDescription": "South American dishes cooked in shallow unglazed earthenware"
+}

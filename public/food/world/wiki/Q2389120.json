@@ -1,0 +1,57 @@
+{
+  "language": "zh",
+  "title": "塔維斯格拉維斯",
+  "revisionId": 89953303,
+  "revisionAt": "2025-11-12T22:27:10Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%A1%94%E7%B6%AD%E6%96%AF%E6%A0%BC%E6%8B%89%E7%B6%AD%E6%96%AF",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:11:23.542Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "塔维斯格拉维斯（马其顿语：Тавче гравче）是一道传统的北马其顿菜肴，主要原料是新鲜的豆类、洋葱、油、干红辣椒、胡椒、盐、香菜。塔维斯格拉维斯几乎可在所有的马其顿民族餐馆所见，被誉为是北马其顿共和国的国菜。"
+    },
+    {
+      "type": "paragraph",
+      "text": "这道菜的名字由两个词组成：“tavche”——特殊陶器，“gravche”——豆类。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "塔维斯格拉维斯（马其顿语：Тавче гравче）是一道传统的北马其顿菜肴，主要原料是新鲜的豆类、洋葱、油、干红辣椒、胡椒、盐、香菜。塔维斯格拉维斯几乎可在所有的马其顿民族餐馆所见，被誉为是北马其顿共和国的国菜。"
+    },
+    {
+      "type": "paragraph",
+      "text": "这道菜的名字由两个词组成：“tavche”——特殊陶器，“gravche”——豆类。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部链接"
+    },
+    {
+      "type": "list",
+      "text": "Tavče Gravče-Macedonian Style Baked Beans （页面存档备份，存于互联网档案馆）"
+    },
+    {
+      "type": "list",
+      "text": "Tavče Gravče Recipe and photo"
+    },
+    {
+      "type": "list",
+      "text": "Tavče Gravče Vegetarian Recipe & Photo （页面存档备份，存于互联网档案馆）"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考文献"
+    }
+  ],
+  "wikidataId": "Q2389120",
+  "zhTitle": "塔維斯格拉維斯",
+  "enTitle": "Tavče gravče",
+  "entityDescription": "traditional Macedonian dish"
+}

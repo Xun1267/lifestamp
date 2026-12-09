@@ -1,0 +1,62 @@
+{
+  "language": "en",
+  "title": "Fakou",
+  "revisionId": 1337478431,
+  "revisionAt": "2026-02-09T18:47:07Z",
+  "url": "https://en.wikipedia.org/wiki/Fakou",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T12:55:25.806Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Fakou, also known as Fakou Foye or Fakoye, is a traditional soup of the Songhai and Tuareg people in Niger and Northern Mali. This dark green, slightly thick soup is made from jute leaves scientifically known as Corchorus olitorius, commonly referred to as Mulukhiyah in North Africa and Ayoyo in Ghana."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Fakou, also known as Fakou Foye or Fakoye, is a traditional soup of the Songhai and Tuareg people in Niger and Northern Mali. This dark green, slightly thick soup is made from jute leaves scientifically known as Corchorus olitorius, commonly referred to as Mulukhiyah in North Africa and Ayoyo in Ghana."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Ingredients"
+    },
+    {
+      "type": "paragraph",
+      "text": "Fakou is typically garnished with lamb or beef, with the defining ingredient being the jute leaf. The traditional choice of oil used is cow butter (“Hawji” in Songhai)"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "To make Fakou sauce, the jute leaves is transformed into a semi-fine dry substance. Key ingredients include Kabé (Mousse Renne), Cumin powder, red pepper, black and white Penja pepper (\"fêfê\" in Songhai), Selim pepper, soumbala, dried small fish, date paste, cinnamon powder, green anise, nutmeg, and cow butter. The seasoning is adaptable to personal preference. The preparation involves adding water to a pot, incorporating the ingredients, boiling the mixture, and then introducing the Corète potagère."
+    },
+    {
+      "type": "paragraph",
+      "text": "Fakou is commonly served with rice."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Distinctive traits"
+    },
+    {
+      "type": "paragraph",
+      "text": "Fakou sauce's culinary appeal is marked by visible oil on the surface during cooking, enhancing the dish's taste and quality."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q56301565",
+  "enTitle": "Fakou",
+  "entityDescription": "Niger and Mali Sauce"
+}

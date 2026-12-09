@@ -1,0 +1,45 @@
+{
+  "language": "zh",
+  "title": "雜菜 (朝鮮)",
+  "revisionId": 89178075,
+  "revisionAt": "2025-09-17T13:59:18Z",
+  "url": "https://zh.wikipedia.org/wiki/%E9%9B%9C%E8%8F%9C_(%E6%9C%9D%E9%AE%AE)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:06:19.985Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "杂菜是朝鲜民族一种用粉丝制成的风味食品，辅以切细的牛肉、胡萝卜片，以及菠菜、蘑菇、洋葱等各种蔬菜。既可以作为凉菜，也可作为热菜。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "杂菜是朝鲜民族一种用粉丝制成的风味食品，辅以切细的牛肉、胡萝卜片，以及菠菜、蘑菇、洋葱等各种蔬菜。既可以作为凉菜，也可作为热菜。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "荡平菜"
+    },
+    {
+      "type": "list",
+      "text": "越果菜"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q715040",
+  "zhTitle": "雜菜 (朝鮮)",
+  "enTitle": "Japchae",
+  "entityDescription": "Korean dish of stir-fried glass noodles and vegetables"
+}

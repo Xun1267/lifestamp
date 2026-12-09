@@ -1,0 +1,49 @@
+{
+  "language": "zh",
+  "title": "泡菜鍋",
+  "revisionId": 90318946,
+  "revisionAt": "2025-11-27T15:49:01Z",
+  "url": "https://zh.wikipedia.org/wiki/%E6%B3%A1%E8%8F%9C%E9%8D%8B",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:11:38.357Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "泡菜汤（韩语：김치찌개）是一道来自韩国，带辣味的汤。以韩式泡菜为原料，加入葱、洋葱、豆腐，海鲜或猪肉两者其中之一。佐以配菜和米饭。"
+    },
+    {
+      "type": "paragraph",
+      "text": "此菜用的泡菜以较老者为佳，取其因完全发酵产生的酸味。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "泡菜汤（韩语：김치찌개）是一道来自韩国，带辣味的汤。以韩式泡菜为原料，加入葱、洋葱、豆腐，海鲜或猪肉两者其中之一。佐以配菜和米饭。"
+    },
+    {
+      "type": "paragraph",
+      "text": "此菜用的泡菜以较老者为佳，取其因完全发酵产生的酸味。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "韩国料理"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q701756",
+  "zhTitle": "泡菜鍋",
+  "enTitle": "Kimchi-jjigae",
+  "entityDescription": "stew made with kimchi"
+}

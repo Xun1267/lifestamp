@@ -1,0 +1,106 @@
+{
+  "language": "en",
+  "title": "Chilaquiles",
+  "revisionId": 1374710325,
+  "revisionAt": "2026-09-13T17:44:09Z",
+  "url": "https://en.wikipedia.org/wiki/Chilaquiles",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:08:22.963Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Chilaquiles (Spanish pronunciation: [tʃilaˈkiles]) are a traditional Mexican breakfast dish made with tortillas."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Chilaquiles (Spanish pronunciation: [tʃilaˈkiles]) are a traditional Mexican breakfast dish made with tortillas."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Ingredients and variations"
+    },
+    {
+      "type": "paragraph",
+      "text": "Typically, leftover tortillas are the basis of the dish. Green or red salsa is poured over the crisp tortilla triangles. The mixture is simmered until the tortilla starts softening.  Pulled chicken is sometimes added to the mix. It is commonly garnished with crema, crumbled queso fresco, sliced onion, and avocado slices. Chilaquiles can be served with refried beans, eggs (scrambled or fried), and guacamole as side dishes."
+    },
+    {
+      "type": "paragraph",
+      "text": "As with many Mexican dishes, regional and family variations are quite common. Usually, chilaquiles are eaten at breakfast or brunch. This makes them a popular recipe to use leftover tortillas and salsas."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Etymology"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Regional variations"
+    },
+    {
+      "type": "paragraph",
+      "text": "In central Mexico, it is common for the tortilla chips to remain crisp. To achieve this, all ingredients except the salsa are placed on a plate and the salsa is poured at the last moment before serving. In Guadalajara, cazuelas are kept simmering, filled with chilaquiles that become thick in texture, similar to polenta. In the state of Sinaloa, chilaquiles are sometimes prepared with cream. In the state of Tamaulipas, red tomato sauce is commonly used. In the state of San Luis Potosí, it is also common to serve chilaquiles with cecina rather than pulled chicken."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "History in the United States"
+    },
+    {
+      "type": "paragraph",
+      "text": "Encarnación Pinedo published El cocinero español (The Spanish Cook)  in 1898 in California and included recipes for chilaquiles tapatíos a la mexicana,  chilaquiles a la mexicana, and chilaquiles con camarones secos (chilaquiles with dry shrimp)."
+    },
+    {
+      "type": "paragraph",
+      "text": "As Mexican communities expanded across the United States, chilaquiles became a popular dish in Mexican-American households and restaurants, particularly in the Southwest. Over time, American adaptations emerged, incorporating local ingredients and culinary influences. Some variations featured scrambled eggs, cheese blends, and different types of salsa to cater to local palates. In Tex-Mex cuisine, chilaquiles sometimes took on a heartier form, with additions like pulled pork, beans, or avocado. The dish also gained popularity in brunch menus, especially in urban areas with a strong Mexican food scene, where chefs experimented with fusion-style toppings such as feta cheese, kale, or chipotle-infused sauces. Despite these adaptations, the core elements of crispy tortilla pieces softened in sauce have remained central, preserving the dish’s traditional roots while allowing for creative reinterpretations in modern American cuisine."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Gallery"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of Mexican dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of brunch foods"
+    },
+    {
+      "type": "list",
+      "text": "List of tortilla-based dishes"
+    },
+    {
+      "type": "list",
+      "text": "Migas"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "The dictionary definition of chilaquiles at Wiktionary"
+    }
+  ],
+  "wikidataId": "Q2963582",
+  "enTitle": "Chilaquiles",
+  "entityDescription": "traditional Mexican dish"
+}

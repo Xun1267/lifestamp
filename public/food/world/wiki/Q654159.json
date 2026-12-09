@@ -1,0 +1,98 @@
+{
+  "language": "zh",
+  "title": "香料烤雞咖哩",
+  "revisionId": 95215549,
+  "revisionAt": "2026-10-22T18:54:51Z",
+  "url": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%96%99%E7%83%A4%E9%9B%9E%E5%92%96%E5%93%A9",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:05:38.688Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "香料烤鸡咖喱（英语：Chicken Tikka Masala）是一种英式咖喱鸡。"
+    },
+    {
+      "type": "paragraph",
+      "text": "此菜的起源地不明，很有可能是印度的旁遮普或印度移民在苏格兰的格拉斯哥制成。虽然后来并不在印度成为日常，但此菜肴在英国却广受欢迎，其名气在非英国食品中仅次于中国式热炒，被公认为是英国的国菜之一。劳勃·库克曾夸赞本菜完美代表了英国的多元文化融合。"
+    },
+    {
+      "type": "paragraph",
+      "text": "香料烤鸡咖喱中的Chicken Tikka意为烤鸡肉块，是将用酸奶腌渍过的鸡肉块放入馕坑烤制而成。随后将鸡肉块加入咖喱中。咖喱的食谱不固定，但大部分皆会使用纯番茄汁、奶油、椰奶和各种不同的辛香料。和米饭或烤饼、馕等一起吃。咖喱的橘色则是因姜黄、辣椒粉或食用色素导致的。有些餐厅会在最后加入菜椒以增加口感。"
+    },
+    {
+      "type": "paragraph",
+      "text": "此菜和另一道印度名菜奶油咖喱鸡做法相似。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "香料烤鸡咖喱（英语：Chicken Tikka Masala）是一种英式咖喱鸡。"
+    },
+    {
+      "type": "paragraph",
+      "text": "此菜的起源地不明，很有可能是印度的旁遮普或印度移民在苏格兰的格拉斯哥制成。虽然后来并不在印度成为日常，但此菜肴在英国却广受欢迎，其名气在非英国食品中仅次于中国式热炒，被公认为是英国的国菜之一。劳勃·库克曾夸赞本菜完美代表了英国的多元文化融合。"
+    },
+    {
+      "type": "paragraph",
+      "text": "香料烤鸡咖喱中的Chicken Tikka意为烤鸡肉块，是将用酸奶腌渍过的鸡肉块放入馕坑烤制而成。随后将鸡肉块加入咖喱中。咖喱的食谱不固定，但大部分皆会使用纯番茄汁、奶油、椰奶和各种不同的辛香料。和米饭或烤饼、馕等一起吃。咖喱的橘色则是因姜黄、辣椒粉或食用色素导致的。有些餐厅会在最后加入菜椒以增加口感。"
+    },
+    {
+      "type": "paragraph",
+      "text": "此菜和另一道印度名菜奶油咖喱鸡做法相似。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "咖喱鸡"
+    },
+    {
+      "type": "list",
+      "text": "印度烤鸡"
+    },
+    {
+      "type": "list",
+      "text": "奶油咖喱鸡"
+    },
+    {
+      "type": "list",
+      "text": "莫卧儿菜"
+    },
+    {
+      "type": "list",
+      "text": "英国咖喱"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考文献"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "延伸阅读"
+    },
+    {
+      "type": "list",
+      "text": "Curry Club Tandoori and Tikka Dishes, Piatkus, London — ISBN 0-7499-1283-9 (1993)"
+    },
+    {
+      "type": "list",
+      "text": "Curry Club 100 Favourite Tandoori Recipes, Piatkus, London — ISBN 9780749914912 (1995)"
+    },
+    {
+      "type": "list",
+      "text": "India: Food & Cooking, New Holland, London — ISBN 978-1-84537-619-2 (2007)"
+    }
+  ],
+  "wikidataId": "Q654159",
+  "zhTitle": "香料烤雞咖哩",
+  "enTitle": "Chicken tikka masala",
+  "entityDescription": "Indian curry"
+}

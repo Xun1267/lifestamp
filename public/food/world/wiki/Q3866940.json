@@ -1,0 +1,108 @@
+{
+  "language": "en",
+  "title": "Muhammara",
+  "revisionId": 1383627976,
+  "revisionAt": "2026-11-03T20:04:22Z",
+  "url": "https://en.wikipedia.org/wiki/Muhammara",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:14:07.763Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Muhammara  or mhammara (Arabic: محمّرة, lit. 'reddened') is a dip made of walnuts, red bell peppers, pomegranate molasses, and breadcrumbs originating in the city of Aleppo, Syria. Muhammara can also be found in Western Armenian cuisine. In western Turkey, muhammara is referred to as acuka and is served as part of the mezze platter appetizer course."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Muhammara  or mhammara (Arabic: محمّرة, lit. 'reddened') is a dip made of walnuts, red bell peppers, pomegranate molasses, and breadcrumbs originating in the city of Aleppo, Syria. Muhammara can also be found in Western Armenian cuisine. In western Turkey, muhammara is referred to as acuka and is served as part of the mezze platter appetizer course."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Ingredients"
+    },
+    {
+      "type": "paragraph",
+      "text": "The principal ingredients are fresh red bell peppers; pomegranate molasses for a characteristic sweet-tart note; Aleppo pepper flakes; ground walnuts for a crunchy texture; breadcrumbs to thicken the puree; garlic to enhance the flavors; red chili paste (optional); salt and extra virgin olive oil, all blended into a smooth yet slightly chunky paste. It sometimes contains lemon juice and spices such as cumin. In Damascus, tahini is sometimes added. It may be garnished with extra virgin olive oil, walnuts, mint leaves or parsley and is served with pita bread."
+    },
+    {
+      "type": "paragraph",
+      "text": "The peppers may be sun-dried or grilled rather than fresh."
+    },
+    {
+      "type": "paragraph",
+      "text": "Traditionally, it is prepared using mortar and pestle."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "History"
+    },
+    {
+      "type": "paragraph",
+      "text": "Muhammara was described in Khayr al-Din al-Asadi's 1981 encyclopedia as an appetizer of crumbled ka'ak, pomegranate molasses, walnuts, peppers, and oil."
+    },
+    {
+      "type": "paragraph",
+      "text": "In 2022, Gaziantep, Turkey, received a geographical indication from the Turkish Patent and Trademark Office for muhammara, recognizing the dish as a registered regional specialty associated with the city. The patent's listed ingredients are fresh red peppers or red pepper flakes, olive oil, walnuts, rusks or breadcrumbs, pomegranate molasses, lemon juice, cumin, and parsley or walnut halves for garnish."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Usage"
+    },
+    {
+      "type": "paragraph",
+      "text": "Muhammara is eaten as a dip with bread served with cold mezze, as a topping for manakish, or as a sauce for kebabs (skewers), grilled vegetables, grilled meats, and fish."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Ajika, a dip in Caucasian cuisine, based on a boiled preparation of hot red peppers, garlic, herbs and spices"
+    },
+    {
+      "type": "list",
+      "text": "Ajvar, a condiment made primarily from roasted peppers, eggplants, and sunflower oil, or olive oil, popular in Croatia, Bosnia, Serbia, and other Balkan countries"
+    },
+    {
+      "type": "list",
+      "text": "Biber salçası, a hot or sweet pepper paste in Turkish cuisine"
+    },
+    {
+      "type": "list",
+      "text": "Harissa, a hot chili pepper paste in Maghreb cuisine"
+    },
+    {
+      "type": "list",
+      "text": "Romesco, a Catalonian pepper paste with similar ingredients"
+    },
+    {
+      "type": "list",
+      "text": "Sahawiq, a hot sauce in Middle Eastern cuisine, made from fresh hot peppers seasoned with coriander, garlic and various spices"
+    },
+    {
+      "type": "list",
+      "text": "List of dips"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Sources"
+    }
+  ],
+  "wikidataId": "Q3866940",
+  "enTitle": "Muhammara",
+  "entityDescription": "Red pepper dip from Syrian cuisine"
+}

@@ -1,0 +1,61 @@
+{
+  "language": "en",
+  "title": "Chicken marsala",
+  "revisionId": 1383488177,
+  "revisionAt": "2026-11-02T23:35:15Z",
+  "url": "https://en.wikipedia.org/wiki/Chicken_marsala",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:03:11.971Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Chicken marsala (Italian: pollo al marsala or scaloppine al marsala) is a dish of chicken escalopes in a Marsala wine sauce.\nIt is a variation of traditional Italian scaloppina dishes, of which there are many varieties throughout Italy. The dish dates to the 19th century, when it may have originated with English families who lived in western Sicily, where Marsala wine is produced."
+    },
+    {
+      "type": "paragraph",
+      "text": "Slices of chicken breast are coated in flour, briefly sautéed, and then removed from the pan, which is then used to make a Marsala reduction sauce. The sauce is made by reducing the wine to nearly the consistency of a syrup while adding garlic. The sauce is then poured over the chicken, which has been kept in a warming oven, and served immediately."
+    },
+    {
+      "type": "paragraph",
+      "text": "As an alternative method, the chicken breasts may be braised in a mixture of Marsala wine and butter."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Chicken marsala (Italian: pollo al marsala or scaloppine al marsala) is a dish of chicken escalopes in a Marsala wine sauce.\nIt is a variation of traditional Italian scaloppina dishes, of which there are many varieties throughout Italy. The dish dates to the 19th century, when it may have originated with English families who lived in western Sicily, where Marsala wine is produced."
+    },
+    {
+      "type": "paragraph",
+      "text": "Slices of chicken breast are coated in flour, briefly sautéed, and then removed from the pan, which is then used to make a Marsala reduction sauce. The sauce is made by reducing the wine to nearly the consistency of a syrup while adding garlic. The sauce is then poured over the chicken, which has been kept in a warming oven, and served immediately."
+    },
+    {
+      "type": "paragraph",
+      "text": "As an alternative method, the chicken breasts may be braised in a mixture of Marsala wine and butter."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Carne pizzaiola"
+    },
+    {
+      "type": "list",
+      "text": "Cooking with wine"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q3400315",
+  "zhTitle": "瑪莎拉雞肉",
+  "enTitle": "Chicken marsala",
+  "entityDescription": "Italian-American dish of chicken, mushrooms, and Marsala wine"
+}

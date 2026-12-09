@@ -1,0 +1,67 @@
+{
+  "language": "zh",
+  "title": "巴馬臣芝士雞",
+  "revisionId": 95359668,
+  "revisionAt": "2026-11-01T06:24:29Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%A6%AC%E8%87%A3%E8%8A%9D%E5%A3%AB%E9%9B%9E",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:05:35.205Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "帕尔马森奶酪鸡（英语：chicken parmesan；意大利语：pollo alla parmigiana）是一道以裹粉鸡胸肉为主的料理，且通常淋上番茄酱并盖上马苏里拉、帕玛森或普罗沃洛奶酪。 有时亦会加入火腿或烟肉。"
+    },
+    {
+      "type": "paragraph",
+      "text": "此菜起源于二十世纪初美国的意大利侨民社群。一般认为，其灵感来自结合了以炸茄子与番茄酱制成的焗烤千层茄子，以及意大利传统裹粉小牛排Cotoletta。帕尔马森奶酪鸡常被用作其他菜式的基底，例如三明治与咸派等。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "帕尔马森奶酪鸡（英语：chicken parmesan；意大利语：pollo alla parmigiana）是一道以裹粉鸡胸肉为主的料理，且通常淋上番茄酱并盖上马苏里拉、帕玛森或普罗沃洛奶酪。 有时亦会加入火腿或烟肉。"
+    },
+    {
+      "type": "paragraph",
+      "text": "此菜起源于二十世纪初美国的意大利侨民社群。一般认为，其灵感来自结合了以炸茄子与番茄酱制成的焗烤千层茄子，以及意大利传统裹粉小牛排Cotoletta。帕尔马森奶酪鸡常被用作其他菜式的基底，例如三明治与咸派等。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "历史"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "北美地区"
+    },
+    {
+      "type": "paragraph",
+      "text": "意大利移民来到北美后，利用当地肉品市场，将鸡肉融入焗烤千层茄子料理之中。一道被称为“chicken parm”的菜肴于美国东北部意裔群体出现，并在1950年代成为美式意大利餐厅中的经典主食。随后，家庭版食谱也日渐流行。1953年，《纽约先驱论坛报》刊登了一份以冷冻炸鸡排或鸡柳及其他加工食材制作的家庭版本。1962年，《纽约时报》也刊出了一份帕尔马森奶酪鸡的食谱。"
+    },
+    {
+      "type": "paragraph",
+      "text": "在美国与加拿大，帕尔马森奶酪鸡常作为主菜供应，有时会搭配意式面食，或直接铺在面上。许多餐馆亦供应鸡肉帕尔马森三明治。在大多伦多地区，一间连锁餐厅“California Sandwiches”以牛肉、小牛肉与鸡肉帕尔马森三明治闻名，“California Sandwich”亦因而成为鸡肉帕尔马森三明治于当地的通用称呼。"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "亚洲融合菜"
+    },
+    {
+      "type": "paragraph",
+      "text": "在融合菜中，帕尔马森奶酪鸡被改良以迎合亚洲人的口味偏好，常在番茄酱汁中加入少量酱油作为盐的替代品，有时亦会配上白饭或炒面。在英语地区，这道菜有时以“Chicken katsu parmesan”的名称售卖。另有做法是在裹鸡肉的蛋液中加入酱油。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q5096312",
+  "zhTitle": "巴馬臣芝士雞",
+  "enTitle": "Chicken parmesan",
+  "entityDescription": "Italian-American dish"
+}

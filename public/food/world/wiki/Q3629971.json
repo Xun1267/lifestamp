@@ -1,0 +1,110 @@
+{
+  "language": "en",
+  "title": "Pav bhaji",
+  "revisionId": 1376645464,
+  "revisionAt": "2026-09-25T12:02:53Z",
+  "url": "https://en.wikipedia.org/wiki/Pav_bhaji",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:12:46.694Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Pav bhaji, or pao bhaji (Marathi : पाव भाजी pāʋ bhājī) is a staple food of Maharashtra, consisting of a thick spicy vegetable curry (bhaji) served with a soft, buttered bread roll (pav). It is typically served either as a street snack or main dish, and originates from Maharashtra."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Pav bhaji, or pao bhaji (Marathi : पाव भाजी pāʋ bhājī) is a staple food of Maharashtra, consisting of a thick spicy vegetable curry (bhaji) served with a soft, buttered bread roll (pav). It is typically served either as a street snack or main dish, and originates from Maharashtra."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "History"
+    },
+    {
+      "type": "paragraph",
+      "text": "The dish originated as a fast lunchtime dish for textile mill workers in Mumbai. Pav bhaji was later served at restaurants throughout the city. Pav bhaji is now offered at outlets from simple hand carts to formal restaurants in India and abroad."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pav bhaji is a spiced mixture of mashed vegetables in a thick gravy( Called \"Bhaji\" ) served with bread. Vegetables in the thick curry commonly include potatoes, onions, chili peppers, green peas, bell peppers, and tomatoes. It is usually cooked the curry on a flat griddle ( called Tawa) with a lot of butter and served hot. The Pav is slightly roasted over the hot Tawa with lot of molten butter almost soaking the bread. \nFinished Pav Bhaji ( Gravy and Bread ) is garnished with coriander and served with a lump of butter over hot bhaji."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Variants"
+    },
+    {
+      "type": "paragraph",
+      "text": "Variations on pav bhaji include:"
+    },
+    {
+      "type": "list",
+      "text": "Cheese pav bhaji, with cheese on top of the bhaji"
+    },
+    {
+      "type": "list",
+      "text": "Fried pav bhaji, with the pav tossed in the bhaji"
+    },
+    {
+      "type": "list",
+      "text": "Paneer pav bhaji, with paneer in the bhaji"
+    },
+    {
+      "type": "list",
+      "text": "Mushroom pav bhaji, with mushrooms in the bhaji"
+    },
+    {
+      "type": "list",
+      "text": "Khada pav bhaji, in which vegetables are in chunks rather than mashed"
+    },
+    {
+      "type": "list",
+      "text": "Jain pav bhaji, without onions and garlic and with plantains instead of potatoes"
+    },
+    {
+      "type": "list",
+      "text": "Sada pav which only consists of pav"
+    },
+    {
+      "type": "list",
+      "text": "Sada bhaji which only consists of bhaji"
+    },
+    {
+      "type": "list",
+      "text": "Kolhapuri pav bhaji, using a spice mix common in Kolhapur"
+    },
+    {
+      "type": "list",
+      "text": "Masala pav bhaji, with garam masala in the bhaji"
+    },
+    {
+      "type": "list",
+      "text": "Beetroot pav bhaji, adding beetroot to the classic pav bhaji"
+    },
+    {
+      "type": "list",
+      "text": "Chinese pav bhaji, using ingredients used in Chinese dishes such as Vinegar, soy sauce"
+    },
+    {
+      "type": "list",
+      "text": "Moong sprouts bhaji, pav bhaji with moong sprouts"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q3629971",
+  "enTitle": "Pav bhaji",
+  "entityDescription": "起源于印度孟买的蔬菜咖喱和面包菜肴"
+}

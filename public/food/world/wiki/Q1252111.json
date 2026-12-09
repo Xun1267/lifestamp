@@ -1,0 +1,57 @@
+{
+  "language": "en",
+  "title": "Princess cake",
+  "revisionId": 1389943241,
+  "revisionAt": "2026-12-06T17:04:47Z",
+  "url": "https://en.wikipedia.org/wiki/Princess_cake",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:09:37.107Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Princess cake or princess torte (Swedish: prinsesstårta) is a traditional Swedish layer cake or torte consisting of alternating layers of airy sponge cake, pastry cream, and a thick-domed layer of whipped cream.  The cake is covered by a layer of rolled marzipan, giving it a smooth, rounded top.  The marzipan overlay is usually green, sprinkled with powdered sugar, and often decorated with a pink marzipan rose. While the original recipe did not contain any fruit, modern versions usually include layers of jam or fresh fruit, usually raspberries."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Princess cake or princess torte (Swedish: prinsesstårta) is a traditional Swedish layer cake or torte consisting of alternating layers of airy sponge cake, pastry cream, and a thick-domed layer of whipped cream.  The cake is covered by a layer of rolled marzipan, giving it a smooth, rounded top.  The marzipan overlay is usually green, sprinkled with powdered sugar, and often decorated with a pink marzipan rose. While the original recipe did not contain any fruit, modern versions usually include layers of jam or fresh fruit, usually raspberries."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Origin and name"
+    },
+    {
+      "type": "paragraph",
+      "text": "The original recipe first appeared in the 1948 cookbook Prinsessornas kokbok (lit. 'Cookbook of the Princesses'), which was published by Jenny Åkerström (1867–1957), teacher of the three daughters of Prince Carl, Duke of Västergötland."
+    },
+    {
+      "type": "paragraph",
+      "text": "The cake was originally called grön tårta (lit. 'green cake'), but was given the name prinsesstårta or \"princess cake\" because Swedish princesses were said to have been especially fond of the cake, particularly Princess Margaretha (1899–1977; later Princess of Denmark), Princess Märtha (1901–1954; later Crown Princess of Norway), and Princess Astrid (1905–1935; later Queen of the Belgians)."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of almond dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of cakes"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q1252111",
+  "enTitle": "Princess cake",
+  "entityDescription": "Swedish layer cake consisting of layers of sponge cake, pastry cream, a dome of whipped cream and a dyed marzipan top"
+}

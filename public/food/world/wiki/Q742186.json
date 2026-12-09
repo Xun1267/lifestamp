@@ -1,0 +1,32 @@
+{
+  "language": "zh",
+  "title": "亞薩 (食物)",
+  "revisionId": 83080208,
+  "revisionAt": "2024-06-18T03:06:40Z",
+  "url": "https://zh.wikipedia.org/wiki/%E4%BA%9E%E8%96%A9_(%E9%A3%9F%E7%89%A9)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T12:55:04.053Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "亚萨是一道用腌制的鸡肉或鱼肉（有时也用羊肉、甚至猴肉）和洋葱、柠檬制成的料理，口味辛辣。其起源于塞内加尔南部的卡萨芒斯地区，尤以鸡肉口味的亚萨最为著名，现普遍见于西非各地。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "亚萨是一道用腌制的鸡肉或鱼肉（有时也用羊肉、甚至猴肉）和洋葱、柠檬制成的料理，口味辛辣。其起源于塞内加尔南部的卡萨芒斯地区，尤以鸡肉口味的亚萨最为著名，现普遍见于西非各地。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q742186",
+  "zhTitle": "亞薩 (食物)",
+  "enTitle": "Yassa (food)",
+  "entityDescription": "Senegalese spicy marinated poultry, lamb or fish dish"
+}

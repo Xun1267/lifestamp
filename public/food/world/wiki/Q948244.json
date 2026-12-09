@@ -1,0 +1,32 @@
+{
+  "language": "zh",
+  "title": "丘爾巴",
+  "revisionId": 90008129,
+  "revisionAt": "2025-11-15T14:10:45Z",
+  "url": "https://zh.wikipedia.org/wiki/%E4%B8%98%E7%88%BE%E5%B7%B4",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T12:55:00.809Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "丘尔巴（土耳其语：Çorba）是一道广泛可见于中东、马格里布、伊朗、土耳其、东南欧、中亚、东非和南亚等国家及地区常见的菜肴，丘尔巴作为汤或浓汤通常与其他食材一起制作，并搭配面包一同享用。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "丘尔巴（土耳其语：Çorba）是一道广泛可见于中东、马格里布、伊朗、土耳其、东南欧、中亚、东非和南亚等国家及地区常见的菜肴，丘尔巴作为汤或浓汤通常与其他食材一起制作，并搭配面包一同享用。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考文献"
+    }
+  ],
+  "wikidataId": "Q948244",
+  "zhTitle": "丘爾巴",
+  "enTitle": "Chorba",
+  "entityDescription": "Central Asian, Middle Eastern, North african and Balkan soup"
+}

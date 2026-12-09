@@ -1,0 +1,97 @@
+{
+  "language": "en",
+  "title": "Nihari",
+  "revisionId": 1361011351,
+  "revisionAt": "2026-06-25T02:14:55Z",
+  "url": "https://en.wikipedia.org/wiki/Nihari",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:09:01.349Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Nihari (Hindi: निहारी, Urdu: نہاری) is a stew of the Indian subcontinent, which consists of slow-cooked meat, mainly a shank cut of beef, lamb and mutton, or goat meat, as well as chicken and bone marrow. The two most common theories of origin postulate that nihari originated in the Indian subcontinent during the era of Mughal Empire either in the cities of Lucknow or Delhi. It is flavoured with long pepper (pippali), a relative of black pepper and is often served with naan, roti or rice."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Nihari (Hindi: निहारी, Urdu: نہاری) is a stew of the Indian subcontinent, which consists of slow-cooked meat, mainly a shank cut of beef, lamb and mutton, or goat meat, as well as chicken and bone marrow. The two most common theories of origin postulate that nihari originated in the Indian subcontinent during the era of Mughal Empire either in the cities of Lucknow or Delhi. It is flavoured with long pepper (pippali), a relative of black pepper and is often served with naan, roti or rice."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Etymology"
+    },
+    {
+      "type": "paragraph",
+      "text": "The Hindi-Urdu name nihari originates from Arabic nahâr (نهار), meaning \"morning\"; it was originally eaten by nawabs in the Mughal Empire as a breakfast course following Fajr prayer. It is served in the morning, though certain eateries, such as Kallu Mian of Delhi, serve it in the afternoon."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "History"
+    },
+    {
+      "type": "paragraph",
+      "text": "The exact origins of Nihari are a subject of culinary debate, with The Bloomsbury Handbook of Indian Cuisine asserting the city of origin to be in the Indian cities of Lucknow or Delhi. One largely accepted tradition attributes that nihari may have originated in the royal kitchens of the Indian city of Lucknow, Awadh (modern-day Uttar Pradesh, India), in the late 18th-century, during the last throes of the Mughal Empire. Another theory postulates its origin in Delhi during the medieval period of India. The dish later gained widespread popularity and eventually became a staple of the royal cuisine of Mughal-era nawabs, coming to be eaten throughout the Indian subcontinent."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Popularity"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nihari is a traditional dish of the Indian cities of Lucknow, Delhi, and Bhopal. Following the partition of India in 1947, many Urdu-speaking Muslims from northern India migrated to Karachi in West Pakistan and Dhaka in East Pakistan, and established a number of restaurants serving the dish. In Karachi, nihari became a large-scale success and soon spread in prominence and availability across Pakistan. Nihari is eaten in Bangladesh as well."
+    },
+    {
+      "type": "paragraph",
+      "text": "In some restaurants, a few kilograms from each day's leftover nihari is added to the next day's pot; this reused portion of the dish is known as taar and is believed to provide a unique flavour. Some nihari outlets in Old Delhi claim to have kept an unbroken cycle of taar going for more than a century. Nihari may be consumed with Khamiri Roti."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Medicinal remedies"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nihari is also used as a home remedy for fever, rhinorrhea, and the common cold."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Awadhi cuisine"
+    },
+    {
+      "type": "list",
+      "text": "Cuisine of the Indian subcontinent"
+    },
+    {
+      "type": "list",
+      "text": "List of stews"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Nihari at TasteAtlas"
+    }
+  ],
+  "wikidataId": "Q7034226",
+  "enTitle": "Nihari",
+  "entityDescription": "South Asian meat stew"
+}

@@ -1,0 +1,122 @@
+{
+  "language": "en",
+  "title": "Boston cream pie",
+  "revisionId": 1388627573,
+  "revisionAt": "2026-11-29T02:55:26Z",
+  "url": "https://en.wikipedia.org/wiki/Boston_cream_pie",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:08:08.429Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "A Boston cream pie is a cake with a custard filling. The dessert acquired its name when cakes and pies were baked in the same pans, and the words were used interchangeably. In the late 19th century, this type of cake was variously called a \"cream pie\", a \"chocolate cream pie\", or a \"custard cake\". The cake has been popular in Massachusetts since its creation."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "A Boston cream pie is a cake with a custard filling. The dessert acquired its name when cakes and pies were baked in the same pans, and the words were used interchangeably. In the late 19th century, this type of cake was variously called a \"cream pie\", a \"chocolate cream pie\", or a \"custard cake\". The cake has been popular in Massachusetts since its creation."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "History"
+    },
+    {
+      "type": "paragraph",
+      "text": "The dessert is estimated to have been created between 1834 and 1856. The invention of the pie is most commonly credited to French chef Augustine François Anezin (also named as M. Sanizan or Sanzian) at the Parker House Hotel in Boston, who reportedly made the dessert for its opening in 1856. A direct descendant of earlier cakes known as American pudding-cake pie, Beecher's cream cake, and Washington pie, the dessert was referred to as chocolate cream pie, Parker House chocolate cream pie, and finally Boston cream pie on Parker House's menus.  The cake consisted of two layers of French butter sponge cake filled with thick custard and brushed with a rum syrup; its side was coated with the same custard overlaid with toasted sliced almonds, and the top coated with chocolate fondant. While other custard cakes may have existed at that time, baking chocolate as a coating was a new process, making it unique and a popular choice on the menu."
+    },
+    {
+      "type": "paragraph",
+      "text": "The name \"chocolate cream pie\" first appeared in the 1872 Methodist Almanac.  An early printed use of the term \"Boston cream pie\" occurred in the Granite Iron Ware Cook Book, printed in 1878. The earliest known recipe for the modern variant was printed in Miss Parloa's Kitchen Companion in 1887 as \"chocolate cream pie\"."
+    },
+    {
+      "type": "paragraph",
+      "text": "Boston cream pie is the official dessert of Massachusetts, declared as such on December 12, 1996."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Variations"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Boston cream doughnut"
+    },
+    {
+      "type": "paragraph",
+      "text": "A Boston cream doughnut (or Boston cream pie doughnut, also spelled donut, or simply Boston Cream) is a doughnut filled with vanilla custard or crème pâtissière and topped with icing made from chocolate. It is a round, solid, yeast-risen doughnut with chocolate frosting and a custard filling, resulting in a doughnut reminiscent of a miniature Boston cream pie, from which it was inspired."
+    },
+    {
+      "type": "paragraph",
+      "text": "The doughnut adaptation of the pie is popular not only in Massachusetts but throughout the United States and Canada. Also filled with the same cream, the Dunkin Donut's Bavarian cream doughnut differs from the Boston cream doughnut in that, instead of a chocolate glaze topping, the Bavarian cream doughnut is tossed in powdered sugar."
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "State doughnut of Massachusetts"
+    },
+    {
+      "type": "paragraph",
+      "text": "The Boston cream doughnut was designated the official doughnut of Massachusetts in 2003. Although the doughnut's popularity made it the natural choice for the state, it is one of only two official state donuts—the only other one being the beignet, the state doughnut of Louisiana."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of American desserts"
+    },
+    {
+      "type": "list",
+      "text": "List of cakes"
+    },
+    {
+      "type": "list",
+      "text": "List of regional dishes of the United States"
+    },
+    {
+      "type": "list",
+      "text": "List of doughnut varieties"
+    },
+    {
+      "type": "list",
+      "text": "List of breakfast foods"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Further reading"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Stradley, Linda. \"Boston Cream Pie Recipe and History\". What's Cooking America. Retrieved February 5, 2012."
+    },
+    {
+      "type": "list",
+      "text": "\"Has Boston Cream Pie Been Manipulated Beyond Recognition? It's a Question with Many Layers.\" Archived December 27, 2018, at the Wayback Machine by Kara Baskin, The Boston Globe"
+    },
+    {
+      "type": "list",
+      "text": "\"How Boston Cream Pie Changed Americans' Relationship With Chocolate\" by Atlas Obscura"
+    }
+  ],
+  "wikidataId": "Q894562",
+  "enTitle": "Boston cream pie",
+  "entityDescription": "cake made with custard and chocolate"
+}

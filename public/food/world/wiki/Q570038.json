@@ -1,0 +1,48 @@
+{
+  "language": "zh",
+  "title": "保加利亞沙拉",
+  "revisionId": 90019253,
+  "revisionAt": "2025-11-16T03:23:12Z",
+  "url": "https://zh.wikipedia.org/wiki/%E4%BF%9D%E5%8A%A0%E5%88%A9%E4%BA%9E%E6%B2%99%E6%8B%89",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:10:27.736Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "保加利亚沙拉（保加利亚语：Шопска салата；波斯尼亚语和克罗地亚语：Šopska salata；罗马尼亚语：Salata bulgărească；捷克语：Šopský salát；波兰语：Szopska sałata；阿尔巴尼亚语：Salat Shope；匈牙利语：Sopszka saláta)是保加利亚的一种冷盘沙拉，流行于巴尔干和中欧地区。"
+    },
+    {
+      "type": "paragraph",
+      "text": "保加利亚沙拉的原料包括番茄、黄瓜、洋葱、辣椒、香菜等。保加利亚沙拉起源于1960年代，发明于瓦尔纳附近，是旅游宣传的一部分。"
+    },
+    {
+      "type": "paragraph",
+      "text": "保加利亚沙拉是保加利亚早期社会主义的产物，也是社会主义食谱中唯一的幸存者。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "保加利亚沙拉（保加利亚语：Шопска салата；波斯尼亚语和克罗地亚语：Šopska salata；罗马尼亚语：Salata bulgărească；捷克语：Šopský salát；波兰语：Szopska sałata；阿尔巴尼亚语：Salat Shope；匈牙利语：Sopszka saláta)是保加利亚的一种冷盘沙拉，流行于巴尔干和中欧地区。"
+    },
+    {
+      "type": "paragraph",
+      "text": "保加利亚沙拉的原料包括番茄、黄瓜、洋葱、辣椒、香菜等。保加利亚沙拉起源于1960年代，发明于瓦尔纳附近，是旅游宣传的一部分。"
+    },
+    {
+      "type": "paragraph",
+      "text": "保加利亚沙拉是保加利亚早期社会主义的产物，也是社会主义食谱中唯一的幸存者。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q570038",
+  "zhTitle": "保加利亞沙拉",
+  "enTitle": "Shopska salad",
+  "entityDescription": "cold salad found all through Southeastern Europe"
+}

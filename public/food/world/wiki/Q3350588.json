@@ -1,0 +1,32 @@
+{
+  "language": "zh",
+  "title": "哈利姆 (菜餚)",
+  "revisionId": 84202515,
+  "revisionAt": "2024-09-14T02:12:24Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%93%88%E5%88%A9%E5%A7%86_(%E8%8F%9C%E9%A4%9A)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T12:55:03.248Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "哈利姆是中东、中亚和印度次大陆流行的一种菜式，起源于阿拉伯地区，一般材料包括大米、小麦、大麦、肉类、扁豆和各种香料。小麦和大麦需在水中浸泡再煮至软烂，然后放入肉类，制作过程需要6-8小时。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "哈利姆是中东、中亚和印度次大陆流行的一种菜式，起源于阿拉伯地区，一般材料包括大米、小麦、大麦、肉类、扁豆和各种香料。小麦和大麦需在水中浸泡再煮至软烂，然后放入肉类，制作过程需要6-8小时。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考文献"
+    }
+  ],
+  "wikidataId": "Q3350588",
+  "zhTitle": "哈利姆 (菜餚)",
+  "enTitle": "Haleem",
+  "entityDescription": "Indian subcontinental stew"
+}

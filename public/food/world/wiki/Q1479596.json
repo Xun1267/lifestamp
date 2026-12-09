@@ -1,0 +1,102 @@
+{
+  "language": "en",
+  "title": "Fërgesë",
+  "revisionId": 1388639575,
+  "revisionAt": "2026-11-29T04:08:25Z",
+  "url": "https://en.wikipedia.org/wiki/F%C3%ABrges%C3%AB",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T12:37:19.537Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Fërgesë (def. 'Fërgesa') is a traditional Albanian dish prepared mainly in the region of Central Albania. It is a vegetable and cheese casserole or stew made from red or green peppers, tomatoes, onions, garlic and gjizë (a salted Albanian curd cheese), slowly cooked in olive oil and baked until the ingredients combine into a creamy mixture. It is typically served hot as a main course or side dish."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Fërgesë (def. 'Fërgesa') is a traditional Albanian dish prepared mainly in the region of Central Albania. It is a vegetable and cheese casserole or stew made from red or green peppers, tomatoes, onions, garlic and gjizë (a salted Albanian curd cheese), slowly cooked in olive oil and baked until the ingredients combine into a creamy mixture. It is typically served hot as a main course or side dish."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Ingredients"
+    },
+    {
+      "type": "paragraph",
+      "text": "A recipe of four servings includes:"
+    },
+    {
+      "type": "list",
+      "text": "3–4 medium green or red peppers"
+    },
+    {
+      "type": "list",
+      "text": "5–6 ripe tomatoes"
+    },
+    {
+      "type": "list",
+      "text": "1 medium onion"
+    },
+    {
+      "type": "list",
+      "text": "350 g salted gjizë (or white cheese)"
+    },
+    {
+      "type": "list",
+      "text": "3 cloves of garlic"
+    },
+    {
+      "type": "list",
+      "text": "100 ml extra-virgin olive oil"
+    },
+    {
+      "type": "list",
+      "text": "2–3 bay leaves"
+    },
+    {
+      "type": "list",
+      "text": "Salt"
+    },
+    {
+      "type": "list",
+      "text": "Black pepper"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "Fërgesë is generally prepared during the warmer months of the year, from spring until late autumn, when fresh peppers and tomatoes are in season."
+    },
+    {
+      "type": "paragraph",
+      "text": "The dish begins by chopping onions, tomatoes and red or green peppers into small pieces and gently sautéing them in extra-virgin olive oil. Garlic is then added, followed by gjizë (or white cheese), which is stirred into the vegetables until a uniform consistency is achieved. One particular recipe substitutes gjizë for liver meat, known locally as Fërgesë Tirane. The mixture is seasoned with salt, black pepper and bay leaves before being transferred to an ovenproof clay bowl and baked at approximately 175 °C (350 °F) for about 15 minutes."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of casserole dishes"
+    },
+    {
+      "type": "list",
+      "text": "Imam baylidi"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q1479596",
+  "enTitle": "Fërgesë",
+  "entityDescription": "Albanian egg dish"
+}

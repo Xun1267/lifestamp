@@ -1,0 +1,70 @@
+{
+  "language": "en",
+  "title": "Palak paneer",
+  "revisionId": 1383390646,
+  "revisionAt": "2026-11-02T12:49:44Z",
+  "url": "https://en.wikipedia.org/wiki/Palak_paneer",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:03:23.609Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Palak paneer (pronounced [paːlək pəniːɾ]) or palak chhena is a dish from the  Indian subcontinent consisting of chhena or paneer in a thick paste made from puréed spinach, called palak in Hindi, Marathi, Gujarati, Punjabi and other Indian languages."
+    },
+    {
+      "type": "paragraph",
+      "text": "The terms palak chhena and saag chhena are sometimes used interchangeably in restaurants in the Anglosphere. However, saag chhena is different from traditional palak chhena in that it contains other green leafy vegetables, such as mustard greens, whereas palak paneer only contains spinach. Dhaba restaurants often specialize in palak chhena."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Palak paneer (pronounced [paːlək pəniːɾ]) or palak chhena is a dish from the  Indian subcontinent consisting of chhena or paneer in a thick paste made from puréed spinach, called palak in Hindi, Marathi, Gujarati, Punjabi and other Indian languages."
+    },
+    {
+      "type": "paragraph",
+      "text": "The terms palak chhena and saag chhena are sometimes used interchangeably in restaurants in the Anglosphere. However, saag chhena is different from traditional palak chhena in that it contains other green leafy vegetables, such as mustard greens, whereas palak paneer only contains spinach. Dhaba restaurants often specialize in palak chhena."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "Palak paneer is prepared by first boiling and pureeing spinach. The puree is then mixed with sautéed tomatoes and onions. Grilled cubes of paneer are then added to the puree. Palak paneer is typically spiced with ginger, garlic, tomatoes, garam masala, turmeric, chili powder, and cumin."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Serving"
+    },
+    {
+      "type": "paragraph",
+      "text": "Palak paneer is served hot with a side dish such as roti, naan, parathas, makki ki roti, or boiled rice. It can also be served with onions on the side for a more traditional approach."
+    },
+    {
+      "type": "paragraph",
+      "text": "Fusion variations of palak paneer have been offered. In July 2020, a Bangalore-based food blogger posted her variation of palak paneer idli. The dish sparked conversation on Twitter and Instagram about the unusual combination of these two North and South Indian dishes."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Sarson ka saag"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q5687757",
+  "enTitle": "Palak paneer",
+  "entityDescription": "Indian dish with cheese"
+}

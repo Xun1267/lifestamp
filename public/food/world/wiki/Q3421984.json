@@ -1,0 +1,88 @@
+{
+  "language": "en",
+  "title": "Rechta",
+  "revisionId": 1376060067,
+  "revisionAt": "2026-09-21T20:12:44Z",
+  "url": "https://en.wikipedia.org/wiki/Rechta",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T12:39:16.198Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Rechta (Arabic: رشتة) is a dish made from pasta cut into thin fresh artisan strips, typical of Algeria. It is in particular the symbolic dish of Algiers cuisine."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Rechta (Arabic: رشتة) is a dish made from pasta cut into thin fresh artisan strips, typical of Algeria. It is in particular the symbolic dish of Algiers cuisine."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Etymology"
+    },
+    {
+      "type": "paragraph",
+      "text": "The word comes from the Persian rista, meaning \"thread\" and commonly used to refer to pasta."
+    },
+    {
+      "type": "paragraph",
+      "text": "The word rechta is Berberised to tarechta, still commonly used in Oran and Tlemcen in Algeria, from the root rkt or rcht."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Variants"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Algeria"
+    },
+    {
+      "type": "paragraph",
+      "text": "Rechta is a popular pasta dish in Algeria, and is particularly beloved in the cities of Algiers, Blida, and Constantine, where it is considered a specialty."
+    },
+    {
+      "type": "paragraph",
+      "text": "In Algiers and Blida the most famous rechta is typically served with chicken, chickpeas, and turnips, in a sauce that is seasoned with white pepper and cinnamon. Other versions include potatoes and other vegetables and sometimes include a roux made from flour and oil, which is used to thicken the sauce and give it a smooth texture. The pasta itself is typically made from a combination of semolina flour and water, and is rolled out into long, flat noodles that are cut into strips."
+    },
+    {
+      "type": "paragraph",
+      "text": "In Constantine, rechta is often served with a tomato-based sauce that includes a variety of vegetables, such as onions, carrots and green peppers. The sauce may also contain meat or poultry, such as chicken or lamb, and is typically flavored with herbs like parsley and cilantro. Some versions of the dish may also include chickpeas or other legumes. The pasta used in Constantine is similar to that used in Algiers, and is also made from semolina flour and water."
+    },
+    {
+      "type": "paragraph",
+      "text": "In both cities, rechta is considered a festive dish that is often served on special occasions like weddings and religious holidays."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Tunisia"
+    },
+    {
+      "type": "paragraph",
+      "text": "In Tunisia, rechta is also consumed in Bizerte, but it is typically served in a soup or stew. The pasta is often prepared in a similar way to Algerian rechta, but it is cut into shorter lengths and may be a bit wider, particularly with rechta jerya or rechta njara."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Reshteh (Iranian variant of the same noodles)"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q3421984",
+  "enTitle": "Rechta",
+  "entityDescription": "vermicelli dish"
+}

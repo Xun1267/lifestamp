@@ -1,0 +1,54 @@
+{
+  "language": "zh",
+  "title": "松饼球",
+  "revisionId": 96011238,
+  "revisionAt": "2026-12-07T06:45:56Z",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%BE%E9%A5%BC%E7%90%83",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:10:33.896Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "松饼球，又称苹果片（丹麦语︰Æbleskiver），是丹麦小吃。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "松饼球，又称苹果片（丹麦语︰Æbleskiver），是丹麦小吃。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "特点"
+    },
+    {
+      "type": "paragraph",
+      "text": "这种制成圆球状的粉团约为乒乓球般大小。主要成分包括面粉、酪浆、牛奶或奶油、鸡蛋和糖。昔日多以苹果或苹果酱作馅料，现时则以没有馅料的居多。吃时可蘸红苺、草莓果酱及糖霜。在丹麦，松饼球于圣诞期间尤为普遍，果酱及糖霜的红白颜色也很配合节日气氛。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "鸡蛋仔"
+    },
+    {
+      "type": "list",
+      "text": "章鱼烧"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q5395567",
+  "zhTitle": "松饼球",
+  "enTitle": "Æbleskiver",
+  "entityDescription": "Danish traditional pancakes"
+}

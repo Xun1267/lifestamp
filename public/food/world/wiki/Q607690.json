@@ -1,0 +1,37 @@
+{
+  "language": "zh",
+  "title": "塔布勒沙拉",
+  "revisionId": 93413664,
+  "revisionAt": "2026-07-11T09:20:01Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%A1%94%E5%B8%83%E5%8B%92%E6%B2%99%E6%8B%89",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:07:43.842Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "塔布勒沙拉（阿拉伯语：تبولة，罗马化：tabbūla）是中东地区的一种沙拉，起源于黎巴嫩、叙利亚一带。主要由布格麦与切碎的欧芹、薄荷、番茄及洋葱等混合，并适量加入食盐、柠檬汁、橄榄油等搅拌而成。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "塔布勒沙拉（阿拉伯语：تبولة，罗马化：tabbūla）是中东地区的一种沙拉，起源于黎巴嫩、叙利亚一带。主要由布格麦与切碎的欧芹、薄荷、番茄及洋葱等混合，并适量加入食盐、柠檬汁、橄榄油等搅拌而成。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "注释"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q607690",
+  "zhTitle": "塔布勒沙拉",
+  "enTitle": "Tabbouleh",
+  "entityDescription": "Middle East vegetarian dish"
+}

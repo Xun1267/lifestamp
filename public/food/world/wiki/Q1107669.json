@@ -1,0 +1,93 @@
+{
+  "language": "en",
+  "title": "Colcannon",
+  "revisionId": 1381183218,
+  "revisionAt": "2026-10-20T14:37:02Z",
+  "url": "https://en.wikipedia.org/wiki/Colcannon",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:08:27.161Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Colcannon (Irish: cál ceannann, meaning 'white-headed cabbage' [ˌkaːlˠ ˈcan̪ˠən̪ˠ]) is a traditional Irish dish of mashed potatoes with cabbage. It is a popular dish on Saint Patrick's Day and on the feast day of St. Brigid."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Colcannon (Irish: cál ceannann, meaning 'white-headed cabbage' [ˌkaːlˠ ˈcan̪ˠən̪ˠ]) is a traditional Irish dish of mashed potatoes with cabbage. It is a popular dish on Saint Patrick's Day and on the feast day of St. Brigid."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Description"
+    },
+    {
+      "type": "paragraph",
+      "text": "Colcannon is most commonly made with only four ingredients: potatoes, butter, milk and cabbage. Irish historian Patrick Weston Joyce defined it as \"potatoes mashed with butter and milk, with chopped up cabbage and pot herbs\". It can contain other ingredients such as scallions (spring onions), leeks, laverbread, onions and chives. Some recipes substitute cabbage with kale. There are many regional variations of this staple dish. It was a cheap, year-round food. It is often eaten with boiled ham, salt pork or Irish bacon. As a side dish it can be paired with corned beef and cabbage."
+    },
+    {
+      "type": "paragraph",
+      "text": "Colcannon is similar to champ, a dish made with scallions, butter and milk that is traditionally offered to fairies in a spoon placed at the foot of a hawthorn tree."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Etymology"
+    },
+    {
+      "type": "paragraph",
+      "text": "The origin of the word is unclear. The first syllable \"col\" likely comes from the Irish cál meaning kale. The second syllable may derive from ceann-fhionn, meaning a white head (i.e. \"a white head of cabbage\"). This usage is also found in the Irish name for a coot, a white-headed bird known as cearc cheannan or \"white-head hen\"."
+    },
+    {
+      "type": "paragraph",
+      "text": "In Welsh, the name for leek soup is cawl cennin, a phrase combining cawl meaning \"soup\", \"broth\" or \"gruel\", when it is not a reference to the typical Welsh meat and vegetable stew named in full cawl Cymreig, with cennin, the plural of cenhinen, meaning \"leeks\"."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Song"
+    },
+    {
+      "type": "paragraph",
+      "text": "The song \"Colcannon\", also called \"The Skillet Pot\" and \"Yes You Did,\" is a popular Irish song (Roud 9485) first recorded in 1913 by Irish vaudeville performer Shaun O'Nolan, who is believed to have written the lyrics, set to an existing Irish hornpipe melody, \"The First of May\"."
+    },
+    {
+      "type": "paragraph",
+      "text": "It has been recorded by numerous artists, including Mary Black. It begins:"
+    },
+    {
+      "type": "paragraph",
+      "text": "The chorus:"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Similar dishes"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "paragraph",
+      "text": "Media related to Category:Colcannon at Wikimedia Commons"
+    }
+  ],
+  "wikidataId": "Q1107669",
+  "enTitle": "Colcannon",
+  "entityDescription": "traditional Irish dish"
+}

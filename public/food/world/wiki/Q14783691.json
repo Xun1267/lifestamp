@@ -1,0 +1,32 @@
+{
+  "language": "zh",
+  "title": "瓦切",
+  "revisionId": 72112612,
+  "revisionAt": "2022-06-11T23:50:16Z",
+  "url": "https://zh.wikipedia.org/wiki/%E7%93%A6%E5%88%87",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:10:49.966Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "瓦切（Waakye，/ˈwɑːtʃeɪ/ WAH-chay）是一道加纳料理，源于该国北部，由米饭与高粱叶和黑眼豆或腰豆等豆类煮熟而成，是加纳普遍的家常料理，也常见于路边摊，在该国十分常见。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "瓦切（Waakye，/ˈwɑːtʃeɪ/ WAH-chay）是一道加纳料理，源于该国北部，由米饭与高粱叶和黑眼豆或腰豆等豆类煮熟而成，是加纳普遍的家常料理，也常见于路边摊，在该国十分常见。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q14783691",
+  "zhTitle": "瓦切",
+  "enTitle": "Waakye",
+  "entityDescription": "加纳食物"
+}

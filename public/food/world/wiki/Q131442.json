@@ -1,0 +1,45 @@
+{
+  "language": "zh",
+  "title": "萨赫蛋糕",
+  "revisionId": 94695776,
+  "revisionAt": "2026-10-01T21:20:36Z",
+  "url": "https://zh.wikipedia.org/wiki/%E8%90%A8%E8%B5%AB%E8%9B%8B%E7%B3%95",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T12:41:19.430Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "萨赫蛋糕是一种巧克力蛋糕，1832年由弗朗茨·萨赫在奥地利维也纳发明。蛋糕由两层甜巧克力和两层巧克力中间的杏子酱构成，蛋糕上面有巧克力豆。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "萨赫蛋糕是一种巧克力蛋糕，1832年由弗朗茨·萨赫在奥地利维也纳发明。蛋糕由两层甜巧克力和两层巧克力中间的杏子酱构成，蛋糕上面有巧克力豆。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "注释"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "蛋糕列表"
+    },
+    {
+      "type": "list",
+      "text": "萨赫酒店"
+    }
+  ],
+  "wikidataId": "Q131442",
+  "zhTitle": "萨赫蛋糕",
+  "enTitle": "Sachertorte",
+  "entityDescription": "specific type of chocolate cake, or torte"
+}

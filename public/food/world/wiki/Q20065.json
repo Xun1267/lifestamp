@@ -1,0 +1,101 @@
+{
+  "language": "zh",
+  "title": "德国面疙瘩",
+  "revisionId": 95534914,
+  "revisionAt": "2026-11-11T17:56:08Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%9B%BD%E9%9D%A2%E7%96%99%E7%98%A9",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:07:32.328Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "德国面疙瘩（德语:Spätzle） [ˈʃpɛtslə]  在施瓦本方言中简称为 Spatz，意为小鸟雀。瑞士把同一种食物叫做 Spätzli或 Chnöpfli，是德国饮食中常见的一种鸡蛋面，常作为主食。在奥地利、瑞士、匈牙利、阿尔萨斯和波尔扎诺自治省也能见到类似食品。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "德国面疙瘩（德语:Spätzle） [ˈʃpɛtslə]  在施瓦本方言中简称为 Spatz，意为小鸟雀。瑞士把同一种食物叫做 Spätzli或 Chnöpfli，是德国饮食中常见的一种鸡蛋面，常作为主食。在奥地利、瑞士、匈牙利、阿尔萨斯和波尔扎诺自治省也能见到类似食品。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "历史"
+    },
+    {
+      "type": "paragraph",
+      "text": "德国面疙瘩的发源地已经不可考，多个地区自称发明了这种面食。Spätzle 一词最早出现在书面记录中是在1725年，尽管也有一些更早的中世纪插画显示人们把类似的食物放进烤箱里。而面条本身最早可以追溯到4000年前。"
+    },
+    {
+      "type": "paragraph",
+      "text": "今天，德国面疙瘩被认为是士瓦本地区特有的食物。 德国的巴登－符腾堡州和巴伐利亚更是经常和这一食品联系在一起。据估计，德国每年生产大约4万吨面疙瘩。。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "制作"
+    },
+    {
+      "type": "paragraph",
+      "text": "德国面疙瘩的主要成分是鸡蛋、面粉和盐。为使面团更好揉，通常会加一些水。"
+    },
+    {
+      "type": "paragraph",
+      "text": "传统做法是，把面团在小案板上抹开，用餐刀刮出一块块的面疙瘩，落到下面加盐的沸水里。面疙瘩煮到浮起就可以捞出，沥干备用。"
+    },
+    {
+      "type": "paragraph",
+      "text": "由于传统做法技术性太强，人们发明了几个小工具以协助疙瘩成型。此类工具的基本思想都是让面团通过筛子形的小洞，掉进沸水里。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "商业产品"
+    },
+    {
+      "type": "paragraph",
+      "text": "德国面疙瘩可以被制成干燥的面食，像一般干燥鸡蛋面一样。商业制作的面疙瘩和自家手工制作的很不一样，往往形状统一，缺乏弹性，口感死板。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "配菜"
+    },
+    {
+      "type": "paragraph",
+      "text": "德国面疙瘩经常和荤菜一起吃，最好有大量肉汁和面拌到一起。与面疙瘩搭配的例子有洋葱牛排浇卤汁（Zwiebelrostbraten）、酸味炖牛肉和牛肉卷（Rouladen）。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "相关条目"
+    },
+    {
+      "type": "list",
+      "text": "马铃薯丸子"
+    },
+    {
+      "type": "list",
+      "text": "玉棋"
+    },
+    {
+      "type": "list",
+      "text": "德国饮食文化"
+    },
+    {
+      "type": "list",
+      "text": "抿羹"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "注释"
+    }
+  ],
+  "wikidataId": "Q20065",
+  "zhTitle": "德国面疙瘩",
+  "enTitle": "Spätzle",
+  "entityDescription": "type of egg noodle"
+}

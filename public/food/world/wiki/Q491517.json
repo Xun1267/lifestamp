@@ -1,0 +1,83 @@
+{
+  "language": "zh",
+  "title": "薩莫薩",
+  "revisionId": 93939308,
+  "revisionAt": "2026-08-18T10:33:15Z",
+  "url": "https://zh.wikipedia.org/wiki/%E8%96%A9%E8%8E%AB%E8%96%A9",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T12:44:04.376Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "萨莫萨（印地语：समोसा；英语：Samosa），是一道印度糕点，流行于印度、孟加拉、巴基斯坦等地，又因外型与马来咖喱饺相似而得称印度咖喱饺。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "萨莫萨（印地语：समोसा；英语：Samosa），是一道印度糕点，流行于印度、孟加拉、巴基斯坦等地，又因外型与马来咖喱饺相似而得称印度咖喱饺。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "作法"
+    },
+    {
+      "type": "paragraph",
+      "text": "萨莫萨以面皮包上香料馅料，形状一般为三角形，经油炸或烘烤而成。其馅料包括用香料调味的牛肉、羊肉、鸡肉等绞肉和马铃薯或扁豆等根茎类或豆类作物，以及洋葱、松子等食材。印度当地的萨莫萨一般为素食，食用时通常会配上薄荷酱或甜酸酱。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "起源"
+    },
+    {
+      "type": "paragraph",
+      "text": "萨莫萨起源于中东，十三世纪随着伊斯兰教的传播传至印度，samosa这一名称则源自波斯语سنبوساگ‬（sanbosag）。"
+    },
+    {
+      "type": "paragraph",
+      "text": "萨莫萨在不少地区中都是当地常见的前菜或小吃，其中包括南亚、中亚和东南亚、阿拉伯半岛、地中海沿岸、东北非和北非。由于上述地区的文化渗透及移民的关系，所以时至今日其他地区的人也会制作符合其口味的萨莫萨。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "烤包子"
+    },
+    {
+      "type": "list",
+      "text": "恩潘纳达"
+    },
+    {
+      "type": "list",
+      "text": "马来咖喱饺"
+    },
+    {
+      "type": "list",
+      "text": "酥皮"
+    },
+    {
+      "type": "list",
+      "text": "康瓦尔馅饼"
+    },
+    {
+      "type": "list",
+      "text": "约翰面包"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q491517",
+  "zhTitle": "薩莫薩",
+  "enTitle": "Samosa",
+  "entityDescription": "一道印度糕点"
+}

@@ -1,0 +1,99 @@
+{
+  "language": "en",
+  "title": "Bakewell tart",
+  "revisionId": 1390277489,
+  "revisionAt": "2026-12-08T15:13:02Z",
+  "url": "https://en.wikipedia.org/wiki/Bakewell_tart",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:08:04.747Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "The Bakewell tart is a traditional English cake originating in the town of Bakewell, in the Derbyshire Dales district of Derbyshire. It consists of a shortcrust pastry shell filled with layers of raspberry  jam and frangipane—a sweet sponge cake made with almond flour—topped with flaked almonds."
+    },
+    {
+      "type": "paragraph",
+      "text": "This dessert is a variant of the earlier Bakewell pudding."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "The Bakewell tart is a traditional English cake originating in the town of Bakewell, in the Derbyshire Dales district of Derbyshire. It consists of a shortcrust pastry shell filled with layers of raspberry  jam and frangipane—a sweet sponge cake made with almond flour—topped with flaked almonds."
+    },
+    {
+      "type": "paragraph",
+      "text": "This dessert is a variant of the earlier Bakewell pudding."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "History"
+    },
+    {
+      "type": "paragraph",
+      "text": "References to \"Bakewell pudding\" appear earlier than the term \"Bakewell tart\", which entered common usage in the 20th century."
+    },
+    {
+      "type": "paragraph",
+      "text": "The Bakewell pudding itself is believed to have been created accidentally in the 19th century at the White Horse Inn. According to one account, the landlady, Mrs. Greaves, instructed her cook to prepare a jam tart, but the cook mistakenly spread the almond paste mixture on top of the jam rather than mixing it into the pastry, resulting in a new dessert."
+    },
+    {
+      "type": "paragraph",
+      "text": "Over time, the Bakewell tart emerged as a distinct variation, featuring a shortcrust pastry base and a filling of jam and frangipane, topped with flaked almonds. The exact timeline of this evolution is debated, with some sources suggesting it occurred around 1820, while others propose as late as 1860. The first printed recipe for the Bakewell Pudding appeared in Eliza Acton's 1845 cookbook, Modern Cookery for Private Families."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "The Bakewell Tart Shop"
+    },
+    {
+      "type": "paragraph",
+      "text": "The Bakewell Tart Shop is a long-standing family-owned business in the heart of Bakewell, and it has been producing Bakewell tarts for over 100 years. The shop was the first to sell Bakewell Tarts commercially and is widely recognised for preserving the traditional recipe, which is known only to two people."
+    },
+    {
+      "type": "paragraph",
+      "text": "The original Bakewell tart recipe is distinctive in its use of a \"wet mixture\" in the frangipane, passed down through generations, which results in a moister and more flavourful tart compared to other versions."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of almond dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of pastries"
+    },
+    {
+      "type": "list",
+      "text": "List of pies, tarts and flans"
+    },
+    {
+      "type": "list",
+      "text": "Food portal"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Bakewell Pudding or Bakewell Tart? – Bakewell.co.uk"
+    }
+  ],
+  "wikidataId": "Q804411",
+  "enTitle": "Bakewell tart",
+  "entityDescription": "English confection consisting of a shortcrust pastry with a layer of jam and a sponge using ground almonds"
+}

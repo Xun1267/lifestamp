@@ -1,0 +1,66 @@
+{
+  "language": "en",
+  "title": "Chicken Divan",
+  "revisionId": 1375935693,
+  "revisionAt": "2026-09-21T00:21:44Z",
+  "url": "https://en.wikipedia.org/wiki/Chicken_Divan",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:08:17.268Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Chicken Divan is a chicken casserole usually served with broccoli and Mornay sauce. It was named after the place of its invention, the Divan Parisien Restaurant at Chatham Hotel in New York City where it was served as the signature dish in the early twentieth century. Its creator was a chef named Lagasi. In French, the word divan refers to a meeting place or great hall."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Chicken Divan is a chicken casserole usually served with broccoli and Mornay sauce. It was named after the place of its invention, the Divan Parisien Restaurant at Chatham Hotel in New York City where it was served as the signature dish in the early twentieth century. Its creator was a chef named Lagasi. In French, the word divan refers to a meeting place or great hall."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "History"
+    },
+    {
+      "type": "paragraph",
+      "text": "There are many historic recipes for Chicken Divan found in cookbooks dating to the late 1950s and early 1960s, but their authenticity is uncertain since the original recipe was kept a secret. An approximation based on hints from the maître d'hôtel of the Divan Parisien is made with poached chicken breasts, broccoli and a cheesy béchamel, or Mornay sauce, enriched with egg yolks."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Types of divan"
+    },
+    {
+      "type": "paragraph",
+      "text": "The dish is now commonly prepared with regular Parmesan cheese and remains one of the most classic American casserole dishes today. A \"quick\" version can be made atop rice with pre-cooked chicken breasts, prepared mayonnaise and canned soup such as Cream of Chicken or Cream of Mushroom. Some  versions are topped with potato chips, in a manner similar to that of funeral potatoes."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of casserole dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of regional dishes of the United States"
+    },
+    {
+      "type": "list",
+      "text": "Chicken and broccoli"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q3400309",
+  "enTitle": "Chicken Divan",
+  "entityDescription": "Recipe for baking chicken"
+}

@@ -1,0 +1,47 @@
+{
+  "language": "en",
+  "title": "Laplap",
+  "revisionId": 1387513312,
+  "revisionAt": "2026-11-24T08:25:17Z",
+  "url": "https://en.wikipedia.org/wiki/Laplap",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:14:18.346Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Laplap (sometimes incorrectly spelled lap lap) is the national dish of Vanuatu. Laplap is prepared by grating taro, yam or manioc roots, or alternatively breadfruit or bananas, into a vegetable paste that is then cooked. The paste is wrapped in banana leaves and cooked in an underground stone oven, with fresh coconut cream. Meats like pork, beef, chicken or flying fox can be added."
+    },
+    {
+      "type": "paragraph",
+      "text": "The word laplap comes from Bislama, the national language of Vanuatu. It finds its origin in some of the Oceanic languages of the country: e.g. Dorig lablab [laᵐblaᵐb], Nume labalam [laᵐbalam], both reflecting a Proto-Torres-Banks form *laᵐbalaᵐba."
+    },
+    {
+      "type": "paragraph",
+      "text": "The majority of indigenous languages of Vanuatu, however, name the dish using other roots. For example, Mota loko [loko] and Raga loḡo [loᵑɡo] reflect a Proto-North-Central Vanuatu etymon *loᵑgo; Hiw tegōv [təɣoβ], Lemerig ’ëgëv [ʔœɣœβ] and Mwotlap na-tgop [natɣɔp] reflect Proto-Torres-Banks *taɣoβe; Araki has ureeje [uɾeet͡ʃe], Tamambo has wewe, etc."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Laplap (sometimes incorrectly spelled lap lap) is the national dish of Vanuatu. Laplap is prepared by grating taro, yam or manioc roots, or alternatively breadfruit or bananas, into a vegetable paste that is then cooked. The paste is wrapped in banana leaves and cooked in an underground stone oven, with fresh coconut cream. Meats like pork, beef, chicken or flying fox can be added."
+    },
+    {
+      "type": "paragraph",
+      "text": "The word laplap comes from Bislama, the national language of Vanuatu. It finds its origin in some of the Oceanic languages of the country: e.g. Dorig lablab [laᵐblaᵐb], Nume labalam [laᵐbalam], both reflecting a Proto-Torres-Banks form *laᵐbalaᵐba."
+    },
+    {
+      "type": "paragraph",
+      "text": "The majority of indigenous languages of Vanuatu, however, name the dish using other roots. For example, Mota loko [loko] and Raga loḡo [loᵑɡo] reflect a Proto-North-Central Vanuatu etymon *loᵑgo; Hiw tegōv [təɣoβ], Lemerig ’ëgëv [ʔœɣœβ] and Mwotlap na-tgop [natɣɔp] reflect Proto-Torres-Banks *taɣoβe; Araki has ureeje [uɾeet͡ʃe], Tamambo has wewe, etc."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q16990651",
+  "enTitle": "Laplap",
+  "entityDescription": "national dish of Vanuatu"
+}

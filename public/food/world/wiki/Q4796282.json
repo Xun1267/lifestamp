@@ -1,0 +1,114 @@
+{
+  "language": "en",
+  "title": "Arroz con gandules",
+  "revisionId": 1356127564,
+  "revisionAt": "2026-05-25T22:07:59Z",
+  "url": "https://en.wikipedia.org/wiki/Arroz_con_gandules",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T12:55:32.821Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Arroz con gandules is a combination of rice, pigeon peas, and pork, cooked in the same pot with sofrito. This is Puerto Rico's national dish along with roasted pork."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Arroz con gandules is a combination of rice, pigeon peas, and pork, cooked in the same pot with sofrito. This is Puerto Rico's national dish along with roasted pork."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "This dish is mainly served during the Christmas season or for special occasions. The sofrito is the most important part of seasoning the rice. In Puerto Rican cooking sofrito, which is used as a base in many recipes, typically consists of the following ingredients: Recao, cilantro, yellow onions, garlic, aji dulce peppers, roasted red bell peppers, and cubanelle peppers. The sofrito is blended into a watery or paste consistency. There are many family recipe variations of sofrito. The sofrito is cooked with the rice, which absorbs it for maximum flavor."
+    },
+    {
+      "type": "paragraph",
+      "text": "On the day of cooking the first step is cooking the pigeon peas if they are being prepared from dried form or fresh, although the canned and frozen variety are widely available in Latino markets or supermarkets in cities where there is a significant Puerto Rican population. In a separate pot, annatto seeds are heated with an oil such as olive oil, or lard. The oil is strained and seeds are discarded. Annatto oil gives the rice a distinctive yellow/orange color."
+    },
+    {
+      "type": "paragraph",
+      "text": "Tocino, ham, or salchichón (salami) is added. While these cuts of pork are most traditional some cooks use pork chops, bacon, chorizo, or longaniza instead. The sofrito is also sauteed in the annatto oil to release the aromatics and cooked until most of the water has evaporated while stirring gently."
+    },
+    {
+      "type": "paragraph",
+      "text": "A mix of manzanilla olives, piquillo peppers, and capers fermented together called alcaparrado is added with tomato sauce and bay leaves. The sofrito along with other ingredients are cooked until most of the liquid has evaporated. Rice, pigeon peas, salt, black pepper, sazón (cumin, turmeric, M.S.G., paprika, and coriander seeds), and in some recipes  orégano brujo, and avocado leaves, are then added and stirred until the rice is coated with sofrito. Broth is then poured into the pot and a can of spanish tomato sauce  (consisting of pureed tomatoes, salt, cornstarch, and preservatives) is added. If the sauce is made authentically, tomatoes are blanched in boiling water for 30-60 seconds until the skin starts to split. Once cool, the skin is slipped off and discarded. The tomatoes are then pureed and cooked down in a pot with sorfito until thick."
+    },
+    {
+      "type": "paragraph",
+      "text": "Everything is brought to a boil, then lowered and covered with a plantain leaf and lid to simmer."
+    },
+    {
+      "type": "paragraph",
+      "text": "Commonly during the holiday season Puerto Rican families prepare a pork broth to make pasteles. Any remaining broth is then frozen and used afterwards. When preparing left over broth it is heated in a separate pot with smoked ham hock, water and occasionally chopped sofrito to enhance its flavor. The broth is strained over the rice, while ham hock and sofrito are discarded."
+    },
+    {
+      "type": "paragraph",
+      "text": "A version called arroz con gandules apastelado adds mashed green plantain or pasteles masa to the rice."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Gallo Pinto—The equivalent dish in Nicaragua and Costa Rica"
+    },
+    {
+      "type": "list",
+      "text": "Hoppin' John—The equivalent dish in the Southern United States"
+    },
+    {
+      "type": "list",
+      "text": "List of legume dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of rice dishes"
+    },
+    {
+      "type": "list",
+      "text": "Moro de guandules—The equivalent dish in the Dominican Republic"
+    },
+    {
+      "type": "list",
+      "text": "Pabellón criollo—The equivalent dish in Venezuela"
+    },
+    {
+      "type": "list",
+      "text": "Platillo Moros y Cristianos—The equivalent dish in Cuba"
+    },
+    {
+      "type": "list",
+      "text": "Rice and beans"
+    },
+    {
+      "type": "list",
+      "text": "Rice and peas—The equivalent dish in Jamaica"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Quick Arroz con gandules recipe (Archived 2010-01-07 at the Wayback Machine)"
+    }
+  ],
+  "wikidataId": "Q4796282",
+  "enTitle": "Arroz con gandules",
+  "entityDescription": "Puerto Rico's national dish"
+}

@@ -1,0 +1,73 @@
+{
+  "language": "en",
+  "title": "Ducana",
+  "revisionId": 1351931129,
+  "revisionAt": "2026-05-01T00:56:43Z",
+  "url": "https://en.wikipedia.org/wiki/Ducana",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T12:39:42.141Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Ducana is a sweet potato dumpling or pudding from Antigua, Saint Kitts and Nevis, Saint Vincent and the Grenadines, Jamaica and many other Caribbean islands."
+    },
+    {
+      "type": "paragraph",
+      "text": "They are made from grated sweet potatoes, grated coconut, sugar, flour, coconut milk, and/or water, raisins, ginger,  grated nutmeg, salt and essence or vanilla extract. The mixture is combined in a bowl until it thickly coats the back of a spoon. The cooking method is quite simple, but what is often debated is the wrapping. The mixture can be cooked wrapped in foil where others prefer to cook it wrapped in coccoloba leaves, banana leaves,  or seaside grape leaves. Either way the wrapped contents must be boiled in salted water for about 25 minutes or until the mixture in the wrapping is firm."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ducana is often served with salt cod (bacala) and what the islanders call \"chop-up\" which is a mixture of spinach, eggplant and okra. Ducana is also eaten cold, or thinly sliced and fried lightly."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Ducana is a sweet potato dumpling or pudding from Antigua, Saint Kitts and Nevis, Saint Vincent and the Grenadines, Jamaica and many other Caribbean islands."
+    },
+    {
+      "type": "paragraph",
+      "text": "They are made from grated sweet potatoes, grated coconut, sugar, flour, coconut milk, and/or water, raisins, ginger,  grated nutmeg, salt and essence or vanilla extract. The mixture is combined in a bowl until it thickly coats the back of a spoon. The cooking method is quite simple, but what is often debated is the wrapping. The mixture can be cooked wrapped in foil where others prefer to cook it wrapped in coccoloba leaves, banana leaves,  or seaside grape leaves. Either way the wrapped contents must be boiled in salted water for about 25 minutes or until the mixture in the wrapping is firm."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ducana is often served with salt cod (bacala) and what the islanders call \"chop-up\" which is a mixture of spinach, eggplant and okra. Ducana is also eaten cold, or thinly sliced and fried lightly."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Duckanoo"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "\"Antigua | Ducana\", A Global Guide to Local Food."
+    },
+    {
+      "type": "list",
+      "text": "\"Ducana\", Search Antigua."
+    },
+    {
+      "type": "list",
+      "text": "\"Ducana\", Good Food, UKTV."
+    }
+  ],
+  "wikidataId": "Q5311222",
+  "enTitle": "Ducana",
+  "entityDescription": "Caribbean sweet potato dumpling"
+}

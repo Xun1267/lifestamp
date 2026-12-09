@@ -1,0 +1,82 @@
+{
+  "language": "en",
+  "title": "Escudella",
+  "revisionId": 1338949593,
+  "revisionAt": "2026-02-18T04:04:21Z",
+  "url": "https://en.wikipedia.org/wiki/Escudella",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T12:39:28.435Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Escudella i carn d'olla, or shorter escudella (Eastern Catalan: [əskuˈðeʎə]; lit. 'bowl'), is a traditional Catalan and Valencian soup made with meat and vegetables. Francesc Eiximenis wrote in the 14th century that it was eaten every day by Catalan people."
+    },
+    {
+      "type": "paragraph",
+      "text": "It is characterized by the use of a pilota, a very big meatball spiced with garlic and parsley; it also contains vegetables as celery, cabbage, carrots, etc. depending on the season. Additionally, bones, sausages called botifarra, and other types of meat, can be used."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Escudella i carn d'olla, or shorter escudella (Eastern Catalan: [əskuˈðeʎə]; lit. 'bowl'), is a traditional Catalan and Valencian soup made with meat and vegetables. Francesc Eiximenis wrote in the 14th century that it was eaten every day by Catalan people."
+    },
+    {
+      "type": "paragraph",
+      "text": "It is characterized by the use of a pilota, a very big meatball spiced with garlic and parsley; it also contains vegetables as celery, cabbage, carrots, etc. depending on the season. Additionally, bones, sausages called botifarra, and other types of meat, can be used."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Service"
+    },
+    {
+      "type": "paragraph",
+      "text": "Escudella is typically served in two parts:"
+    },
+    {
+      "type": "list",
+      "text": "The escudella proper is a soup consisting of a broth with pasta, rice or both."
+    },
+    {
+      "type": "list",
+      "text": "The carn d'olla is all the meat used in the broth, served afterwards in a tray along with the vegetables used."
+    },
+    {
+      "type": "paragraph",
+      "text": "When both parts are served mixed together, it is called escudella barrejada or escudella de pagès."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Escudella de Nadal"
+    },
+    {
+      "type": "paragraph",
+      "text": "There is a particular version of this soup that can be called \"escudella de Nadal\" (Christmas soup) or either \"sopa de galets\" (galets' soup), and is very typical on Christmas Day. It includes meat from four different animals, a pilota, several vegetables and the traditional special type of pasta, known as galets, which are snail-shaped and notable for their considerable size."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Catalan cuisine"
+    },
+    {
+      "type": "list",
+      "text": "List of soups"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q3497851",
+  "enTitle": "Escudella",
+  "entityDescription": "Spanish Catalan traditional meat and vegetable stew"
+}

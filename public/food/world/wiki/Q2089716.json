@@ -1,0 +1,40 @@
+{
+  "language": "zh",
+  "title": "普列卡維察",
+  "revisionId": 93399500,
+  "revisionAt": "2026-07-10T12:35:19Z",
+  "url": "https://zh.wikipedia.org/wiki/%E6%99%AE%E5%88%97%E5%8D%A1%E7%B6%AD%E5%AF%9F",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:11:34.897Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "普列卡维察（塞尔维亚语：пљескавица, 马其顿语：плескавица) 是一种流行在巴尔干地区的菜肴，为由各种不同类型肉馅制成的肉饼。"
+    },
+    {
+      "type": "paragraph",
+      "text": "普列卡维察是塞尔维亚的国菜，在波赫、克罗地亚、黑山、马其顿也很流行，并且在罗马尼亚、斯洛文尼亚、保加利亚也能发现。现在普列卡维察正普及至欧洲其他地区。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "普列卡维察（塞尔维亚语：пљескавица, 马其顿语：плескавица) 是一种流行在巴尔干地区的菜肴，为由各种不同类型肉馅制成的肉饼。"
+    },
+    {
+      "type": "paragraph",
+      "text": "普列卡维察是塞尔维亚的国菜，在波赫、克罗地亚、黑山、马其顿也很流行，并且在罗马尼亚、斯洛文尼亚、保加利亚也能发现。现在普列卡维察正普及至欧洲其他地区。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q2089716",
+  "zhTitle": "普列卡維察",
+  "enTitle": "Pljeskavica",
+  "entityDescription": "traditional Balkan (Serbian) meat dish"
+}

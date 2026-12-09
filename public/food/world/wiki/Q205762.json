@@ -1,0 +1,54 @@
+{
+  "language": "zh",
+  "title": "古拉什",
+  "revisionId": 94260368,
+  "revisionAt": "2026-09-09T09:56:55Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E6%8B%89%E4%BB%80",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:06:18.300Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "古拉什（匈牙利语：Gulyás，发音：[ˈɡujaːʃ] ）又译古拉希、土豆烧牛肉、匈牙利炖牛肉、古亚士，是一种以肉和蔬菜为主料并加入菜椒粉，具甜味的汤或者浓汤。"
+    },
+    {
+      "type": "paragraph",
+      "text": "古拉什最初是匈牙利草原马扎尔牧民的传统饮食，起源于公元9世纪，现亦成为从波罗的海到黑海周边，东欧、中欧很多国家在内的广大地区的日常饮食之一。其名称Gulyás一词原本意为“放牛的人”，古拉什则被称作“gulyáshús”（意为“牧牛人烹制的肉”），如今gulyás一词既指牧牛人，也代指古拉什。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "古拉什（匈牙利语：Gulyás，发音：[ˈɡujaːʃ] ）又译古拉希、土豆烧牛肉、匈牙利炖牛肉、古亚士，是一种以肉和蔬菜为主料并加入菜椒粉，具甜味的汤或者浓汤。"
+    },
+    {
+      "type": "paragraph",
+      "text": "古拉什最初是匈牙利草原马扎尔牧民的传统饮食，起源于公元9世纪，现亦成为从波罗的海到黑海周边，东欧、中欧很多国家在内的广大地区的日常饮食之一。其名称Gulyás一词原本意为“放牛的人”，古拉什则被称作“gulyáshús”（意为“牧牛人烹制的肉”），如今gulyás一词既指牧牛人，也代指古拉什。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "古拉什共产主义"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "注释"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考文献"
+    }
+  ],
+  "wikidataId": "Q205762",
+  "zhTitle": "古拉什",
+  "enTitle": "Goulash",
+  "entityDescription": "Hungarian dish"
+}

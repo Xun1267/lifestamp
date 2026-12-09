@@ -1,0 +1,31 @@
+{
+  "language": "en",
+  "title": "Arroz de marisco",
+  "revisionId": 1364091924,
+  "revisionAt": "2026-07-14T12:42:46Z",
+  "url": "https://en.wikipedia.org/wiki/Arroz_de_marisco",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T12:55:11.859Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Arroz de marisco is a Portuguese dish containing rice and seafood. Typical ingredients may include shellfish, squid, white wine, and fish. It is similar to Spanish paella."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Arroz de marisco is a Portuguese dish containing rice and seafood. Typical ingredients may include shellfish, squid, white wine, and fish. It is similar to Spanish paella."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q703832",
+  "enTitle": "Arroz de marisco",
+  "entityDescription": "Portuguese seafood rice dish"
+}

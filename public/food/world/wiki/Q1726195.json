@@ -1,0 +1,32 @@
+{
+  "language": "zh",
+  "title": "錫爾尼基",
+  "revisionId": 95983030,
+  "revisionAt": "2026-12-04T21:39:52Z",
+  "url": "https://zh.wikipedia.org/wiki/%E9%8C%AB%E7%88%BE%E5%B0%BC%E5%9F%BA",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:07:43.100Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "锡尔尼基（俄语：сы́рники、乌克兰语：сирники、白俄罗斯语：сырнікі）是一种用奶渣制作的薄烤饼，是俄罗斯、白俄罗斯、立陶宛、乌克兰、波兰等国的传统甜点。一般食用时会蘸酸奶油或果酱、蜂蜜、苹果酱。有时会在制作时加入葡萄干。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "锡尔尼基（俄语：сы́рники、乌克兰语：сирники、白俄罗斯语：сырнікі）是一种用奶渣制作的薄烤饼，是俄罗斯、白俄罗斯、立陶宛、乌克兰、波兰等国的传统甜点。一般食用时会蘸酸奶油或果酱、蜂蜜、苹果酱。有时会在制作时加入葡萄干。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q1726195",
+  "zhTitle": "錫爾尼基",
+  "enTitle": "Syrniki",
+  "entityDescription": "fried cheese pancakes from Eastern cuisine"
+}

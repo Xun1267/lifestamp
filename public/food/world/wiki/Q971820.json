@@ -1,0 +1,40 @@
+{
+  "language": "zh",
+  "title": "卡里餃",
+  "revisionId": 89934279,
+  "revisionAt": "2025-11-11T22:43:57Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E9%87%8C%E9%A4%83",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T12:54:57.435Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "卡里饺（格鲁吉亚语：ხინკალი，又译“辛加利”）是格鲁吉亚式饺子，起源于格鲁吉亚山区，在高加索的不同地区其样式略有差异。卡里饺的馅料因地区而有不同，大多是肉末加上洋葱、辣椒、盐和孜然。"
+    },
+    {
+      "type": "paragraph",
+      "text": "与小笼包不同的是，卡里饺一般为水煮后食用，且食用时须手捏其顶部，咬破面皮吸出汤汁后食用，但并不会吃掉顶部。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "卡里饺（格鲁吉亚语：ხინკალი，又译“辛加利”）是格鲁吉亚式饺子，起源于格鲁吉亚山区，在高加索的不同地区其样式略有差异。卡里饺的馅料因地区而有不同，大多是肉末加上洋葱、辣椒、盐和孜然。"
+    },
+    {
+      "type": "paragraph",
+      "text": "与小笼包不同的是，卡里饺一般为水煮后食用，且食用时须手捏其顶部，咬破面皮吸出汤汁后食用，但并不会吃掉顶部。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q971820",
+  "zhTitle": "卡里餃",
+  "enTitle": "Khinkali",
+  "entityDescription": "Georgian dumplings"
+}

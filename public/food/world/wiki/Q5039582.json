@@ -1,0 +1,70 @@
+{
+  "language": "en",
+  "title": "Carimañola",
+  "revisionId": 1364660893,
+  "revisionAt": "2026-07-17T20:15:55Z",
+  "url": "https://en.wikipedia.org/wiki/Carima%C3%B1ola",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:13:41.838Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "A carimañola, also called caribañolas, yuca fritters, or pastel de yuca, is a traditional fried food commonly found in the Caribbean coastal regions of Colombia and Panama. It is made primarily from yuca (cassava) dough, which is stuffed with ground beef, shredded chicken, or cheese, and then deep-fried until golden and crispy. Carimañolas are typically eaten as a breakfast item, snack, or appetizer."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "A carimañola, also called caribañolas, yuca fritters, or pastel de yuca, is a traditional fried food commonly found in the Caribbean coastal regions of Colombia and Panama. It is made primarily from yuca (cassava) dough, which is stuffed with ground beef, shredded chicken, or cheese, and then deep-fried until golden and crispy. Carimañolas are typically eaten as a breakfast item, snack, or appetizer."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "The preparation of carimañolas begins with peeling and boiling fresh yuca until it becomes soft. Once cooked, the yuca is mashed into a dough-like consistency, with a small amount of butter, oil, or salt. The dough is then divided and shaped into small ovals or torpedo-like forms. In some variations, the filling may include sautéed onions, garlic, bell peppers, or cumin."
+    },
+    {
+      "type": "paragraph",
+      "text": "After stuffing, the dough is sealed and shaped before being deep-fried in hot oil until the outer layer becomes golden and crisp, while the interior remains soft. The final product is often served with suero or ají picante."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Region and culture"
+    },
+    {
+      "type": "paragraph",
+      "text": "Carimañolas are especially well-known in the Caribbean regions of Colombia, including the departments of Atlántico, Bolívar, Cordoba, and Sucre, where they are commonly sold by street vendors and served in restaurants."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Colombian cuisine"
+    },
+    {
+      "type": "list",
+      "text": "Empanada"
+    },
+    {
+      "type": "list",
+      "text": "List of stuffed dishes"
+    }
+  ],
+  "wikidataId": "Q5039582",
+  "enTitle": "Carimañola",
+  "entityDescription": "South American meat-pie in a torpedo-shaped yuca fritter,"
+}

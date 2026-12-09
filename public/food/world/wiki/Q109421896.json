@@ -1,0 +1,56 @@
+{
+  "language": "en",
+  "title": "Pol sambol",
+  "revisionId": 1366274958,
+  "revisionAt": "2026-07-27T03:22:26Z",
+  "url": "https://en.wikipedia.org/wiki/Pol_sambol",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:14:04.641Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Pol sambol (Sinhala: පොල් සම්බෝල), or thenkai sambal (Tamil: தேங்காய் சம்பல்), is a traditional Sri Lankan dish made from coconut, mostly used as an accompaniment with rice, string hoppers, hoppers and curries.  It is a coconut relish, consisting of freshly grated coconut, shallots, dried whole chilies or chili powder, lime juice, and salt."
+    },
+    {
+      "type": "paragraph",
+      "text": "Traditionally the ingredients are ground on a rectangular block of granite with a granite rolling-pin, known as a miris gala (Sinhala: මිරිස් ගල). Alternatives include the use of Maldives fish (umbalakaḍa), a smoked and cured tuna, that is sold in chips or flakes. A variation can be made by sautéing the pol sambol in mustard seeds, curry leaves and sliced onion, which is called badapu pol sambol (sautéed pol sambol)."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Pol sambol (Sinhala: පොල් සම්බෝල), or thenkai sambal (Tamil: தேங்காய் சம்பல்), is a traditional Sri Lankan dish made from coconut, mostly used as an accompaniment with rice, string hoppers, hoppers and curries.  It is a coconut relish, consisting of freshly grated coconut, shallots, dried whole chilies or chili powder, lime juice, and salt."
+    },
+    {
+      "type": "paragraph",
+      "text": "Traditionally the ingredients are ground on a rectangular block of granite with a granite rolling-pin, known as a miris gala (Sinhala: මිරිස් ගල). Alternatives include the use of Maldives fish (umbalakaḍa), a smoked and cured tuna, that is sold in chips or flakes. A variation can be made by sautéing the pol sambol in mustard seeds, curry leaves and sliced onion, which is called badapu pol sambol (sautéed pol sambol)."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Serundeng"
+    },
+    {
+      "type": "list",
+      "text": "Cuisine of Sri Lanka"
+    },
+    {
+      "type": "list",
+      "text": "Thenga chammanthi"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q109421896",
+  "enTitle": "Pol sambol",
+  "entityDescription": "Sri Lankan dish made from coconut"
+}

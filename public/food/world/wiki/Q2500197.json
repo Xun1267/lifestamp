@@ -1,0 +1,73 @@
+{
+  "language": "en",
+  "title": "Dovga",
+  "revisionId": 1355415904,
+  "revisionAt": "2026-05-21T18:35:51Z",
+  "url": "https://en.wikipedia.org/wiki/Dovga",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T12:42:19.984Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Dovga (Azerbaijani: Dovğа) is an Azerbaijani soup made from plain yoghurt and herbs. Traditionally, it is served as a wedding soup and is introduced between courses of meat, intended to boost digestion."
+    },
+    {
+      "type": "paragraph",
+      "text": "Dovga is a soup that is cooked with a variety of herbs. While its ingredients can vary seasonally and regionally, the soup usually includes coriander, dill, mint, and spinach. The soup is sometimes cooked with rice, chickpeas, and meatballs.  It is often served warm in winter or chilled in summer."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Dovga (Azerbaijani: Dovğа) is an Azerbaijani soup made from plain yoghurt and herbs. Traditionally, it is served as a wedding soup and is introduced between courses of meat, intended to boost digestion."
+    },
+    {
+      "type": "paragraph",
+      "text": "Dovga is a soup that is cooked with a variety of herbs. While its ingredients can vary seasonally and regionally, the soup usually includes coriander, dill, mint, and spinach. The soup is sometimes cooked with rice, chickpeas, and meatballs.  It is often served warm in winter or chilled in summer."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Ash-e doogh, a similar Iranian soup"
+    },
+    {
+      "type": "list",
+      "text": "Spas, a similar Armenian soup"
+    },
+    {
+      "type": "list",
+      "text": "Toyga soup, a similar Turkish soup"
+    },
+    {
+      "type": "list",
+      "text": "List of soups"
+    },
+    {
+      "type": "list",
+      "text": "List of yogurt-based dishes and beverages"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Dovga at the Wikibooks Cookbook subproject"
+    }
+  ],
+  "wikidataId": "Q2500197",
+  "enTitle": "Dovga",
+  "entityDescription": "national meal of Azerbaijani cuisine"
+}

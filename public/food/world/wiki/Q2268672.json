@@ -1,0 +1,67 @@
+{
+  "language": "zh",
+  "title": "椰汁鸡汤",
+  "revisionId": 93290699,
+  "revisionAt": "2026-07-02T14:02:48Z",
+  "url": "https://zh.wikipedia.org/wiki/%E6%A4%B0%E6%B1%81%E9%B8%A1%E6%B1%A4",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:07:49.963Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "椰汁鸡汤（英语：Tom kha kai/Tom kha gai，泰语：ต้มข่าไก่，泰语发音：[tôm kʰàː kàj]），又名椰奶鸡汤、南姜鸡汤、高良姜鸡汤，是一道泰国美食。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "椰汁鸡汤（英语：Tom kha kai/Tom kha gai，泰语：ต้มข่าไก่，泰语发音：[tôm kʰàː kàj]），又名椰奶鸡汤、南姜鸡汤、高良姜鸡汤，是一道泰国美食。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "各版本差异"
+    },
+    {
+      "type": "paragraph",
+      "text": "泰国版的椰汁鸡汤没有使用莳萝，而在寮国则与其相反。因为莳萝草是寮国料理中常用的一种草本植物。"
+    },
+    {
+      "type": "paragraph",
+      "text": "除此之外，也有人用海鲜、蘑菇、猪肉和豆腐来烹煮椰汁鸡汤。它们分别称为椰汁海鲜汤（泰语：ต้มข่าทะเล，罗马化：tom kha thale）、椰汁蘑菇汤（泰语：ต้มข่าเห็ด，罗马化：tom kha het）、椰汁猪肉汤（泰语：ต้มข่าหมู，罗马化：tom kha mu）以及椰汁豆腐汤（泰语：ต้มข่าเต้าหู้，罗马化：tom kha taohu）。"
+    },
+    {
+      "type": "paragraph",
+      "text": "在19世纪后期，椰汁鸡汤并不归类于汤，而是一盘鸡肉或鸭肉，以清淡的椰子肉汤和大量的高良姜慢慢炖煮。然后配上基本的烤辣椒酱作为蘸料。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "图集"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考文献"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部链接"
+    },
+    {
+      "type": "list",
+      "text": "维基共享资源上的相关多媒体资源：椰汁鸡汤"
+    },
+    {
+      "type": "list",
+      "text": "An Ancient Siamese Recipe for Tom Kha (1890 AD)（英文）"
+    }
+  ],
+  "wikidataId": "Q2268672",
+  "zhTitle": "椰汁鸡汤",
+  "enTitle": "Tom kha kai",
+  "entityDescription": "Thai coconut milk and chicken soup"
+}

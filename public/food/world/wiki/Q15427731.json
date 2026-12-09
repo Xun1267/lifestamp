@@ -1,0 +1,66 @@
+{
+  "language": "en",
+  "title": "Kumpir",
+  "revisionId": 1382857038,
+  "revisionAt": "2026-10-30T17:51:42Z",
+  "url": "https://en.wikipedia.org/wiki/Kumpir",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:08:49.451Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Kumpir (also compire) is a baked potato with various fillings. It is a popular fast food in the Balkans."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Kumpir (also compire) is a baked potato with various fillings. It is a popular fast food in the Balkans."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Name"
+    },
+    {
+      "type": "paragraph",
+      "text": "The word comes from the Palatine/Alemannic Grumbier or Grummbeere 'potato', introduced to Southeastern Europe by the Danube Swabians. In Serbo-Croatian, it is krumpir or krompir, in Hungarian krumpli. It spread to Anatolia via Balkan Turks. In English it is known as Turkish baked potato or compire; in French it is known as compiré. In Western languages, particularly English and French, the traditional Turkish baked potato dish is referred to as kumpir or, in some contexts,  compire or (grundbirne).."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Production"
+    },
+    {
+      "type": "paragraph",
+      "text": "It is made with potatoes wrapped with aluminum foil and baked in special ovens. The potatoes are cut straight from the middle and the insides are mixed with unsalted butter and puréed with cheese added."
+    },
+    {
+      "type": "paragraph",
+      "text": "Other fillings can be added: mayonnaise, ketchup, pickles, sweetcorn, sliced green and black olives, sausage slices, carrots, steamed peas, mushrooms and Olivier salad."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Baked potato"
+    },
+    {
+      "type": "list",
+      "text": "Loaded potato"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q15427731",
+  "enTitle": "Kumpir",
+  "entityDescription": "Turkish baked potato dish"
+}

@@ -1,0 +1,52 @@
+{
+  "language": "en",
+  "title": "Pastina",
+  "revisionId": 1342056480,
+  "revisionAt": "2026-03-06T18:44:12Z",
+  "url": "https://en.wikipedia.org/wiki/Pastina",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:09:07.729Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Pastina (lit. 'little pasta') is a variety of pasta consisting of tiny pieces, typically of a round (irregular) shape with a diameter of about two millimetres (1⁄16 inch). It is the smallest type of pasta produced. It is made of wheat flour and may also include egg. Pastina is a general term referring to many small shapes of pasta. It is used in many different ways in Italian cuisine, including as an ingredient of soup, desserts, infant food and also, alone, as a distinct and unique pasta dish."
+    },
+    {
+      "type": "paragraph",
+      "text": "It is also referred to as \"Italian penicillin\". Stanley Tucci's follow-up memoir \"What I Ate in One Year (and Related Thoughts)\" mentions in his book cooking pastina, \"that Italian cure-all\", for his son."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Pastina (lit. 'little pasta') is a variety of pasta consisting of tiny pieces, typically of a round (irregular) shape with a diameter of about two millimetres (1⁄16 inch). It is the smallest type of pasta produced. It is made of wheat flour and may also include egg. Pastina is a general term referring to many small shapes of pasta. It is used in many different ways in Italian cuisine, including as an ingredient of soup, desserts, infant food and also, alone, as a distinct and unique pasta dish."
+    },
+    {
+      "type": "paragraph",
+      "text": "It is also referred to as \"Italian penicillin\". Stanley Tucci's follow-up memoir \"What I Ate in One Year (and Related Thoughts)\" mentions in his book cooking pastina, \"that Italian cure-all\", for his son."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of pasta"
+    },
+    {
+      "type": "list",
+      "text": "Acini di pepe"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q105015387",
+  "enTitle": "Pastina",
+  "entityDescription": "Italian small pasta type for soup"
+}

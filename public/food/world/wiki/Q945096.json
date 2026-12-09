@@ -1,0 +1,40 @@
+{
+  "language": "zh",
+  "title": "切瓦皮",
+  "revisionId": 93399510,
+  "revisionAt": "2026-07-10T12:35:36Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%88%87%E7%93%A6%E7%9A%AE",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:10:31.307Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "切瓦皮（塞尔维亚-克罗地亚语：ćevapi，西里尔字母：ћевапи，发音：[tɕeʋǎːpi]），又称切瓦普契奇（塞尔维亚-克罗地亚语：ćevapčići，西里尔字母：ћевапчићи，发音：[tɕeʋǎptʃitɕi]），是流行于巴尔干半岛地区的一种肉食，是用碎肉做成的肉卷。"
+    },
+    {
+      "type": "paragraph",
+      "text": "切瓦皮在波黑和塞尔维亚被视为国菜，此外在克罗地亚、黑山、斯洛文尼亚、阿尔巴尼亚、北马其顿、保加利亚和罗马尼亚也很流行。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "切瓦皮（塞尔维亚-克罗地亚语：ćevapi，西里尔字母：ћевапи，发音：[tɕeʋǎːpi]），又称切瓦普契奇（塞尔维亚-克罗地亚语：ćevapčići，西里尔字母：ћевапчићи，发音：[tɕeʋǎptʃitɕi]），是流行于巴尔干半岛地区的一种肉食，是用碎肉做成的肉卷。"
+    },
+    {
+      "type": "paragraph",
+      "text": "切瓦皮在波黑和塞尔维亚被视为国菜，此外在克罗地亚、黑山、斯洛文尼亚、阿尔巴尼亚、北马其顿、保加利亚和罗马尼亚也很流行。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q945096",
+  "zhTitle": "切瓦皮",
+  "enTitle": "Ćevapi",
+  "entityDescription": "dish from Southeast Europe"
+}

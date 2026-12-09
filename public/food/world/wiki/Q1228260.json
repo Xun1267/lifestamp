@@ -1,0 +1,45 @@
+{
+  "language": "zh",
+  "title": "鸡杂饭",
+  "revisionId": 89189642,
+  "revisionAt": "2025-09-18T12:01:01Z",
+  "url": "https://zh.wikipedia.org/wiki/%E9%B8%A1%E6%9D%82%E9%A5%AD",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:05:55.226Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "鸡杂饭（Dirty rice）是一道将白米、鸡肝和鸡胗烹调并添加香料和调料的配菜，在美国路易斯安那州的南部地区最为流行。这道菜在温哥华的变种为采用当地较为普遍的鸭肝来代替鸡肝。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "鸡杂饭（Dirty rice）是一道将白米、鸡肝和鸡胗烹调并添加香料和调料的配菜，在美国路易斯安那州的南部地区最为流行。这道菜在温哥华的变种为采用当地较为普遍的鸭肝来代替鸡肝。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "什锦饭"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部链接"
+    },
+    {
+      "type": "list",
+      "text": "Cooking For Engineers - Recipe File: Dirty Rice（页面存档备份，存于互联网档案馆）"
+    }
+  ],
+  "wikidataId": "Q1228260",
+  "zhTitle": "鸡杂饭",
+  "enTitle": "Dirty rice",
+  "entityDescription": "Creole rice dish"
+}

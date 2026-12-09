@@ -1,0 +1,66 @@
+{
+  "language": "zh",
+  "title": "乌加利",
+  "revisionId": 93903478,
+  "revisionAt": "2026-08-15T12:39:30Z",
+  "url": "https://zh.wikipedia.org/wiki/%E4%B9%8C%E5%8A%A0%E5%88%A9",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T12:54:53.983Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "乌加利（斯瓦希里语：ugali，有时也称作nsima、sembe或posho）又称乌伽黎、乌咖喱，是用水、牛奶煮熟的玉米粉面团料理，为东部非洲大湖地区和南部非洲饮食中最常见的淀粉类主食。传统吃法是用手一次滚出一个小球，然后用三个手指捏制成饼，一般也与肉、鱼、豆类或蔬菜烹饪的酱汁搭配食用，乌加利的价格相对低廉，在一些非洲国家的餐厅也容易点到。"
+    },
+    {
+      "type": "paragraph",
+      "text": "在2017年，UNESCO将其列入非物质文化遗产，是当中少数的料理。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "乌加利（斯瓦希里语：ugali，有时也称作nsima、sembe或posho）又称乌伽黎、乌咖喱，是用水、牛奶煮熟的玉米粉面团料理，为东部非洲大湖地区和南部非洲饮食中最常见的淀粉类主食。传统吃法是用手一次滚出一个小球，然后用三个手指捏制成饼，一般也与肉、鱼、豆类或蔬菜烹饪的酱汁搭配食用，乌加利的价格相对低廉，在一些非洲国家的餐厅也容易点到。"
+    },
+    {
+      "type": "paragraph",
+      "text": "在2017年，UNESCO将其列入非物质文化遗产，是当中少数的料理。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "名称"
+    },
+    {
+      "type": "paragraph",
+      "text": "“Ugali”一词源自斯瓦希里语，在如齐切瓦语与通布卡语等马拉维语言中，这道料理也广泛被称为“nsima”。在肯亚部分地区，该菜肴也有“sembe”或“ugali”等非正式名称。在津巴布韦，绍纳语中称其为“sadza”、恩德贝莱语则称“isitshwala”。“(mielie) pap”是南非荷兰语的名称，来自荷兰语，该词意指（玉米）粥。"
+    },
+    {
+      "type": "paragraph",
+      "text": "而在非洲其他国家，乌加利另有数十种不同名称。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "历史"
+    },
+    {
+      "type": "paragraph",
+      "text": "16至17世纪间，葡萄牙人自美洲将玉米引入非洲。在此之前，大多数漠南非洲主要种植的谷物为高粱与小米。由于玉米的栽培方式与高粱相似，但产量显著较高，因此非洲农民迅速接受了玉米。除较干旱地区外，玉米约在20世纪末取代高粱成为主要作物。而乌加利因此开始流行。"
+    },
+    {
+      "type": "paragraph",
+      "text": "在马拉维，当地有句谚语“chimanga ndi moyo”，意即“玉米就是生命”。除玉米粉外，也可使用高粱、树薯粉与玉米粉混合制作。在马拉维沿湖地区较常以树薯制作，若玉米歉收，则全国各地皆可见以树薯制作。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q1435874",
+  "zhTitle": "乌加利",
+  "enTitle": "Ugali",
+  "entityDescription": "非洲料理"
+}

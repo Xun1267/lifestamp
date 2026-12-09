@@ -1,0 +1,27 @@
+{
+  "language": "zh",
+  "title": "葛子",
+  "revisionId": 89189632,
+  "revisionAt": "2025-09-18T12:00:16Z",
+  "url": "https://zh.wikipedia.org/wiki/%E8%91%9B%E5%AD%90",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:06:11.457Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "葛子，又译粗磨榖粉，为一种玉米磨制成大约为1毫米至2毫米粒径的食品，用于煮粥。常见于中国东北南部和美国南方（称为grits）。美国人煮后加入奶油和糖食用，在大连则不加其它佐料，称为葛子粥。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "葛子，又译粗磨榖粉，为一种玉米磨制成大约为1毫米至2毫米粒径的食品，用于煮粥。常见于中国东北南部和美国南方（称为grits）。美国人煮后加入奶油和糖食用，在大连则不加其它佐料，称为葛子粥。"
+    }
+  ],
+  "wikidataId": "Q1543770",
+  "zhTitle": "葛子",
+  "enTitle": "Grits",
+  "entityDescription": "food made from corn"
+}

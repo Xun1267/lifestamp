@@ -1,0 +1,46 @@
+{
+  "language": "zh",
+  "title": "瑪斯古夫",
+  "revisionId": 93403710,
+  "revisionAt": "2026-07-10T17:35:07Z",
+  "url": "https://zh.wikipedia.org/wiki/%E7%91%AA%E6%96%AF%E5%8F%A4%E5%A4%AB",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:10:56.146Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "玛斯古夫（阿拉伯语：المسكوف），又名伊拉克烤鲤鱼，是伊拉克的国家代表食物。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "玛斯古夫（阿拉伯语：المسكوف），又名伊拉克烤鲤鱼，是伊拉克的国家代表食物。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "制作方法"
+    },
+    {
+      "type": "paragraph",
+      "text": "用棒子打向鱼头将之击毙，除去鱼鳞和清理好内脏后，横刀从背部把鱼分开两边，然后用树枝竖立起整条大鱼﹐佐以柠檬和盐在明火上烧烤。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "图片集"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考"
+    }
+  ],
+  "wikidataId": "Q3297247",
+  "zhTitle": "瑪斯古夫",
+  "enTitle": "Masgouf",
+  "entityDescription": "Iraqi national dish"
+}

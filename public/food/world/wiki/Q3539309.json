@@ -1,0 +1,61 @@
+{
+  "language": "en",
+  "title": "Trinxat",
+  "revisionId": 1353196387,
+  "revisionAt": "2026-05-08T19:41:13Z",
+  "url": "https://en.wikipedia.org/wiki/Trinxat",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:12:00.961Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Trinxat (Catalan pronunciation: [tɾiɲˈʃat]) is a food from the Pyrenees, principally Andorra and the Catalan comarques of Cerdanya and Alt Urgell. It is made with potatoes, cabbage and pork meat, and resembles bubble and squeak. The name, meaning “mashed” or “chopped”, is the past participle of the Catalan word trinxar, which means \"to slice\". It is sometimes served with salt herring or eaten on its own with bread."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Trinxat (Catalan pronunciation: [tɾiɲˈʃat]) is a food from the Pyrenees, principally Andorra and the Catalan comarques of Cerdanya and Alt Urgell. It is made with potatoes, cabbage and pork meat, and resembles bubble and squeak. The name, meaning “mashed” or “chopped”, is the past participle of the Catalan word trinxar, which means \"to slice\". It is sometimes served with salt herring or eaten on its own with bread."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of potato dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of pork dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of meat and potato dishes"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Trinxat at anglophone.direct.com"
+    },
+    {
+      "type": "list",
+      "text": "Trinxat at globaladventure.com"
+    }
+  ],
+  "wikidataId": "Q3539309",
+  "enTitle": "Trinxat",
+  "entityDescription": "resembles bubble and squeak"
+}

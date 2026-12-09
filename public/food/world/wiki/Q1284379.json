@@ -1,0 +1,32 @@
+{
+  "language": "zh",
+  "title": "胡桃派",
+  "revisionId": 93657067,
+  "revisionAt": "2026-07-26T14:29:34Z",
+  "url": "https://zh.wikipedia.org/wiki/%E8%83%A1%E6%A1%83%E6%B4%BE",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:07:11.066Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "胡桃派是以玉米糖浆和美国山核桃制成的甜派，是美国南方美食，亦常见于节庆佳肴。它一般加入盐和香草作调味，巧克力和波本威士忌也是很受欢迎的新兴食材。食用时也可以在派上添加生黄油。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "胡桃派是以玉米糖浆和美国山核桃制成的甜派，是美国南方美食，亦常见于节庆佳肴。它一般加入盐和香草作调味，巧克力和波本威士忌也是很受欢迎的新兴食材。食用时也可以在派上添加生黄油。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q1284379",
+  "zhTitle": "胡桃派",
+  "enTitle": "Pecan pie",
+  "entityDescription": "pie made primarily with corn syrup and pecans"
+}

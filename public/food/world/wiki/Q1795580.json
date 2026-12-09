@@ -1,0 +1,73 @@
+{
+  "language": "en",
+  "title": "Kedjenou",
+  "revisionId": 1212594412,
+  "revisionAt": "2024-03-08T17:29:05Z",
+  "url": "https://en.wikipedia.org/wiki/Kedjenou",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:12:18.617Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Kedjenou (also known as Kedjenou poulet and Kedjenou de Poulet) is a spicy stew that is slow-cooked in a sealed canari (terra-cotta pot) over fire or coals and prepared with chicken or guinea hen and vegetables. It is a traditional and popular dish of the cuisine of Côte d'Ivoire."
+    },
+    {
+      "type": "paragraph",
+      "text": "Preparation methods for the stew vary. Sometimes little or no added liquid is used in its preparation, allowing the meat to cook in its own juices, which tenderizes the meat and concentrates the flavors of the ingredients. Sometimes the dish is cooked in a wrapped and sealed banana leaf that is placed under hot coals. In Côte d'Ivoire, the dish is traditionally served with Attiéké, a side dish made with grated cassava."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Kedjenou (also known as Kedjenou poulet and Kedjenou de Poulet) is a spicy stew that is slow-cooked in a sealed canari (terra-cotta pot) over fire or coals and prepared with chicken or guinea hen and vegetables. It is a traditional and popular dish of the cuisine of Côte d'Ivoire."
+    },
+    {
+      "type": "paragraph",
+      "text": "Preparation methods for the stew vary. Sometimes little or no added liquid is used in its preparation, allowing the meat to cook in its own juices, which tenderizes the meat and concentrates the flavors of the ingredients. Sometimes the dish is cooked in a wrapped and sealed banana leaf that is placed under hot coals. In Côte d'Ivoire, the dish is traditionally served with Attiéké, a side dish made with grated cassava."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Ivorian cuisine - the cuisine of Côte d'Ivoire"
+    },
+    {
+      "type": "list",
+      "text": "List of African dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of stews"
+    },
+    {
+      "type": "list",
+      "text": "Food portal"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Further reading"
+    },
+    {
+      "type": "list",
+      "text": "\"The National Culinary Review\". American Culinary Federation. 1992. Retrieved October 14, 2012."
+    },
+    {
+      "type": "list",
+      "text": "\"Global Rhythm\". Volume 14, Issues 3-12. World Marketing Incorporated. 2005. Retrieved October 14, 2012."
+    }
+  ],
+  "wikidataId": "Q1795580",
+  "enTitle": "Kedjenou",
+  "entityDescription": "spicy chicken stew from West Africa"
+}

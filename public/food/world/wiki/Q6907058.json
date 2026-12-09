@@ -1,0 +1,74 @@
+{
+  "language": "en",
+  "title": "Moo goo gai pan",
+  "revisionId": 1380859788,
+  "revisionAt": "2026-10-18T11:39:05Z",
+  "url": "https://en.wikipedia.org/wiki/Moo_goo_gai_pan",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:08:58.765Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Moo goo gai pan (Chinese: 蘑菇雞片; Jyutping: mo4 gu1 gai1 pin3) is the Americanized version of a Cantonese dish – chicken with mushroom in oyster sauce (香菇雞片), which can be a stir-fry dish or a dish made in a clay pot. The Chinese-American version is a simple stir-fried dish with thinly sliced chicken, white button mushrooms, and other vegetables. The word pan 片 means thin slices, referring to the way that the chicken is cut. Popular vegetable additions include bok choy, snow peas, bamboo shoots, shiitake mushrooms, water chestnuts, carrots, and/or Chinese cabbage (napa cabbage)."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Moo goo gai pan (Chinese: 蘑菇雞片; Jyutping: mo4 gu1 gai1 pin3) is the Americanized version of a Cantonese dish – chicken with mushroom in oyster sauce (香菇雞片), which can be a stir-fry dish or a dish made in a clay pot. The Chinese-American version is a simple stir-fried dish with thinly sliced chicken, white button mushrooms, and other vegetables. The word pan 片 means thin slices, referring to the way that the chicken is cut. Popular vegetable additions include bok choy, snow peas, bamboo shoots, shiitake mushrooms, water chestnuts, carrots, and/or Chinese cabbage (napa cabbage)."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Etymology"
+    },
+    {
+      "type": "paragraph",
+      "text": "The name comes from the Cantonese names of the ingredients (note that tone marks here do not match Mandarin tones):"
+    },
+    {
+      "type": "list",
+      "text": "moo goo (蘑菇; mòhgū): 'button mushrooms'"
+    },
+    {
+      "type": "list",
+      "text": "gai (雞; gāi): 'chicken'"
+    },
+    {
+      "type": "list",
+      "text": "pan (片; pín): 'slices'"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "In popular culture"
+    },
+    {
+      "type": "paragraph",
+      "text": "In the 1975 Thanksgiving episode of The Bob Newhart Show, titled \"Over the River and Through the Woods\", the characters repeatedly attempt to order moo goo gai pan while intoxicated."
+    },
+    {
+      "type": "paragraph",
+      "text": "The dish's name is parodied in the title of an episode of The Simpsons, \"Goo Goo Gai Pan\", in which Selma Bouvier travels to China to adopt a child."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of chicken dishes"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q6907058",
+  "enTitle": "Moo goo gai pan",
+  "entityDescription": "Americanized version of a Cantonese dish"
+}

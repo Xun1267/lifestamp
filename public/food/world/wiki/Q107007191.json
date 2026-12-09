@@ -1,0 +1,77 @@
+{
+  "language": "en",
+  "title": "Dambou",
+  "revisionId": 1390191060,
+  "revisionAt": "2026-12-08T00:55:17Z",
+  "url": "https://en.wikipedia.org/wiki/Dambou",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:13:37.933Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Dambu or dambou is a dish native to the Zarma and Songhai of Southwestern Niger made from cereals and moringa. It is consumed at any time but mainly during festive occasions such as outdoorings and weddings. This dish is also common among the Dendi people of North Benin and other West African cities. It is also common in the Zongo settlements where the Songhai and Zarma travel."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Dambu or dambou is a dish native to the Zarma and Songhai of Southwestern Niger made from cereals and moringa. It is consumed at any time but mainly during festive occasions such as outdoorings and weddings. This dish is also common among the Dendi people of North Benin and other West African cities. It is also common in the Zongo settlements where the Songhai and Zarma travel."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Ingredients"
+    },
+    {
+      "type": "paragraph",
+      "text": "(from a French version of the dish)"
+    },
+    {
+      "type": "list",
+      "text": "Fine wheat semolina or couscous"
+    },
+    {
+      "type": "list",
+      "text": "Spinach (or moringa leaves)"
+    },
+    {
+      "type": "list",
+      "text": "Onion"
+    },
+    {
+      "type": "list",
+      "text": "Aji dulce capsicum (or similar, like the sweet Martinique pepper or Grenada seasoning chile), or substitute green bell pepper (optional)"
+    },
+    {
+      "type": "list",
+      "text": "Salt"
+    },
+    {
+      "type": "list",
+      "text": "Stock cubes"
+    },
+    {
+      "type": "list",
+      "text": "Cooking oil"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dambou is prepared according to the desire and will of the cook. For a simple dish, cooks mostly use either rice flour or fine hard wheat semolina (couscous semolina) or millet, wheat or corn couscous. The cereals is steamed for about 20 to 30 minutes and added the already boiled moringa leaves. Finally, the other ingredients are added in their raw state: onion, chili, salt, broth, peanut, vegetable oil, meat or fish as a side dish."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q107007191",
+  "enTitle": "Dambou",
+  "entityDescription": "food from Niger"
+}

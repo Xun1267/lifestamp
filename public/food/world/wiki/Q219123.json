@@ -1,0 +1,91 @@
+{
+  "language": "zh",
+  "title": "庫納法",
+  "revisionId": 95773902,
+  "revisionAt": "2026-11-23T07:58:20Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%BA%AB%E7%B4%8D%E6%B3%95",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:06:26.156Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "库纳法（阿拉伯语：كنافة）、UNGEGN式：Kunāfah），是流传于中东与地中海东部的甜点。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "库纳法（阿拉伯语：كنافة）、UNGEGN式：Kunāfah），是流传于中东与地中海东部的甜点。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "起源"
+    },
+    {
+      "type": "paragraph",
+      "text": "据信起源于法蒂玛王朝，并为穆斯林斋月最著名的甜点。"
+    },
+    {
+      "type": "paragraph",
+      "text": "库纳法在埃及流行很长一段时间。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "制备与分类"
+    },
+    {
+      "type": "paragraph",
+      "text": "库纳法的糕点面皮（Knafeh dough）主要分为以下三种类型："
+    },
+    {
+      "type": "list",
+      "text": "粗丝型（Khishnah，خشنة）：外层由丝状的卡达伊夫（Kataifi）酥皮丝组成，质地最为酥脆。"
+    },
+    {
+      "type": "list",
+      "text": "细粉型（Na'ama，ناعمة）：由细小的麦粉颗粒聚集烘烤而成，外表呈现较为均匀平滑的固态饼皮。"
+    },
+    {
+      "type": "list",
+      "text": "混合型（Mhayara，محيرة）：结合了粗丝型与细粉型两种面皮的混合做法。"
+    },
+    {
+      "type": "paragraph",
+      "text": "制作方式"
+    },
+    {
+      "type": "paragraph",
+      "text": "传统的库纳法是在大型的圆形铜盘中烹调。制作时，先在铜盘底部涂抹大量奶油（或澄清奶油 Ghee），铺上一层面皮基底，接着叠上厚厚的淡起司（如阿卡维起司 Nabulsi cheese）或卡士达鲜奶油内馅，最后再盖上另一层面皮。"
+    },
+    {
+      "type": "paragraph",
+      "text": "在不同的地区，内馅与风味也有所调整。例如在埃及，除了起司外，也经常混合碎坚果、肉桂糖粉与奶油作为内馅。"
+    },
+    {
+      "type": "paragraph",
+      "text": "烹调时将铜盘置于炉火上煎烤，或送入烤箱至两面金黄酥脆。出炉后，必须立刻浇淋上冰凉的香甜糖浆（常融入玫瑰水或橙花水增添香气），让热腾腾的酥皮瞬间吸收蜜汁。最后，表面会撒上大量的绿色开心果碎或核桃碎，并可搭配土耳其传统凝脂鲜奶油（Kaymak）一同享用。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "世界纪录"
+    },
+    {
+      "type": "paragraph",
+      "text": "2009年7月18日，世界上最大库纳法在巴勒斯坦的纳布卢斯创下吉尼斯世界纪录，薄饼长达74米，共有大约170名糕点师参加制作。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q219123",
+  "zhTitle": "庫納法",
+  "enTitle": "Knafeh",
+  "entityDescription": "Eastern dessert"
+}

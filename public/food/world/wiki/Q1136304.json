@@ -1,0 +1,73 @@
+{
+  "language": "en",
+  "title": "Jota (food)",
+  "revisionId": 1366976810,
+  "revisionAt": "2026-07-31T04:54:59Z",
+  "url": "https://en.wikipedia.org/wiki/Jota_(food)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:13:59.038Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "The jota or Istrian stew (Italian: Jota; Croatian: Istarska jota; Slovene: Jota) is a soup made with beans and sauerkraut or sour turnip, potatoes, bacon, and spare ribs, known in the northern Adriatic regions. Under the name jota, it is typical and especially popular in Trieste and its province (where it is considered to be the prime example of Triestine food), in the Istrian peninsula, in the province of Gorizia, in the whole Slovenian Littoral, in the Rijeka area, and in Friuli, especially in some of its peripheral areas (the highland region of Carnia, the Torre and Natisone river valleys or Slavia Veneta). The stew, based on etymology, most likely originated in Friuli before spreading east and south."
+    },
+    {
+      "type": "paragraph",
+      "text": "Jota seems to derive from a Celtic root and has parallels in ancient Friulian language."
+    },
+    {
+      "type": "paragraph",
+      "text": "The dish shows the influence of both Central European and Mediterranean cuisine. In most of the recipes, olive oil is used, and the main seasoning is garlic."
+    },
+    {
+      "type": "paragraph",
+      "text": "In Slovenian Istria, it is often eaten together with polenta."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "The jota or Istrian stew (Italian: Jota; Croatian: Istarska jota; Slovene: Jota) is a soup made with beans and sauerkraut or sour turnip, potatoes, bacon, and spare ribs, known in the northern Adriatic regions. Under the name jota, it is typical and especially popular in Trieste and its province (where it is considered to be the prime example of Triestine food), in the Istrian peninsula, in the province of Gorizia, in the whole Slovenian Littoral, in the Rijeka area, and in Friuli, especially in some of its peripheral areas (the highland region of Carnia, the Torre and Natisone river valleys or Slavia Veneta). The stew, based on etymology, most likely originated in Friuli before spreading east and south."
+    },
+    {
+      "type": "paragraph",
+      "text": "Jota seems to derive from a Celtic root and has parallels in ancient Friulian language."
+    },
+    {
+      "type": "paragraph",
+      "text": "The dish shows the influence of both Central European and Mediterranean cuisine. In most of the recipes, olive oil is used, and the main seasoning is garlic."
+    },
+    {
+      "type": "paragraph",
+      "text": "In Slovenian Istria, it is often eaten together with polenta."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of stews"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Istria on the Internet, Gastronomy: Jota history and recipes"
+    }
+  ],
+  "wikidataId": "Q1136304",
+  "enTitle": "Jota (food)",
+  "entityDescription": "stew"
+}

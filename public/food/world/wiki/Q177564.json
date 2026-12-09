@@ -1,0 +1,146 @@
+{
+  "language": "en",
+  "title": "Pico de gallo",
+  "revisionId": 1385126860,
+  "revisionAt": "2026-11-12T01:03:46Z",
+  "url": "https://en.wikipedia.org/wiki/Pico_de_gallo",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:09:11.433Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Pico de gallo (Spanish: [ˈpiko ðe ˈɣaʝo]; lit. 'rooster's beak'), also called salsa fresca ('fresh sauce'), salsa cruda ('raw sauce'), or just pico, is a type of salsa commonly used in Mexican cuisine. It is traditionally made from chopped tomato, onion, and serrano peppers (jalapeños or habaneros may be used as alternatives), with salt, lime juice, and cilantro."
+    },
+    {
+      "type": "paragraph",
+      "text": "Pico de gallo can be used in much the same way as Mexican liquid salsas. Because it contains less liquid, it also can be used as a main ingredient in dishes such as tacos and fajitas."
+    },
+    {
+      "type": "paragraph",
+      "text": "The tomato-based variety is widely known as salsa picada ('minced/chopped sauce'). In Mexico it is normally called salsa mexicana ('Mexican sauce'). Because the colors of the red tomato, white onion, and green chili and cilantro are reminiscent of the colors of the Mexican flag, it is also called salsa bandera ('flag sauce')."
+    },
+    {
+      "type": "paragraph",
+      "text": "In many regions of Mexico the term pico de gallo describes any of a variety of salads (including fruit salads), salsa, or fillings made with tomato, tomatillo, avocado, orange, jícama, cucumber, papaya, or mild chilies. The ingredients are tossed in lime juice and optionally with either hot sauce or chamoy, then sprinkled with a salty chili powder."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Pico de gallo (Spanish: [ˈpiko ðe ˈɣaʝo]; lit. 'rooster's beak'), also called salsa fresca ('fresh sauce'), salsa cruda ('raw sauce'), or just pico, is a type of salsa commonly used in Mexican cuisine. It is traditionally made from chopped tomato, onion, and serrano peppers (jalapeños or habaneros may be used as alternatives), with salt, lime juice, and cilantro."
+    },
+    {
+      "type": "paragraph",
+      "text": "Pico de gallo can be used in much the same way as Mexican liquid salsas. Because it contains less liquid, it also can be used as a main ingredient in dishes such as tacos and fajitas."
+    },
+    {
+      "type": "paragraph",
+      "text": "The tomato-based variety is widely known as salsa picada ('minced/chopped sauce'). In Mexico it is normally called salsa mexicana ('Mexican sauce'). Because the colors of the red tomato, white onion, and green chili and cilantro are reminiscent of the colors of the Mexican flag, it is also called salsa bandera ('flag sauce')."
+    },
+    {
+      "type": "paragraph",
+      "text": "In many regions of Mexico the term pico de gallo describes any of a variety of salads (including fruit salads), salsa, or fillings made with tomato, tomatillo, avocado, orange, jícama, cucumber, papaya, or mild chilies. The ingredients are tossed in lime juice and optionally with either hot sauce or chamoy, then sprinkled with a salty chili powder."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Etymology"
+    },
+    {
+      "type": "paragraph",
+      "text": "Many native residents of the Sonoran Mexico region say that the salsa is named after the serrano pepper's resemblance to a rooster's beak in shape. Food writer Sharon Tyler Herbst attributes the name to the dish originally being eaten by pinching pieces between the thumb and forefinger. Food writers Rick Bayless and Deann Groen speculate that the name might reference the dish's resemblance to bird-feed in texture and appearance."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Similar dishes"
+    },
+    {
+      "type": "list",
+      "text": "Afghan salad"
+    },
+    {
+      "type": "list",
+      "text": "Arab salad"
+    },
+    {
+      "type": "list",
+      "text": "Çoban salatası from Turkey"
+    },
+    {
+      "type": "list",
+      "text": "Greek salad"
+    },
+    {
+      "type": "list",
+      "text": "Israeli salad"
+    },
+    {
+      "type": "list",
+      "text": "Kachumbari from East Africa"
+    },
+    {
+      "type": "list",
+      "text": "Kachumber from India"
+    },
+    {
+      "type": "list",
+      "text": "Serbian salad"
+    },
+    {
+      "type": "list",
+      "text": "Shirazi salad from Iran"
+    },
+    {
+      "type": "list",
+      "text": "Shopska salad from Bulgaria"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of Mexican dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of tomato dishes"
+    },
+    {
+      "type": "list",
+      "text": "Dabu-dabu"
+    },
+    {
+      "type": "list",
+      "text": "Lomi salmon"
+    },
+    {
+      "type": "list",
+      "text": "Pebre"
+    },
+    {
+      "type": "list",
+      "text": "Salsa criolla"
+    },
+    {
+      "type": "list",
+      "text": "Vinagrete"
+    },
+    {
+      "type": "list",
+      "text": "Xnipec"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q177564",
+  "enTitle": "Pico de gallo",
+  "entityDescription": "Mexican condiment"
+}

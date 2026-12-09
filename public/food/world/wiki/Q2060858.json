@@ -1,0 +1,41 @@
+{
+  "language": "zh",
+  "title": "卡丘帕",
+  "revisionId": 94315609,
+  "revisionAt": "2026-09-12T11:39:25Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E4%B8%98%E5%B8%95",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:10:28.443Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "卡丘帕（Cachupa，葡萄牙语发音：[kɐˈʃupɐ]），又译卡蔬巴，是西非佛得角的一道菜肴。它是一种用玉米（玉米粥）、豆类、木薯、红薯、鱼或肉（香肠、猪肉、牛肉、山羊肉或鸡肉）慢炖。被视为该国的国菜。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "卡丘帕（Cachupa，葡萄牙语发音：[kɐˈʃupɐ]），又译卡蔬巴，是西非佛得角的一道菜肴。它是一种用玉米（玉米粥）、豆类、木薯、红薯、鱼或肉（香肠、猪肉、牛肉、山羊肉或鸡肉）慢炖。被视为该国的国菜。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部链接"
+    },
+    {
+      "type": "list",
+      "text": "Video of a making of a Capeverdean Cachupa at the French cooking program Un diner presque parfait of the M6 network （法语）"
+    }
+  ],
+  "wikidataId": "Q2060858",
+  "zhTitle": "卡丘帕",
+  "enTitle": "Cachupa",
+  "entityDescription": "traditional dish from Cape Verde, considered the national dish"
+}

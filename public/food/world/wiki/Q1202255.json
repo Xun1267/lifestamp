@@ -1,0 +1,88 @@
+{
+  "language": "zh",
+  "title": "洛可摩可",
+  "revisionId": 85688512,
+  "revisionAt": "2025-01-15T05:48:48Z",
+  "url": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E5%8F%AF%E6%91%A9%E5%8F%AF",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:06:31.322Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "洛可摩可（Loco moco），又因其食材或称汉堡饭，是夏威夷的一种米饭类食品，有多个变种，但传统的米饭汉堡包括底部的白米饭，上盖的汉堡肉饼、煎蛋和浇在饭上的肉汁。变种则会添加辣肉、烟肉、火腿、午餐肉、地窖烧猪肉、熏肉肠、照烧牛肉、照烧鸡肉、鲯鳅、虾、牡蛎或是其他肉类食物。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "洛可摩可（Loco moco），又因其食材或称汉堡饭，是夏威夷的一种米饭类食品，有多个变种，但传统的米饭汉堡包括底部的白米饭，上盖的汉堡肉饼、煎蛋和浇在饭上的肉汁。变种则会添加辣肉、烟肉、火腿、午餐肉、地窖烧猪肉、熏肉肠、照烧牛肉、照烧鸡肉、鲯鳅、虾、牡蛎或是其他肉类食物。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "历史及起源"
+    },
+    {
+      "type": "paragraph",
+      "text": "洛可摩可饭据报起源于1949年希洛一间名为林肯烧烤的餐厅，由其日裔店主理查德·井上及其夫人南希发明。当时一个体育俱乐部的青年成员在该餐厅要求吃到一种不同于三明治但又廉价且可快速制作、快速食用的食品。他们请求南希在碗内盛一些米饭，在饭上放置一块汉堡排，然后浇上肉汁，最后再放置一个煎蛋，类似日式丼物。该食品随后被这些青年称为“Loco Moco”，其中loco在西班牙语中意为疯狂，而这个运动队的一名成员昵称即为“疯子”，而moco一词是为与loco押韵而添加的。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "受欢迎程度"
+    },
+    {
+      "type": "paragraph",
+      "text": "洛可摩可盛行于夏威夷州内各地，美国本土的夏威夷餐厅也大多供应此食物。此外，它也在太平洋各岛以不同形式出现，如萨摩亚、关岛和塞班岛，在日本也颇受欢迎。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "夏威夷饮食"
+    },
+    {
+      "type": "list",
+      "text": "盖浇饭"
+    },
+    {
+      "type": "list",
+      "text": "丼物"
+    },
+    {
+      "type": "list",
+      "text": "便当"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "延伸阅读"
+    },
+    {
+      "type": "list",
+      "text": "Gimla Shortridge, Barbara; Shortridge, James R., The Taste of American Place: A Reader on Regional and Ethnic Foods, Rowman & Littlefield, 1998, ISBN 0-8476-8507-1 .  A reprint of Kelly's original paper."
+    },
+    {
+      "type": "list",
+      "text": "Kelly, James, Loco Moco: A Folk Dish in the Making, Social Process in Hawai'i, 1983, 30: 59–64 ."
+    },
+    {
+      "type": "list",
+      "text": "1981年9月23日夏威夷先驱论坛报文章（Gene Tao著）"
+    }
+  ],
+  "wikidataId": "Q1202255",
+  "zhTitle": "洛可摩可",
+  "enTitle": "Loco moco",
+  "entityDescription": "Hawaiian dish"
+}

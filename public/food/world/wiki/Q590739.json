@@ -1,0 +1,60 @@
+{
+  "language": "en",
+  "title": "Smažený sýr",
+  "revisionId": 1371145061,
+  "revisionAt": "2026-08-24T21:26:38Z",
+  "url": "https://en.wikipedia.org/wiki/Sma%C5%BEen%C3%BD_s%C3%BDr",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:13:58.266Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Smažený sýr (Czech pronunciation: [ˈsmaʒɛniː ˈsiːr]) or vyprážaný syr (Slovak pronunciation: [ˈʋipraːʐaniː ˈsir]) – both meaning \"fried cheese\" – is a Czech and Slovak cheese-based dish that is widely consumed in both countries of the former state of Czechoslovakia. It is a common street food in both countries and is popular among students as an inexpensive staple in school canteens."
+    },
+    {
+      "type": "paragraph",
+      "text": "A slice of cheese about 1.5 cm (0.6 in) thick is first breaded with flour, egg, and bread crumbs and then fried either in a pan or deep-fat fryer.  It is typically served with tartar sauce or mayonnaise, and is often accompanied by bread and potatoes (fries or boiled potatoes). The cheese most commonly used is Edam; Gouda, Gruyère and Emmental might be used as well (especially in better restaurants). When Hermelín (or Camembert), Niva or Olomoucké tvarůžky is used, the dish is no longer called smažený sýr but rather smažený hermelín, smažená Niva, or smažené tvarůžky, as applicable."
+    },
+    {
+      "type": "paragraph",
+      "text": "It is similar to the Italian mozzarella in carrozza. The dish may also be prepared with a thin slice of ham inserted between two slices of cheese; in Czech fast food outlets, it is often served in the form of a sandwich in something similar to a hamburger bun."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Smažený sýr (Czech pronunciation: [ˈsmaʒɛniː ˈsiːr]) or vyprážaný syr (Slovak pronunciation: [ˈʋipraːʐaniː ˈsir]) – both meaning \"fried cheese\" – is a Czech and Slovak cheese-based dish that is widely consumed in both countries of the former state of Czechoslovakia. It is a common street food in both countries and is popular among students as an inexpensive staple in school canteens."
+    },
+    {
+      "type": "paragraph",
+      "text": "A slice of cheese about 1.5 cm (0.6 in) thick is first breaded with flour, egg, and bread crumbs and then fried either in a pan or deep-fat fryer.  It is typically served with tartar sauce or mayonnaise, and is often accompanied by bread and potatoes (fries or boiled potatoes). The cheese most commonly used is Edam; Gouda, Gruyère and Emmental might be used as well (especially in better restaurants). When Hermelín (or Camembert), Niva or Olomoucké tvarůžky is used, the dish is no longer called smažený sýr but rather smažený hermelín, smažená Niva, or smažené tvarůžky, as applicable."
+    },
+    {
+      "type": "paragraph",
+      "text": "It is similar to the Italian mozzarella in carrozza. The dish may also be prepared with a thin slice of ham inserted between two slices of cheese; in Czech fast food outlets, it is often served in the form of a sandwich in something similar to a hamburger bun."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Fried cheese"
+    },
+    {
+      "type": "list",
+      "text": "List of street foods"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q590739",
+  "enTitle": "Smažený sýr",
+  "entityDescription": "Czech and Slovak dish of cheese, about 1.5 cm thick, breaded with flour, egg, and bread crumbs and then fried, served with tartar sauce or mayonnaise and a side salad or potatoes"
+}

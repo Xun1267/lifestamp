@@ -1,0 +1,27 @@
+{
+  "language": "zh",
+  "title": "南瓜派",
+  "revisionId": 93657066,
+  "revisionAt": "2026-07-26T14:29:32Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E7%93%9C%E6%B4%BE",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:07:17.943Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "南瓜派（英文：pumpkin pie），或称南瓜馅饼，是一种西式水果馅饼 ，属于甜点分类， 馅料主要材料是加香料的南瓜；南瓜派是象征感恩节和秋天最具代表性的应时食物之一。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "南瓜派（英文：pumpkin pie），或称南瓜馅饼，是一种西式水果馅饼 ，属于甜点分类， 馅料主要材料是加香料的南瓜；南瓜派是象征感恩节和秋天最具代表性的应时食物之一。"
+    }
+  ],
+  "wikidataId": "Q2118270",
+  "zhTitle": "南瓜派",
+  "enTitle": "Pumpkin pie",
+  "entityDescription": "traditional sweet dessert"
+}

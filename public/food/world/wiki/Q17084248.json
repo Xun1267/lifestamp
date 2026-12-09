@@ -1,0 +1,66 @@
+{
+  "language": "en",
+  "title": "Pastelón",
+  "revisionId": 1376370447,
+  "revisionAt": "2026-09-23T19:34:55Z",
+  "url": "https://en.wikipedia.org/wiki/Pastel%C3%B3n",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:13:46.480Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Pastelón (Spanish for \"big cake\") is a dish from the Dominican Republic and Puerto Rico. It is prepared differently in each Caribbean nation."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Pastelón (Spanish for \"big cake\") is a dish from the Dominican Republic and Puerto Rico. It is prepared differently in each Caribbean nation."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Ingredients and preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "The pastelón is a casserole dish consisting of typical Latin Caribbean foods such as plantains, sofrito, and seasoned, mince meat (beef)."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Dominican Republic"
+    },
+    {
+      "type": "paragraph",
+      "text": "In the Dominican Republic, this dish is made with boiled mashed ripe plantains. The dish is often called Dominican casserole or ripe plantain casserole, using typically Dominican style picadillo and cheddar cheese. A layer of mashed plantain is placed at the bottom of a baking pan and covered with picadillo and cheddar. Another layer of mashed plantain is placed on top with picadillo and cheddar. The dish is then covered with aluminum and baked for an additional 35-45 minutes."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Puerto Rico"
+    },
+    {
+      "type": "paragraph",
+      "text": "In Puerto Rico, pastelón is considered a Puerto Rican variation of lasagne and inspired by such. Sweet plantains (plátanos maduros) replace the lasagne pasta noodles. The plantains are peeled and then cut lengthwise in to strips, which are then fried. Traditional pastelón is made with stewed ground meat (traditionally picadillo) because the sauce of the stew is then used between layers. In modern variations, the minced meat is sautéed with most notably bell peppers, tomatoes, onions, herbs, olives, capers, raisins, garlic, and wine. Plantains are then placed at the bottom of a baking pan layered with meat filling (mozzarella, ricotta, bechamel, or marinara are incorporated in modern variations, because if the meat is sauteed instead of stewed, it is drier). This is then repeated about two more times making layers just like a lasagne, but on the traditional pastelón some people would pour a beaten egg on the top layer before adding parmesan and the shredded mozzarella or cheddar or both. It is then baked."
+    },
+    {
+      "type": "paragraph",
+      "text": "Plantains can be replaced with boiled and mashed potato, batata, breadfruit, cassava, celeriac (apio), taro, ñame, or yautía."
+    },
+    {
+      "type": "paragraph",
+      "text": "A modern vegetarian variation of pastelón is popular recently as well replacing meat with mushrooms, eggplant, squash, string beans, potato or chayote."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q17084248",
+  "enTitle": "Pastelón",
+  "entityDescription": "Puerto Rican casserole"
+}

@@ -1,0 +1,62 @@
+{
+  "language": "en",
+  "title": "Paneer tikka",
+  "revisionId": 1388046284,
+  "revisionAt": "2026-11-26T11:59:24Z",
+  "url": "https://en.wikipedia.org/wiki/Paneer_tikka",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:09:03.900Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Paneer tikka or Paneer Soola or Chhena Soola is an Indian dish made from chunks of paneer or chhena marinated in spices and grilled in a tandoor. It is a vegetarian alternative to chicken tikka and other meat dishes. The dish is popular in India and is also available in countries with an Indian diaspora."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Paneer tikka or Paneer Soola or Chhena Soola is an Indian dish made from chunks of paneer or chhena marinated in spices and grilled in a tandoor. It is a vegetarian alternative to chicken tikka and other meat dishes. The dish is popular in India and is also available in countries with an Indian diaspora."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "Chunks of paneer, a type of fresh cheese, are marinated in spices and then arranged on a stick with capsicums (bell peppers), onions and tomatoes. These sticks are grilled in a tandoor, and the dish is served hot, seasoned with lemon juice and chaat masala. It is sometimes accompanied by salad or mint chutney. Tikka dishes traditionally go well with mint chutney. The paneer, though tender, has a crisp singe on the surface."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Variations"
+    },
+    {
+      "type": "paragraph",
+      "text": "When paneer tikka is served with a sauce, it is called paneer tikka masala. It is also served in a wrap, as a paneer tikka roll, where the paneer tikka is wrapped in an Indian flatbread and served. A variant of paneer tikka is also made as a kebab."
+    },
+    {
+      "type": "paragraph",
+      "text": "Variations include Kashmiri paneer tikka, where the paneer is stuffed with chopped almonds and grilled, a variety of Chinese food, paneer tikka masala chow mein and dosa stuffed with paneer tikka."
+    },
+    {
+      "type": "paragraph",
+      "text": "International fast-food chains in India have also incorporated paneer tikka into their menus. For example, Pizza Hut and Domino's offer a paneer tikka topping on their pizzas, whereas Subway offers a paneer tikka sandwich and McDonald's has a paneer tikka wrap on its menu. ITC's Bingo brand of potato chips has experimented with a paneer tikka flavour of chips. Before that, in 2003, Nestle's Maggi experimented with a ready-to-cook variety of paneer tikka. Other companies also offer spice mixes and ready-to-eat variants of paneer tikka."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Gallery"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q7130800",
+  "enTitle": "Paneer tikka",
+  "entityDescription": "Indian cheese snack"
+}

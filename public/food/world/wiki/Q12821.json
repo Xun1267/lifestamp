@@ -1,0 +1,62 @@
+{
+  "language": "en",
+  "title": "Veal Milanese",
+  "revisionId": 1387833949,
+  "revisionAt": "2026-11-25T17:49:38Z",
+  "url": "https://en.wikipedia.org/wiki/Veal_Milanese",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T12:40:20.050Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Veal Milanese (Italian: cotoletta alla milanese, pronounced [kotoˈletta alla milaˈneːze, -eːse]) is a popular variety of cotoletta (veal cutlet preparation) from the city of Milan, Italy. It is traditionally prepared with a veal rib chop or sirloin bone-in and made into a breaded cutlet, fried in butter."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Veal Milanese (Italian: cotoletta alla milanese, pronounced [kotoˈletta alla milaˈneːze, -eːse]) is a popular variety of cotoletta (veal cutlet preparation) from the city of Milan, Italy. It is traditionally prepared with a veal rib chop or sirloin bone-in and made into a breaded cutlet, fried in butter."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "History"
+    },
+    {
+      "type": "paragraph",
+      "text": "In Milan, a dish called lumbolos cum panitio (lit. 'chops with bread') was served in 1134. It is mentioned at a banquet for the canons of the Basilica of Sant'Ambrogio in Milan. It is not known if the meat was covered in breadcrumbs or if it was served with bread as a side dish. Further evidence dates to around the 1st century BC indicating that the Romans enjoyed dishes of thinly sliced meat, which was breaded and fried. The dish resembles the Austrian dish Wiener schnitzel, which originated in Austria around the 19th century; according to some, the two dishes might be related—Milan was largely under Austrian rule from 1714, when the Treaty of Baden ceded the Duchy of Milan to the Austrian branch of the House of Habsburg, until 1859, when the Lombardy won its independence from the Austrian Empire—although the history of neither is clear."
+    },
+    {
+      "type": "paragraph",
+      "text": "Various breaded meat dishes prepared in South America, particularly in Argentina, were inspired by the cotoletta alla milanese brought by Italian immigrants and are known as milanesa. A local variation of milanesa is called milanesa a la napolitana ('Neapolitan-style Milanese [cutlet]') and is made similar to veal Milanese with a preparation of cheese (mozzarella) and tomato."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "paragraph",
+      "text": "Media related to Cotoletta alla milanese at Wikimedia Commons"
+    },
+    {
+      "type": "list",
+      "text": "List of veal dishes"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Notes"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q12821",
+  "enTitle": "Veal Milanese",
+  "entityDescription": "breaded cutlet dish"
+}

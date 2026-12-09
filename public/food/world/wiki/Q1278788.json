@@ -1,0 +1,82 @@
+{
+  "language": "en",
+  "title": "Panforte",
+  "revisionId": 1388276838,
+  "revisionAt": "2026-11-27T11:15:34Z",
+  "url": "https://en.wikipedia.org/wiki/Panforte",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:09:04.609Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Panforte is a chewy Italian dessert containing fruit and nuts. It is similar to a Florentine but is much thicker. Known throughout Italy, it is an Italian Christmas tradition associated especially with the province of Siena."
+    },
+    {
+      "type": "paragraph",
+      "text": "Panforte dates back to at least the 13th century, in the Italian region of Tuscany. Documents from 1205, conserved in the State Archive of Siena, attest that bread flavored with pepper and honey (panes melati et pepati) was paid to the local monks and nuns of the monastery of Montecellesi (modern Monte Celso, near Fontebecci) as a tax or tithe which was due on 7 February that year."
+    },
+    {
+      "type": "paragraph",
+      "text": "Literally, panforte means 'strong bread', derived from the Latin fortis, which refers to the spicy flavour. Originally, the Sienese called it panpepato ('peppered bread'), due to the strong pepper used. The original dessert was composed of wheat flour, honey, spices, dried figs, jam and pine nuts and was flavored with pepper."
+    },
+    {
+      "type": "paragraph",
+      "text": "In 2013, panforte received the protected geographical indication (PGI) status."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Panforte is a chewy Italian dessert containing fruit and nuts. It is similar to a Florentine but is much thicker. Known throughout Italy, it is an Italian Christmas tradition associated especially with the province of Siena."
+    },
+    {
+      "type": "paragraph",
+      "text": "Panforte dates back to at least the 13th century, in the Italian region of Tuscany. Documents from 1205, conserved in the State Archive of Siena, attest that bread flavored with pepper and honey (panes melati et pepati) was paid to the local monks and nuns of the monastery of Montecellesi (modern Monte Celso, near Fontebecci) as a tax or tithe which was due on 7 February that year."
+    },
+    {
+      "type": "paragraph",
+      "text": "Literally, panforte means 'strong bread', derived from the Latin fortis, which refers to the spicy flavour. Originally, the Sienese called it panpepato ('peppered bread'), due to the strong pepper used. The original dessert was composed of wheat flour, honey, spices, dried figs, jam and pine nuts and was flavored with pepper."
+    },
+    {
+      "type": "paragraph",
+      "text": "In 2013, panforte received the protected geographical indication (PGI) status."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Gallery"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of Italian desserts and pastries"
+    },
+    {
+      "type": "list",
+      "text": "Panpepato"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Panforte Di Siena—history"
+    }
+  ],
+  "wikidataId": "Q1278788",
+  "enTitle": "Panforte",
+  "entityDescription": "dessert from Siena, Italy"
+}

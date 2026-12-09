@@ -1,0 +1,95 @@
+{
+  "language": "en",
+  "title": "Uzbek plov",
+  "revisionId": 1389446019,
+  "revisionAt": "2026-12-03T19:44:31Z",
+  "url": "https://en.wikipedia.org/wiki/Uzbek_plov",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:09:43.327Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Uzbek plov, also known as palov or osh, is a traditional Uzbek rice dish made with meat (typically fatty lamb cuts), julienned carrots, onions, garlic, rice, cumin powder and cooked together in oil or fat. It is regarded as the national dish of Uzbekistan and is of significant importance to the country's history, tradition, and culture."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Uzbek plov, also known as palov or osh, is a traditional Uzbek rice dish made with meat (typically fatty lamb cuts), julienned carrots, onions, garlic, rice, cumin powder and cooked together in oil or fat. It is regarded as the national dish of Uzbekistan and is of significant importance to the country's history, tradition, and culture."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "History"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pilaf is believed to have originated in Persia and throughout history, was spread throughout Central Asia along migration and trade routes in the ancient Silk Road, primarily present day Tajikistan.  Over time, local variations of pilaf were developed in various regions and Uzbek plov specifically evolved distinctive characteristics in Uzbekistan, such as a \"zirvak\" base and layering method in a kazan. Over many centuries, it became well established into Uzbek culture and can be found prepared traditionally for weddings, holidays and communal gatherings, often in large quantities as a symbol for hospitality."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Ingredients and preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "The core ingredients are carrots, onions, fatty lamb cuts and long-grain rice. Other ingredients may include chickpeas, raisins, garlic, and spices such as cumin, black pepper, and coriander."
+    },
+    {
+      "type": "paragraph",
+      "text": "The first steps are to peel and julienne the carrots into strips. Then fry the meat and carrots in oil or lamb fat. This creates a rich aromatic base called a \"zirvak\"."
+    },
+    {
+      "type": "paragraph",
+      "text": "The next step is layering uncooked rice on top of the zirvak, then add water and simmer until the rice is fully cooked. This layering technique allows flavours to meld together, while keeping the rice fluffy and separate."
+    },
+    {
+      "type": "paragraph",
+      "text": "This dish is frequently cooked in cast-iron cauldrons or kazān, but can also be made with other cookware, such as a Dutch oven, pressure cooker, large sauté pan, or heavy wok."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cultural significance"
+    },
+    {
+      "type": "paragraph",
+      "text": "In Uzbekistan, large-scale plov cooking, typically in open-air settings with a very large kazan, is a traditional way to celebrate and show hospitality in connection with, for example, weddings, national holidays and large communal gatherings."
+    },
+    {
+      "type": "paragraph",
+      "text": "In 2016, UNESCO recognized not only the culinary aspects of the dish, but also its cultural importance, and transmission of cultural knowledge over many generations. The dish and its culture was inscribed into the UNESCO Representative List of the Intangible Cultural Heritage of Humanity, following a decision adopted by Intergovernmental Committee for the Safeguarding of the Intangible Cultural Heritage. This recognition aims to help promote and conserve the traditions of plov to be passed down within families and communities."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Pilaf"
+    },
+    {
+      "type": "list",
+      "text": "Biryani"
+    },
+    {
+      "type": "list",
+      "text": "Kabuli palaw"
+    },
+    {
+      "type": "list",
+      "text": "Central Asian cuisine"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q137168442",
+  "enTitle": "Uzbek plov",
+  "entityDescription": "Central Asian rice dish"
+}

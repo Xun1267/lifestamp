@@ -1,0 +1,32 @@
+{
+  "language": "zh",
+  "title": "富爾梅達梅斯",
+  "revisionId": 93053488,
+  "revisionAt": "2026-06-13T14:27:53Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%AF%8C%E7%88%BE%E6%A2%85%E9%81%94%E6%A2%85%E6%96%AF",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:06:03.790Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "富尔梅达梅斯（阿拉伯语：فول مدمس）是一道埃及的菜肴，主要材料为蚕豆，炖煮时加入孜然、柠檬汁和橄榄油。有学者认为，这道菜早在古埃及时代就已存在。这道埃及蚕豆餐流传至阿拉伯世界以及非洲和亚洲的其他地区，尤其是在伊拉克、黎巴嫩、以色列、叙利亚、约旦、巴勒斯坦、沙特阿拉伯、也门、索马里、埃塞俄比亚、厄立特里亚、苏丹、摩洛哥和利比亚等地区"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "富尔梅达梅斯（阿拉伯语：فول مدمس）是一道埃及的菜肴，主要材料为蚕豆，炖煮时加入孜然、柠檬汁和橄榄油。有学者认为，这道菜早在古埃及时代就已存在。这道埃及蚕豆餐流传至阿拉伯世界以及非洲和亚洲的其他地区，尤其是在伊拉克、黎巴嫩、以色列、叙利亚、约旦、巴勒斯坦、沙特阿拉伯、也门、索马里、埃塞俄比亚、厄立特里亚、苏丹、摩洛哥和利比亚等地区"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考来源"
+    }
+  ],
+  "wikidataId": "Q1473422",
+  "zhTitle": "富爾梅達梅斯",
+  "enTitle": "Ful medames",
+  "entityDescription": "Egyptian dish (salad of fava beans, chopped tomatoes, onion, parsley, lemon juice, olive oil, pepper and salt)"
+}

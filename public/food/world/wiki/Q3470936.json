@@ -1,0 +1,50 @@
+{
+  "language": "zh",
+  "title": "烤包子",
+  "revisionId": 95954065,
+  "revisionAt": "2026-12-02T16:58:28Z",
+  "url": "https://zh.wikipedia.org/wiki/%E7%83%A4%E5%8C%85%E5%AD%90",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:10:59.879Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "烤包子（维吾尔老文字：سامسا，拉丁维吾尔文：samsa，西里尔维吾尔文：самса，哈萨克语：самса／سامسا，罗马化：samsa，吉尔吉斯语：самса，罗马化：samsa，乌孜别克语：somsa，土库曼语：somsa，塔吉克语：самбӯса，罗马化：sambūsa），音译沙木萨，是一种流行于中亚地区的面食。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "烤包子（维吾尔老文字：سامسا，拉丁维吾尔文：samsa，西里尔维吾尔文：самса，哈萨克语：самса／سامسا，罗马化：samsa，吉尔吉斯语：самса，罗马化：samsa，乌孜别克语：somsa，土库曼语：somsa，塔吉克语：самбӯса，罗马化：sambūsa），音译沙木萨，是一种流行于中亚地区的面食。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "简介"
+    },
+    {
+      "type": "paragraph",
+      "text": "烤包子的形状多呈四方形、三角形或其它形状。烤包子的馅料一般为羊肉和洋葱，也有鸡肉、牛肉、奶酪、马铃薯、南瓜等馅料的烤包子。将包好的烤包子贴在特制的馕坑壁上烤熟即可。成品外皮金黄酥脆，香气浓郁。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "萨莫萨"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q3470936",
+  "zhTitle": "烤包子",
+  "enTitle": "Samsa (food)",
+  "entityDescription": "pastry from Central Asia"
+}

@@ -1,0 +1,44 @@
+{
+  "language": "en",
+  "title": "Saltah",
+  "revisionId": 1383310142,
+  "revisionAt": "2026-11-02T01:34:28Z",
+  "url": "https://en.wikipedia.org/wiki/Saltah",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:14:21.712Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Saltah (Arabic: سلتة) is a traditional Yemeni dish. Saltah is considered to be the national dish of Yemen. In the Ottoman Empire, saltah was used as a charitable food and was made with leftover food that was donated by the wealthy or the mosques. It is widely eaten in northern parts of the country. It is mainly served for lunch. The base is a brown meat stew called maraq, a dollop of fenugreek froth, and sahawiq (a mixture of chillies, tomatoes, garlic, and herbs ground into a salsa). Rice, potatoes, scrambled eggs, sambal and vegetables are common additions to saltah. It is eaten traditionally with khubz mulawah, a Yemeni flatbread used as a utensil to scoop up the dish."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Saltah (Arabic: سلتة) is a traditional Yemeni dish. Saltah is considered to be the national dish of Yemen. In the Ottoman Empire, saltah was used as a charitable food and was made with leftover food that was donated by the wealthy or the mosques. It is widely eaten in northern parts of the country. It is mainly served for lunch. The base is a brown meat stew called maraq, a dollop of fenugreek froth, and sahawiq (a mixture of chillies, tomatoes, garlic, and herbs ground into a salsa). Rice, potatoes, scrambled eggs, sambal and vegetables are common additions to saltah. It is eaten traditionally with khubz mulawah, a Yemeni flatbread used as a utensil to scoop up the dish."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of stews"
+    },
+    {
+      "type": "list",
+      "text": "Arab Indonesian cuisine"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q3271515",
+  "enTitle": "Saltah",
+  "entityDescription": "traditional Saudi food"
+}

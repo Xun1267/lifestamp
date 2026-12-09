@@ -1,0 +1,61 @@
+{
+  "language": "zh",
+  "title": "费城胡椒羹",
+  "revisionId": 88343727,
+  "revisionAt": "2025-07-19T01:26:39Z",
+  "url": "https://zh.wikipedia.org/wiki/%E8%B4%B9%E5%9F%8E%E8%83%A1%E6%A4%92%E7%BE%B9",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T12:40:01.069Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "胡椒羹（英语：Pepper Pot）是一种由牛肚，蔬菜，胡椒和其他调味料炖的一种浓汤。这种炖法起源于美国独立战争期间关于大陆军的一个传说。据传说，1777年-1778年的福吉谷冬季格外寒冷，这个地区的农民出售他们的食物给英国军队赚取英镑而不提供给惨败的乔治·华盛顿的士兵。当时大陆军队的食物所剩无几，他们把牛肚、蔬菜和其它所有他们可以找到东西一起炖来吃然后存活了下来。"
+    },
+    {
+      "type": "paragraph",
+      "text": "在19世纪初期，艺术家John Lewis Krimmel的一幅作品《Pepper-Pot: A Scene in the Philadelphia Market》描绘了在费城卖胡椒羹的街头小贩。Krimmel的作品于1811年在宾夕法尼亚美术学院首次展出。这幅画展示的是一个赤脚黑人妇女把汤端给白人顾客的样子。"
+    },
+    {
+      "type": "paragraph",
+      "text": "在安提瓜，胡椒羹指的是一盘腌肉，由新鲜菠菜、南瓜、茄子、秋葵、洋葱、罗勒、烤牛肉、大蒜、土豆和配料捣碎煮熟炖成。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "胡椒羹（英语：Pepper Pot）是一种由牛肚，蔬菜，胡椒和其他调味料炖的一种浓汤。这种炖法起源于美国独立战争期间关于大陆军的一个传说。据传说，1777年-1778年的福吉谷冬季格外寒冷，这个地区的农民出售他们的食物给英国军队赚取英镑而不提供给惨败的乔治·华盛顿的士兵。当时大陆军队的食物所剩无几，他们把牛肚、蔬菜和其它所有他们可以找到东西一起炖来吃然后存活了下来。"
+    },
+    {
+      "type": "paragraph",
+      "text": "在19世纪初期，艺术家John Lewis Krimmel的一幅作品《Pepper-Pot: A Scene in the Philadelphia Market》描绘了在费城卖胡椒羹的街头小贩。Krimmel的作品于1811年在宾夕法尼亚美术学院首次展出。这幅画展示的是一个赤脚黑人妇女把汤端给白人顾客的样子。"
+    },
+    {
+      "type": "paragraph",
+      "text": "在安提瓜，胡椒羹指的是一盘腌肉，由新鲜菠菜、南瓜、茄子、秋葵、洋葱、罗勒、烤牛肉、大蒜、土豆和配料捣碎煮熟炖成。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "另见"
+    },
+    {
+      "type": "list",
+      "text": "美国烹饪"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    },
+    {
+      "type": "list",
+      "text": "Dubourcq, Hilaire. Benjamin Franklin Book of Recipes. Fly Fizzi Publishing. 2004: 86–87. ISBN 1-900721-20-1."
+    }
+  ],
+  "wikidataId": "Q7182763",
+  "zhTitle": "费城胡椒羹",
+  "enTitle": "Pepperpot",
+  "entityDescription": "type of tripe soup"
+}

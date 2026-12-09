@@ -1,0 +1,96 @@
+{
+  "language": "en",
+  "title": "Sesame chicken",
+  "revisionId": 1372380878,
+  "revisionAt": "2026-08-31T13:39:53Z",
+  "url": "https://en.wikipedia.org/wiki/Sesame_chicken",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:03:27.184Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Sesame chicken is a dish commonly found in Chinese restaurants throughout the United States and Canada. The dish is similar to General Tso's chicken but the taste of the Chinese-based chicken is not spicy."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Sesame chicken is a dish commonly found in Chinese restaurants throughout the United States and Canada. The dish is similar to General Tso's chicken but the taste of the Chinese-based chicken is not spicy."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Description"
+    },
+    {
+      "type": "paragraph",
+      "text": "The dish involves chicken pieces (usually from the thighs) that are de-boned, battered and Chinese deep-fried, then dressed with a translucent, reddish-brown, semi-thick, somewhat sweet sauce made from corn starch, vinegar, wine or sake, chicken broth and sugar, the last of which is a major contributor to sesame chicken's relative sweetness. After these preparations, the unfinished dish is topped with small sesame seeds, which may or may not be toasted, hence the name sesame chicken. It is sometimes, but not always, served with vegetables such as broccoli and baby corn."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Variations"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sesame shrimp is also a popular variation of sesame chicken. Shrimp is simply substituted for chicken. Preparation of this dish is the same, with the exception of the degree and length of heating of the meat. Some restaurants serve sesame tofu."
+    },
+    {
+      "type": "paragraph",
+      "text": "Another potential difference is that chopped almonds may be substituted for the sesame seeds, hence the name almond shrimp."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of chicken dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of sesame seed dishes"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Restaurant-style Chinese Sesame Chicken"
+    },
+    {
+      "type": "list",
+      "text": "Recipe for \"Flawless\" Chinese Sesame Seed Chicken"
+    },
+    {
+      "type": "list",
+      "text": "Sesame Chicken - Chinese Chicken Recipes"
+    },
+    {
+      "type": "list",
+      "text": "Chinese-style Sesame Chicken Recipe[link removed]"
+    },
+    {
+      "type": "list",
+      "text": "Best Chinese Sesame Chicken in Alaska"
+    },
+    {
+      "type": "list",
+      "text": "Chinese-Style Sesame Chicken: A Delightful Blend of Flavors and Textures Archived 2023-11-22 at the Wayback Machine"
+    }
+  ],
+  "wikidataId": "Q7456014",
+  "zhTitle": "芝麻鸡",
+  "enTitle": "Sesame chicken",
+  "entityDescription": "chicken dish"
+}

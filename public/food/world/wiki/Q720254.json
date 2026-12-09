@@ -1,0 +1,58 @@
+{
+  "language": "zh",
+  "title": "阿薩多",
+  "revisionId": 95985228,
+  "revisionAt": "2026-12-05T01:29:24Z",
+  "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E8%96%A9%E5%A4%9A",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T12:40:04.484Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "阿萨多（英语：asado，西班牙语：asado）是指在阿根廷、乌拉圭、巴拉圭、智利、哥伦比亚用于一系列烧烤技术制作的菜品总称，除此之外也指烧烤派对。阿萨多烤肉是南美洲的一道非常受欢迎的料理。在这些国家，阿萨多是一道传统料理，也是烧烤的正式词（除了巴西，在那里，更普遍的用词是churrasco）。阿萨多通常使用牛肉、猪肉、鸡肉、西班牙香肠、血肠及其他各种肉类组成，并放在烤肉架或明火上使用煤炭或木柴炙烤。"
+    },
+    {
+      "type": "paragraph",
+      "text": "一份阿萨多几乎一定会包含肉类，而且通常包含香肠或是动物的内脏。通常在更正式的活动和餐厅中，香肠和肉类都配有红葡萄酒和沙拉， 食物由一位被称为asador的厨师所准备（又被称为parrillero）在非正式和轻松的环境中，志愿者通常以集体的方式烹调阿萨多。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "阿萨多（英语：asado，西班牙语：asado）是指在阿根廷、乌拉圭、巴拉圭、智利、哥伦比亚用于一系列烧烤技术制作的菜品总称，除此之外也指烧烤派对。阿萨多烤肉是南美洲的一道非常受欢迎的料理。在这些国家，阿萨多是一道传统料理，也是烧烤的正式词（除了巴西，在那里，更普遍的用词是churrasco）。阿萨多通常使用牛肉、猪肉、鸡肉、西班牙香肠、血肠及其他各种肉类组成，并放在烤肉架或明火上使用煤炭或木柴炙烤。"
+    },
+    {
+      "type": "paragraph",
+      "text": "一份阿萨多几乎一定会包含肉类，而且通常包含香肠或是动物的内脏。通常在更正式的活动和餐厅中，香肠和肉类都配有红葡萄酒和沙拉， 食物由一位被称为asador的厨师所准备（又被称为parrillero）在非正式和轻松的环境中，志愿者通常以集体的方式烹调阿萨多。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "拉丁美洲饮食"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部链接"
+    },
+    {
+      "type": "list",
+      "text": "维基共享资源上的相关多媒体资源：阿萨多"
+    }
+  ],
+  "wikidataId": "Q720254",
+  "zhTitle": "阿薩多",
+  "enTitle": "Asado",
+  "entityDescription": "Latin-American dish of beef, sausages, and sometimes other meats, cooked on a grill (parrilla) or an open fire"
+}

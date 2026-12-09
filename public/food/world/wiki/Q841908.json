@@ -1,0 +1,49 @@
+{
+  "language": "zh",
+  "title": "辣椒蟹",
+  "revisionId": 93939348,
+  "revisionAt": "2026-08-18T10:36:42Z",
+  "url": "https://zh.wikipedia.org/wiki/%E8%BE%A3%E6%A4%92%E8%9F%B9",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:11:35.788Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "辣椒螃蟹是新加坡的著名菜色，将青蟹（也可选蛙蟹或其他螃蟹）混以番茄及辣椒制成的酱汁一起爆炒而成。 尽管叫做辣椒螃蟹，它其实并非特别辛辣。此菜色于2011年被美国有线新闻网旗下网站CNN Go评定为全球50大最美味菜色的第35位 。"
+    },
+    {
+      "type": "paragraph",
+      "text": "辣椒螃蟹由新加坡的徐炎珍（Cher Yam tian）女士在1950年发明。早期的辣椒蟹仅仅是用番茄酱爆炒。后来发现放入了辣椒酱之后味道更好。现在的辣椒螃蟹的辣椒酱不再使用普通贩卖的辣椒酱，而是餐厅各自有独特的辣椒酱配方。同时也替代使用口味和肉质更加丰富的斯里兰卡蟹来代替原本的泥蟹。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "辣椒螃蟹是新加坡的著名菜色，将青蟹（也可选蛙蟹或其他螃蟹）混以番茄及辣椒制成的酱汁一起爆炒而成。 尽管叫做辣椒螃蟹，它其实并非特别辛辣。此菜色于2011年被美国有线新闻网旗下网站CNN Go评定为全球50大最美味菜色的第35位 。"
+    },
+    {
+      "type": "paragraph",
+      "text": "辣椒螃蟹由新加坡的徐炎珍（Cher Yam tian）女士在1950年发明。早期的辣椒蟹仅仅是用番茄酱爆炒。后来发现放入了辣椒酱之后味道更好。现在的辣椒螃蟹的辣椒酱不再使用普通贩卖的辣椒酱，而是餐厅各自有独特的辣椒酱配方。同时也替代使用口味和肉质更加丰富的斯里兰卡蟹来代替原本的泥蟹。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "相关条目"
+    },
+    {
+      "type": "list",
+      "text": "黑胡椒蟹"
+    }
+  ],
+  "wikidataId": "Q841908",
+  "zhTitle": "辣椒蟹",
+  "enTitle": "Chilli crab",
+  "entityDescription": "Singaporean dish of mud crabs stir-fried in a semi-thick, sweet and savoury tomato and chilli sauce"
+}

@@ -1,0 +1,108 @@
+{
+  "language": "en",
+  "title": "Tinola",
+  "revisionId": 1385537307,
+  "revisionAt": "2026-11-13T20:45:12Z",
+  "url": "https://en.wikipedia.org/wiki/Tinola",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:13:25.320Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Tinola is a Filipino soup usually served as a main course with white rice. Traditionally, the dish is cooked with chicken or fish, wedges of papaya and/or chayote, and leaves of the siling labuyo chili pepper in broth flavored with ginger, onions, and fish sauce."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Tinola is a Filipino soup usually served as a main course with white rice. Traditionally, the dish is cooked with chicken or fish, wedges of papaya and/or chayote, and leaves of the siling labuyo chili pepper in broth flavored with ginger, onions, and fish sauce."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Variants"
+    },
+    {
+      "type": "paragraph",
+      "text": "Variants of the dish substitute chicken with fish, seafood, or pork. Chayote or calabash (upo) also may be substituted for green papaya. In addition to pepper leaves, other leafy vegetables may be used including pechay, kangkong, spinach, moringa leaves, and mustard greens among others. Additional ingredients like potatoes and tomatoes may be added."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cultural significance"
+    },
+    {
+      "type": "paragraph",
+      "text": "One of the earliest mentions of the dish is in José Rizal's first novel, Noli Me Tangere, where Kapitan Tiago served it to Crisostomo Ibarra after arriving from Europe. He was given the chicken liver and gizzard meanwhile, to the dismay of the corrupt Spanish friar, Padre Damaso, who received chicken neck and wing, considered to be the least favored chicken parts."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Similar dishes"
+    },
+    {
+      "type": "paragraph",
+      "text": "Tinola is very similar to binakol and ginataang manok, but different in that the latter two use coconut water and coconut milk, respectively. A related dish is lauya made by the Ilocano people. However, lauya is partial to using pork or beef knuckles."
+    },
+    {
+      "type": "paragraph",
+      "text": "A similar soup dish is known as sinabawang gulay (literally \"vegetable soup\", also utan Bisaya), which is made from moringa leaves and various vegetables."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Tiyula itum"
+    },
+    {
+      "type": "list",
+      "text": "Sinampalukan"
+    },
+    {
+      "type": "list",
+      "text": "Nilaga"
+    },
+    {
+      "type": "list",
+      "text": "List of soups"
+    },
+    {
+      "type": "list",
+      "text": "Food portal"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Sources"
+    },
+    {
+      "type": "list",
+      "text": "Fernandez, D. G. (1994). Tikim: Essays on Philippine Food and Culture. Anvil Publishing."
+    },
+    {
+      "type": "list",
+      "text": "Sta. Maria, F. P. (2006). The Governor-General's Kitchen: Philippine Culinary Vignettes and Period Recipes, 1521–1935. Anvil Publishing."
+    },
+    {
+      "type": "list",
+      "text": "Villanueva, R. (2020). Exploring Filipino Cuisine: A Cultural and Historical Perspective. Philippine Culinary Press."
+    },
+    {
+      "type": "list",
+      "text": "Philippine Department of Agriculture. (n.d.). Philippine Native Ingredients and Recipes."
+    }
+  ],
+  "wikidataId": "Q3550480",
+  "enTitle": "Tinola",
+  "entityDescription": "Filipino soup dish"
+}

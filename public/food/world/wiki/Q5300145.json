@@ -1,0 +1,91 @@
+{
+  "language": "en",
+  "title": "Doubles (food)",
+  "revisionId": 1386874084,
+  "revisionAt": "2026-11-21T04:03:05Z",
+  "url": "https://en.wikipedia.org/wiki/Doubles_(food)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:14:11.003Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Doubles is a common street food originating in Trinidad and Tobago and is of Indo-Trinidadian origin. It consists of curried channa (chickpeas) served on two fried baras. It is normally eaten during breakfast, but is also eaten occasionally during lunch or as a late-night snack and popular hangover food."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Doubles is a common street food originating in Trinidad and Tobago and is of Indo-Trinidadian origin. It consists of curried channa (chickpeas) served on two fried baras. It is normally eaten during breakfast, but is also eaten occasionally during lunch or as a late-night snack and popular hangover food."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Origins"
+    },
+    {
+      "type": "paragraph",
+      "text": "Doubles as a dish was created in Princes Town by Emamool \"Mamoodeen\" Deen and his wife Raheeman Rasulan Deen in 1936. Deen used to sell curried chickpeas over single fried flatbread with chutneys. When his customers began asking him to double the bara in their orders the name \"doubles\" was coined."
+    },
+    {
+      "type": "paragraph",
+      "text": "It has been speculated that it was inspired by a northern Indian dish called chole bhature (or sometimes channa bhatura). Chole bhature is made by combining channa masala and bhature (poori), which is a fried bread made with all-purpose flour, also known as \"maida\" in Hindi."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "As a base for the curry, onions, garlic and curry powder or plain turmeric powder are fried briefly. Boiled and drained chickpeas are added together with some water and spices, primarily cumin. The curry is cooked until the chickpeas are tender. A dough is prepared, shaped into flattened circles and briefly deep fried. Doubles can be served spicy, sweet, or savory.  Condiments include spicy pepper sauce, kuchela, or green mango, culantro, cucumber, coconut, and tamarind chutneys."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cultural significance"
+    },
+    {
+      "type": "paragraph",
+      "text": "Given the diversity of Trinidad, doubles is credited with its ability to \"define and maintain symbolic boundaries of identification\", and is considered an authentic standard of Trinidadian cuisine. Doubles is a comfort food for displaced Trinidadians in major cities across the globe. Its consumption has been credited with developing a \"deep psychological imprinting\" among them, and as such is considered culturally significant for how it encapsulated Trinidadian identity into a simple and unique snack."
+    },
+    {
+      "type": "paragraph",
+      "text": "Trinidadian-Canadian filmmaker Ian Harnarine has released two films, the 2011 short film Doubles with Slight Pepper and the 2023 feature expansion Doubles, which centre in part on the significance of doubles as a signifier of Trinidadian culture among Trinidadian expatriates."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Cuisine of Trinidad and Tobago"
+    },
+    {
+      "type": "list",
+      "text": "Aloo pie"
+    },
+    {
+      "type": "list",
+      "text": "Saheena"
+    },
+    {
+      "type": "list",
+      "text": "Pholourie"
+    },
+    {
+      "type": "list",
+      "text": "Roti (wrap)"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q5300145",
+  "enTitle": "Doubles (food)",
+  "entityDescription": "sandwich originating from Trinidad and Tobago"
+}

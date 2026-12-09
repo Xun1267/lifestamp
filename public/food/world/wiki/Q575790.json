@@ -1,0 +1,32 @@
+{
+  "language": "zh",
+  "title": "蘭戈斯",
+  "revisionId": 89924460,
+  "revisionAt": "2025-11-11T13:00:18Z",
+  "url": "https://zh.wikipedia.org/wiki/%E8%98%AD%E6%88%88%E6%96%AF",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:06:30.003Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "兰戈斯 (匈牙利语：Lángos) 是匈牙利的一道传统菜肴，做法是将由面粉、酵母、盐水制作而成的面包油炸使用。兰戈斯同样在塞尔维亚的伏伊伏迪那食用，由当地的匈牙利人制作。由于兰戈斯价钱便宜且做法简单，因此经常作为快餐食用。除了匈牙利之外，在奥地利也能买到兰戈斯。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "兰戈斯 (匈牙利语：Lángos) 是匈牙利的一道传统菜肴，做法是将由面粉、酵母、盐水制作而成的面包油炸使用。兰戈斯同样在塞尔维亚的伏伊伏迪那食用，由当地的匈牙利人制作。由于兰戈斯价钱便宜且做法简单，因此经常作为快餐食用。除了匈牙利之外，在奥地利也能买到兰戈斯。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q575790",
+  "zhTitle": "蘭戈斯",
+  "enTitle": "Lángos",
+  "entityDescription": "Hungarian snack"
+}

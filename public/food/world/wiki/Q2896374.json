@@ -1,0 +1,86 @@
+{
+  "language": "en",
+  "title": "Scotch broth",
+  "revisionId": 1356820463,
+  "revisionAt": "2026-05-30T00:57:36Z",
+  "url": "https://en.wikipedia.org/wiki/Scotch_broth",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:09:22.506Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Scotch broth is a soup originating in Scotland. The principal ingredients (fresh or preserved as available) are usually barley, stewing or braising cuts of lamb, mutton or beef, root vegetables (such as carrots, swedes, or sometimes turnips), and dried pulses (most often split peas and red lentils). Cabbage and leeks are often added shortly before serving to preserve their texture, colour and flavours. The proportions and ingredients vary according to the recipe or availability. Scotch broth has been sold ready-prepared in tins for many years."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Scotch broth is a soup originating in Scotland. The principal ingredients (fresh or preserved as available) are usually barley, stewing or braising cuts of lamb, mutton or beef, root vegetables (such as carrots, swedes, or sometimes turnips), and dried pulses (most often split peas and red lentils). Cabbage and leeks are often added shortly before serving to preserve their texture, colour and flavours. The proportions and ingredients vary according to the recipe or availability. Scotch broth has been sold ready-prepared in tins for many years."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "History"
+    },
+    {
+      "type": "paragraph",
+      "text": "In the early 19th-century cookery book A New System of Domestic Cookery by Maria Rundell, \"Scotch Mutton Broth\" is made with mutton neck, skimmed and simmered around an hour before good-quality cuts of bone-in mutton are trimmed of their fat and added to the soup. After several hours, soup vegetables are added—turnips, carrots and onion—and simmered until just tender; finally, pre-soaked Scotch barley is added. The soup is served with a garnish of fresh parsley."
+    },
+    {
+      "type": "paragraph",
+      "text": "According to Christian Isobel Johnstone, the mutton could be served on the side as a bouilli with caper sauce, parsley and butter, pickled cucumbers, or nasturtiums (edible flowers) with mustard and vinegar."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Ingredients"
+    },
+    {
+      "type": "paragraph",
+      "text": "The main ingredients are barley, stewing lamb or mutton, and root vegetables like swedes, potatoes, turnips and carrots. Dried beans are another common addition, as are cabbage and leeks, which can be added in later stages of cooking."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Cawl"
+    },
+    {
+      "type": "list",
+      "text": "Irish stew"
+    },
+    {
+      "type": "list",
+      "text": "Instant-boiled mutton"
+    },
+    {
+      "type": "list",
+      "text": "Lancashire hotpot"
+    },
+    {
+      "type": "list",
+      "text": "List of lamb dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of soups"
+    },
+    {
+      "type": "list",
+      "text": "Scouse (food)"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q2896374",
+  "enTitle": "Scotch broth",
+  "entityDescription": "Scottish soup of barley, lamb, mutton or beef, root vegetables, and dried pulses"
+}

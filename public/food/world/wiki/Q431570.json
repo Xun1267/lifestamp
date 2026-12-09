@@ -1,0 +1,73 @@
+{
+  "language": "zh",
+  "title": "采佩利奈",
+  "revisionId": 95983036,
+  "revisionAt": "2026-12-04T21:40:14Z",
+  "url": "https://zh.wikipedia.org/wiki/%E9%87%87%E4%BD%A9%E5%88%A9%E5%A5%88",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:11:02.658Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "采佩利奈（立陶宛语：Cepelinai），一译立陶宛肉圆，也称为didžkukuliai，是用磨碎的马铃薯，其中填充绞肉、干奶渣或蘑菇而成的饺子，是立陶宛国家代表食物，一般会是主菜"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cepelinai的命名是因为外型类似齐柏林飞船（Zeppelin）。Cepelinai一般约10公分至20公分长。萨莫吉希亚人会称cepelinai为cepelinā。"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cepelinai煮熟后会配酸奶油酱和烟肉丁或皮肚食用。"
+    },
+    {
+      "type": "paragraph",
+      "text": "在波兰靠近立陶宛的苏瓦乌基（以往立陶宛大公国的领土内），会将此食品称为kartacz。是波德拉契亚菜肴的一部分。"
+    },
+    {
+      "type": "paragraph",
+      "text": "类似的餐点有波兰的皮兹、瑞典的kroppkaka、阿卡迪亚的poutine râpée、挪威的raspeball、德国的马铃薯丸子（Kartoffelklöße）和意大利的马铃薯丸子（canederli）。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "采佩利奈（立陶宛语：Cepelinai），一译立陶宛肉圆，也称为didžkukuliai，是用磨碎的马铃薯，其中填充绞肉、干奶渣或蘑菇而成的饺子，是立陶宛国家代表食物，一般会是主菜"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cepelinai的命名是因为外型类似齐柏林飞船（Zeppelin）。Cepelinai一般约10公分至20公分长。萨莫吉希亚人会称cepelinai为cepelinā。"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cepelinai煮熟后会配酸奶油酱和烟肉丁或皮肚食用。"
+    },
+    {
+      "type": "paragraph",
+      "text": "在波兰靠近立陶宛的苏瓦乌基（以往立陶宛大公国的领土内），会将此食品称为kartacz。是波德拉契亚菜肴的一部分。"
+    },
+    {
+      "type": "paragraph",
+      "text": "类似的餐点有波兰的皮兹、瑞典的kroppkaka、阿卡迪亚的poutine râpée、挪威的raspeball、德国的马铃薯丸子（Kartoffelklöße）和意大利的马铃薯丸子（canederli）。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部链接"
+    },
+    {
+      "type": "list",
+      "text": "Potato dishes of Lithuania"
+    }
+  ],
+  "wikidataId": "Q431570",
+  "zhTitle": "采佩利奈",
+  "enTitle": "Cepelinai",
+  "entityDescription": "Lithuanian potato dish"
+}

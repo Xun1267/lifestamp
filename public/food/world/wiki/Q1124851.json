@@ -1,0 +1,63 @@
+{
+  "language": "zh",
+  "title": "乳酪麵",
+  "revisionId": 95427946,
+  "revisionAt": "2026-11-06T09:23:58Z",
+  "url": "https://zh.wikipedia.org/wiki/%E4%B9%B3%E9%85%AA%E9%BA%B5",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T12:41:16.840Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "乳酪面（德语：Käsespätzle（德國）、Chäschnöpfli（瑞士）、, Käsknöpfle（奧地利）、Kasspatzln（提洛）、Kässpätzle/Kässpatzâ/Kässpatzn（施瓦本）），是流行于德国阿尔高和施瓦本行政区、奥地利福拉尔贝格州、列支敦士登公国、以及瑞士的传统料理，主要材料有德国面疙瘩、乳酪和洋葱。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "乳酪面（德语：Käsespätzle（德國）、Chäschnöpfli（瑞士）、, Käsknöpfle（奧地利）、Kasspatzln（提洛）、Kässpätzle/Kässpatzâ/Kässpatzn（施瓦本）），是流行于德国阿尔高和施瓦本行政区、奥地利福拉尔贝格州、列支敦士登公国、以及瑞士的传统料理，主要材料有德国面疙瘩、乳酪和洋葱。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "作法"
+    },
+    {
+      "type": "paragraph",
+      "text": "将煮好的德国面疙瘩和热奶酪及磨碎的奶酪交替分层后，以油葱酥装饰，最后再将乳酪面放入烤箱中使奶酪融化。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "特色"
+    },
+    {
+      "type": "paragraph",
+      "text": "在施瓦本行政区里，他们的乳酪面会以Bergkäse或Emmental cheese制成，有时也会同时加入两种奶酪。但在福拉尔贝格中，不同地区可能会选择不同的奶酪，例如在蒙塔丰会使用蒙塔丰酸奶酪，而在布雷根茨林山则使用Bergkäse以及Räßkäse（一种当地的硬起司）"
+    },
+    {
+      "type": "paragraph",
+      "text": "乳酪面一般搭配蔬菜沙拉或马铃薯沙拉，但在福拉尔贝格和列支敦士登公国里，乳酪面则会以苹果酱搭配。而在福拉尔贝格地区，他们也会使用奶油或黄色洋葱圈当配料。乳酪面若使用不同的奶酪也会发展出不同的饮食特色，如林堡、Weissacker或Vorarlberger Bergkäse奶酪。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "其他种类"
+    },
+    {
+      "type": "paragraph",
+      "text": "在奥地利的萨尔茨堡及上史泰利亚里，乳酪面会有多样化的改变，称为Kasnocken或KasnocknSalzburg。他们会将乳酪面放在锅中油炸，再将从锅旁刮下的细碎奶酪和意大利细面条混合在一起，之后再放入锅中加热。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考文献"
+    }
+  ],
+  "wikidataId": "Q1124851",
+  "zhTitle": "乳酪麵",
+  "enTitle": "Käsespätzle",
+  "entityDescription": "Dish of egg noodles with cheese"
+}

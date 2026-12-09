@@ -1,0 +1,87 @@
+{
+  "language": "zh",
+  "title": "喀布爾抓飯",
+  "revisionId": 95329616,
+  "revisionAt": "2026-10-29T14:37:23Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%96%80%E5%B8%83%E7%88%BE%E6%8A%93%E9%A3%AF",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T12:36:36.768Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "喀布尔抓饭（达里语：کابلی پلو，罗马化：Qābilī palaw）是一种流行于阿富汗、伊朗、乌兹别克和塔吉克等中亚国家的抓饭。"
+    },
+    {
+      "type": "paragraph",
+      "text": "喀布尔抓饭通常以蒸米饭加上葡萄干、胡萝卜、羊肉或牛肉为主要食材，并加入杏仁、开心果或是番红花装饰，材料随各地区有所不同。"
+    },
+    {
+      "type": "paragraph",
+      "text": "喀布尔抓饭是阿富汗料理名菜，在节庆或重要场合时经常被当作主菜食用，"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "喀布尔抓饭（达里语：کابلی پلو，罗马化：Qābilī palaw）是一种流行于阿富汗、伊朗、乌兹别克和塔吉克等中亚国家的抓饭。"
+    },
+    {
+      "type": "paragraph",
+      "text": "喀布尔抓饭通常以蒸米饭加上葡萄干、胡萝卜、羊肉或牛肉为主要食材，并加入杏仁、开心果或是番红花装饰，材料随各地区有所不同。"
+    },
+    {
+      "type": "paragraph",
+      "text": "喀布尔抓饭是阿富汗料理名菜，在节庆或重要场合时经常被当作主菜食用，"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "起源"
+    },
+    {
+      "type": "paragraph",
+      "text": "虽然在英文中常被称作“Kabuli”，但喀布尔抓饭其实并非起源于喀布尔。更有可能的说法是，它源自阿富汗北部与乌兹别克斯坦交界之地。"
+    },
+    {
+      "type": "paragraph",
+      "text": "此外，长期居住在沙特阿拉伯的北阿富汗人与中亚移民社群，经常自称为布哈拉人，尽管他们并非都来自布哈拉。这些人在当地以布哈拉饭之名行销这道料理。"
+    },
+    {
+      "type": "paragraph",
+      "text": "在阿富汗境内的乌兹别克人所制作的变体称为乌兹别克抓饭（Uzbeki palaw），与传统阿富汗作法的最大不同在于烹煮方式：乌兹别克版本采用焖煮法 （dampokht），将米饭直接煮至吸干所有汤汁。而传统阿富汗版本则使用蒸煮法（sof）。抓饭是该地区独特且历史悠久的米饭烹饪传统，其历史可能可以追溯到巴克特里亚时代。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "词源"
+    },
+    {
+      "type": "paragraph",
+      "text": "“Kabuli”可能是“Qabili”的拼写误形，后者源自波斯语قابل（qābel）。Qabili一词可能在早期便出现在波斯语文献中，用来指称一道制作精致复杂的抓饭料理。最早可见于萨法维王朝的厨师阿里·巴瓦尔奇（Ali Bavarchi）于1521年所著的手稿《料理手册》（Kār-nāma），这部作品被认为是现存最早的波斯语食谱。"
+    },
+    {
+      "type": "paragraph",
+      "text": "“Pulao”一词则来自“pilaaf”在多种语言中的通行转写形式。在波斯语中，پلو（polo/palaw/palau）有多种拼写方式，以反映古典波斯语中的双元音 /aw/，该元音在达里语中仍被保留。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部链接"
+    },
+    {
+      "type": "list",
+      "text": "Qabili Palao（页面存档备份，存于互联网档案馆）"
+    }
+  ],
+  "wikidataId": "Q6344459",
+  "zhTitle": "喀布爾抓飯",
+  "enTitle": "Kabuli pulao",
+  "entityDescription": "中亞料理"
+}

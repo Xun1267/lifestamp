@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "title": "Fondant potatoes",
+  "revisionId": 1340167628,
+  "revisionAt": "2026-02-24T07:27:49Z",
+  "url": "https://en.wikipedia.org/wiki/Fondant_potatoes",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:08:40.007Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Fondant potatoes, or pommes fondantes (French for 'melting potatoes'), is a method of preparing potatoes that involves cutting them into cylinders, browning the ends, and slowly simmering in butter and stock."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Fondant potatoes, or pommes fondantes (French for 'melting potatoes'), is a method of preparing potatoes that involves cutting them into cylinders, browning the ends, and slowly simmering in butter and stock."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Gallery"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of potato dishes"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q24886111",
+  "enTitle": "Fondant potatoes",
+  "entityDescription": "also known as pommes fondant, a method of preparing potatoes"
+}

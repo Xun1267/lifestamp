@@ -1,0 +1,39 @@
+{
+  "language": "en",
+  "title": "Casado",
+  "revisionId": 1383300864,
+  "revisionAt": "2026-11-02T00:38:24Z",
+  "url": "https://en.wikipedia.org/wiki/Casado",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T12:55:13.793Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "A casado (Spanish: married [dish, platillo) is a Costa Rican meal with rice, black beans, plantains, salad, a tortilla, and an optional protein source such as chicken, beef, pork, fish, and other ingredients."
+    },
+    {
+      "type": "paragraph",
+      "text": "The term may have originated when restaurant customers asked to be treated as casados, since married men ate such meals at home. Another theory is that the rice and beans and/or the grouping of dishes are married, since they are always together."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "A casado (Spanish: married [dish, platillo) is a Costa Rican meal with rice, black beans, plantains, salad, a tortilla, and an optional protein source such as chicken, beef, pork, fish, and other ingredients."
+    },
+    {
+      "type": "paragraph",
+      "text": "The term may have originated when restaurant customers asked to be treated as casados, since married men ate such meals at home. Another theory is that the rice and beans and/or the grouping of dishes are married, since they are always together."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q5047987",
+  "enTitle": "Casado",
+  "entityDescription": "traditional Costa Rican meal"
+}

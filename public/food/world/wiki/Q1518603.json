@@ -1,0 +1,57 @@
+{
+  "language": "zh",
+  "title": "馬馬利加",
+  "revisionId": 93675174,
+  "revisionAt": "2026-07-28T04:12:28Z",
+  "url": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E9%A6%AC%E5%88%A9%E5%8A%A0",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:11:08.674Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "马马利加（罗马尼亚语：Mămăligă [məməˈliɡə] ，乌克兰语：Мамалига或Кулеша，俄语：Мамалыга，波兰语：Mamałyga，匈牙利语：Puliszka，塞尔维亚语西里尔字母：качамак，罗马化：Kačamak），是一种由粗碾黄色玉米粉制成的固态餬（与意大利式波伦塔近似），在罗马尼亚（是其国家代表食物之一）、摩尔多瓦及附近巴尔干地区、高加索山脉周围、东加利西亚（或作东哈里奇纳，位在乌克兰西部与波兰交界地区）是当地传统食物。"
+    },
+    {
+      "type": "paragraph",
+      "text": "在罗马尼亚人在17世纪开始种植玉米不久后，它成为农民的食物，并经常被用以替代面包，或在贫穷的乡村地区被作为主食。然而，近年来它开始成为高档餐厅的上等菜肴之一。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "马马利加（罗马尼亚语：Mămăligă [məməˈliɡə] ，乌克兰语：Мамалига或Кулеша，俄语：Мамалыга，波兰语：Mamałyga，匈牙利语：Puliszka，塞尔维亚语西里尔字母：качамак，罗马化：Kačamak），是一种由粗碾黄色玉米粉制成的固态餬（与意大利式波伦塔近似），在罗马尼亚（是其国家代表食物之一）、摩尔多瓦及附近巴尔干地区、高加索山脉周围、东加利西亚（或作东哈里奇纳，位在乌克兰西部与波兰交界地区）是当地传统食物。"
+    },
+    {
+      "type": "paragraph",
+      "text": "在罗马尼亚人在17世纪开始种植玉米不久后，它成为农民的食物，并经常被用以替代面包，或在贫穷的乡村地区被作为主食。然而，近年来它开始成为高档餐厅的上等菜肴之一。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部链接"
+    },
+    {
+      "type": "list",
+      "text": "维基共享资源上的相关多媒体资源：马马利加"
+    },
+    {
+      "type": "list",
+      "text": "罗马尼亚语Mamaliga球食谱 - hiloved.com （页面存档备份，存于互联网档案馆）"
+    },
+    {
+      "type": "list",
+      "text": "罗马尼亚传统食物-马马利加食谱by yuyu - Cookpad"
+    }
+  ],
+  "wikidataId": "Q1518603",
+  "zhTitle": "馬馬利加",
+  "enTitle": "Mămăligă",
+  "entityDescription": "porridge made out of yellow maize flour, traditional in Romania and Moldova"
+}

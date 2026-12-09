@@ -1,0 +1,92 @@
+{
+  "language": "zh",
+  "title": "鲁宾三明治",
+  "revisionId": 95977358,
+  "revisionAt": "2026-12-04T13:04:09Z",
+  "url": "https://zh.wikipedia.org/wiki/%E9%B2%81%E5%AE%BE%E4%B8%89%E6%98%8E%E6%B2%BB",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:07:20.323Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "鲁宾三明治（英语：Reuben sandwich）是一种煎制或烤制的三明治，通常是两片黑麦面包或黑麦吐司面包夹着粗盐腌牛肉、德国酸菜、俄国沙拉和瑞士奶酪。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "鲁宾三明治（英语：Reuben sandwich）是一种煎制或烤制的三明治，通常是两片黑麦面包或黑麦吐司面包夹着粗盐腌牛肉、德国酸菜、俄国沙拉和瑞士奶酪。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "起源"
+    },
+    {
+      "type": "paragraph",
+      "text": "一种说法认为内布拉斯加州奥马哈的杂货铺老板鲁宾·库拉寇夫斯基于1920年至1935年间发明了鲁宾三明治，他制作的初衷是给自己周末打牌的牌友充饥。另一种说法认为，1914年纽约市的餐馆老板阿诺德·鲁宾应一位曾与查理·卓别林合作的默片女演员安妮特·西洛斯的请求，制作了一份夹着火腿、火鸡、瑞士奶酪和凉拌卷心菜的黑麦三明治，该三明治的配料与后来流行的鲁宾三明治有所不同。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "变体"
+    },
+    {
+      "type": "paragraph",
+      "text": "鲁宾三明治有一个变体叫做兰洁三明治（Rachel sandwich），用火鸡肉代替粗盐腌牛肉，用凉拌卷心菜（Coleslaw）代替德国酸菜来制作。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "出典"
+    },
+    {
+      "type": "list",
+      "text": "Claiborne, Craig.  \"Whence the Reuben? Omaha, It Seems.\"  The New York Times (May 17, 1976)."
+    },
+    {
+      "type": "list",
+      "text": "McMorris, Robert.  \"Omaha Saw Invention of Reuben Sandwich.\"  Omaha Evening World-Herald (September 11, 1965)."
+    },
+    {
+      "type": "list",
+      "text": "McMorris, Robert.  \"Just When You Thought Reuben's Roots Were Safe.\"  Omaha World-Herald (January 31, 1986): 2."
+    },
+    {
+      "type": "list",
+      "text": "McMorris, Robert.  \"This Reuben Explanation Seems Hard to Swallow.\"  Omaha World-Herald (July 24, 1989): 2."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "烟熏肉"
+    },
+    {
+      "type": "list",
+      "text": "德国猪脚"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部链接"
+    },
+    {
+      "type": "list",
+      "text": "Reuben Realm In-depth reviews of Reuben sandwiches from dozens of restaurants."
+    },
+    {
+      "type": "list",
+      "text": "如何自制鲁宾三明治 步步照片解析食谱"
+    }
+  ],
+  "wikidataId": "Q3180957",
+  "zhTitle": "鲁宾三明治",
+  "enTitle": "Reuben sandwich",
+  "entityDescription": "咸牛肉、瑞士奶酪、俄罗斯或千岛酱和酸菜的热三明治"
+}

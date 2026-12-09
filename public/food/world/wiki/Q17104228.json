@@ -1,0 +1,64 @@
+{
+  "language": "en",
+  "title": "Vigorón",
+  "revisionId": 1390336818,
+  "revisionAt": "2026-12-08T22:41:18Z",
+  "url": "https://en.wikipedia.org/wiki/Vigor%C3%B3n",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:13:37.167Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Vigorón is a traditional Nicaraguan dish. It consists of a cabbage salad, or curtido (chopped cabbage, tomatoes, onions, and chili pepper marinated in vinegar and salt), boiled yuca, and chicharrones (fried pork belly or fried pork rinds), over a banana leaf.  This dish is often eaten without utensils, and it is frequently served to visiting family and guests, as it is generally easily and quickly prepared."
+    },
+    {
+      "type": "paragraph",
+      "text": "Dr. Alejandro Barberena Pérez, in his 1971 book Granada, stated that María Luisa Cisneros Lacayo, \"La Loca\", developed the recipe in 1914 in Granada, Nicaragua, and she named the dish \"Vigoron\" after seeing a poster advertising a then-contemporary medicinal tonic by that name (USPTO Serial 71068023)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Many familial and cultural variants have arisen, especially in the variations of curtido. In addition, variants of vigorón exist in other surrounding countries, notably Costa Rica, where the dish is very common."
+    },
+    {
+      "type": "paragraph",
+      "text": "Vaho, a dish very similar to vigorón, is also a traditional Nicaraguan dish. However, a distinction is made in the manner of cooking: vaho is pressure-cooked (typically brisket), vigorón is not. Vaho also contains green and ripe plantains, whereas vigorón does not."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Vigorón is a traditional Nicaraguan dish. It consists of a cabbage salad, or curtido (chopped cabbage, tomatoes, onions, and chili pepper marinated in vinegar and salt), boiled yuca, and chicharrones (fried pork belly or fried pork rinds), over a banana leaf.  This dish is often eaten without utensils, and it is frequently served to visiting family and guests, as it is generally easily and quickly prepared."
+    },
+    {
+      "type": "paragraph",
+      "text": "Dr. Alejandro Barberena Pérez, in his 1971 book Granada, stated that María Luisa Cisneros Lacayo, \"La Loca\", developed the recipe in 1914 in Granada, Nicaragua, and she named the dish \"Vigoron\" after seeing a poster advertising a then-contemporary medicinal tonic by that name (USPTO Serial 71068023)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Many familial and cultural variants have arisen, especially in the variations of curtido. In addition, variants of vigorón exist in other surrounding countries, notably Costa Rica, where the dish is very common."
+    },
+    {
+      "type": "paragraph",
+      "text": "Vaho, a dish very similar to vigorón, is also a traditional Nicaraguan dish. However, a distinction is made in the manner of cooking: vaho is pressure-cooked (typically brisket), vigorón is not. Vaho also contains green and ripe plantains, whereas vigorón does not."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Vigoron Recipe"
+    }
+  ],
+  "wikidataId": "Q17104228",
+  "enTitle": "Vigorón",
+  "entityDescription": "Nicaraguan typical food"
+}

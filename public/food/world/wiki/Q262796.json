@@ -1,0 +1,45 @@
+{
+  "language": "zh",
+  "title": "曼特",
+  "revisionId": 95892096,
+  "revisionAt": "2026-11-29T02:17:56Z",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9B%BC%E7%89%B9",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T12:36:49.249Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "曼特（Manti），又称突厥馒头、土耳其馒头，是Dumpling的一种，在大多数突厥语族人群，以及南高加索、巴尔干半岛、中亚、阿富汗和中国穆斯林中都很受欢迎。曼特也从中亚开始向俄罗斯和前苏联国家中开始流行。"
+    },
+    {
+      "type": "paragraph",
+      "text": "这道菜通常由五香肉混合物组成，包括羊肉或碎牛肉。放在薄面团包装纸中，煮或者蒸熟。大小和形状因地理位置而异。 曼特类似于饺子和包子，韩国馒头、蒙古包子以及西藏馍馍。尽管现在指代的是不同的菜肴，但“曼特（Manti）”这个名字与汉字文化圈中的“馒头”同源。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "曼特（Manti），又称突厥馒头、土耳其馒头，是Dumpling的一种，在大多数突厥语族人群，以及南高加索、巴尔干半岛、中亚、阿富汗和中国穆斯林中都很受欢迎。曼特也从中亚开始向俄罗斯和前苏联国家中开始流行。"
+    },
+    {
+      "type": "paragraph",
+      "text": "这道菜通常由五香肉混合物组成，包括羊肉或碎牛肉。放在薄面团包装纸中，煮或者蒸熟。大小和形状因地理位置而异。 曼特类似于饺子和包子，韩国馒头、蒙古包子以及西藏馍馍。尽管现在指代的是不同的菜肴，但“曼特（Manti）”这个名字与汉字文化圈中的“馒头”同源。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "图集"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考"
+    }
+  ],
+  "wikidataId": "Q262796",
+  "zhTitle": "曼特",
+  "enTitle": "Manti (food)",
+  "entityDescription": "dish"
+}

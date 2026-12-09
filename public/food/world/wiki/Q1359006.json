@@ -1,0 +1,27 @@
+{
+  "language": "zh",
+  "title": "蒜蓉包",
+  "revisionId": 93628249,
+  "revisionAt": "2026-07-24T08:19:50Z",
+  "url": "https://zh.wikipedia.org/wiki/%E8%92%9C%E8%93%89%E5%8C%85",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:06:05.723Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "蒜蓉包（又称为蒜香面包）是一种面包食品，用面包（通常是法国面包）在上面加上大蒜和橄榄油或黄油（可能包括香草如牛至或细香葱）。然后将其炙烤或在传统烤箱或面包烤箱中烘烤而制成。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "蒜蓉包（又称为蒜香面包）是一种面包食品，用面包（通常是法国面包）在上面加上大蒜和橄榄油或黄油（可能包括香草如牛至或细香葱）。然后将其炙烤或在传统烤箱或面包烤箱中烘烤而制成。"
+    }
+  ],
+  "wikidataId": "Q1359006",
+  "zhTitle": "蒜蓉包",
+  "enTitle": "Garlic bread",
+  "entityDescription": "bread topped with garlic and olive oil or butter"
+}

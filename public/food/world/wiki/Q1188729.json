@@ -1,0 +1,54 @@
+{
+  "language": "zh",
+  "title": "印尼炒麵",
+  "revisionId": 89951644,
+  "revisionAt": "2025-11-12T19:41:22Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%B0%BC%E7%82%92%E9%BA%B5",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:06:37.821Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "印尼炒面（马来语：mee goreng）。面食出自印裔回教徒，又称嘛嘛（mamak）。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "印尼炒面（马来语：mee goreng）。面食出自印裔回教徒，又称嘛嘛（mamak）。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "作法"
+    },
+    {
+      "type": "paragraph",
+      "text": "印尼炒面的调味料，有蕃茄酱和辣椒酱两种。常见的炒面材料有马铃薯、炸豆干、豆芽、鸡蛋等，多样蔬菜。其实，材料可以自行变化，如鸡肉，虾仁、鱼板、鱿鱼等。或者酸柑汁，柠檬汁或白醋。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "相关"
+    },
+    {
+      "type": "list",
+      "text": "笨蛋面"
+    },
+    {
+      "type": "list",
+      "text": "马来炒面"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考文献"
+    }
+  ],
+  "wikidataId": "Q1188729",
+  "zhTitle": "印尼炒麵",
+  "enTitle": "Mie goreng",
+  "entityDescription": "Indonesian and Malaysian dish"
+}

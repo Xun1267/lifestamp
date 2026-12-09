@@ -1,0 +1,69 @@
+{
+  "language": "en",
+  "title": "Kelaguen",
+  "revisionId": 1305824689,
+  "revisionAt": "2025-08-14T08:51:00Z",
+  "url": "https://en.wikipedia.org/wiki/Kelaguen",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:13:15.834Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Kelaguen is a Chamorro dish from the Mariana Islands eaten as a side dish or as a main course.  Similar to ceviche, a pickling marinade of lemon juice, fresh coconut, green onions, salt and spicy hot peppers or donni'  is used to marinate cooked chicken, raw shrimp, fish or beef meat/liver.  With the exception of the cooked chicken, the acids in the marinade \"cook\" the raw shrimp, fish or beef instead of heat.  It is served cold or at room temperature and eaten as is, over rice, or wrapped in a warm corn or flour tortilla (or the Chamorro version, titiyas)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Kelaguen is derived from the Filipino kilawin. It was introduced by Filipino settlers when the Marianas and the Philippines were both part of the Spanish East Indies. Kelaguen, however, has diverged in that it also incorporates influences from Latin America, like the use of tortillas."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Kelaguen is a Chamorro dish from the Mariana Islands eaten as a side dish or as a main course.  Similar to ceviche, a pickling marinade of lemon juice, fresh coconut, green onions, salt and spicy hot peppers or donni'  is used to marinate cooked chicken, raw shrimp, fish or beef meat/liver.  With the exception of the cooked chicken, the acids in the marinade \"cook\" the raw shrimp, fish or beef instead of heat.  It is served cold or at room temperature and eaten as is, over rice, or wrapped in a warm corn or flour tortilla (or the Chamorro version, titiyas)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Kelaguen is derived from the Filipino kilawin. It was introduced by Filipino settlers when the Marianas and the Philippines were both part of the Spanish East Indies. Kelaguen, however, has diverged in that it also incorporates influences from Latin America, like the use of tortillas."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Kilawin, the Filipino ancestor of the Chamorro kelaguen"
+    },
+    {
+      "type": "list",
+      "text": "List of meat dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of raw fish dishes"
+    },
+    {
+      "type": "list",
+      "text": "Cuisine of the Mariana Islands"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Kelaguen Mannok (Chicken Kelaguen) recipe"
+    }
+  ],
+  "wikidataId": "Q6385448",
+  "enTitle": "Kelaguen",
+  "entityDescription": "Chamorro dish from the Northern Mariana Islands"
+}

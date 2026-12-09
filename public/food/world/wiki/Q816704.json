@@ -1,0 +1,61 @@
+{
+  "language": "zh",
+  "title": "肉醬 (歐洲)",
+  "revisionId": 95982988,
+  "revisionAt": "2026-12-04T21:37:51Z",
+  "url": "https://zh.wikipedia.org/wiki/%E8%82%89%E9%86%AC_(%E6%AD%90%E6%B4%B2)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T12:46:54.993Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "肉酱（法语：pâté），是一种将肉或鱼剁碎并加上佐料制成的食品，有时可加上蔬菜泥。在欧洲，肉酱传统上属于法国和比利时的料理。肥肝酱是最著名的肉酱之一。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "肉酱（法语：pâté），是一种将肉或鱼剁碎并加上佐料制成的食品，有时可加上蔬菜泥。在欧洲，肉酱传统上属于法国和比利时的料理。肥肝酱是最著名的肉酱之一。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "肥肝"
+    },
+    {
+      "type": "list",
+      "text": "水晶肴肉"
+    },
+    {
+      "type": "list",
+      "text": "法式酱糜"
+    },
+    {
+      "type": "list",
+      "text": "下水"
+    },
+    {
+      "type": "list",
+      "text": "幕斯"
+    },
+    {
+      "type": "list",
+      "text": "芭菲"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q816704",
+  "zhTitle": "肉醬 (歐洲)",
+  "enTitle": "Pâté",
+  "entityDescription": "西式食品"
+}

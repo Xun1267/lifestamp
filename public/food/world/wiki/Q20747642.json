@@ -1,0 +1,69 @@
+{
+  "language": "en",
+  "title": "Salsa verde",
+  "revisionId": 1375663724,
+  "revisionAt": "2026-09-19T05:38:47Z",
+  "url": "https://en.wikipedia.org/wiki/Salsa_verde",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:09:21.755Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "In Mexican cuisine, salsa verde (lit. 'green sauce') is a spicy green sauce made from tomatillo and green chili peppers. It dates to the Aztec Empire, as documented by the Spanish physician Francisco Hernández, and is distinct from the various medieval European parsley-based green sauces."
+    },
+    {
+      "type": "paragraph",
+      "text": "In the cuisines of Mexico and the Southwestern United States, it is often served with Mexican or Tex-Mex dishes such as enchiladas and chicharrón (pork rinds). The version typical of New Mexico consists mostly of green chile rather than tomatillos."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "In Mexican cuisine, salsa verde (lit. 'green sauce') is a spicy green sauce made from tomatillo and green chili peppers. It dates to the Aztec Empire, as documented by the Spanish physician Francisco Hernández, and is distinct from the various medieval European parsley-based green sauces."
+    },
+    {
+      "type": "paragraph",
+      "text": "In the cuisines of Mexico and the Southwestern United States, it is often served with Mexican or Tex-Mex dishes such as enchiladas and chicharrón (pork rinds). The version typical of New Mexico consists mostly of green chile rather than tomatillos."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Types"
+    },
+    {
+      "type": "paragraph",
+      "text": "This green sauce comes in subtypes: cooked sauce, in which the ingredients are cooked and then ground; roasted salsa, in which the elements are roasted on a comal and then ground; raw sauce, in which ingredients are ground and eaten without cooking; and a combination in which some of the elements are cooked. A molcajete or a blender can be used for the grinding process. Cooking or roasting the tomatillos will enhance the flavor, providing a sweeter salsa. After the sauce is prepared, it can be cooked again in a pan with a little oil."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Green sauce"
+    },
+    {
+      "type": "list",
+      "text": "Pipián (sauce), another Mexican green sauce"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "list",
+      "text": "Bayless, Rick; Mexico One Plate at a Time (2000); ISBN 978-0684841861"
+    },
+    {
+      "type": "list",
+      "text": "Muñoz Zurita, Ricardo; Pequeño Larousee de la Gastronomía Mexicana (2013); ISBN 9786072107373"
+    }
+  ],
+  "wikidataId": "Q20747642",
+  "enTitle": "Salsa verde",
+  "entityDescription": "spicy Mexican sauce based on tomatillos"
+}

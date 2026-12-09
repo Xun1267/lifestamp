@@ -1,0 +1,50 @@
+{
+  "language": "zh",
+  "title": "馬鈴薯沙拉",
+  "revisionId": 91919969,
+  "revisionAt": "2026-03-17T05:18:19Z",
+  "url": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E9%88%B4%E8%96%AF%E6%B2%99%E6%8B%89",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:06:08.981Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "马铃薯沙拉（英语：Potato salad）是指以煮熟的马铃薯为主要原料的沙拉，源自位处欧洲的德国。马铃薯沙拉因做法简单且成本低廉而普及至世界各地，和凉拌卷心菜并为沙拉的代名词。一般马铃薯沙拉都会搭配蛋黄酱，但有时也会改用醋和植物油。在美国有时还会搭配芥末酱。除了马铃薯和蛋黄酱之外，马铃薯沙拉也经常会加入蔬菜，有时也会加入肉类或水果食用。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "马铃薯沙拉（英语：Potato salad）是指以煮熟的马铃薯为主要原料的沙拉，源自位处欧洲的德国。马铃薯沙拉因做法简单且成本低廉而普及至世界各地，和凉拌卷心菜并为沙拉的代名词。一般马铃薯沙拉都会搭配蛋黄酱，但有时也会改用醋和植物油。在美国有时还会搭配芥末酱。除了马铃薯和蛋黄酱之外，马铃薯沙拉也经常会加入蔬菜，有时也会加入肉类或水果食用。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "奥利维尔沙拉"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部链接"
+    },
+    {
+      "type": "paragraph",
+      "text": "维基共享资源上的相关多媒体资源：马铃薯沙拉"
+    }
+  ],
+  "wikidataId": "Q152964",
+  "zhTitle": "馬鈴薯沙拉",
+  "enTitle": "Potato salad",
+  "entityDescription": "以馬鈴薯作為原料制成的沙律"
+}

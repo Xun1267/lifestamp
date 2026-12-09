@@ -1,0 +1,86 @@
+{
+  "language": "en",
+  "title": "Garudhiya",
+  "revisionId": 1335008064,
+  "revisionAt": "2026-01-26T21:29:42Z",
+  "url": "https://en.wikipedia.org/wiki/Garudhiya",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:13:07.736Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Garudhiya (Dhivehi: ގަރުދިޔަ) is a clear fish broth. It is one of the basic and traditional food items of Maldivian cuisine. The broth is based on tuna species found in the nation's ocean waters such as skipjack (kanḍumas or goḍa), yellowfin tuna (kanneli), little tunny (lațți), or frigate tuna (raagonḍi)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Despite the introduction of new items in the Maldivian cuisine, garudhiya is still a Maldivian favourite as it has been for generations."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Garudhiya (Dhivehi: ގަރުދިޔަ) is a clear fish broth. It is one of the basic and traditional food items of Maldivian cuisine. The broth is based on tuna species found in the nation's ocean waters such as skipjack (kanḍumas or goḍa), yellowfin tuna (kanneli), little tunny (lațți), or frigate tuna (raagonḍi)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Despite the introduction of new items in the Maldivian cuisine, garudhiya is still a Maldivian favourite as it has been for generations."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "In order to cook garudhiya, tuna fish are cut up following a traditional pattern. After having had the gills and some of the innards thrown away, the fish pieces, the heads and the bones are carefully washed. The fish is then boiled in water with salt, until it is well cooked. The foam or scum (filleyo) is carefully removed while boiling and is later discarded."
+    },
+    {
+      "type": "paragraph",
+      "text": "Garudhiya is usually eaten with steamed rice, but it can also be eaten with roshi, the Maldivian chapati. When eaten with steamed taro (Alocasia and Colocasia), or with steamed breadfruit, grated coconut is added."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Variants and derivatives"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sometimes  Maldivians use chilies, curry leaves and onions to flavor the garudhiya according to their taste, however, mostly this broth is cooked simply using fish, salt and water."
+    },
+    {
+      "type": "paragraph",
+      "text": "Kekki garudhiya is a variant of garudhiya with spices."
+    },
+    {
+      "type": "paragraph",
+      "text": "Garudhiya could be also obtained using other fishes like wahoo (kurumas), mahi-mahi (fiyala) or bluefin jack (handi), among others, but the favored fish for garudhiya is tuna and related species."
+    },
+    {
+      "type": "paragraph",
+      "text": "When the tuna-based garudhiya is cooked until all the water evaporates, it forms a thick brown paste known as rihaakuru that is highly valued in the Maldivian diet."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Maldives fish"
+    },
+    {
+      "type": "list",
+      "text": "List of tuna dishes"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q5524478",
+  "enTitle": "Garudhiya",
+  "entityDescription": "Maldivian fish broth"
+}

@@ -1,0 +1,32 @@
+{
+  "language": "zh",
+  "title": "米提提",
+  "revisionId": 90022178,
+  "revisionAt": "2025-11-16T05:46:46Z",
+  "url": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E6%8F%90%E6%8F%90",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:11:31.775Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "米提提（罗马尼亚语：Mititei）是罗马尼亚的一种传统菜肴。米提提是一种肉肠，以羊肉或猪肉为原料，并加入大蒜、黑胡椒、百里香、香菜、茴香等香料提味，有时也会加入辣椒粉。米提提常和炸薯条、芥末酱及罗马尼亚式酸菜一起食用。在罗马尼亚人们经常在喝啤酒时吃米提提。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "米提提（罗马尼亚语：Mititei）是罗马尼亚的一种传统菜肴。米提提是一种肉肠，以羊肉或猪肉为原料，并加入大蒜、黑胡椒、百里香、香菜、茴香等香料提味，有时也会加入辣椒粉。米提提常和炸薯条、芥末酱及罗马尼亚式酸菜一起食用。在罗马尼亚人们经常在喝啤酒时吃米提提。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q600438",
+  "zhTitle": "米提提",
+  "enTitle": "Mititei",
+  "entityDescription": "Romanian meat roll"
+}

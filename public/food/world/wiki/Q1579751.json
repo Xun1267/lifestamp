@@ -1,0 +1,58 @@
+{
+  "language": "zh",
+  "title": "特蕾斯蛋糕",
+  "revisionId": 95985235,
+  "revisionAt": "2026-12-05T01:29:41Z",
+  "url": "https://zh.wikipedia.org/wiki/%E7%89%B9%E8%95%BE%E6%96%AF%E8%9B%8B%E7%B3%95",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:07:51.499Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "特蕾斯蛋糕（西班牙语：pastel de tres leches，直译：“三奶蛋糕”、torta de tres leches或bizcocho de tres leches）是一种源于拉丁美洲的海绵蛋糕。特蕾斯蛋糕的海绵蛋糕基底经3种牛奶浸泡，包括蒸发乳，炼乳，和全脂乳或鲜乳油，但因为不使用奶油，所以非常轻，有很多气泡。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "特蕾斯蛋糕（西班牙语：pastel de tres leches，直译：“三奶蛋糕”、torta de tres leches或bizcocho de tres leches）是一种源于拉丁美洲的海绵蛋糕。特蕾斯蛋糕的海绵蛋糕基底经3种牛奶浸泡，包括蒸发乳，炼乳，和全脂乳或鲜乳油，但因为不使用奶油，所以非常轻，有很多气泡。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "人气和起源"
+    },
+    {
+      "type": "paragraph",
+      "text": "特蕾斯蛋糕在中南美洲，北美，加勒比地区以及欧洲很受欢迎。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "制作"
+    },
+    {
+      "type": "paragraph",
+      "text": "三奶蛋糕由浸泡在蒸发乳、炼乳、鲜奶油三种牛奶（在西班牙语中称为“tres leches”）中的标准蛋糕基底组成。这个混合物被倒在烤好的蛋糕上，让这些牛奶渗透到松软的蛋糕中，使得甜点具有几乎布丁般的一致性。"
+    },
+    {
+      "type": "paragraph",
+      "text": "然后，蛋糕顶部铺上了鲜奶油。有时，还会使用草莓或肉桂。"
+    },
+    {
+      "type": "paragraph",
+      "text": "三奶蛋糕的蛋糕基底可以从零开始制作，也可以使用现成的蛋糕混合物。黄色蛋糕混合物效果不错，因为其中有奶油味道，可以与甜牛奶混合物相辅相成。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "来源"
+    }
+  ],
+  "wikidataId": "Q1579751",
+  "zhTitle": "特蕾斯蛋糕",
+  "enTitle": "Tres leches cake",
+  "entityDescription": "dessert"
+}

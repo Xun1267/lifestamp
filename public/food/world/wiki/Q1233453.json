@@ -1,0 +1,110 @@
+{
+  "language": "en",
+  "title": "Tavë kosi",
+  "revisionId": 1380970589,
+  "revisionAt": "2026-10-19T04:02:13Z",
+  "url": "https://en.wikipedia.org/wiki/Tav%C3%AB_kosi",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T12:37:47.834Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Tavë kosi (\"yogurt casserole\"), also known as Tavë Elbasani, is a traditional Albanian baked dish consisting of mutton and rice covered with a mixture of yogurt, eggs, butter and flour before being baked in the oven. Chicken may be used as an alternative to mutton, in which case the dish is known as \"tavë kosi me mish pule\". It is commonly seasoned with ingredients such as salt, black pepper, garlic and oregano."
+    },
+    {
+      "type": "paragraph",
+      "text": "Thought to originate from the city of Elbasan, tavë kosi is regarded as one of the national dishes of Albania. The dish is also popular in neighboring countries, including Greece, Kosovo, North Macedonia and Turkey, where it is commonly known as \"Elbasan tava\", a name derived from its place of origin."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Tavë kosi (\"yogurt casserole\"), also known as Tavë Elbasani, is a traditional Albanian baked dish consisting of mutton and rice covered with a mixture of yogurt, eggs, butter and flour before being baked in the oven. Chicken may be used as an alternative to mutton, in which case the dish is known as \"tavë kosi me mish pule\". It is commonly seasoned with ingredients such as salt, black pepper, garlic and oregano."
+    },
+    {
+      "type": "paragraph",
+      "text": "Thought to originate from the city of Elbasan, tavë kosi is regarded as one of the national dishes of Albania. The dish is also popular in neighboring countries, including Greece, Kosovo, North Macedonia and Turkey, where it is commonly known as \"Elbasan tava\", a name derived from its place of origin."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Ingredients"
+    },
+    {
+      "type": "paragraph",
+      "text": "To prepare this dish for 4 people, you will need:"
+    },
+    {
+      "type": "list",
+      "text": "Mutton or goat meat: 500 g"
+    },
+    {
+      "type": "list",
+      "text": "Yogurt: 1 liter"
+    },
+    {
+      "type": "list",
+      "text": "Rice: ½ coffee cup"
+    },
+    {
+      "type": "list",
+      "text": "Eggs: 3"
+    },
+    {
+      "type": "list",
+      "text": "Butter: 100 g"
+    },
+    {
+      "type": "list",
+      "text": "Flour: 2 tablespoons"
+    },
+    {
+      "type": "list",
+      "text": "Salt: to taste"
+    },
+    {
+      "type": "list",
+      "text": "Black pepper: to taste"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "Wash and pat dry the meat, then cut it into serving-sized pieces. Place the pieces in a baking dish, season with salt and drizzle with oil. Bake in a preheated oven at 180 °C (356 °F), occasionally basting the meat with its own juices. For a more tender result, the meat may be boiled for about 30 minutes before baking."
+    },
+    {
+      "type": "paragraph",
+      "text": "Approximately 15 minutes before the meat is fully cooked, add the rice and about half a glass of hot meat broth to the baking dish. Remove from the oven and allow it to cool slightly."
+    },
+    {
+      "type": "paragraph",
+      "text": "Meanwhile, combine the yogurt and salt in a bowl and mix thoroughly. Add the eggs one at a time, stirring continuously, then gradually incorporate the flour until a smooth mixture is obtained. Finally, add the remaining butter."
+    },
+    {
+      "type": "paragraph",
+      "text": "Pour the yogurt mixture over the meat and rice, stirring gently to distribute it evenly. Return the dish to the oven and bake for a further 15 minutes, or until the surface is lightly golden."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of lamb dishes"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q1233453",
+  "enTitle": "Tavë kosi",
+  "entityDescription": "The national dish of Albania, baked lamb dish in sour cream"
+}

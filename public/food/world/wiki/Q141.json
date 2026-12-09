@@ -1,0 +1,32 @@
+{
+  "language": "zh",
+  "title": "天趣球",
+  "revisionId": 90397637,
+  "revisionAt": "2025-12-01T00:40:03Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E8%B6%A3%E7%90%83",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:03:05.853Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "天趣球（英语：Timbits；法语：Trous de beigne）是加拿大连锁咖啡店蒂姆·霍顿斯出售的一款油炸球形甜品，于1976年4月上市。与传统的甜甜圈相比，天趣球体积较小，约3-4厘米，中间没有孔洞。天趣球有多种口味，包括但不限于巧克力、果冻、蜂蜜蘸酱、酸奶、蓝莓、草莓、覆盆子、柠檬、苹果酒、橘子、奶油焦糖、樱桃蛋糕、生日蛋糕、蜂蜜油、南瓜、烤椰子和油炸苹果等。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "天趣球（英语：Timbits；法语：Trous de beigne）是加拿大连锁咖啡店蒂姆·霍顿斯出售的一款油炸球形甜品，于1976年4月上市。与传统的甜甜圈相比，天趣球体积较小，约3-4厘米，中间没有孔洞。天趣球有多种口味，包括但不限于巧克力、果冻、蜂蜜蘸酱、酸奶、蓝莓、草莓、覆盆子、柠檬、苹果酒、橘子、奶油焦糖、樱桃蛋糕、生日蛋糕、蜂蜜油、南瓜、烤椰子和油炸苹果等。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考"
+    }
+  ],
+  "wikidataId": "Q141",
+  "zhTitle": "天趣球",
+  "enTitle": "Timbits",
+  "entityDescription": "type of doughnut sold by Tim Hortons"
+}

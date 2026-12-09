@@ -1,0 +1,100 @@
+{
+  "language": "en",
+  "title": "Sugar cookie",
+  "revisionId": 1380933932,
+  "revisionAt": "2026-10-18T21:53:49Z",
+  "url": "https://en.wikipedia.org/wiki/Sugar_cookie",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:09:36.360Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "A sugar cookie, or sugar biscuit, is a cookie with the main ingredients being sugar, flour, butter, eggs, vanilla, and either baking powder or baking soda.  Sugar cookies may be formed by hand, dropped, or rolled and cut into shapes. They may be decorated with additional sugar, icing, sprinkles, or a combination of these. Decorative shapes and figures can be cut into the rolled-out dough using a cookie cutter."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "A sugar cookie, or sugar biscuit, is a cookie with the main ingredients being sugar, flour, butter, eggs, vanilla, and either baking powder or baking soda.  Sugar cookies may be formed by hand, dropped, or rolled and cut into shapes. They may be decorated with additional sugar, icing, sprinkles, or a combination of these. Decorative shapes and figures can be cut into the rolled-out dough using a cookie cutter."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Name"
+    },
+    {
+      "type": "paragraph",
+      "text": "The name Nazareth cookie came from the people of Nazareth, Pennsylvania who came from Germany. The cookie later took on other names in other countries. In England they were called sugar biscuits as well as jumbles."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "History"
+    },
+    {
+      "type": "paragraph",
+      "text": "Jumbles are the earliest form of sugar cookies. These cookies contained different spices such as aniseed, coriander, fennel and nutmeg. People used them as Christmas ornaments. People would cut out these sugar cookies into different shapes and hang them on their Christmas tree."
+    },
+    {
+      "type": "paragraph",
+      "text": "Published recipes for the sugar cookie began to appear in the 1800s. Some of these early variations included sour cream or large amounts of milk, in addition or in place of the now-standard ingredients. In 1885, The Boston Globe published a recipe for sugar cookies that omitted liquid dairy ingredients, included baking powder, and had a ratio of one cup of sugar to one half cup of butter."
+    },
+    {
+      "type": "paragraph",
+      "text": "In the late 1950s, Pillsbury began selling pre-mixed refrigerated sugar cookie dough in US grocery stores, as a type of icebox cookie."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Shapes"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sugar cookies take various shapes, depending on the type of sugar cookie. When a sugar cookie is dropped, they typically are in the shape of a circle. When they are rolled, cookie cutters are often used to form the cookies into different shapes, such as hearts or animals."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of cookies"
+    },
+    {
+      "type": "list",
+      "text": "Corn cookie"
+    },
+    {
+      "type": "list",
+      "text": "Sandies"
+    },
+    {
+      "type": "list",
+      "text": "Shortbread"
+    },
+    {
+      "type": "list",
+      "text": "Snickerdoodle"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Media related to Sugar cookies at Wikimedia Commons"
+    }
+  ],
+  "wikidataId": "Q3301328",
+  "enTitle": "Sugar cookie",
+  "entityDescription": "plain, sweet cookie"
+}

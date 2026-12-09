@@ -1,0 +1,73 @@
+{
+  "language": "en",
+  "title": "Tartiflette",
+  "revisionId": 1377292510,
+  "revisionAt": "2026-09-28T19:07:14Z",
+  "url": "https://en.wikipedia.org/wiki/Tartiflette",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:09:38.585Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Tartiflette (French pronunciation: [taʁtiflɛt]) is a dish from Savoy in the French Alps. It is made with potatoes, reblochon cheese, lardons and onions. A splash of white wine can be added too."
+    },
+    {
+      "type": "paragraph",
+      "text": "The word tartiflette is probably derived from the Arpitan word for potato (tartiflâ) or from the Savoyard tartifles, a term also found in Provençal and Gallo-Italian. This modern recipe was inspired by a traditional dish called péla: a gratin cooked in a long-handled pan."
+    },
+    {
+      "type": "paragraph",
+      "text": "Often served as an après-ski meal, tartiflette conveys an image of Alpine authenticity and conviviality."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Tartiflette (French pronunciation: [taʁtiflɛt]) is a dish from Savoy in the French Alps. It is made with potatoes, reblochon cheese, lardons and onions. A splash of white wine can be added too."
+    },
+    {
+      "type": "paragraph",
+      "text": "The word tartiflette is probably derived from the Arpitan word for potato (tartiflâ) or from the Savoyard tartifles, a term also found in Provençal and Gallo-Italian. This modern recipe was inspired by a traditional dish called péla: a gratin cooked in a long-handled pan."
+    },
+    {
+      "type": "paragraph",
+      "text": "Often served as an après-ski meal, tartiflette conveys an image of Alpine authenticity and conviviality."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "History"
+    },
+    {
+      "type": "paragraph",
+      "text": "As with many traditional dishes in the region, the potato is a staple ingredient. Savoy was historically part of the Holy Roman Empire, and the Savoyards were exposed to potato tubers earlier than the French. Tartiflette was first mentioned in a 1705 book, Le Cuisinier Royal et Bourgeois, written by François Massialot and his assistant cook B. Mathieu."
+    },
+    {
+      "type": "paragraph",
+      "text": "In its modern form, tartiflette began to appear on the menus of restaurants in the ski resorts in the 1980s. Its popularity is partly thanks to the promotional effort by Le Syndicat Interprofessionnel du Reblochon to boost the sales of reblochon, as is confirmed also by Christian Millau (of the Gault-Millau Guide) in his gastronomic dictionary."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Variations"
+    },
+    {
+      "type": "paragraph",
+      "text": "A common related dish found throughout the region is the croziflette. Its preparation resembles that of the original dish in everything but the use of potatoes, in place of which minuscule squares of locally produced pasta are used. These are known as crozets de Savoie (which are usually made from buckwheat, but sometimes durum), hence the name of this dish, which is a blend of \"crozet\" and \"tartiflette\"."
+    },
+    {
+      "type": "paragraph",
+      "text": "Another related dish is the morbiflette prepared with the Morbier cheese in place of the Reblochon."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q1759775",
+  "enTitle": "Tartiflette",
+  "entityDescription": "French baked potato dish"
+}

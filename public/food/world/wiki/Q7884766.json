@@ -1,0 +1,97 @@
+{
+  "language": "en",
+  "title": "Carne asada",
+  "revisionId": 1382608498,
+  "revisionAt": "2026-10-29T13:06:19Z",
+  "url": "https://en.wikipedia.org/wiki/Carne_asada",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:08:11.978Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Carne asada is grilled and sliced beef, usually skirt steak, flap steak, or flank steak though chuck steak (known as diezmillo in Spanish) can also be used. It is usually marinated then grilled or seared to impart a charred flavor. Carne asada can be served on its own or as an ingredient in other dishes."
+    },
+    {
+      "type": "paragraph",
+      "text": "The term carne asada is used in the northern part of Latin America and refers to the style of grilled meat in those countries. In other Spanish-speaking countries, particularly in South America, the term used for grilled meat is asado and it has a different style and preparation."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Carne asada is grilled and sliced beef, usually skirt steak, flap steak, or flank steak though chuck steak (known as diezmillo in Spanish) can also be used. It is usually marinated then grilled or seared to impart a charred flavor. Carne asada can be served on its own or as an ingredient in other dishes."
+    },
+    {
+      "type": "paragraph",
+      "text": "The term carne asada is used in the northern part of Latin America and refers to the style of grilled meat in those countries. In other Spanish-speaking countries, particularly in South America, the term used for grilled meat is asado and it has a different style and preparation."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "History"
+    },
+    {
+      "type": "paragraph",
+      "text": "It is believed that it had originated in Northern Mexico especially in the states of Nuevo León and Sonora due to their strong ranching culture."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "Carne ranchera (the unprepared low-cost meat cuts used to prepare carne asada) can be purchased from meat markets either prepared (preparada, i.e., already marinated) or not (no preparada), for marinating at home. The meat is characteristically marinated in lime juice, salt, and Mexican seasonings, but may also be simply rubbed with salt or spice rubs such as lemon pepper, before being grilled. After grilling it is typically chopped for filling tacos and burritos, which also minimizes toughness. Once grilled, it is called carne asada."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "As an ingredient"
+    },
+    {
+      "type": "paragraph",
+      "text": "Carne asada can be served as a main dish, but it is also commonly chopped up and used as an ingredient in other dishes. These popular dishes use carne asada as a main ingredient:"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "As an event"
+    },
+    {
+      "type": "paragraph",
+      "text": "In \nMexico and other countries in Central America, the phrase carne asada can also be used to describe a social event, the equivalent of a social barbecue, where family and close friends gather.\nCarne asada is especially popular in northern Mexico, where it is considered a staple food. It is the most common dish served at parties, celebrations, and other events in northern Mexico."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Gallery"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Asado"
+    },
+    {
+      "type": "list",
+      "text": "Churrasco"
+    },
+    {
+      "type": "list",
+      "text": "Chimol"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q7884766",
+  "enTitle": "Carne asada",
+  "entityDescription": "dish of grilled and sliced beef"
+}

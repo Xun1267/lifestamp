@@ -1,0 +1,40 @@
+{
+  "language": "zh",
+  "title": "貽貝薯條",
+  "revisionId": 95982966,
+  "revisionAt": "2026-12-04T21:36:35Z",
+  "url": "https://zh.wikipedia.org/wiki/%E8%B2%BD%E8%B2%9D%E8%96%AF%E6%A2%9D",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T12:45:46.783Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "贻贝薯条（法语：Moules-frites，荷兰语：Mosselen-friet）是比利时国菜，其食谱1781年于瓦隆尼亚（比利时法语区）即有记载。"
+    },
+    {
+      "type": "paragraph",
+      "text": "因为比利时同时拥有法语区和荷兰语区，所以这道菜不仅在比利时本土，在法国和荷兰也非常的流行，是比法荷三国的家常菜之一。法国和荷兰的贻贝薯条虽然不到“国菜”等级的地位，但在依然是两国的日常生活中非常著名的料理之一，其味道也和比利时的不同，法国的版本更加喜欢用白葡萄酒和烟肉煎，而荷兰的版本喜欢用啤酒和焦糖煮。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "贻贝薯条（法语：Moules-frites，荷兰语：Mosselen-friet）是比利时国菜，其食谱1781年于瓦隆尼亚（比利时法语区）即有记载。"
+    },
+    {
+      "type": "paragraph",
+      "text": "因为比利时同时拥有法语区和荷兰语区，所以这道菜不仅在比利时本土，在法国和荷兰也非常的流行，是比法荷三国的家常菜之一。法国和荷兰的贻贝薯条虽然不到“国菜”等级的地位，但在依然是两国的日常生活中非常著名的料理之一，其味道也和比利时的不同，法国的版本更加喜欢用白葡萄酒和烟肉煎，而荷兰的版本喜欢用啤酒和焦糖煮。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q1200514",
+  "zhTitle": "貽貝薯條",
+  "enTitle": "Moules-frites",
+  "entityDescription": "由贻贝和薯条组成的菜肴"
+}

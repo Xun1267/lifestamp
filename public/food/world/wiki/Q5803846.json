@@ -1,0 +1,47 @@
+{
+  "language": "en",
+  "title": "Sopa de pata",
+  "revisionId": 1382905534,
+  "revisionAt": "2026-10-30T23:03:04Z",
+  "url": "https://en.wikipedia.org/wiki/Sopa_de_pata",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:12:31.762Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Sopa de pata is a hearty Salvadoran soup made from cow's feet, tripe, yuca (also called cassava or manioc), cabbage leaves, chayotes, sweet corn, plantains, and green beans. It may be seasoned with Mexican coriander leaves and flavored to taste with lemon or chile powder."
+    },
+    {
+      "type": "paragraph",
+      "text": "The inclusion of lemon in the dish serves to counter the richness of the broth. For the same purpose, chopped and pickled onions are sometimes added as a topping."
+    },
+    {
+      "type": "paragraph",
+      "text": "The preparation of the dish starts a day before it is served, as the trotters are cooked. In El Salvador, the dish has been prepared and sold out of the Tinetti market of San Salvador since the 1960s."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Sopa de pata is a hearty Salvadoran soup made from cow's feet, tripe, yuca (also called cassava or manioc), cabbage leaves, chayotes, sweet corn, plantains, and green beans. It may be seasoned with Mexican coriander leaves and flavored to taste with lemon or chile powder."
+    },
+    {
+      "type": "paragraph",
+      "text": "The inclusion of lemon in the dish serves to counter the richness of the broth. For the same purpose, chopped and pickled onions are sometimes added as a topping."
+    },
+    {
+      "type": "paragraph",
+      "text": "The preparation of the dish starts a day before it is served, as the trotters are cooked. In El Salvador, the dish has been prepared and sold out of the Tinetti market of San Salvador since the 1960s."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q5803846",
+  "enTitle": "Sopa de pata",
+  "entityDescription": "Salvadoran soup"
+}

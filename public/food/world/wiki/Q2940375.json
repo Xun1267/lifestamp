@@ -1,0 +1,90 @@
+{
+  "language": "en",
+  "title": "Rice Krispies Treats",
+  "revisionId": 1389842349,
+  "revisionAt": "2026-12-06T01:05:58Z",
+  "url": "https://en.wikipedia.org/wiki/Rice_Krispies_Treats",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:09:18.376Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Rice Krispies Treats (also called Rice Krispie Treats, Marshmallow Treats, Marshmallow Squares, or Rice Krispies Squares in the United Kingdom & Canada, and LCMs in Australia) are a confection commonly made through binding WK Kellogg Co's Rice Krispies or another crisp rice cereal together with butter or margarine and marshmallow. Though they are traditionally home-made, Kellogg's began to market the treats themselves in 1995. Rice Krispies Treats products are currently manufactured and marketed by Kellanova."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Rice Krispies Treats (also called Rice Krispie Treats, Marshmallow Treats, Marshmallow Squares, or Rice Krispies Squares in the United Kingdom & Canada, and LCMs in Australia) are a confection commonly made through binding WK Kellogg Co's Rice Krispies or another crisp rice cereal together with butter or margarine and marshmallow. Though they are traditionally home-made, Kellogg's began to market the treats themselves in 1995. Rice Krispies Treats products are currently manufactured and marketed by Kellanova."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "History"
+    },
+    {
+      "type": "paragraph",
+      "text": "Rice Krispies Treats were invented in 1939 by Kellogg Company employees Malitta Jensen and Mildred Day \"in the Kellogg kitchens in Battle Creek, Michigan as a promotional vehicle for the cereal.\" By the fall of 1940, the recipe was being publicized by Kellogg's in advertising for supermarkets and newspapers. In 1941, the name was changed by Kellogg's to \"Rice Krispies Marshmallow Squares.\""
+    },
+    {
+      "type": "paragraph",
+      "text": "By 1950, Kellogg's published the recipe only slightly changed (1/4 cup butter, 1/2 pound marshmallows, 1/2 teaspoon vanilla, 5 cups of Rice Krispies). By 1955 Kellogg's advertised the confection as \"Marshmallow Crispy Treats,\" listed margarine as alternative to the butter, and eliminated the vanilla (1/4 cup butter or margarine, 1/2 pound marshmallows, 5 cups of Rice Krispies)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Kellogg's began commercially to produce plain and chocolate-based treats under the trademark brand-names of \"Rice Krispies Treats\" (in the United States and Mexico), \"Squares\" (in Canada, the United Kingdom and Ireland) and \"LCMs\" (in Australia and New Zealand) in 1995; however, other manufacturers had offered similar products under variant names (such as \"Crisped Rice Treats\" or \"Marshmallow Treats\") prior to this. Kellogg's also offered a breakfast cereal based on the confection from the 1990s until their discontinuation in 2020."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Arare (food)"
+    },
+    {
+      "type": "list",
+      "text": "Cakcak"
+    },
+    {
+      "type": "list",
+      "text": "Chocolate crackles"
+    },
+    {
+      "type": "list",
+      "text": "Sachima"
+    },
+    {
+      "type": "list",
+      "text": "Rengginang"
+    },
+    {
+      "type": "list",
+      "text": "White Christmas (food)"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Official website"
+    },
+    {
+      "type": "list",
+      "text": "More recipes and product information from Rice Krispies Canada"
+    }
+  ],
+  "wikidataId": "Q2940375",
+  "enTitle": "Rice Krispies Treats",
+  "entityDescription": "sweet dessert or snack"
+}

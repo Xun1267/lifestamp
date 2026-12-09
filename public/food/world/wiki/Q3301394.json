@@ -1,0 +1,97 @@
+{
+  "language": "en",
+  "title": "Fish pie",
+  "revisionId": 1387656532,
+  "revisionAt": "2026-11-25T00:37:10Z",
+  "url": "https://en.wikipedia.org/wiki/Fish_pie",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T12:40:47.358Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Fish pie, also known as fisherman's pie, is a traditional British dish. The dish is also popular in Australia and New Zealand. A turnover called a fish pie is made in Trinidad and Tobago."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Fish pie, also known as fisherman's pie, is a traditional British dish. The dish is also popular in Australia and New Zealand. A turnover called a fish pie is made in Trinidad and Tobago."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Origins"
+    },
+    {
+      "type": "paragraph",
+      "text": "According to Cook's Illustrated, the dish was likely created to make use of fish scraps during Lent. John Murrell's 1615 A New Booke of Cookerie contained recipes for eel and carp pies that called for scraps. Jessup Whitehead's 1889 The Steward’s Handbook and Guide to Party Catering instructs the cook to poach the fish, then drain it and cover it in cream before baking."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Ingredients"
+    },
+    {
+      "type": "paragraph",
+      "text": "The pie is usually made with fresh and smoked fish (for example, cod, haddock, salmon) or seafood in a Béchamel sauce or cheddar cheese sauce made using the milk the fish was poached in. Hard-boiled eggs are a common additional ingredient. Parsley or chives are sometimes added to the sauce. It is mostly topped with mashed potatoes, (sometimes with cheese or vegetables such as onions and leeks added) however there are variations with a pastry top. The dish is sometimes referred to as \"fisherman's pie\" because the mashed potato topping is similar to that used for shepherd's pie."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Royal fish pie"
+    },
+    {
+      "type": "paragraph",
+      "text": "Gifts of fish pie to the king were a common tradition for various occasions. In a Lenten tradition, the town of Great Yarmouth was required to bake 100 herrings into two dozen pies and send them to the king. The prior of Llanthony, Gloucester, baked eels and carp into a pie as a gift to Henry VIII in 1530. In 1752, one was sent to the Prince of Wales. The tradition was also recorded during the reign of Queen Victoria."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Stargazy pie"
+    },
+    {
+      "type": "list",
+      "text": "Shepherd's pie, an unrelated meat-based dish which also uses potato instead of pastry"
+    },
+    {
+      "type": "list",
+      "text": "List of pies, tarts and flans"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Notes"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "list",
+      "text": "Murdoch (2004) Essential Seafood Cookbook Pies, casseroles and bakes, pp. 254–295. Murdoch Books. ISBN 9781740454124."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "How to cook perfect fish pie The Guardian, 27 January 2011."
+    },
+    {
+      "type": "list",
+      "text": "Recipes for luxury fish pie and fisherman's pie from the BBC Food website."
+    }
+  ],
+  "wikidataId": "Q3301394",
+  "enTitle": "Fish pie",
+  "entityDescription": "pie with the main ingredient being fish"
+}

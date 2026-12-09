@@ -1,0 +1,57 @@
+{
+  "language": "en",
+  "title": "Chicken lollipop",
+  "revisionId": 1371145384,
+  "revisionAt": "2026-08-24T21:28:28Z",
+  "url": "https://en.wikipedia.org/wiki/Chicken_lollipop",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:08:20.304Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Chicken lollipop is a popular Indian fried chicken appetiser. Chicken lollipop is essentially a frenched chicken winglet, wherein the meat is cut loose from the bone end and pushed down, creating a lollipop appearance."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Chicken lollipop is a popular Indian fried chicken appetiser. Chicken lollipop is essentially a frenched chicken winglet, wherein the meat is cut loose from the bone end and pushed down, creating a lollipop appearance."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Recipe"
+    },
+    {
+      "type": "paragraph",
+      "text": "Recipes vary at different restaurants. However, many start by using the middle segment of the chicken wing or thigh. The middle segment has one of the two bones removed, and the flesh on the segments is pushed to one end of the bone. These are then coated in a spicy red batter whose main ingredients include red chili powder, and turmeric. The coated chicken is then marinated for a couple of hours. The marinated chicken is usually deep fried in oil, but another choice is baking the chicken. The exposed bone is sometimes wrapped in aluminum foil. In a variation named Drums of Heaven, the fried lollipops are tossed in a sweet and spicy sauce."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of hors d'oeuvre"
+    },
+    {
+      "type": "list",
+      "text": "Buffalo wing"
+    },
+    {
+      "type": "list",
+      "text": "Swiss wing"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q2918182",
+  "enTitle": "Chicken lollipop",
+  "entityDescription": "fried chicken appetizer from Indo-Chinese cuisine"
+}

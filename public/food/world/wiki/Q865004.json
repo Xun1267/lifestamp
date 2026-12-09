@@ -1,0 +1,37 @@
+{
+  "language": "zh",
+  "title": "塔吉鍋",
+  "revisionId": 94933601,
+  "revisionAt": "2026-10-11T05:01:38Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%A1%94%E5%90%89%E9%8D%8B",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:05:37.078Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "塔吉锅（Tajine或Tagine），又译尖盖锅烩肉，是一种北非菜式。它以所使用的容器命名，这种容器可以保持菜肴的水分。用这种容器制作的菜包括鸡肉、羊肉、鱼等，用姜、孜然等调味。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "塔吉锅（Tajine或Tagine），又译尖盖锅烩肉，是一种北非菜式。它以所使用的容器命名，这种容器可以保持菜肴的水分。用这种容器制作的菜包括鸡肉、羊肉、鱼等，用姜、孜然等调味。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考文献"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部链接"
+    }
+  ],
+  "wikidataId": "Q865004",
+  "zhTitle": "塔吉鍋",
+  "enTitle": "Tagine",
+  "entityDescription": "塔吉锅"
+}

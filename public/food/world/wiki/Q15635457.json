@@ -1,0 +1,62 @@
+{
+  "language": "en",
+  "title": "Kačamak",
+  "revisionId": 1384597975,
+  "revisionAt": "2026-11-09T01:55:19Z",
+  "url": "https://en.wikipedia.org/wiki/Ka%C4%8Damak",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:13:29.542Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Kačamak is a kind of maize porridge made in parts of Western Asia and Southeastern Europe. Its name is derived from the Turkish word kaçamak, meaning 'escapade'."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Kačamak is a kind of maize porridge made in parts of Western Asia and Southeastern Europe. Its name is derived from the Turkish word kaçamak, meaning 'escapade'."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "History"
+    },
+    {
+      "type": "paragraph",
+      "text": "The dish is made of cornmeal. Potatoes, milk, white cheese, or kaymak are sometimes added. Similar to the Abkhazian abısta, Adyghe mamıs, Italian polenta and Romanian mămăligă, it is prepared by boiling cornmeal and then mashing it while the pot is still on the stove. It was once regarded as a poor man's food, but now is widely eaten, including in restaurants."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Serving"
+    },
+    {
+      "type": "paragraph",
+      "text": "In Bulgaria, kačamak is traditionally served with heated lard or sunflower oil with small amounts of browned paprika or hot pepper. Often cracklings or sirene are added."
+    },
+    {
+      "type": "paragraph",
+      "text": "In Montenegro, Albania, and Bosnia and Herzegovina, kačamak is also prepared with crushed potatoes and cheese until a thick mass is formed."
+    },
+    {
+      "type": "paragraph",
+      "text": "In Central Serbia, kačamak is prepared with finer grains of white cornmeal, served with white cheese and kajmak. It is usually served with minced meat roasted in butter, boiled grape juice, milk, plain yogurt, honey, sour cream, or sometimes with bacon."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Gallery"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q15635457",
+  "enTitle": "Kačamak",
+  "entityDescription": "traditional dish in the Balkan countries and Turkey"
+}

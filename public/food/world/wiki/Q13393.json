@@ -1,0 +1,53 @@
+{
+  "language": "zh",
+  "title": "御握",
+  "revisionId": 95982750,
+  "revisionAt": "2026-12-04T21:27:14Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%BE%A1%E6%8F%A1",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:06:48.553Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "御握（日语：御握り／おにぎり，罗马化：Onigiri），别称御结、握饭、御饭团、日式饭团或三角饭团等，是日本料理中将白饭捏成三角形或圆柱状的米饭团，外侧通常会用海苔包住，和以醋饭制成的寿司不同。御握中经常会加入梅子、腌制三文鱼、鲣鱼干、海带和明太子等酸咸味道的食物以利于保存。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "御握（日语：御握り／おにぎり，罗马化：Onigiri），别称御结、握饭、御饭团、日式饭团或三角饭团等，是日本料理中将白饭捏成三角形或圆柱状的米饭团，外侧通常会用海苔包住，和以醋饭制成的寿司不同。御握中经常会加入梅子、腌制三文鱼、鲣鱼干、海带和明太子等酸咸味道的食物以利于保存。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "徒手进食"
+    },
+    {
+      "type": "list",
+      "text": "老鼠与饭团"
+    },
+    {
+      "type": "list",
+      "text": "米汉堡"
+    },
+    {
+      "type": "list",
+      "text": "日本国道 — 日本国道标志的形状为倒三角形，因此也被称为“おにぎり”。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q13393",
+  "zhTitle": "御握",
+  "enTitle": "Onigiri",
+  "entityDescription": "日餐中将白饭捏成三角形或圆柱状的米饭团"
+}

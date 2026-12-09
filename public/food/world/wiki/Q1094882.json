@@ -1,0 +1,58 @@
+{
+  "language": "zh",
+  "title": "周打蜆湯",
+  "revisionId": 94537227,
+  "revisionAt": "2026-09-24T15:21:20Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%91%A8%E6%89%93%E8%9C%86%E6%B9%AF",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:05:46.276Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "蛤肉汤（英语：Clam chowder）是美国的一种巧达浓汤，主要材料为蛤蜊，配料主要有马铃薯、洋葱等，奶油和番茄的使用则因版本而异。蛤肉汤主要有两个版本，其中一个发源于美国新英格兰地区，其特点是加入大量奶油，具有浓厚的奶油味，并以其最早流行的地区而被命名为新英格兰蛤肉汤。另一个版本最初出现在美国纽约曼哈顿的渔市场，这种蛤肉汤主要以番茄及胡萝卜与蚬肉烹调而成，因为番茄的加入而呈现红色，并且名为曼哈顿蛤肉汤。在美国习惯上蛤肉汤会和面包一起食用。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "蛤肉汤（英语：Clam chowder）是美国的一种巧达浓汤，主要材料为蛤蜊，配料主要有马铃薯、洋葱等，奶油和番茄的使用则因版本而异。蛤肉汤主要有两个版本，其中一个发源于美国新英格兰地区，其特点是加入大量奶油，具有浓厚的奶油味，并以其最早流行的地区而被命名为新英格兰蛤肉汤。另一个版本最初出现在美国纽约曼哈顿的渔市场，这种蛤肉汤主要以番茄及胡萝卜与蚬肉烹调而成，因为番茄的加入而呈现红色，并且名为曼哈顿蛤肉汤。在美国习惯上蛤肉汤会和面包一起食用。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "相关条目"
+    },
+    {
+      "type": "list",
+      "text": "蛤蜊\n蛤蜊蘸酱"
+    },
+    {
+      "type": "list",
+      "text": "法式浓汤"
+    },
+    {
+      "type": "list",
+      "text": "奶油蘑菇汤"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考文献"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部链接"
+    },
+    {
+      "type": "paragraph",
+      "text": "维基共享资源上的相关多媒体资源：蛤肉汤"
+    }
+  ],
+  "wikidataId": "Q1094882",
+  "zhTitle": "周打蜆湯",
+  "enTitle": "Clam chowder",
+  "entityDescription": "chowders containing clams and broth"
+}

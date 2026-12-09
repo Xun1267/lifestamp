@@ -1,0 +1,63 @@
+{
+  "language": "zh",
+  "title": "卡查普里",
+  "revisionId": 94209365,
+  "revisionAt": "2026-09-05T20:59:06Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E6%9F%A5%E6%99%AE%E9%87%8C",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:05:15.235Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "卡查普里（格鲁吉亚语：ხაჭაპური，罗马化：Khachʼapʼuri）是格鲁吉亚饮食中的一种烤饼，亦是当地最普遍的主食，其做法是在发酵过的的面饼上加入奶酪和鸡蛋等食材。据2009年的一份调查，88%的格鲁吉亚人喜欢卡查普里超过比萨。卡查普里在男性和老人中人气更高。卡查普里作为格鲁吉亚的主食，其价格被用来监控格鲁吉亚的通货膨胀情况。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "卡查普里（格鲁吉亚语：ხაჭაპური，罗马化：Khachʼapʼuri）是格鲁吉亚饮食中的一种烤饼，亦是当地最普遍的主食，其做法是在发酵过的的面饼上加入奶酪和鸡蛋等食材。据2009年的一份调查，88%的格鲁吉亚人喜欢卡查普里超过比萨。卡查普里在男性和老人中人气更高。卡查普里作为格鲁吉亚的主食，其价格被用来监控格鲁吉亚的通货膨胀情况。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部链接"
+    },
+    {
+      "type": "list",
+      "text": "Recipe at RecipeSource（页面存档备份，存于互联网档案馆）"
+    },
+    {
+      "type": "list",
+      "text": "Recipe at Gourmet（页面存档备份，存于互联网档案馆）"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部链接"
+    },
+    {
+      "type": "list",
+      "text": "Recipe at RecipeSource（页面存档备份，存于互联网档案馆）"
+    },
+    {
+      "type": "list",
+      "text": "Recipe at Gourmet（页面存档备份，存于互联网档案馆）"
+    }
+  ],
+  "wikidataId": "Q279575",
+  "zhTitle": "卡查普里",
+  "enTitle": "Khachapuri",
+  "entityDescription": "traditional Georgian dish of cheese-filled bread"
+}

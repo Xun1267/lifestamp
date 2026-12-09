@@ -1,0 +1,125 @@
+{
+  "language": "zh",
+  "title": "韓式炸雞",
+  "revisionId": 93228910,
+  "revisionAt": "2026-06-28T04:00:21Z",
+  "url": "https://zh.wikipedia.org/wiki/%E9%9F%93%E5%BC%8F%E7%82%B8%E9%9B%9E",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:06:27.369Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "韩式炸鸡（韩语：후라이드 치킨，罗马化：huraideu chikin，韩语中亦常简称为치킨，Chikin）即韩国风味的炸鸡，既可以是快餐店、餐厅和酒吧的主菜，也可作为零食。中文里所称的韩式炸鸡通常是辣酱炸鸡（韩语：양념치킨／藥念 치킨，罗马化：Yangnyeom chikin），实际上还有其他口味，有原味、酱油味、烧烤味、大蒜味、葱丝味和蜂蜜黄油味等。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "韩式炸鸡（韩语：후라이드 치킨，罗马化：huraideu chikin，韩语中亦常简称为치킨，Chikin）即韩国风味的炸鸡，既可以是快餐店、餐厅和酒吧的主菜，也可作为零食。中文里所称的韩式炸鸡通常是辣酱炸鸡（韩语：양념치킨／藥念 치킨，罗马化：Yangnyeom chikin），实际上还有其他口味，有原味、酱油味、烧烤味、大蒜味、葱丝味和蜂蜜黄油味等。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "特点"
+    },
+    {
+      "type": "paragraph",
+      "text": "韩式炸鸡在做法上有着独到之处。首先，韩式炸鸡在炸之前要进行腌泡。其次，韩式炸鸡要炸两遍，因此比普通炸鸡要脆，含油量要低。最后，韩式炸鸡在第二次炸的时候使用特制韩式炸鸡配料。与普通快餐店不同，韩式炸鸡店里的炸鸡都是现点现做的，而不是像普通炸鸡那样事先做好，因此至少要等待20分钟才能吃到。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "韩剧引发的热潮"
+    },
+    {
+      "type": "paragraph",
+      "text": "韩式炸鸡一般与啤酒一起搭配食用。随着韩剧《来自星星的你》兴起风潮，炸鸡和啤酒成为最新流行语：“下雪了，怎么能没有炸鸡和啤酒呢？”这台词为韩国添加了一个新的标签，所以到韩国品尝真正炸鸡和啤酒也被游客们列入必食清单中，同时也使得该剧播放地的韩式炸鸡店的生意异常兴隆。据统计韩国鸡只的消耗量达到了每年6亿只、每天27万只。炸鸡店也成为了人们聚会、观看竞赛等主要场所。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "种类"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "调味方式"
+    },
+    {
+      "type": "list",
+      "text": "韩式炸鸡 (후라이드 치킨) – 原味炸鸡。"
+    },
+    {
+      "type": "list",
+      "text": "辣酱炸鸡 (韩语：양념 치킨／藥念 치킨) – 炸鸡涂上以韩式辣酱为基底的甜辣酱。"
+    },
+    {
+      "type": "list",
+      "text": "半半炸鸡 (韩语：반반／半半) – 通常指一半原味一半辣酱炸鸡。"
+    },
+    {
+      "type": "list",
+      "text": "酱味炸鸡(간장 치킨) – 炸鸡涂上以酱油为基底的酱料，通常带有大蒜味。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "韩国品牌"
+    },
+    {
+      "type": "list",
+      "text": "bb.q CHICKEN，曾在韩剧孤单又灿烂的神－鬼怪和爱的迫降中出现。"
+    },
+    {
+      "type": "list",
+      "text": "BHC炸鸡"
+    },
+    {
+      "type": "list",
+      "text": "本村炸鸡"
+    },
+    {
+      "type": "list",
+      "text": "Dasarang (다사랑)"
+    },
+    {
+      "type": "list",
+      "text": "Goobne Chicken (굽네치킨)"
+    },
+    {
+      "type": "list",
+      "text": "桥村(교촌)"
+    },
+    {
+      "type": "list",
+      "text": "Mexicana炸鸡 (멕시카나)"
+    },
+    {
+      "type": "list",
+      "text": "Nene Chicken (네네치킨)"
+    },
+    {
+      "type": "list",
+      "text": "Norang Tongdak (노랑통닭)"
+    },
+    {
+      "type": "list",
+      "text": "Puradak (푸라닭)"
+    },
+    {
+      "type": "list",
+      "text": "Gcova Chicken (지코바치킨)"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q626723",
+  "zhTitle": "韓式炸雞",
+  "enTitle": "Korean fried chicken",
+  "entityDescription": "fried chicken dishes created in South Korea"
+}

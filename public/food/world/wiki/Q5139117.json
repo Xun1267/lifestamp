@@ -1,0 +1,77 @@
+{
+  "language": "en",
+  "title": "Cocada amarela",
+  "revisionId": 1272315156,
+  "revisionAt": "2025-01-28T01:46:01Z",
+  "url": "https://en.wikipedia.org/wiki/Cocada_amarela",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T12:39:38.935Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Cocada Amarela is a traditional Angolan dessert made from eggs and coconut. It has a distinctive yellow colour due to the large quantity of eggs used. The name, Cocada Amarela, literally means yellow Cocada."
+    },
+    {
+      "type": "paragraph",
+      "text": "Due to Angola's colonial history, Cocada Amarela is highly influenced by Portuguese pastries, which are known for their large quantities of egg yellow in traditional recipes."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Cocada Amarela is a traditional Angolan dessert made from eggs and coconut. It has a distinctive yellow colour due to the large quantity of eggs used. The name, Cocada Amarela, literally means yellow Cocada."
+    },
+    {
+      "type": "paragraph",
+      "text": "Due to Angola's colonial history, Cocada Amarela is highly influenced by Portuguese pastries, which are known for their large quantities of egg yellow in traditional recipes."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Ingredients"
+    },
+    {
+      "type": "list",
+      "text": "Grated coconut"
+    },
+    {
+      "type": "list",
+      "text": "Salt"
+    },
+    {
+      "type": "list",
+      "text": "Water"
+    },
+    {
+      "type": "list",
+      "text": "Sugar"
+    },
+    {
+      "type": "list",
+      "text": "Egg"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of African dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of desserts"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q5139117",
+  "enTitle": "Cocada amarela",
+  "entityDescription": "Angola Dish"
+}

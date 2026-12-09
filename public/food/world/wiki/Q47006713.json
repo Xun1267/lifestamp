@@ -1,0 +1,67 @@
+{
+  "language": "en",
+  "title": "Rosti",
+  "revisionId": 1370553276,
+  "revisionAt": "2026-08-21T20:17:49Z",
+  "url": "https://en.wikipedia.org/wiki/Rosti",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:09:19.890Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Rosti is a surname. Notable people with the surname include:"
+    },
+    {
+      "type": "list",
+      "text": "Stephan Rosti (1891–1964), Egyptian actor and film director"
+    },
+    {
+      "type": "list",
+      "text": "Vicky Rosti (born 1958), Finnish singer of popular music"
+    },
+    {
+      "type": "list",
+      "text": "Shawn Rosti (born 1973), Senior Engineering Manager"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Rosti is a surname. Notable people with the surname include:"
+    },
+    {
+      "type": "list",
+      "text": "Stephan Rosti (1891–1964), Egyptian actor and film director"
+    },
+    {
+      "type": "list",
+      "text": "Vicky Rosti (born 1958), Finnish singer of popular music"
+    },
+    {
+      "type": "list",
+      "text": "Shawn Rosti (born 1973), Senior Engineering Manager"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Rösti (disambiguation)"
+    },
+    {
+      "type": "list",
+      "text": "Rostipollos, restaurant franchise"
+    },
+    {
+      "type": "list",
+      "text": "Roti"
+    }
+  ],
+  "wikidataId": "Q47006713",
+  "enTitle": "Rosti",
+  "entityDescription": "姓氏 (Rosti)"
+}

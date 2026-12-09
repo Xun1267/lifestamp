@@ -1,0 +1,53 @@
+{
+  "language": "en",
+  "title": "Niter kibbeh",
+  "revisionId": 1380477382,
+  "revisionAt": "2026-10-15T23:20:05Z",
+  "url": "https://en.wikipedia.org/wiki/Niter_kibbeh",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:12:34.132Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Niter kibbeh, or niter qibe (Amharic: ንጥር ቅቤ, romanized: nət'ər qəbe), also called tesmi (in Tigrinya), is a seasoned, clarified butter used in Ethiopian and Eritrean cuisine and of Indian origin. Its preparation is similar to that of ghee, but niter kibbeh is simmered with spices such as besobela (known as Ethiopian sacred basil),  koseret, fenugreek, cumin, coriander, turmeric, Ethiopian cardamom (korarima), cinnamon, or nutmeg before straining, imparting a distinct, spicy aroma.  The version using  vegetable oil instead of butter is called yeqimem zeyet."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Niter kibbeh, or niter qibe (Amharic: ንጥር ቅቤ, romanized: nət'ər qəbe), also called tesmi (in Tigrinya), is a seasoned, clarified butter used in Ethiopian and Eritrean cuisine and of Indian origin. Its preparation is similar to that of ghee, but niter kibbeh is simmered with spices such as besobela (known as Ethiopian sacred basil),  koseret, fenugreek, cumin, coriander, turmeric, Ethiopian cardamom (korarima), cinnamon, or nutmeg before straining, imparting a distinct, spicy aroma.  The version using  vegetable oil instead of butter is called yeqimem zeyet."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of Ethiopian dishes and foods"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Niter kibbeh recipe"
+    },
+    {
+      "type": "list",
+      "text": "Authentic Niter Kibbeh (Ethiopian Spiced Clarified Butter) recipe"
+    }
+  ],
+  "wikidataId": "Q2697883",
+  "enTitle": "Niter kibbeh",
+  "entityDescription": "seasoned clarified butter used in Ethiopian and Eritrean cuisine"
+}

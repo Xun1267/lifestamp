@@ -1,0 +1,79 @@
+{
+  "language": "zh",
+  "title": "西班牙馬鈴薯烘蛋",
+  "revisionId": 94750008,
+  "revisionAt": "2026-10-04T10:01:36Z",
+  "url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E7%8F%AD%E7%89%99%E9%A6%AC%E9%88%B4%E8%96%AF%E7%83%98%E8%9B%8B",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:11:40.494Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "西班牙马铃薯烘蛋，又称西班牙马铃薯蛋饼、西班牙土豆饼、土豆煎蛋饼、土豆鸡蛋饼、鸡蛋土豆饼等（西班牙语：tortilla de patatas, tortilla española, tortilla de papas），是西班牙经典的家常料理。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "西班牙马铃薯烘蛋，又称西班牙马铃薯蛋饼、西班牙土豆饼、土豆煎蛋饼、土豆鸡蛋饼、鸡蛋土豆饼等（西班牙语：tortilla de patatas, tortilla española, tortilla de papas），是西班牙经典的家常料理。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "历史"
+    },
+    {
+      "type": "paragraph",
+      "text": "西印度编年史记载，1510年代时，西班牙殖民开发者及阿兹特克人已经知道烘蛋料理的存在，当时用不同鸟类的蛋来制作，不过尚未有更充分的证据支持。"
+    },
+    {
+      "type": "paragraph",
+      "text": "关于西班牙烘蛋的起源众说纷纭，一派主张马铃薯烘蛋起源于1835年内战期间，是巴斯克将军为处理部队伙食而开发出来的，另一派则主张1798年有证据显示烘蛋已出现于塞雷纳新镇。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "地域差异"
+    },
+    {
+      "type": "paragraph",
+      "text": "西班牙各地的马铃薯烘蛋各有不同，如加泰罗尼亚人加入茄子和菠菜，而巴斯克人则加入大西洋鳕鱼或金枪鱼，而在中部卡斯蒂利亚，则常加上豌豆、红椒、红椒肠等，或以其中一样食材替代番茄。"
+    },
+    {
+      "type": "paragraph",
+      "text": "蛋饼的厚度从3公分到10公分不等。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "主要材料"
+    },
+    {
+      "type": "list",
+      "text": "马铃薯"
+    },
+    {
+      "type": "list",
+      "text": "鸡蛋"
+    },
+    {
+      "type": "list",
+      "text": "橄榄油"
+    },
+    {
+      "type": "list",
+      "text": "洋葱"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考来源"
+    }
+  ],
+  "wikidataId": "Q281751",
+  "zhTitle": "西班牙馬鈴薯烘蛋",
+  "enTitle": "Spanish omelette",
+  "entityDescription": "egg, potato and onion dish ."
+}

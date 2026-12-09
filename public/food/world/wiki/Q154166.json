@@ -1,0 +1,75 @@
+{
+  "language": "zh",
+  "title": "德式酸菜",
+  "revisionId": 95537109,
+  "revisionAt": "2026-11-11T21:46:52Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%BC%8F%E9%85%B8%E8%8F%9C",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:10:49.240Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "德式酸菜（德语：Sauerkraut；/ˈsaʊərkraʊt/；德语发音：[ˈzaʊ.ɐˌkʁaʊt] ）是德国的传统食品，用高丽菜腌制。现常见于德国和美国的威斯康星州。常用于搭配肉类产品如香肠或德国猪脚，也常被用来制作鲁宾三明治。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "德式酸菜（德语：Sauerkraut；/ˈsaʊərkraʊt/；德语发音：[ˈzaʊ.ɐˌkʁaʊt] ）是德国的传统食品，用高丽菜腌制。现常见于德国和美国的威斯康星州。常用于搭配肉类产品如香肠或德国猪脚，也常被用来制作鲁宾三明治。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "历史"
+    },
+    {
+      "type": "paragraph",
+      "text": "公元一世纪的古罗马时代就有食用此发酵类蔬菜的纪录，罗马作家老加图在他的著作《农业论》中就提到用盐来腌白菜和萝卜，加以保存。"
+    },
+    {
+      "type": "paragraph",
+      "text": "虽然德国酸菜有“德国”两字，但起源未必是德国。有人认为是蒙古人成吉思汗引入到欧洲的，其他讲法还有作法起源于中国由鞑靼人引入到欧洲并经过改良。它于16世纪到18世纪之间在东欧和日耳曼菜肴里扎根，但也传到了其他国家，包括法国（在法国则叫“choucroute”，意即“酸菜”）。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "东北酸菜"
+    },
+    {
+      "type": "list",
+      "text": "韩国泡菜"
+    },
+    {
+      "type": "list",
+      "text": "鲁宾三明治"
+    },
+    {
+      "type": "list",
+      "text": "德国猪脚"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "连结"
+    },
+    {
+      "type": "list",
+      "text": "RichCat 山羊居: Kraut 德国酸菜 （页面存档备份，存于互联网档案馆）"
+    }
+  ],
+  "wikidataId": "Q154166",
+  "zhTitle": "德式酸菜",
+  "enTitle": "Sauerkraut",
+  "entityDescription": "cabbage that has been fermented by various lactic acid bacteria"
+}

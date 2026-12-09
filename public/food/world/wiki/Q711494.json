@@ -1,0 +1,66 @@
+{
+  "language": "zh",
+  "title": "酸辣湯",
+  "revisionId": 84941746,
+  "revisionAt": "2024-11-12T02:02:15Z",
+  "url": "https://zh.wikipedia.org/wiki/%E9%85%B8%E8%BE%A3%E6%B9%AF",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:06:16.253Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "酸辣汤，是起源于中国的食品，也是开胃食品之一。台湾亦常见于面食或水饺锅贴店贩卖。"
+    },
+    {
+      "type": "paragraph",
+      "text": "酸辣汤常见主要食材有笋、冬菇、肉丝、蛋花、木耳、猪红、豆腐。以太白粉勾芡，并以黑醋、胡椒粉、或干辣椒与麻油调味，传到台湾则是加入了猪血条。。有人相信酸辣汤具有醒酒的功效。"
+    },
+    {
+      "type": "paragraph",
+      "text": "不同的国家也有不同类型的酸辣汤，例如泰式酸辣汤。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "酸辣汤，是起源于中国的食品，也是开胃食品之一。台湾亦常见于面食或水饺锅贴店贩卖。"
+    },
+    {
+      "type": "paragraph",
+      "text": "酸辣汤常见主要食材有笋、冬菇、肉丝、蛋花、木耳、猪红、豆腐。以太白粉勾芡，并以黑醋、胡椒粉、或干辣椒与麻油调味，传到台湾则是加入了猪血条。。有人相信酸辣汤具有醒酒的功效。"
+    },
+    {
+      "type": "paragraph",
+      "text": "不同的国家也有不同类型的酸辣汤，例如泰式酸辣汤。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "胡辣汤"
+    },
+    {
+      "type": "list",
+      "text": "杂拌汤"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考文献"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部链接"
+    }
+  ],
+  "wikidataId": "Q711494",
+  "zhTitle": "酸辣湯",
+  "enTitle": "Hot and sour soup",
+  "entityDescription": "sour soup of Chinese cuisine"
+}

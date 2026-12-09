@@ -1,0 +1,41 @@
+{
+  "language": "zh",
+  "title": "芬兰鲑鱼汤",
+  "revisionId": 91363958,
+  "revisionAt": "2026-02-02T07:03:52Z",
+  "url": "https://zh.wikipedia.org/wiki/%E8%8A%AC%E5%85%B0%E9%B2%91%E9%B1%BC%E6%B1%A4",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:10:45.407Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "芬兰鲑鱼汤（芬兰语：lohikeitto, 瑞典语：laxsoppa），亦称芬兰三文鱼汤，是芬兰和其他北欧国家的一道常见菜肴，由鲑鱼片、马铃薯、胡萝卜和韭葱搭配而成。 可用新鲜莳萝、多香果粉、盐和黑胡椒调味。汤由奶油或全脂牛奶配成，使其成为具有奶油风味的巧达浓汤。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "芬兰鲑鱼汤（芬兰语：lohikeitto, 瑞典语：laxsoppa），亦称芬兰三文鱼汤，是芬兰和其他北欧国家的一道常见菜肴，由鲑鱼片、马铃薯、胡萝卜和韭葱搭配而成。 可用新鲜莳萝、多香果粉、盐和黑胡椒调味。汤由奶油或全脂牛奶配成，使其成为具有奶油风味的巧达浓汤。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "另见"
+    },
+    {
+      "type": "list",
+      "text": "芬兰饮食"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q1420442",
+  "zhTitle": "芬兰鲑鱼汤",
+  "enTitle": "Lohikeitto",
+  "entityDescription": "fish soup"
+}

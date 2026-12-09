@@ -1,0 +1,32 @@
+{
+  "language": "zh",
+  "title": "馬庫魯巴",
+  "revisionId": 96013668,
+  "revisionAt": "2026-12-07T09:54:11Z",
+  "url": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E5%BA%AB%E9%AD%AF%E5%B7%B4",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:10:59.144Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "马库鲁巴（ 阿拉伯语：مقلوبة 英语：Maqluba）是中东米食料理，叙利亚 、 盛行于伊拉克 、巴林、科威特、巴勒斯坦和约旦等国家。作法是将所有食材分层放至于锅中，内容物包括各式蔬菜（番茄，马铃薯，花椰菜和茄子），及肉类（鸡肉或羊肉）。最后将锅子上下颠倒倒出，使其看起来就像是层状蛋糕，故“马库鲁巴”原意为上下颠倒。食用时佐以酸奶或切碎的番茄，黄瓜，欧芹和柠檬汁与芝麻酱。通常食用于聚会或庆典。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "马库鲁巴（ 阿拉伯语：مقلوبة 英语：Maqluba）是中东米食料理，叙利亚 、 盛行于伊拉克 、巴林、科威特、巴勒斯坦和约旦等国家。作法是将所有食材分层放至于锅中，内容物包括各式蔬菜（番茄，马铃薯，花椰菜和茄子），及肉类（鸡肉或羊肉）。最后将锅子上下颠倒倒出，使其看起来就像是层状蛋糕，故“马库鲁巴”原意为上下颠倒。食用时佐以酸奶或切碎的番茄，黄瓜，欧芹和柠檬汁与芝麻酱。通常食用于聚会或庆典。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q2474403",
+  "zhTitle": "馬庫魯巴",
+  "enTitle": "Maqluba",
+  "entityDescription": "traditional food in Palestine"
+}

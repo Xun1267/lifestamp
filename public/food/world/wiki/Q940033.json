@@ -1,0 +1,45 @@
+{
+  "language": "zh",
+  "title": "食用鲸皮",
+  "revisionId": 92851041,
+  "revisionAt": "2026-05-30T06:27:54Z",
+  "url": "https://zh.wikipedia.org/wiki/%E9%A3%9F%E7%94%A8%E9%B2%B8%E7%9A%AE",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:10:50.766Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "食用鲸皮（英语：Muktuk）是一种因纽特人的传统饮食，其原材料主要由鲸皮和鲸脂组成。通常情况下弓头鲸作为该食品的原料，有时也使用白鲸和一角鲸。它通常生吃，有时也可腌制、煮熟后食用。"
+    },
+    {
+      "type": "paragraph",
+      "text": "Muktuk是维生素 C 的良好来源，每100克含有高达38毫克的维生素C。也是维生素D的来源。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "食用鲸皮（英语：Muktuk）是一种因纽特人的传统饮食，其原材料主要由鲸皮和鲸脂组成。通常情况下弓头鲸作为该食品的原料，有时也使用白鲸和一角鲸。它通常生吃，有时也可腌制、煮熟后食用。"
+    },
+    {
+      "type": "paragraph",
+      "text": "Muktuk是维生素 C 的良好来源，每100克含有高达38毫克的维生素C。也是维生素D的来源。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部链接"
+    }
+  ],
+  "wikidataId": "Q940033",
+  "zhTitle": "食用鲸皮",
+  "enTitle": "Muktuk",
+  "entityDescription": "因纽特人饮食"
+}

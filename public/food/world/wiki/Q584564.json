@@ -1,0 +1,96 @@
+{
+  "language": "zh",
+  "title": "斑點布丁",
+  "revisionId": 95722442,
+  "revisionAt": "2026-11-20T15:18:12Z",
+  "url": "https://zh.wikipedia.org/wiki/%E6%96%91%E9%BB%9E%E5%B8%83%E4%B8%81",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:07:34.984Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "斑点布丁（Spotted dick）是一种传统的英国蒸布丁甜点，传统以板油与果干（以桑特醋栗或葡萄为主）为原料，并配上卡士达食用。"
+    },
+    {
+      "type": "paragraph",
+      "text": "部分非传统的食谱会以如奶油等其他油类取代板油、或添加鸡蛋使其口味接近海绵布丁或蛋糕。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "斑点布丁（Spotted dick）是一种传统的英国蒸布丁甜点，传统以板油与果干（以桑特醋栗或葡萄为主）为原料，并配上卡士达食用。"
+    },
+    {
+      "type": "paragraph",
+      "text": "部分非传统的食谱会以如奶油等其他油类取代板油、或添加鸡蛋使其口味接近海绵布丁或蛋糕。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "名称由来"
+    },
+    {
+      "type": "paragraph",
+      "text": "名称中的“斑点”与其包含水果干的外观有关，而当地俚语中常以“Dick”与“Dog”代指布丁，因其与面团的“Dough”来自相同的语源。"
+    },
+    {
+      "type": "paragraph",
+      "text": "在19世纪末的英国哈德斯菲尔德所留存的词汇表内写到：“Dick，无添加配料的布丁，配上Treacle（一种糖蜜）者则称为treacle dick”。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "历史"
+    },
+    {
+      "type": "paragraph",
+      "text": "这道料理最初于阿里克谢·索耶于1849年的著作《The modern Housewife or ménagère》中提及，其中写道：“果干靠枕（Plum Bolster），又称斑点布丁（Spotted Dick）－将两磅的面糊擀开，再加入士麦那产的葡萄干混匀”。"
+    },
+    {
+      "type": "paragraph",
+      "text": "另一种称呼“Spotted dog”则于1855年首次出现于C.M. Smith的著作《Working-men's Way in the World》，其中被描述为“口感非常粗糙的圣诞布丁”（Very marly species of plum-pudding），这个名字与“铁路蛋糕”（Railway cake）在爱尔兰被普遍使用，不过当地的作法更接近加了桑特醋栗的苏打面包。"
+    },
+    {
+      "type": "paragraph",
+      "text": "在1982年的《帕尔默尔报》中写道“基尔伯恩姊妹（the Kilburn Sisters）每天以汤与斑点布丁喂饱数以百计的码头工人”。"
+    },
+    {
+      "type": "paragraph",
+      "text": "因为名称中的“Dick”容易使人联想到俚语中的“屌”，这道料理也经常被用于双关语的笑话中。据说西敏宫中的餐厅员工以“斑点理查”（Spotted Richard）称呼这道料理，以“避免引起骚动”。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "相关条目"
+    },
+    {
+      "type": "list",
+      "text": "破衣布丁（Clootie dumpling），一种类似的苏格兰传统布丁。"
+    },
+    {
+      "type": "list",
+      "text": "无花果袋装布丁（Figgy duff），一种纽芬兰的袋装布丁，类似无花果布丁。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部链接"
+    },
+    {
+      "type": "list",
+      "text": "Alexis Soyer于1849年撰写的斑点布丁食谱（英文）"
+    }
+  ],
+  "wikidataId": "Q584564",
+  "zhTitle": "斑點布丁",
+  "enTitle": "Spotted dick",
+  "entityDescription": "英國的蒸布丁甜點"
+}

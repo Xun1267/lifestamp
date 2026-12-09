@@ -1,0 +1,49 @@
+{
+  "language": "zh",
+  "title": "朝鮮蔥餅",
+  "revisionId": 95923719,
+  "revisionAt": "2026-11-30T11:32:05Z",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9C%9D%E9%AE%AE%E8%94%A5%E9%A4%85",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:06:54.864Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "朝鲜葱饼，又称为海鲜煎饼（韩语：파전，字义“葱煎”），是一种韩国的高人气美食，主要材料有面粉（밀가루）（庆尚道是朝鲜半岛的小麦主产地）、鸡蛋（계란）和葱（파），常加入海产（해물），成为有名的海鲜葱饼（韩语：해물파전），以首尔和釜山的最有名气。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "朝鲜葱饼，又称为海鲜煎饼（韩语：파전，字义“葱煎”），是一种韩国的高人气美食，主要材料有面粉（밀가루）（庆尚道是朝鲜半岛的小麦主产地）、鸡蛋（계란）和葱（파），常加入海产（해물），成为有名的海鲜葱饼（韩语：해물파전），以首尔和釜山的最有名气。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考文献"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "朝鲜绿豆饼"
+    },
+    {
+      "type": "list",
+      "text": "葱油饼"
+    },
+    {
+      "type": "list",
+      "text": "台湾葱饼"
+    }
+  ],
+  "wikidataId": "Q716464",
+  "zhTitle": "朝鮮蔥餅",
+  "enTitle": "Pajeon",
+  "entityDescription": "Korean scallion pancake"
+}

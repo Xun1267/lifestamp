@@ -1,0 +1,27 @@
+{
+  "language": "zh",
+  "title": "椪糖咖啡",
+  "revisionId": 89190408,
+  "revisionAt": "2025-09-18T13:06:39Z",
+  "url": "https://zh.wikipedia.org/wiki/%E6%A4%AA%E7%B3%96%E5%92%96%E5%95%A1",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:05:52.343Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "椪糖咖啡，又称手打咖啡或400次咖啡，是用即溶咖啡、食糖、热水搅拌而成的咖啡饮料。起源地为澳门一间老字号“汉记”，于韩国节目《新品上市  便利餐厅》由演员丁一宇带领观众走访，而在2019冠状病毒病疫情期间于韩国爆红，以韩式椪糖（달고나）称为“椪糖咖啡”（달고나 커피），不愿外出的人们在家里用手搅打400次咖啡制作成的影片开始流行。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "椪糖咖啡，又称手打咖啡或400次咖啡，是用即溶咖啡、食糖、热水搅拌而成的咖啡饮料。起源地为澳门一间老字号“汉记”，于韩国节目《新品上市  便利餐厅》由演员丁一宇带领观众走访，而在2019冠状病毒病疫情期间于韩国爆红，以韩式椪糖（달고나）称为“椪糖咖啡”（달고나 커피），不愿外出的人们在家里用手搅打400次咖啡制作成的影片开始流行。"
+    }
+  ],
+  "wikidataId": "Q89638559",
+  "zhTitle": "椪糖咖啡",
+  "enTitle": "Dalgona coffee",
+  "entityDescription": "drink made with whipped coffee, water and some sugar"
+}

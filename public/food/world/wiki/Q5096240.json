@@ -1,0 +1,70 @@
+{
+  "language": "en",
+  "title": "Chicken Francese",
+  "revisionId": 1291700022,
+  "revisionAt": "2025-05-22T21:18:13Z",
+  "url": "https://en.wikipedia.org/wiki/Chicken_Francese",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:08:18.762Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Chicken Francese, Chicken Française, Chicken Francois or Chicken French is an Italian-American dish of flour-dredged, egg-dipped, sautéed chicken cutlets with a lemon-butter and sherry or white wine sauce. The dish is popular in the region surrounding Rochester, New York, where it is known as Chicken French, to the point that some have suggested the dish be called Chicken Rochester."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Chicken Francese, Chicken Française, Chicken Francois or Chicken French is an Italian-American dish of flour-dredged, egg-dipped, sautéed chicken cutlets with a lemon-butter and sherry or white wine sauce. The dish is popular in the region surrounding Rochester, New York, where it is known as Chicken French, to the point that some have suggested the dish be called Chicken Rochester."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Origin"
+    },
+    {
+      "type": "paragraph",
+      "text": "Despite being such a well-known dish in Italian-American culture, francese is not a classical dish or sauce. There are no written recipes that mark the origin of this dish. Veal piccata seems to be the closest match among Italian dishes."
+    },
+    {
+      "type": "paragraph",
+      "text": "John Mitzewich claims that the dish originated with first-generation Italian immigrants. Their recipe for veal francese (vitello francese) was altered by substituting chicken for the more expensive veal."
+    },
+    {
+      "type": "paragraph",
+      "text": "Democrat and Chronicle, a Rochester newspaper, instead claims that the dish is a recent invention. The paper claims that a vitello francese appeared in New York City after World War II. Chefs Tony Mammano and Joe Cairo brought the dish to the Rochester region in the 1950s under the name \"Veal French\", after which the dish became popular. When consumers boycotted veal in the 1970s, area chefs like James Cianciola of the Brown Derby Restaurant successfully substituted chicken. Cianciola later published a cookbook on these \"French\" dishes."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Variations"
+    },
+    {
+      "type": "paragraph",
+      "text": "Artichokes French is a common variation using artichoke hearts instead of chicken. Artichokes French is often served as an appetizer."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of chicken dishes"
+    },
+    {
+      "type": "list",
+      "text": "Italian-American cuisine"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q5096240",
+  "enTitle": "Chicken Francese",
+  "entityDescription": "italian-American dish"
+}

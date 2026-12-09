@@ -1,0 +1,117 @@
+{
+  "language": "en",
+  "title": "Ajiaco",
+  "revisionId": 1345641597,
+  "revisionAt": "2026-03-27T07:00:05Z",
+  "url": "https://en.wikipedia.org/wiki/Ajiaco",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T12:55:12.667Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Ajiaco (Spanish pronunciation: [aˈxjako]) is a soup common to Colombia, Cuba,  and Peru. Scholars have debated the origin of the dish. The dish is especially popular in the Colombian capital, Bogotá, being called ajiaco santafereño, where it is typically made with chicken, three varieties of potatoes, and the herb Galinsoga parviflora, known locally as guasca or guascas. In Cuba, ajiaco is prepared as a stew, while in Peru the dish is prepared with a number of regionally specific variations."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Ajiaco (Spanish pronunciation: [aˈxjako]) is a soup common to Colombia, Cuba,  and Peru. Scholars have debated the origin of the dish. The dish is especially popular in the Colombian capital, Bogotá, being called ajiaco santafereño, where it is typically made with chicken, three varieties of potatoes, and the herb Galinsoga parviflora, known locally as guasca or guascas. In Cuba, ajiaco is prepared as a stew, while in Peru the dish is prepared with a number of regionally specific variations."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "History"
+    },
+    {
+      "type": "paragraph",
+      "text": "The exact origin of this dish has been debated by scholars. In his book Lexicografia Antillana, former president of Cuba Alfredo Zayas y Alfonso stated that the word \"ajiaco\" derived from \"aji\", the native Taíno word for \"hot pepper.\" Cuban ethnologist Fernando Ortiz stated that ajiaco was a meal typical of the Taíno, and was an appropriate metaphor for Cuba being a melting pot. In the Cuban city of Camagüey, the San Juan festival begins with the making and serving of ajiaco. La Calle magazine of Cuba stated that the inhabitants of the village of Santa María de Puerto del Príncipe began the tradition of making ajiaco using their own cooking ingredients, donations from passersby, surplus from farmers, and surplus slave provisions. Ajiaco is believed to have become popular in Cuba during the 16th century, particularly among rural Cubans, although it was occasionally enjoyed by the upper class."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preparation"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Colombia"
+    },
+    {
+      "type": "paragraph",
+      "text": "In the Colombian capital of Bogotá, ajiaco is a popular dish typically made with chicken, three varieties of potatoes, and the Galinsoga parviflora herb, commonly referred to in Colombia as guasca or guascas, and in the U.S., where it is considered a weed, as gallant soldier. It can be garnished with capers, avocado slices, pieces of corn on the cob, or cream."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Cuba"
+    },
+    {
+      "type": "paragraph",
+      "text": "In Cuba, ajiaco is a hearty stew made from beef, pork, chicken, vegetables, and a variety of starchy roots and tubers classified as viandas."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Peru"
+    },
+    {
+      "type": "paragraph",
+      "text": "In Peru, ajiaco is a quite different dish of potatoes cooked with garlic, a mix of dried yellow and red chilies (aji mirasol and aji panca), hierba buena, and huacatay, generally accompanied by rice and stewed chicken or rabbit."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Chile"
+    },
+    {
+      "type": "paragraph",
+      "text": "In Chile, ajiaco is a food of northern origin, it contains beef, onion, carrot and paprika, garlic and colored chili, potatoes and seasonings, powdered rib broth and coriander/parsley."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of soups"
+    },
+    {
+      "type": "list",
+      "text": "List of potato dishes"
+    },
+    {
+      "type": "list",
+      "text": "Food portal"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Further reading"
+    },
+    {
+      "type": "list",
+      "text": "Kate Ryan (15 Mar 2023). \"Ajiaco: Chicken, corn and potato soup: A special soup cooked by an ambassador\". BBC World Table."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Media related to Ajiaco at Wikimedia Commons"
+    }
+  ],
+  "wikidataId": "Q412754",
+  "zhTitle": "阿西亚科",
+  "enTitle": "Ajiaco",
+  "entityDescription": "South American soup"
+}

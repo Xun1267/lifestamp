@@ -1,0 +1,49 @@
+{
+  "language": "zh",
+  "title": "純豆腐鍋",
+  "revisionId": 89185897,
+  "revisionAt": "2025-09-18T05:39:39Z",
+  "url": "https://zh.wikipedia.org/wiki/%E7%B4%94%E8%B1%86%E8%85%90%E9%8D%8B",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:11:39.061Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "纯豆腐锅（韩语：순두부찌개／순豆腐찌개，罗马化：sundubu-jjigae）是韩国一种锅类食品，由软豆腐、蔬菜、菇类、海鲜、猪肉和牛肉加上苦椒酱混合烹调而成。"
+    },
+    {
+      "type": "paragraph",
+      "text": "这道菜通常直接以锅上菜，在完成前加上一只生鸡蛋配白饭食用。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "纯豆腐锅（韩语：순두부찌개／순豆腐찌개，罗马化：sundubu-jjigae）是韩国一种锅类食品，由软豆腐、蔬菜、菇类、海鲜、猪肉和牛肉加上苦椒酱混合烹调而成。"
+    },
+    {
+      "type": "paragraph",
+      "text": "这道菜通常直接以锅上菜，在完成前加上一只生鸡蛋配白饭食用。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "历史"
+    },
+    {
+      "type": "paragraph",
+      "text": "这种食物在20世纪80年代第一次出现在美国洛杉矶，是由朝鲜民族移民带去美国。自BCD豆腐店在1996年于韩国城开张后，老板研发了加入不同肉类的豆腐锅，而令此食品出名起来。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考"
+    }
+  ],
+  "wikidataId": "Q909649",
+  "zhTitle": "純豆腐鍋",
+  "enTitle": "Sundubu-jjigae",
+  "entityDescription": "Korean soft tofu stew"
+}

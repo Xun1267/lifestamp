@@ -1,0 +1,53 @@
+{
+  "language": "zh",
+  "title": "贝涅饼",
+  "revisionId": 90416364,
+  "revisionAt": "2025-12-01T21:51:39Z",
+  "url": "https://zh.wikipedia.org/wiki/%E8%B4%9D%E6%B6%85%E9%A5%BC",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:05:22.452Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "贝涅饼（法语：Beignet）是一种古罗马无孔甜甜圈。它的弹性口感类似于油条。在美国，这种食品经常能在新奥尔良找到。不同口味的贝奈特饼（带有虾或小龙虾馅）也被当作是一道开胃菜。甜的贝奈特饼味道像牛利酥。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "贝涅饼（法语：Beignet）是一种古罗马无孔甜甜圈。它的弹性口感类似于油条。在美国，这种食品经常能在新奥尔良找到。不同口味的贝奈特饼（带有虾或小龙虾馅）也被当作是一道开胃菜。甜的贝奈特饼味道像牛利酥。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "沙翁"
+    },
+    {
+      "type": "list",
+      "text": "柏林果酱包"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考"
+    },
+    {
+      "type": "list",
+      "text": "Yves Thuriès, 法式点心, ISBN 0-471-28598-6"
+    },
+    {
+      "type": "list",
+      "text": "Rosana G Moreira et al, 油炸：基础和运用, ISBN 0-8342-1321-4"
+    }
+  ],
+  "wikidataId": "Q814709",
+  "zhTitle": "贝涅饼",
+  "enTitle": "Beignet",
+  "entityDescription": "pastry"
+}

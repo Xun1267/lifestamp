@@ -1,0 +1,54 @@
+{
+  "language": "zh",
+  "title": "焦糖牛奶醬",
+  "revisionId": 95985221,
+  "revisionAt": "2026-12-05T01:29:01Z",
+  "url": "https://zh.wikipedia.org/wiki/%E7%84%A6%E7%B3%96%E7%89%9B%E5%A5%B6%E9%86%AC",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:05:55.987Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "焦糖牛奶酱（西班牙语：dulce de leche 西班牙语：[ˈdulse ðe ˈletʃe]; 葡萄牙语：doce de leite 国际音标：[ˈdosi dʒi ˈlejtʃi]），是一种拉丁美洲甜点。该甜点使用加糖的牛奶加热后使其牛奶产生美拉德反应，并使这甜酱获得该有的色泽和焦糖的气味和质感。 Dulce de leche 在西班牙语为“牛奶的甜味”或“焦糖”。其他名称有:manjar (智利)、arequipe (危地马拉、委瑞内拉、部分哥伦比亚)、manjar blanco (秘鲁、哥伦比亚城市卡利)、和cajeta (墨西哥和古巴) 。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "焦糖牛奶酱（西班牙语：dulce de leche 西班牙语：[ˈdulse ðe ˈletʃe]; 葡萄牙语：doce de leite 国际音标：[ˈdosi dʒi ˈlejtʃi]），是一种拉丁美洲甜点。该甜点使用加糖的牛奶加热后使其牛奶产生美拉德反应，并使这甜酱获得该有的色泽和焦糖的气味和质感。 Dulce de leche 在西班牙语为“牛奶的甜味”或“焦糖”。其他名称有:manjar (智利)、arequipe (危地马拉、委瑞内拉、部分哥伦比亚)、manjar blanco (秘鲁、哥伦比亚城市卡利)、和cajeta (墨西哥和古巴) 。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "制作及用途"
+    },
+    {
+      "type": "paragraph",
+      "text": "最基本的食谱是使用小火慢慢 炖煮 牛奶和 糖，并且持续着搅拌。其他成分，如香草可以加进去来增加风味。牛奶里多余的水会蒸发掉，使的和混合物变黏稠；最终所得的焦糖牛奶酱通常是所使用的牛奶体积的六分之一。变换时出现在准备由两个组合共同的布朗宁的反应称为焦糖和 梅拉德的反应。"
+    },
+    {
+      "type": "paragraph",
+      "text": "自家做的焦糖牛奶酱有时是使用一罐个未打开的 炼奶，使他沸腾个两到三个小时 (或30至45分钟在一个 压力锅)，这方式特别常在是那些生活在不能随时买到此甜点的国家比较常见。使用这一种方法的成品，通常会比慢煮的还要甜。在炉子上使用这方法是非常危险的；如果罐头被煮干，可能会因为过热而爆炸。"
+    },
+    {
+      "type": "paragraph",
+      "text": "焦糖牛奶酱通常被使用在甜点上调味，例如蛋糕，吉拿棒，焦糖牛奶甜饼（特别是alfajor），华夫饼，奶油焦糖布丁（在西班牙和葡萄牙语的地区称为flan），以及 冰淇淋；它也是一个受欢迎的 可丽饼 (panqueques) 和 烤吐司抹酱，而法国的 甜奶布丁通常是跟 白起士一起搭配。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考文献"
+    }
+  ],
+  "wikidataId": "Q917761",
+  "zhTitle": "焦糖牛奶醬",
+  "enTitle": "Dulce de leche",
+  "entityDescription": "sweet confection"
+}

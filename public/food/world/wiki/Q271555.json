@@ -1,0 +1,67 @@
+{
+  "language": "zh",
+  "title": "印度香饭",
+  "revisionId": 95316302,
+  "revisionAt": "2026-10-28T10:44:34Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%BA%A6%E9%A6%99%E9%A5%AD",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T12:55:01.680Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "印度香饭或比尔亚尼（波斯语：بریانی，印地语：बिरयानी，罗马化：biryānī）这是一种起源于印度次大陆穆斯林的混合饭料理，以香料和米（通常是巴斯马蒂米）、肉、鱼、鸡蛋或蔬菜等混合制作而成。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "印度香饭或比尔亚尼（波斯语：بریانی，印地语：बिरयानी，罗马化：biryānī）这是一种起源于印度次大陆穆斯林的混合饭料理，以香料和米（通常是巴斯马蒂米）、肉、鱼、鸡蛋或蔬菜等混合制作而成。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "名称与历史"
+    },
+    {
+      "type": "paragraph",
+      "text": "关于印度香饭的起源，即使在本场的巴基斯坦也有多种说法。其中一种说法认为，“Biryani”这个名称源自指称此料理的波斯语“beriani”，经过语音转变后形成现在的名称。"
+    },
+    {
+      "type": "paragraph",
+      "text": "比较有力的说法是：波斯帝国（今伊朗）的抓饭随着伊斯兰教的传播向南亚扩张后，这道料理在印度的莫卧儿帝国时期逐渐发展成熟。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "配料"
+    },
+    {
+      "type": "paragraph",
+      "text": "印度/巴基斯坦香饭的美味来源于众多香料，包括酥油、白豆蔻、月桂叶、香菜和薄荷叶，北印度则是用丁香、胡荽、孜然、绿豆蔻、柠檬等。为了使香饭呈现金黄的色泽，需要加入食用色素或是姜黄或番红花。对于非素食主义者，香饭的主要原料可以是牛肉、鸡肉、羊肉、山羊肉和鲜虾，而印度素食香饭也很流行。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "各种印度香饭"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部链接"
+    },
+    {
+      "type": "list",
+      "text": "维基共享资源上的相关多媒体资源：印度香饭"
+    },
+    {
+      "type": "list",
+      "text": "维基教科书中有关印度香饭的食谱"
+    }
+  ],
+  "wikidataId": "Q271555",
+  "zhTitle": "印度香饭",
+  "enTitle": "Biryani",
+  "entityDescription": "rice dish from the Indian subcontinent"
+}

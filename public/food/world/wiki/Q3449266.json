@@ -1,0 +1,57 @@
+{
+  "language": "en",
+  "title": "Pašticada",
+  "revisionId": 1355888167,
+  "revisionAt": "2026-05-24T14:03:11Z",
+  "url": "https://en.wikipedia.org/wiki/Pa%C5%A1ticada",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:12:19.523Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Pašticada is a braised beef dish cooked in a fragrant sweet and sour sauce, popular in Croatia. It is often called Dalmatinska pašticada because it originates in Dalmatia, where it is served at festivities and gatherings. The meal requires long and meticulous preparation. The meat, usually a whole eye of round, is pierced and stuffed with garlic, cloves, carrot, celery, and bacon, and marinated in wine vinegar overnight. It is then seared and simmered with onions, parsley root, prunes, wine, broth or stock, and sweet prošek wine for several hours. The meat is cut into thick slices and additionally cooked in the resulting sauce."
+    },
+    {
+      "type": "paragraph",
+      "text": "Pašticada is usually served with gnocchi or homemade pasta."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Pašticada is a braised beef dish cooked in a fragrant sweet and sour sauce, popular in Croatia. It is often called Dalmatinska pašticada because it originates in Dalmatia, where it is served at festivities and gatherings. The meal requires long and meticulous preparation. The meat, usually a whole eye of round, is pierced and stuffed with garlic, cloves, carrot, celery, and bacon, and marinated in wine vinegar overnight. It is then seared and simmered with onions, parsley root, prunes, wine, broth or stock, and sweet prošek wine for several hours. The meat is cut into thick slices and additionally cooked in the resulting sauce."
+    },
+    {
+      "type": "paragraph",
+      "text": "Pašticada is usually served with gnocchi or homemade pasta."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "History"
+    },
+    {
+      "type": "paragraph",
+      "text": "The exact origins of pašticada remain somewhat elusive. According to one theory, its roots trace back to French cuisine, introduced during the Napoleonic conquest, during which Dalmatia was under French rule. A variation of pašticada called 'pastitsada'' is also found on the Greek island of Corfu, which was also conquered by the French in the 19th century. Interestingly, both Dalmatia and Corfu were once ruled by Venice, which adds another layer to the culinary exchange since alternartive hypothesis suggests connections to Italian culinary traditions, particularly the Veronese dish known as 'pastissáda de cavál', with its origins stemming from a blend of Venetian, Dalmatian, and ancient influences. The oldest known recipe for Dalmatian pašticada dates back to the fifteenth century and is documented in Dubrovnik."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Croatian cuisine"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q3449266",
+  "enTitle": "Pašticada",
+  "entityDescription": "Croatian braised beef dish"
+}

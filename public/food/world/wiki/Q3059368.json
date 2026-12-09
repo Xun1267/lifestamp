@@ -1,0 +1,75 @@
+{
+  "language": "zh",
+  "title": "伊頓混亂",
+  "revisionId": 93374543,
+  "revisionAt": "2026-07-08T23:55:05Z",
+  "url": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E9%A0%93%E6%B7%B7%E4%BA%82",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:02:58.044Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "伊顿混乱（英语：Eton mess）是一种传统的英式甜点，由草莓或其他浆果、蛋白酥皮和掼奶油混合而成。在1893年首次出现在文章记录中，被主要认定此食物起源于伊顿公学，并在伊顿公学与哈罗公学学生的年度板球比赛中首次亮相。伊顿混乱也会出现出现在哈罗公学的食堂中，因此也被称为哈罗混乱。"
+    },
+    {
+      "type": "paragraph",
+      "text": "Lancing mess是一种类似的甜点，并把草莓浆果换成香蕉，这样甜点在西萨塞克斯的Lancing 学院中全年供应。</link>"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "伊顿混乱（英语：Eton mess）是一种传统的英式甜点，由草莓或其他浆果、蛋白酥皮和掼奶油混合而成。在1893年首次出现在文章记录中，被主要认定此食物起源于伊顿公学，并在伊顿公学与哈罗公学学生的年度板球比赛中首次亮相。伊顿混乱也会出现出现在哈罗公学的食堂中，因此也被称为哈罗混乱。"
+    },
+    {
+      "type": "paragraph",
+      "text": "Lancing mess是一种类似的甜点，并把草莓浆果换成香蕉，这样甜点在西萨塞克斯的Lancing 学院中全年供应。</link>"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "历史"
+    },
+    {
+      "type": "paragraph",
+      "text": "伊顿公学午餐于1920到1930间在学校的“袜子店”（原文sock shop,类似点心店）提供，最初的版本是用草莓或香蕉与冰淇淋或黄油混合制成。  蛋白酥皮是后来添加进入食谱中。  伊顿公学也有用许多其他类型的夏季水果来制作， 但草莓被认为是最传统的版本。</link>"
+    },
+    {
+      "type": "paragraph",
+      "text": "“混乱”一词可能指菜肴的外观， 或可用于“一定数量的食物”，特别是“准备好的软食菜肴”或“一起烹调或食用的各种成分的混合物” 。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "黄油伴水果"
+    },
+    {
+      "type": "list",
+      "text": "巴甫洛娃蛋糕"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "延伸阅读"
+    },
+    {
+      "type": "list",
+      "text": "Leigh, Rowley. Messy pleasures. The Daily Telegraph. 2003-07-01  [2023-11-12]. （原始内容存档于2023-10-04）."
+    }
+  ],
+  "wikidataId": "Q3059368",
+  "zhTitle": "伊頓混亂",
+  "enTitle": "Eton mess",
+  "entityDescription": "English dessert"
+}

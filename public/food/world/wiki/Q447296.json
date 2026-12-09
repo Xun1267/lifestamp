@@ -1,0 +1,56 @@
+{
+  "language": "en",
+  "title": "Aloo gobhi",
+  "revisionId": 1377290751,
+  "revisionAt": "2026-09-28T18:55:50Z",
+  "url": "https://en.wikipedia.org/wiki/Aloo_gobhi",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:03:07.858Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Aloo gobhi, aloo gobi or alu gobhi (pronounced [äːluː goːbʱiː]) is a vegetarian dish from the Indian subcontinent made with potatoes (aloo), cauliflower (gobhi), and Indian spices. It is popular in Indian cuisine. It is yellowish in color due to the use of turmeric, and occasionally contains black cumin and curry leaves. Other common ingredients include garlic, ginger, onion, coriander stalks, tomato, peas, black pepper, asafoetida and cumin. There are a number of variations and similar dishes."
+    },
+    {
+      "type": "paragraph",
+      "text": "A traditional dish with origins in Northern India, it is very popular throughout the country and is also well known in the cuisines of Nepal, Bengal and Pakistan."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Aloo gobhi, aloo gobi or alu gobhi (pronounced [äːluː goːbʱiː]) is a vegetarian dish from the Indian subcontinent made with potatoes (aloo), cauliflower (gobhi), and Indian spices. It is popular in Indian cuisine. It is yellowish in color due to the use of turmeric, and occasionally contains black cumin and curry leaves. Other common ingredients include garlic, ginger, onion, coriander stalks, tomato, peas, black pepper, asafoetida and cumin. There are a number of variations and similar dishes."
+    },
+    {
+      "type": "paragraph",
+      "text": "A traditional dish with origins in Northern India, it is very popular throughout the country and is also well known in the cuisines of Nepal, Bengal and Pakistan."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Aloo gosht"
+    },
+    {
+      "type": "list",
+      "text": "Bombay potatoes"
+    },
+    {
+      "type": "list",
+      "text": "List of potato dishes"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q447296",
+  "enTitle": "Aloo gobhi",
+  "entityDescription": "Indian curry dish with cauliflower and potatoes"
+}

@@ -1,0 +1,102 @@
+{
+  "language": "zh",
+  "title": "馬來炒麵",
+  "revisionId": 96022183,
+  "revisionAt": "2026-12-08T03:46:32Z",
+  "url": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E4%BE%86%E7%82%92%E9%BA%B5",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:06:37.108Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "马来炒面（马来语：Mi goreng；印尼语：Mie goreng）是流行于印度尼西亚、马来西亚、文莱和新加坡的经典主食。这道菜肴以细黄面为主料，配以爆香的洋葱、酥脆虾干、辣椒、时令蔬菜、番茄及鸡蛋一同快炒而成。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "马来炒面（马来语：Mi goreng；印尼语：Mie goreng）是流行于印度尼西亚、马来西亚、文莱和新加坡的经典主食。这道菜肴以细黄面为主料，配以爆香的洋葱、酥脆虾干、辣椒、时令蔬菜、番茄及鸡蛋一同快炒而成。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "起源"
+    },
+    {
+      "type": "paragraph",
+      "text": "在文莱、马来西亚和新加坡可以找到许多炒面的衍生变体。"
+    },
+    {
+      "type": "paragraph",
+      "text": "一种版本认为马来炒面是由海外印度人开发的，这些移民通常是泰米尔穆斯林，他们受到了其他文化的影响，并将其融入到他们的烹饪中。 这种马来炒面风格被认为是该地区独有的菜肴，因为它在印度是找不到的。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "准备"
+    },
+    {
+      "type": "paragraph",
+      "text": "由于每个餐饮场所采用不同的技术和成分，因此没有标准的方法来制作马来炒面或使用其他类型面条的任何衍生变体。一个典型的方法可能包括炒面，并加入蔬菜、蛋类和其他成分如豆腐和肉类。印度式马来炒面的常见成分可能包括香料、番茄酱、马铃薯、高丽菜和甜酱油。通常在盘子旁边有一片青柠作为装饰。"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "马来西亚"
+    },
+    {
+      "type": "paragraph",
+      "text": "在马来西亚，嘛嘛风格的马来炒面在全国的嘛嘛档准备和销售。嘛嘛马来炒面通常与嘛嘛档提供的印度穆斯林美食联系在一起，被认为是一种融合了中国黄面与马来和印度菜肴典型的调味料和香料的融合食品。"
+    },
+    {
+      "type": "paragraph",
+      "text": "美极炒面是嘛嘛风格的马来炒面变种。它使用美极方便面，炒前用热水准备，而不是使用新鲜的黄色面条。"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "新加坡"
+    },
+    {
+      "type": "paragraph",
+      "text": "在新加坡，马来炒面经常与典型的印度穆斯林美食联系在一起，以经常使用羊肉等食材而闻名。1970 年代，由华裔餐馆老板们为他们在榜鹅的餐厅开发的一种著名变体是用海鲜、豆芽、香菜和由十二种草药和香料组成的叁巴酱烹制而成。"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "斯里兰卡"
+    },
+    {
+      "type": "paragraph",
+      "text": "由于斯里兰卡马来人的影响，马来炒面也存在于斯里兰卡美食中。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "印尼炒面"
+    },
+    {
+      "type": "list",
+      "text": "炒粿条"
+    },
+    {
+      "type": "list",
+      "text": "米暹"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q106256810",
+  "zhTitle": "馬來炒麵",
+  "enTitle": "Mee goreng",
+  "entityDescription": "stir fried noodle dish in Malay-speaking countries"
+}

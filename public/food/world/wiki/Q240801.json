@@ -1,0 +1,54 @@
+{
+  "language": "zh",
+  "title": "希臘沙拉",
+  "revisionId": 94934979,
+  "revisionAt": "2026-10-11T06:11:04Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%B8%8C%E8%87%98%E6%B2%99%E6%8B%89",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:06:10.720Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "希腊沙拉（希腊语：χωριάτικη σαλάτα 希腊语发音：[xorˈjatiki saˈlata]，意为“乡马塔橄榄，以盐和干燥俄力冈叶调味，再淋上橄榄油。此外，希腊沙拉也时常加入腌制的刺山柑叶片、花蕾或浆果（尤其是十二群岛地区），以及醋、柠檬汁和香芹末。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "希腊沙拉（希腊语：χωριάτικη σαλάτα 希腊语发音：[xorˈjatiki saˈlata]，意为“乡马塔橄榄，以盐和干燥俄力冈叶调味，再淋上橄榄油。此外，希腊沙拉也时常加入腌制的刺山柑叶片、花蕾或浆果（尤其是十二群岛地区），以及醋、柠檬汁和香芹末。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "其他国家"
+    },
+    {
+      "type": "paragraph",
+      "text": "在北美洲、澳洲、南非和英国，“希腊沙拉”一词则是指一种选用希腊风格食材，并以油醋调味的生菜沙拉。美式希腊沙拉以生菜、番茄、菲达干酪和橄榄为基本食材，额外加入小黄瓜、意大利甜椒、菜椒、洋葱、萝卜、葡萄叶包米卷、凤尾鱼、沙丁鱼和腌渍辣椒的吃法也非常流行。在底特律，“希腊沙拉”常搭配甜菜，坦帕湾人则习惯混合马铃薯沙拉。此外，除了传统的油和醋之外，美式希腊沙拉的酱料融合各种植物和调味料，成为美国料理的特色。在希腊以外地区，为避免混淆，一般称道地的希腊沙拉为“乡村沙拉”，或以希腊用语“horiatiki”代替。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部链接"
+    },
+    {
+      "type": "list",
+      "text": "希腊沙拉 （页面存档备份，存于互联网档案馆），mediterrasian.com（地中海 / 亚洲饮食网站）"
+    },
+    {
+      "type": "list",
+      "text": "希腊沙拉 （页面存档备份，存于互联网档案馆），allrecipes.co.uk"
+    }
+  ],
+  "wikidataId": "Q240801",
+  "zhTitle": "希臘沙拉",
+  "enTitle": "Greek salad",
+  "entityDescription": "dish made from tomatoes, cucumbers, onions, feta, olives, salt, oregano, and olive oil"
+}

@@ -1,0 +1,96 @@
+{
+  "language": "en",
+  "title": "Gurasa",
+  "revisionId": 1345113026,
+  "revisionAt": "2026-03-24T10:36:53Z",
+  "url": "https://en.wikipedia.org/wiki/Gurasa",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:14:05.406Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Gurasa is a local bread originating from the Northern part of Nigeria, specifically Kano state. It is similar to bread except the dough is lighter. This local Northern bread is eaten for breakfast, lunch, or as a snack."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Gurasa is a local bread originating from the Northern part of Nigeria, specifically Kano state. It is similar to bread except the dough is lighter. This local Northern bread is eaten for breakfast, lunch, or as a snack."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Overview"
+    },
+    {
+      "type": "paragraph",
+      "text": "It is made from flour (whole wheat flour or conventional one ), yeast, baking powder and egg . It is baked in Tanderu which is an hausa oven made from clay. Gurasa can either be of the local type or special one. The conventional type is the local type while the special type are made by adding other spices and garnishing ingredients. The special type are more expensive than the local type."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Origin"
+    },
+    {
+      "type": "paragraph",
+      "text": "Gurasa found its way to Nigeria after some Arabian travellers settled in Kano state, they made the local bread themselves in the dala local government of Kano state. Eventually, it became food for the kings and rich ones, before it spread to other northern parts of Nigeria. It became so popular that the local bread is one of the affordable foods of the less privileged."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Business"
+    },
+    {
+      "type": "paragraph",
+      "text": "A lot of people make production of gurasa and its distribution as their source of income in Kano state, such that indigene from other states such as Niger travel down just to learn the business."
+    },
+    {
+      "type": "paragraph",
+      "text": "There is a village in Gado local government known as Gurasa village since their major occupation is production and distribution of Gurasa."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Other foods"
+    },
+    {
+      "type": "paragraph",
+      "text": "Gurasa can be eaten alone as a snack, with soup such as miyan taushe, vegetable soup, etc. Some also take the local bread with tea, groundnut cake known as kuli-kuli or suya."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Arab cuisine"
+    },
+    {
+      "type": "list",
+      "text": "Ethiopian cuisine"
+    },
+    {
+      "type": "list",
+      "text": "Eritrean cuisine"
+    },
+    {
+      "type": "list",
+      "text": "Miyan taushe"
+    },
+    {
+      "type": "list",
+      "text": "Hausa cuisine"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q113023113",
+  "enTitle": "Gurasa",
+  "entityDescription": "hausa food"
+}

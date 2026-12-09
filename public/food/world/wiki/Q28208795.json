@@ -1,0 +1,68 @@
+{
+  "language": "en",
+  "title": "Eru (soup)",
+  "revisionId": 1312735219,
+  "revisionAt": "2025-09-22T09:26:03Z",
+  "url": "https://en.wikipedia.org/wiki/Eru_(soup)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:12:10.443Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Eru is a vegetable  from Cameroon. It is a specialty of the Bayangi people, of the Manyu departement in southwestern Cameroon. It is vegetable soup made up of finely shredded leaves of the eru or okok. The eru is cooked with waterleaf or spinach, palm oil, crayfish, and either smoked fish, cow skin (kanda) or beef."
+    },
+    {
+      "type": "paragraph",
+      "text": "This dish is traditionally eaten with fermented water-fufu or garri."
+    },
+    {
+      "type": "paragraph",
+      "text": "Eru Recipe"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Eru is a vegetable  from Cameroon. It is a specialty of the Bayangi people, of the Manyu departement in southwestern Cameroon. It is vegetable soup made up of finely shredded leaves of the eru or okok. The eru is cooked with waterleaf or spinach, palm oil, crayfish, and either smoked fish, cow skin (kanda) or beef."
+    },
+    {
+      "type": "paragraph",
+      "text": "This dish is traditionally eaten with fermented water-fufu or garri."
+    },
+    {
+      "type": "paragraph",
+      "text": "Eru Recipe"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Cuisine of Cameroon"
+    },
+    {
+      "type": "list",
+      "text": "List of African dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of vegetable soups"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "list",
+      "text": "Grubben, G.J.H. (2004). Vegetables. Plant resources of tropical Africa. PROTA Foundation. p. 520. ISBN 978-90-5782-147-9."
+    }
+  ],
+  "wikidataId": "Q28208795",
+  "enTitle": "Eru (soup)",
+  "entityDescription": "Cameroonian eru–based soup"
+}

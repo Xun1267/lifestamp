@@ -1,0 +1,103 @@
+{
+  "language": "en",
+  "title": "Pasta e fagioli",
+  "revisionId": 1356864962,
+  "revisionAt": "2026-05-30T08:51:03Z",
+  "url": "https://en.wikipedia.org/wiki/Pasta_e_fagioli",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:09:06.117Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Pasta e fagioli (Italian: [ˈpasta e faˈdʒɔːli]; lit. 'pasta and beans') is an Italian pasta soup of which there are several regional variants."
+    },
+    {
+      "type": "paragraph",
+      "text": "Once a dish eaten by the poor, pasta e fagioli is now eaten across social classes, and considered nostalgic and healthy."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Pasta e fagioli (Italian: [ˈpasta e faˈdʒɔːli]; lit. 'pasta and beans') is an Italian pasta soup of which there are several regional variants."
+    },
+    {
+      "type": "paragraph",
+      "text": "Once a dish eaten by the poor, pasta e fagioli is now eaten across social classes, and considered nostalgic and healthy."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "Recipes for pasta e fagioli vary, with the only requirement being that beans and pasta are included. While the dish varies between regions, it is most commonly made using cannellini beans, navy beans, or borlotti beans, and a small variety of pasta, such as elbow macaroni or ditalini."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Variations"
+    },
+    {
+      "type": "paragraph",
+      "text": "Preparations vary locally, and changing a component—olive oil or pork fat, browned or unbrowned garlic, dry or soupy—produces a new version of the dish. In Campania, traditional animal fats have largely been replaced with olive oil due to growing health concerns."
+    },
+    {
+      "type": "paragraph",
+      "text": "Pasta e ceci, a version replacing the beans with chickpeas, is common in Rome. According to Vincenzo Buonassisi, pasta e fagioli sgranati (sgranati means 'shelled') is a Neapolitan variant using fresh beans which must be shelled before use."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "In popular culture"
+    },
+    {
+      "type": "paragraph",
+      "text": "\"Pastafazoola\", a 1927 novelty song by Van and Schenck, plays off of the Neapolitan pronunciation in the rhyme \"Don't be a fool, eat pasta fazool.\""
+    },
+    {
+      "type": "paragraph",
+      "text": "The song \"That's Amore\", by Warren and Brooks (popularised by Dean Martin), includes the rhyme \"When the stars make you drool, just like pasta fazool, that's amore.\" Pasta e fagioli was also among Dean Martin's and Frank Sinatra's favorite meals."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "paragraph",
+      "text": "Media related to Pasta e fagioli at Wikimedia Commons"
+    },
+    {
+      "type": "list",
+      "text": "List of Italian soups"
+    },
+    {
+      "type": "list",
+      "text": "List of legume dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of pasta"
+    },
+    {
+      "type": "list",
+      "text": "List of pasta dishes"
+    },
+    {
+      "type": "list",
+      "text": "Minestrone"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q1137803",
+  "enTitle": "Pasta e fagioli",
+  "entityDescription": "pasta dish"
+}

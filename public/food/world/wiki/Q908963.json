@@ -1,0 +1,32 @@
+{
+  "language": "zh",
+  "title": "磨豐果",
+  "revisionId": 95985225,
+  "revisionAt": "2026-12-05T01:29:17Z",
+  "url": "https://zh.wikipedia.org/wiki/%E7%A3%A8%E8%B1%90%E6%9E%9C",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:06:39.736Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "磨丰果（Mofongo）是加勒比海地区的一种料理，主要盛行于波多黎各，被誉为波多黎各的国菜，邻近的多米尼加共和国亦常见。磨丰果是拿烹饪用香蕉（大蕉）作成的主食。主要做法为将大蕉炸过后做成泥，并加上大蒜、橄榄油、调味料，中间则通常镶入蔬菜及虾、鸡肉或其他肉类。除使用大蕉外，亦可以木薯、芋头作为主要材料，三种合在一起的则叫trifongo。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "磨丰果（Mofongo）是加勒比海地区的一种料理，主要盛行于波多黎各，被誉为波多黎各的国菜，邻近的多米尼加共和国亦常见。磨丰果是拿烹饪用香蕉（大蕉）作成的主食。主要做法为将大蕉炸过后做成泥，并加上大蒜、橄榄油、调味料，中间则通常镶入蔬菜及虾、鸡肉或其他肉类。除使用大蕉外，亦可以木薯、芋头作为主要材料，三种合在一起的则叫trifongo。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q908963",
+  "zhTitle": "磨豐果",
+  "enTitle": "Mofongo",
+  "entityDescription": "Puerto Rican dish."
+}

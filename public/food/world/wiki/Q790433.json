@@ -1,0 +1,32 @@
+{
+  "language": "zh",
+  "title": "哈拉麵包",
+  "revisionId": 88873547,
+  "revisionAt": "2025-08-24T23:55:25Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%93%88%E6%8B%89%E9%BA%B5%E5%8C%85",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:05:32.247Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "哈拉面包（Hallah, challah）是一种犹太教徒在安息日和犹太教节日时食用的面包。哈拉面包通常都是第一次发酵后将面团编成辫子的形状。在过去哈拉面包内一般不会加入黄油和牛奶，但现在已有改变。哈拉面包在18世纪时开始流行为绳结状面包。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "哈拉面包（Hallah, challah）是一种犹太教徒在安息日和犹太教节日时食用的面包。哈拉面包通常都是第一次发酵后将面团编成辫子的形状。在过去哈拉面包内一般不会加入黄油和牛奶，但现在已有改变。哈拉面包在18世纪时开始流行为绳结状面包。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q790433",
+  "zhTitle": "哈拉麵包",
+  "enTitle": "Challah",
+  "entityDescription": "special bread in Jewish cuisine and religion"
+}

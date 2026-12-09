@@ -1,0 +1,32 @@
+{
+  "language": "zh",
+  "title": "鷹嘴豆煎餅",
+  "revisionId": 93363830,
+  "revisionAt": "2026-07-08T06:22:47Z",
+  "url": "https://zh.wikipedia.org/wiki/%E9%B7%B9%E5%98%B4%E8%B1%86%E7%85%8E%E9%A4%85",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:06:00.202Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "鹰嘴豆煎饼（Farinata [fariˈnaːta]，或socca [ˈsɔkka]、torta di ceci [ˈtorta di ˈtʃeːtʃi]、cecina [tʃeˈtʃiːna]）是一种意大利食品，发源于利古里亚热那亚。它是通过将鹰嘴豆粉搅拌到水和橄榄油的混合物中，以形成疏松的面糊制成的。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "鹰嘴豆煎饼（Farinata [fariˈnaːta]，或socca [ˈsɔkka]、torta di ceci [ˈtorta di ˈtʃeːtʃi]、cecina [tʃeˈtʃiːna]）是一种意大利食品，发源于利古里亚热那亚。它是通过将鹰嘴豆粉搅拌到水和橄榄油的混合物中，以形成疏松的面糊制成的。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考文献"
+    }
+  ],
+  "wikidataId": "Q5435340",
+  "zhTitle": "鷹嘴豆煎餅",
+  "enTitle": "Farinata",
+  "entityDescription": "unleavened crêpe made from chickpea flour"
+}

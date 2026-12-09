@@ -1,0 +1,66 @@
+{
+  "language": "en",
+  "title": "Shorgoghal",
+  "revisionId": 1376232588,
+  "revisionAt": "2026-09-22T23:04:44Z",
+  "url": "https://en.wikipedia.org/wiki/Shorgoghal",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:09:26.999Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Shorgoghal (Azerbaijani: şorqoğal) or goghal is a traditional Azerbaijani salt pastry in a round shape filled with anise or fennel seed, cumin, cinnamon, turmeric, salt and pepper. It is mainly prepared for Novruz in Azerbaijan along with pakhlava and shekerbura."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Shorgoghal (Azerbaijani: şorqoğal) or goghal is a traditional Azerbaijani salt pastry in a round shape filled with anise or fennel seed, cumin, cinnamon, turmeric, salt and pepper. It is mainly prepared for Novruz in Azerbaijan along with pakhlava and shekerbura."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Description"
+    },
+    {
+      "type": "paragraph",
+      "text": "Goghal is a round, flaky pastry with a bright yellow top layer. It is mainly filled with a mixture of spices (called shorgoghal) or with sugar and nuts (called shirin goghal). Like other pastries prepared for Nowruz in Azerbaijan, shorgoghal has a solar symbolism. The round shape and cheerful yellow colour is inspired by the sun."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Ingredients and preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "Puff pastry dough is rested in a warm place for four hours, then enriched with heated butter, after which it is mixed well and the remaining flour is added."
+    },
+    {
+      "type": "paragraph",
+      "text": "Cumin is crushed and heated, then anise, cinnamon, salt and pepper are added together with warm butter for the stuffing. The mixture is cooked for five minutes."
+    },
+    {
+      "type": "paragraph",
+      "text": "The dough is divided into 10 pieces. The rolled-out pieces are then smeared with butter and placed on top of each other. The multilayered dough that is then formed is cut into strips, which are twisted into circles and then flattened. The dough is then stuffed with the buttery spice mixture and the top of each shorgoghal is brushed with egg yolk, coloured with saffron, and sprinkled with poppy seeds."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of pastries"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q16414783",
+  "enTitle": "Shorgoghal",
+  "entityDescription": "traditional Azerbaijani pastry"
+}

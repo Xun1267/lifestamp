@@ -1,0 +1,108 @@
+{
+  "language": "en",
+  "title": "Pozole",
+  "revisionId": 1382454854,
+  "revisionAt": "2026-10-28T20:06:43Z",
+  "url": "https://en.wikipedia.org/wiki/Pozole",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:13:14.077Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Pozole (Spanish pronunciation: [po'sole]; from Nahuatl languages: pozolli) is a traditional soup or stew from Mexican cuisine. It is made from hominy with meat (typically chicken or pork), and can be seasoned and garnished with shredded lettuce or cabbage, chili peppers, onion, garlic, radishes, avocado, salsa or limes.  Known in Mesoamerica since the pre-Columbian era, the stew is common across Mexico and neighboring countries, served both as a day-to-day meal and as a festive dish."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Pozole (Spanish pronunciation: [po'sole]; from Nahuatl languages: pozolli) is a traditional soup or stew from Mexican cuisine. It is made from hominy with meat (typically chicken or pork), and can be seasoned and garnished with shredded lettuce or cabbage, chili peppers, onion, garlic, radishes, avocado, salsa or limes.  Known in Mesoamerica since the pre-Columbian era, the stew is common across Mexico and neighboring countries, served both as a day-to-day meal and as a festive dish."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Description"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pozole can be prepared in many ways, but all variations include a base of cooked hominy in broth. The broth is most commonly made with chicken or pork, but vegetarian preparations exist. When the broth is meat-based, pieces of the meat used to make the broth are usually served in the final dish; vegetarian versions substitute beans for the meat."
+    },
+    {
+      "type": "paragraph",
+      "text": "The three main types of pozole are blanco (white), verde (green), and rojo (red). Pozole blanco—\"white pozole\"—is the preparation without any additional green or red sauce. Pozole verde—\"green pozole\"—adds a rich salsa verde based on green ingredients, possibly including tomatillos, epazote, cilantro, green chiles (typically jalapeños or serranos), or pepitas. Pozole rojo—\"red pozole\"—is similar, but using a salsa roja made from one or more dried or smoked red chiles, such as guajillo, piquin, or ancho, and usually tomato."
+    },
+    {
+      "type": "paragraph",
+      "text": "Pozole is commonly served accompanied by a wide variety of toppings, particularly raw vegetables. Common toppings include chopped onion, shredded cabbage, sliced radish, avocado, limes, oregano, tostadas, chicharrón, and chiles."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Regional customs"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pozole is also considered a festive dish. In Mexico and in New Mexico, pozole is typically served on New Year's Eve to celebrate the new year. Pozole is frequently served as a celebratory dish throughout Mexico and in Hispanic communities outside Mexico. Other occasions for serving pozole include Mexican Independence Day, birthdays, Christmas, and other holidays."
+    },
+    {
+      "type": "paragraph",
+      "text": "Pozole is a typical dish in various states, such as Nayarit, Sinaloa, Michoacán, Guerrero, Zacatecas, Jalisco, and Morelos. Pozole is served in Mexican restaurants worldwide. It is also popular in the cuisine of New Mexico where it is known as posole, and is a common dish among the Puebloan Indigenous peoples residing along the Rio Grande."
+    },
+    {
+      "type": "paragraph",
+      "text": "In the Southwestern United States, a type of field corn (posole corn) is used that differs from hominy. It is considered to be more flavorful and has a firmer texture than hominy, which tends to be softer and mushier. The Hopi people make a variety called noquivi (Hopi: nöqkwivi), using lamb or mutton rather than the traditional pork. It is often made from dried blue corn posole kernels; green chiles and juniper berries (instead of bay leaves) are added to the stew. This variety of posole is also prepared by the Puebloan people of New Mexico."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "History"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pozole was mentioned in the 16th century Florentine Codex by Bernardino de Sahagún. Since maize was a sacred plant for the Aztecs and other inhabitants of Mesoamerica, pozole was made to be consumed on special occasions."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Gallery"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Fricasé"
+    },
+    {
+      "type": "list",
+      "text": "List of maize dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of Mexican dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of soups"
+    },
+    {
+      "type": "list",
+      "text": "List of stews"
+    },
+    {
+      "type": "list",
+      "text": "Menudo (soup) – a similar dish made with tripe"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q515692",
+  "enTitle": "Pozole",
+  "entityDescription": "Mexican hominy and meat soup"
+}

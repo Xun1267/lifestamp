@@ -1,0 +1,74 @@
+{
+  "language": "zh",
+  "title": "曼薩夫",
+  "revisionId": 91924468,
+  "revisionAt": "2026-03-17T11:42:44Z",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9B%BC%E8%96%A9%E5%A4%AB",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:10:58.382Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "曼萨夫（阿拉伯语：منسف）是一道传统的约旦菜，其用绵羊肉加上发酵的优格酱汁烹制而成，并配以米饭或碾碎的布格麦食用。"
+    },
+    {
+      "type": "paragraph",
+      "text": "这道菜肴在整个黎凡特地区广受欢迎，被视为约旦的国菜，于巴勒斯坦、科威特、以色列、沙特阿拉伯和叙利亚都是普遍可见的料理。曼萨夫的菜名源自“大托盘”或“大盘子”一词，部分学者推测其历史可追溯至圣经记载的年代。从20世纪的40年代到80年代末，曼萨夫经历了大幅度的演变，其配方和制作方式都发生不小的变化。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "曼萨夫（阿拉伯语：منسف）是一道传统的约旦菜，其用绵羊肉加上发酵的优格酱汁烹制而成，并配以米饭或碾碎的布格麦食用。"
+    },
+    {
+      "type": "paragraph",
+      "text": "这道菜肴在整个黎凡特地区广受欢迎，被视为约旦的国菜，于巴勒斯坦、科威特、以色列、沙特阿拉伯和叙利亚都是普遍可见的料理。曼萨夫的菜名源自“大托盘”或“大盘子”一词，部分学者推测其历史可追溯至圣经记载的年代。从20世纪的40年代到80年代末，曼萨夫经历了大幅度的演变，其配方和制作方式都发生不小的变化。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "相关条目"
+    },
+    {
+      "type": "list",
+      "text": "巴勒斯坦饮食"
+    },
+    {
+      "type": "list",
+      "text": "羊肉菜肴列表"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考文献"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "延伸阅读"
+    },
+    {
+      "type": "list",
+      "text": "The Jordan Heritage Encyclopedia vol. 1–5: Rox Bin Za'id Al-Uzaizi."
+    },
+    {
+      "type": "list",
+      "text": "Cultural history of Jordan during the Mamluk period 1250–1517. Professor Yousef Ghawanmeh. 1979, Workers Cooperative Society presses. Amman, Jordan. 1982,Yarmouk University. Irbid, Jordan. 1986, Ministry of Culture and Youth. Amman, Jordan. 1992, University of Jordan."
+    },
+    {
+      "type": "list",
+      "text": "Howell, Sally 2003. \"Modernizing Mansaf: The Consuming Contexts of Jordan's National Dish\", Food and Foodways, 11: 215–243"
+    },
+    {
+      "type": "list",
+      "text": "Alsaafin, Linah. \"I eat, therefore I am: Palestinian cuisine as cultural identity.\" TLS. Times Literary Supplement, no. 6006, 11 May 2018, p. 16."
+    }
+  ],
+  "wikidataId": "Q3273642",
+  "zhTitle": "曼薩夫",
+  "enTitle": "Mansaf",
+  "entityDescription": "lamb dish"
+}

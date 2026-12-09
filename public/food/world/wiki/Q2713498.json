@@ -1,0 +1,107 @@
+{
+  "language": "en",
+  "title": "Choripán",
+  "revisionId": 1382476479,
+  "revisionAt": "2026-10-28T22:16:17Z",
+  "url": "https://en.wikipedia.org/wiki/Chorip%C3%A1n",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:08:24.058Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Choripán (plural: choripanes) is a type of asado sandwich with grilled chorizo. It is popular in Argentina, Chile, Uruguay, Paraguay, Peru, Ecuador, Bolivia and Venezuela. The name comes from the combination of the names of its ingredients: a grilled chorizo sausage and a crusty bread (Spanish: pan) such as a pan batido, baguette, or francés."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Choripán (plural: choripanes) is a type of asado sandwich with grilled chorizo. It is popular in Argentina, Chile, Uruguay, Paraguay, Peru, Ecuador, Bolivia and Venezuela. The name comes from the combination of the names of its ingredients: a grilled chorizo sausage and a crusty bread (Spanish: pan) such as a pan batido, baguette, or francés."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "In various countries"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Argentina"
+    },
+    {
+      "type": "paragraph",
+      "text": "The Argentine choripán consists of a sausage made out of beef and pork, hot off the grill, split down the middle, and served on a roll. The chorizo may be used whole or cut in half lengthwise, in which case it is called a mariposa (butterfly).  It is customary to add sauces on the bread, most likely chimichurri."
+    },
+    {
+      "type": "paragraph",
+      "text": "Choripanes are commonly served as an appetizer during the preparation of an asado, but they are also very commonly sold at sport venues  (particularly football games) and on the sides of roads and streets in major cities in Argentina. Taxi drivers in Buenos Aires are avid consumers and some street sellers can gather a long line of cabs during lunch time and afternoons when drivers get their lunch break."
+    },
+    {
+      "type": "paragraph",
+      "text": "A variant of choripán called morcipán, made with morcilla (blood sausage), is popular in the Río de la Plata region."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Brazil"
+    },
+    {
+      "type": "paragraph",
+      "text": "There are several Brazilian versions of choripán, the one most resembling the Argentinian version is called salsipão, and made, in southern Brazil, with pão francês (meaning 'French bread', often called a Portuguese roll) and pork sausage. It is often served as an appetizer during the preparation of a churrasco, or even as a substitute for barbecues, because salsipães are much cheaper, easier, and quicker to make. Elsewhere in the country, there are many variations on the popular sanduíche de linguiça (literally \"sausage sandwich\"), most also made with pão francês, and pork sausage, but other breads and sausages can also be found. Possible additions to the basic recipe include melted cheese, requeijão, sautéed onions, vinaigrette sauce, shoestring potatoes, mustard, hot sauce, and many others. It is usually served as a casual meal, perhaps with a cold beer, very popularly on road-side dinners."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Chile"
+    },
+    {
+      "type": "paragraph",
+      "text": "In Chile, choripanes are very popular, particularly consumed as a classic appetizer during asados.  They are traditionally served in marraqueta and topped with ají and pebre; mayonnaise is also commonly used. Chilean choripanes are also made with longanizas instead of chorizos."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "United States"
+    },
+    {
+      "type": "paragraph",
+      "text": "On the U.S. mainland, choripanes are commonly available at lunch counters in Miami's Cuban diners and cafes, where the sandwich is customarily served on Cuban bread and topped with raw or fried onion and popularly eaten with a tropical fruit shake. In Puerto Rico, choripanes are usually sold in bakeries, and they consist of a Spanish-style chorizo such as chistorra or cantimpalo, pickles and mayonnaise inside a typical homemade Dominican bread called \"pan de agua\". Other ingredients may be added, Manchego cheese and ketchup being popular ones."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Uruguay"
+    },
+    {
+      "type": "paragraph",
+      "text": "The chorizo is sausage made of pork, and may be used whole or cut in half lengthwise. Usually chimichurri is used as well as mayonnaise; sometimes Uruguayans tend to add tomatoes and lettuce. The sandwich is served in a baguette or in pan catalán (a sliced soft bread roll), except at football matches where it is served in a simple bread roll or hamburger-type bun."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Further reading"
+    },
+    {
+      "type": "list",
+      "text": "Connelly, Michael Alan (December 18, 2014). \"20 Must-Try Street Foods Around the World\". Fodor's. Retrieved July 24, 2016."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Media related to Choripán at Wikimedia Commons"
+    }
+  ],
+  "wikidataId": "Q2713498",
+  "enTitle": "Choripán",
+  "entityDescription": "type of South American sandwich"
+}

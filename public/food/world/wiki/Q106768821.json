@@ -1,0 +1,40 @@
+{
+  "language": "zh",
+  "title": "青木瓜沙拉",
+  "revisionId": 94106194,
+  "revisionAt": "2026-08-30T11:31:39Z",
+  "url": "https://zh.wikipedia.org/wiki/%E9%9D%92%E6%9C%A8%E7%93%9C%E6%B2%99%E6%8B%89",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:11:47.818Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "青木瓜沙拉（泰语：ส้มตำ，罗马化：S̄̂mtả；老挝语：ຕຳໝາກຫຸ່ງ），音译为“宋丹”，是流行于泰国伊善地区和老挝的一道菜式。味道酸酸辣辣，是一道开胃小菜。主要的食材：青木瓜、辣椒、青柠檬、花生粒、香菜、红萝卜。"
+    },
+    {
+      "type": "paragraph",
+      "text": "泰国诗琳通公主曾在15岁时写作《青木瓜沙拉之歌》，歌词是其制作方法。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "青木瓜沙拉（泰语：ส้มตำ，罗马化：S̄̂mtả；老挝语：ຕຳໝາກຫຸ່ງ），音译为“宋丹”，是流行于泰国伊善地区和老挝的一道菜式。味道酸酸辣辣，是一道开胃小菜。主要的食材：青木瓜、辣椒、青柠檬、花生粒、香菜、红萝卜。"
+    },
+    {
+      "type": "paragraph",
+      "text": "泰国诗琳通公主曾在15岁时写作《青木瓜沙拉之歌》，歌词是其制作方法。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q106768821",
+  "zhTitle": "青木瓜沙拉",
+  "enTitle": "Green papaya salad",
+  "entityDescription": "Southeast Asian salad of Southeast Asia origin made from shredded unripe papaya"
+}

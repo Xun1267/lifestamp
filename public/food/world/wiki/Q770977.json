@@ -1,0 +1,40 @@
+{
+  "language": "zh",
+  "title": "葡式甘蓝汤",
+  "revisionId": 93290724,
+  "revisionAt": "2026-07-02T14:04:13Z",
+  "url": "https://zh.wikipedia.org/wiki/%E8%91%A1%E5%BC%8F%E7%94%98%E8%93%9D%E6%B1%A4",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:05:29.329Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "葡式土豆甘蓝汤（Caldo verde），澳门称薯蓉青菜汤，是一道葡萄牙风味菜式，主要在重大节日烹制。基本烹饪材料为：土豆、菜用羽衣甘蓝、橄榄油、盐，可额外添加蒜、洋葱，常常配当地几款火腿肠进食。这道菜随着葡萄牙移民出现到其他国家和地区，加拿大渥太华的一些葡萄牙移民会在感恩节时烹制这道美食。"
+    },
+    {
+      "type": "paragraph",
+      "text": "Verde 在罗曼语中为“绿色的”，有人将这道汤命名为葡萄牙翡翠汤。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "葡式土豆甘蓝汤（Caldo verde），澳门称薯蓉青菜汤，是一道葡萄牙风味菜式，主要在重大节日烹制。基本烹饪材料为：土豆、菜用羽衣甘蓝、橄榄油、盐，可额外添加蒜、洋葱，常常配当地几款火腿肠进食。这道菜随着葡萄牙移民出现到其他国家和地区，加拿大渥太华的一些葡萄牙移民会在感恩节时烹制这道美食。"
+    },
+    {
+      "type": "paragraph",
+      "text": "Verde 在罗曼语中为“绿色的”，有人将这道汤命名为葡萄牙翡翠汤。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考来源"
+    }
+  ],
+  "wikidataId": "Q770977",
+  "zhTitle": "葡式甘蓝汤",
+  "enTitle": "Caldo verde",
+  "entityDescription": "Portuguese soup"
+}

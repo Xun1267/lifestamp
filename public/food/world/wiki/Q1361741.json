@@ -1,0 +1,102 @@
+{
+  "language": "en",
+  "title": "Escabeche",
+  "revisionId": 1389294401,
+  "revisionAt": "2026-12-02T22:42:32Z",
+  "url": "https://en.wikipedia.org/wiki/Escabeche",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T12:46:17.015Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Escabeche ( es-kə-BETCH-ay) is the name for several dishes in Spanish, French, Portuguese, Italian, Filipino and Hispanic American cuisines, consisting of marinated fish, meat or vegetables, cooked or pickled in an acidic sauce (usually with vinegar), and flavored with paprika, citrus, and other spices."
+    },
+    {
+      "type": "paragraph",
+      "text": "In Spain and throughout the Americas, many variations exist, including frying the main ingredient before marinating it. Escabeche of seafood, fish, chicken, rabbit, pork, and vegetables are common in Spain, the Caribbean and Portugal. Eggplant escabeche is common in Argentina."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Escabeche ( es-kə-BETCH-ay) is the name for several dishes in Spanish, French, Portuguese, Italian, Filipino and Hispanic American cuisines, consisting of marinated fish, meat or vegetables, cooked or pickled in an acidic sauce (usually with vinegar), and flavored with paprika, citrus, and other spices."
+    },
+    {
+      "type": "paragraph",
+      "text": "In Spain and throughout the Americas, many variations exist, including frying the main ingredient before marinating it. Escabeche of seafood, fish, chicken, rabbit, pork, and vegetables are common in Spain, the Caribbean and Portugal. Eggplant escabeche is common in Argentina."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Terminology"
+    },
+    {
+      "type": "paragraph",
+      "text": "The Spanish and Portuguese word escabeche originates from Andalusi Arabic (spoken in Muslim Iberia) es-scabéŷ (Arabic: السّْكَبِاجْ), ultimately rooted in Persian skebaj/sikbaj (Persian: سكباج), the name of a popular meat dish cooked in a sweet-and-sour sauce, usually containing vinegar and honey or date molasses. This technique spread throughout the former Portuguese and Spanish Empires and is particularly common in Latin America and the Philippines."
+    },
+    {
+      "type": "paragraph",
+      "text": "The dish, which was inherited from the Spanish and Portuguese during the colonial era, is known as escoveitch or escovitch fish in Jamaica. Fish and other seafood like shrimp and lobster are marinated in a sauce of vinegar, onions, carrots, chayote, pimento, and Scotch bonnet peppers. It is known as scapece or savoro in Italy, savoro (σαβορο) in Greece (especially Ionian Islands), and scabetche in North Africa."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Variations"
+    },
+    {
+      "type": "paragraph",
+      "text": "Escabeche is common in Spain and has evolved with local modifications in the Spanish-speaking world. It is well represented in Portuguese cuisine, frequently by the name molho à espanhola ('Spanish sauce'), usually spiced with peppercorns, chillies, peppers, onions, garlic and sliced carrots. The dish is popular in the Philippines and Guam, both former Spanish Viceroyalties, where it is similar to the original Spanish version, using locally available fish but respecting the original technique."
+    },
+    {
+      "type": "paragraph",
+      "text": "Also in Italy escabeche is also used and cooked; scapece alla vastese is a traditional dish from the Abruzzo region of Italy. In its preparation mackerel and oily fish are used; then, once fried, the fish is immersed in vinegar and saffron which gives it the intense yellow color that characterizes it."
+    },
+    {
+      "type": "paragraph",
+      "text": "In international versions like in Peru, escabeche is usually poached or fried, then served cold after marinating in a refrigerator overnight or longer. The acid in the marinade is usually vinegar but can include citrus juice (a common conservation technique—a pH of 4 or lower effectively prevents decomposition). Escabeche is a popular presentation of canned or potted preserved fish, such as mackerel, tuna, bonito, or sardines."
+    },
+    {
+      "type": "paragraph",
+      "text": "Fish escabeche is also a Filipino cuisine version of sweet-and-sour fish. The dish is marinated in a fusion of ginger, vinegar-water, sugar, carrot, red bell pepper, ground pepper, and onion, and garnished with atchara. In José Rizal's July 1892 Dapitan exile, the letters in his novels mentioned fish escabeche as part of merienda cena, including tinolang manok, tsokolate, suman malagkit, tinagaktak, Leyte's salbero, and pan Bisaya."
+    },
+    {
+      "type": "paragraph",
+      "text": "In South Africa, a version of escabeche called either errievis ('curried fish') or pickled fish is made by the Cape Malay community. It is prepared by pickling hake, snoek or yellowtail, which had been previously battered and deep fried, in a curried sauce made with vinegar, sugar, onions, and Cape Malay spices."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Arsik"
+    },
+    {
+      "type": "list",
+      "text": "Brathering, a German version"
+    },
+    {
+      "type": "list",
+      "text": "Ceviche, raw fish in an acidic marinade"
+    },
+    {
+      "type": "list",
+      "text": "Kelaguen"
+    },
+    {
+      "type": "list",
+      "text": "Nanbanzuke"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q1361741",
+  "enTitle": "Escabeche",
+  "entityDescription": "fish dish"
+}

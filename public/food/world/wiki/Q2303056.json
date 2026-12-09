@@ -1,0 +1,45 @@
+{
+  "language": "zh",
+  "title": "牧羊人派",
+  "revisionId": 95984056,
+  "revisionAt": "2026-12-04T23:27:26Z",
+  "url": "https://zh.wikipedia.org/wiki/%E7%89%A7%E7%BE%8A%E4%BA%BA%E6%B4%BE",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:07:29.132Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "牧羊人派（英语：shepherd's pie），又称农舍派（英语：cottage pie），是源自英格兰的馅饼，是肉派的一种，派顶以薯蓉覆盖。牧羊人派有许多变种，但是主要的配料是在肉汁或者洋葱酱汁中烹制的碎红肉以及一些马铃薯泥。有时也会加入其他蔬菜，如豌豆、甜玉米、旱芹或胡萝卜。它有时也会加入磨碎的奶酪。牧羊人派这个称呼直到1854年才出现。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "牧羊人派（英语：shepherd's pie），又称农舍派（英语：cottage pie），是源自英格兰的馅饼，是肉派的一种，派顶以薯蓉覆盖。牧羊人派有许多变种，但是主要的配料是在肉汁或者洋葱酱汁中烹制的碎红肉以及一些马铃薯泥。有时也会加入其他蔬菜，如豌豆、甜玉米、旱芹或胡萝卜。它有时也会加入磨碎的奶酪。牧羊人派这个称呼直到1854年才出现。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "辞源"
+    },
+    {
+      "type": "paragraph",
+      "text": "1791年开始使用“农舍派（cottage pie）”一词 ，马铃薯被当作穷人的食物，而农舍则是贫穷的农民的住所。"
+    },
+    {
+      "type": "paragraph",
+      "text": "直到1854年才出现“牧羊人派（shepherd's pie ）”这个词，无论内馅是牛肉或羊肉，跟农舍派都是一样的意思。不过在英国，从20世纪开始，牧羊人派就比较常用来称呼羊肉做的派。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q2303056",
+  "zhTitle": "牧羊人派",
+  "enTitle": "Shepherd's pie",
+  "entityDescription": "源自英格蘭的餡餅料理"
+}

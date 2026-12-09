@@ -1,0 +1,70 @@
+{
+  "language": "en",
+  "title": "Llapingacho",
+  "revisionId": 1364231601,
+  "revisionAt": "2026-07-15T09:00:28Z",
+  "url": "https://en.wikipedia.org/wiki/Llapingacho",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:12:30.173Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Llapingachos are fried potato pancakes that originated in Ecuador. They are usually served with salsa de maní, a peanut sauce. The potato patties or thick pancakes are stuffed with cheese and cooked on a hot griddle until crispy brown."
+    },
+    {
+      "type": "paragraph",
+      "text": "In Ecuador they are sometimes made with mashed, cooked yuca, or cassava, instead of potato.  The yuca or cassava root used to make llapingachos is not to be confused with the similarly spelled yucca, the roots of which are generally not edible."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Llapingachos are fried potato pancakes that originated in Ecuador. They are usually served with salsa de maní, a peanut sauce. The potato patties or thick pancakes are stuffed with cheese and cooked on a hot griddle until crispy brown."
+    },
+    {
+      "type": "paragraph",
+      "text": "In Ecuador they are sometimes made with mashed, cooked yuca, or cassava, instead of potato.  The yuca or cassava root used to make llapingachos is not to be confused with the similarly spelled yucca, the roots of which are generally not edible."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Origin and preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "Llapingachos originated in Ambato, Ecuador. It consists of fried mashed potatoes seasoned with onions, cumin and achiote for a bright orange colour and stuffed with cheese, typically queso fresco. It is characterized by its crispy exterior, creamy interior and a peppery hint from the achiote. It is generally served with baked or fried pork, and typically with avocado, sausage, fried egg, tomato and lettuce salad on the side. This dish forms part of Ecuador's culture, and is one of the representative icons of Highland food. Llapingachos are popular not only in Ecuador's Highlands but also in the coast and eastern provinces."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of Ecuadorian dishes and foods"
+    },
+    {
+      "type": "list",
+      "text": "List of stuffed dishes"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Cocina del mundo"
+    }
+  ],
+  "wikidataId": "Q3257494",
+  "enTitle": "Llapingacho",
+  "entityDescription": "Ecuadorian fried potato pancake"
+}

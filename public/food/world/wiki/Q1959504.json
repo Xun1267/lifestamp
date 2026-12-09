@@ -1,0 +1,32 @@
+{
+  "language": "zh",
+  "title": "烏拉圭牛排漢堡",
+  "revisionId": 87902872,
+  "revisionAt": "2025-06-24T14:59:20Z",
+  "url": "https://zh.wikipedia.org/wiki/%E7%83%8F%E6%8B%89%E5%9C%AD%E7%89%9B%E6%8E%92%E6%BC%A2%E5%A0%A1",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:11:53.783Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "牛排汉堡（西班牙语：Chivito）是乌拉圭的国家代表美食，以烤里脊肉薄片（巴西窑烤牛肉）为主角，佐以蛋黄酱、黑橄榄或绿橄榄、马苏里拉奶酪和番茄，也常搭配烟肉、火腿及炒蛋或水煮蛋，夹入面包中。它一般会附上薯条作为配菜，也可以加入其他食材，如红甜菜、烤或油煎辣椒和腌黄瓜。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "牛排汉堡（西班牙语：Chivito）是乌拉圭的国家代表美食，以烤里脊肉薄片（巴西窑烤牛肉）为主角，佐以蛋黄酱、黑橄榄或绿橄榄、马苏里拉奶酪和番茄，也常搭配烟肉、火腿及炒蛋或水煮蛋，夹入面包中。它一般会附上薯条作为配菜，也可以加入其他食材，如红甜菜、烤或油煎辣椒和腌黄瓜。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q1959504",
+  "zhTitle": "烏拉圭牛排漢堡",
+  "enTitle": "Chivito (sandwich)",
+  "entityDescription": "national dish of Uruguay"
+}

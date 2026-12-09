@@ -1,0 +1,39 @@
+{
+  "language": "en",
+  "title": "Stuffat tal-Fenek",
+  "revisionId": 1361385211,
+  "revisionAt": "2026-06-27T16:43:39Z",
+  "url": "https://en.wikipedia.org/wiki/Stuffat_tal-Fenek",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:13:09.692Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Stuffat tal-Fenek is a type of rabbit stew in Maltese cuisine. It is the national dish of Malta. It is typically slow-cooked or braised with wine, tomatoes, garlic, bay leaves, cloves, salt, pepper and vegetables. It is sometimes served in two courses by pouring the sauce over pasta as a first course and serving the rabbit and vegetables as a main course."
+    },
+    {
+      "type": "paragraph",
+      "text": "The dish may have originated as a form of symbolic resistance to the hunting restrictions imposed by the Knights of St John. The dish gained in popularity after the lifting of restrictions in the late 18th century (and by which time the indigenous breed, Tax-Xiber, had multiplied and prices dropped) and after local domestication of rabbits, a practice which may have been imported from France."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Stuffat tal-Fenek is a type of rabbit stew in Maltese cuisine. It is the national dish of Malta. It is typically slow-cooked or braised with wine, tomatoes, garlic, bay leaves, cloves, salt, pepper and vegetables. It is sometimes served in two courses by pouring the sauce over pasta as a first course and serving the rabbit and vegetables as a main course."
+    },
+    {
+      "type": "paragraph",
+      "text": "The dish may have originated as a form of symbolic resistance to the hunting restrictions imposed by the Knights of St John. The dish gained in popularity after the lifting of restrictions in the late 18th century (and by which time the indigenous breed, Tax-Xiber, had multiplied and prices dropped) and after local domestication of rabbits, a practice which may have been imported from France."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q87840119",
+  "enTitle": "Stuffat tal-Fenek",
+  "entityDescription": "Rabbit stew, cuisine of Malta"
+}

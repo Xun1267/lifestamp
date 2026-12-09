@@ -1,0 +1,32 @@
+{
+  "language": "zh",
+  "title": "加羅夫飯",
+  "revisionId": 80143117,
+  "revisionAt": "2023-12-17T05:05:09Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%8A%A0%E7%BE%85%E5%A4%AB%E9%A3%AF",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T12:54:56.652Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "加罗夫饭是沃洛夫人的一种主食，流行于西非地区，用稻米和番茄或番茄酱制成，通常还需要加入辣椒。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "加罗夫饭是沃洛夫人的一种主食，流行于西非地区，用稻米和番茄或番茄酱制成，通常还需要加入辣椒。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q816663",
+  "zhTitle": "加羅夫飯",
+  "enTitle": "Jollof rice",
+  "entityDescription": "rice dish from West Africa"
+}

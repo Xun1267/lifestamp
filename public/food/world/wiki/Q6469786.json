@@ -1,0 +1,72 @@
+{
+  "language": "en",
+  "title": "Ladob",
+  "revisionId": 1365697328,
+  "revisionAt": "2026-07-23T22:58:22Z",
+  "url": "https://en.wikipedia.org/wiki/Ladob",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:13:54.867Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Ladob is a dish typically consisting of plantains or sweet potatoes, eaten in the Seychelles, either as a savory dish or as a dessert."
+    },
+    {
+      "type": "paragraph",
+      "text": "It was originally a dish eaten in large amounts by the early arrivals to the island due to the ingredients being in plentiful supply. It is now a staple part of the diet, many eating the dish several times a week."
+    },
+    {
+      "type": "paragraph",
+      "text": "The dessert version usually consists of ripe plantain and sweet potatoes (but may also include cassava, breadfruit or even corossol) boiled with coconut milk, sugar, nutmeg and vanilla in the form of a pod until the fruit is soft and the sauce is creamy."
+    },
+    {
+      "type": "paragraph",
+      "text": "The savory version usually includes salted fish, cooked in a similar fashion to the dessert version, with plantain, cassava and breadfruit, but with salt used in place of sugar (and omitting vanilla)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ladob can be served hot or cold."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Ladob is a dish typically consisting of plantains or sweet potatoes, eaten in the Seychelles, either as a savory dish or as a dessert."
+    },
+    {
+      "type": "paragraph",
+      "text": "It was originally a dish eaten in large amounts by the early arrivals to the island due to the ingredients being in plentiful supply. It is now a staple part of the diet, many eating the dish several times a week."
+    },
+    {
+      "type": "paragraph",
+      "text": "The dessert version usually consists of ripe plantain and sweet potatoes (but may also include cassava, breadfruit or even corossol) boiled with coconut milk, sugar, nutmeg and vanilla in the form of a pod until the fruit is soft and the sauce is creamy."
+    },
+    {
+      "type": "paragraph",
+      "text": "The savory version usually includes salted fish, cooked in a similar fashion to the dessert version, with plantain, cassava and breadfruit, but with salt used in place of sugar (and omitting vanilla)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ladob can be served hot or cold."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Cuisine of Seychelles"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q6469786",
+  "enTitle": "Ladob",
+  "entityDescription": "Seychelles dish"
+}

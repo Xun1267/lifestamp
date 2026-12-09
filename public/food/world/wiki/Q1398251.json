@@ -1,0 +1,126 @@
+{
+  "language": "en",
+  "title": "Fattoush",
+  "revisionId": 1382369632,
+  "revisionAt": "2026-10-28T10:08:55Z",
+  "url": "https://en.wikipedia.org/wiki/Fattoush",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:08:36.783Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Fattoush (Arabic: فتّوش; also fattush, fatush, fattoosh, and fattouche) is a Levantine salad made from toasted or fried pieces of pita combined with mixed greens and other vegetables, such as radishes, cucumber and tomatoes. Fattoush is a common part of meals in communities in the Levant."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Fattoush (Arabic: فتّوش; also fattush, fatush, fattoosh, and fattouche) is a Levantine salad made from toasted or fried pieces of pita combined with mixed greens and other vegetables, such as radishes, cucumber and tomatoes. Fattoush is a common part of meals in communities in the Levant."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Etymology"
+    },
+    {
+      "type": "paragraph",
+      "text": "Fattūsh is derived from the Arabic fatt \"crush\" and the suffix of Turkic origin -ūsh. Coining words this way was common in Levantine Arabic."
+    },
+    {
+      "type": "paragraph",
+      "text": "According to Oxford English Dictionary, the earliest English use of the word fattoush was in 1955 by Stevens Point Journal."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "History"
+    },
+    {
+      "type": "paragraph",
+      "text": "According to historian Nawal Nasrallah, recipes of vegetarian tharid reminiscent of fattoush can be found in a 10th-century Arabic cookbook by Ibn Sayyar al-Warraq, using dried and crumbled bread, cucumbers, herbs, and olive oil."
+    },
+    {
+      "type": "paragraph",
+      "text": "Late 19th-century Orientalist Reinhart Dozy described fettush or fetush (فتّوش) as a dish prepared from stale, dried bread that is soaked in water and then squeezed dry before being mixed with finely chopped cucumbers or onions, mint, purslane, olives, salt, vinegar, and oil. This description appears in materials published by the International Congress of Orientalists between 1889 and 1891."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Ingredients"
+    },
+    {
+      "type": "paragraph",
+      "text": "Fattoush belongs to the family of dishes known as fattat (plural of fatteh), which use stale flatbread as a base. Fattoush includes vegetables and herbs varying by season and taste. The vegetables are cut into relatively large pieces compared to tabbouleh which requires ingredients to be finely chopped. Sumac is usually used to give fattoush its sour taste, while some recipes also add pomegranate molasses along with the sumac."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Variations"
+    },
+    {
+      "type": "paragraph",
+      "text": "In Palestinian cuisine, fattoush is prepared by crushing garlic, salt, chili pepper (or any hot pepper), and fresh basil leaves together in a pestle and mortar, then mixing them with a generous amount of lemon juice and tahini, and occasionally yogurt. Bite-sized pieces of untoasted pita bread are dipped into this mixture to absorb the liquid. Vegetables are added afterward, and the dish is finished with olive oil. A distinctive feature of the Palestinian version is the inclusion of white onions, which are absent in the Lebanese version. In Jordan, a similar method is followed, but jameed is used in place of the tahini mixture."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "In culture"
+    },
+    {
+      "type": "paragraph",
+      "text": "Fattoush is a frequent item of discussion about cultural appropriation within the politics of food in the Arab–Israeli conflict. Fattoush being labelled as \"Israeli\" is considered by some to be cultural appropriation. Jake Wallis Simons argued in Spiked Magazine that Jews originating from the region have also been making fattoush for a long time."
+    },
+    {
+      "type": "paragraph",
+      "text": "In 2025, fattoush ranked 5th in the \"100 Best Foods by Category\" list published by Taste Atlas in the salads category based on user ratings."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Arabic salad"
+    },
+    {
+      "type": "list",
+      "text": "Dakos"
+    },
+    {
+      "type": "list",
+      "text": "Israeli salad"
+    },
+    {
+      "type": "list",
+      "text": "List of bread dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of hors d'oeuvre"
+    },
+    {
+      "type": "list",
+      "text": "List of salads"
+    },
+    {
+      "type": "list",
+      "text": "Panzanella, an Italian bread salad"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Bibliography"
+    }
+  ],
+  "wikidataId": "Q1398251",
+  "enTitle": "Fattoush",
+  "entityDescription": "dish of Levantine cuisine, a salad of pieces of bread, parsley, cucumbers and tomatoes"
+}

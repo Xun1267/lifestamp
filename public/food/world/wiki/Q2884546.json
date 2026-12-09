@@ -1,0 +1,78 @@
+{
+  "language": "en",
+  "title": "Tuna salad",
+  "revisionId": 1385866849,
+  "revisionAt": "2026-11-15T17:50:46Z",
+  "url": "https://en.wikipedia.org/wiki/Tuna_salad",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:09:42.586Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Tuna salad is a salad dish consisting of tuna and mayonnaise. The tuna used is usually pre-cooked, canned, and packaged in water or oil. Pickles, celery, relish, and onion are popular ingredients to add. Tuna salad is used to make tuna fish sandwiches; it can also be served on top of crackers, lettuce, tomato, or avocado (or else served by itself)."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Tuna salad is a salad dish consisting of tuna and mayonnaise. The tuna used is usually pre-cooked, canned, and packaged in water or oil. Pickles, celery, relish, and onion are popular ingredients to add. Tuna salad is used to make tuna fish sandwiches; it can also be served on top of crackers, lettuce, tomato, or avocado (or else served by itself)."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "History"
+    },
+    {
+      "type": "paragraph",
+      "text": "The first written reference to tuna salad, in Russia, appeared in 1876, and by 1893, dozens of recipes had been published. Tuna salad, especially with celery, is similar to chicken salad while also being more convenient (due to the use of canned tuna), a fact that helped its early rise in popularity."
+    },
+    {
+      "type": "paragraph",
+      "text": "Due to the high nutritional content of tuna salad, it assumed the reputation of a diet food in the 1960s."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Dishes"
+    },
+    {
+      "type": "paragraph",
+      "text": "In the United States, tuna salad is often considered its own dish. However, it may be added to noodles with its standard ingredients (onions, mayonnaise, and celery) to make a tuna pasta salad. Tuna salad is also commonly seen in American salad bars."
+    },
+    {
+      "type": "paragraph",
+      "text": "In Belgium, the dish pêches au thon/perziken met tonijn ('peaches with tuna') is made from halved canned or fresh peaches stuffed with tuna salad. It is widespread throughout the country, and, due to its ease of preparation, it is common fare at potlucks."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Egg salad"
+    },
+    {
+      "type": "list",
+      "text": "Niçoise salad"
+    },
+    {
+      "type": "list",
+      "text": "List of salads"
+    },
+    {
+      "type": "list",
+      "text": "List of tuna dishes"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q2884546",
+  "enTitle": "Tuna salad",
+  "entityDescription": "type of salad"
+}

@@ -1,0 +1,41 @@
+{
+  "language": "zh",
+  "title": "西班牙螺旋麵包",
+  "revisionId": 94398583,
+  "revisionAt": "2026-09-17T00:09:16Z",
+  "url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E7%8F%AD%E7%89%99%E8%9E%BA%E6%97%8B%E9%BA%B5%E5%8C%85",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:05:59.478Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "螺旋面包（加泰罗尼亚语：ensaïmada），又称蜗牛面包，是发源自西班牙巴利阿里群岛马略卡岛的糕点，外观为螺旋状，一般作为早餐或茶点，由高筋面粉、水、糖、鸡蛋、生面团和一种加泰罗尼亚语名saïm的浓缩猪油制成，这种糕点也由此得名。常见于欧洲西南部、拉丁美洲和菲律宾。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "螺旋面包（加泰罗尼亚语：ensaïmada），又称蜗牛面包，是发源自西班牙巴利阿里群岛马略卡岛的糕点，外观为螺旋状，一般作为早餐或茶点，由高筋面粉、水、糖、鸡蛋、生面团和一种加泰罗尼亚语名saïm的浓缩猪油制成，这种糕点也由此得名。常见于欧洲西南部、拉丁美洲和菲律宾。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "名称"
+    },
+    {
+      "type": "paragraph",
+      "text": "其名称来自阿拉伯文Shahim，被转为加泰罗尼亚语，被当成是一种猪油（Saïm）的名称。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q1344218",
+  "zhTitle": "西班牙螺旋麵包",
+  "enTitle": "Ensaïmada",
+  "entityDescription": "pastry product from Mallorca (Balearic Islandés)"
+}

@@ -1,0 +1,35 @@
+{
+  "language": "zh",
+  "title": "木莎卡",
+  "revisionId": 88779431,
+  "revisionAt": "2025-08-18T02:51:45Z",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9C%A8%E8%8E%8E%E5%8D%A1",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:06:40.954Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "木莎卡（希腊语: μουσακάς Mousakas；土耳其语：musakka），又译茄子肉酱千层批、希腊茄盒，主要使用炒茄子与番茄或栉瓜，通常会加入碎肉。流行于巴尔干地区、中东等地。最知名的木莎卡为希腊木莎卡。"
+    },
+    {
+      "type": "paragraph",
+      "text": "木莎卡一词源自阿拉伯语مسقعة（musaqqaʿa），原意为“加水”。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "木莎卡（希腊语: μουσακάς Mousakas；土耳其语：musakka），又译茄子肉酱千层批、希腊茄盒，主要使用炒茄子与番茄或栉瓜，通常会加入碎肉。流行于巴尔干地区、中东等地。最知名的木莎卡为希腊木莎卡。"
+    },
+    {
+      "type": "paragraph",
+      "text": "木莎卡一词源自阿拉伯语مسقعة（musaqqaʿa），原意为“加水”。"
+    }
+  ],
+  "wikidataId": "Q206918",
+  "zhTitle": "木莎卡",
+  "enTitle": "Moussaka",
+  "entityDescription": "dish of eggplant, sauce and ground meat"
+}

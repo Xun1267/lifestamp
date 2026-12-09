@@ -1,0 +1,81 @@
+{
+  "language": "en",
+  "title": "Sweet potato pie",
+  "revisionId": 1378902708,
+  "revisionAt": "2026-10-06T20:49:00Z",
+  "url": "https://en.wikipedia.org/wiki/Sweet_potato_pie",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:09:37.830Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Sweet potato pie is a traditional dessert pie originating in the Southern United States. It is often served during the American holiday season, especially at Thanksgiving and Christmas, in place of pumpkin pie, which is more traditional in other regions of the United States."
+    },
+    {
+      "type": "paragraph",
+      "text": "It is made in an open pie shell without a top crust. The filling consists of mashed sweet potatoes, evaporated milk, eggs, sugar, and spices such as cinnamon, ginger, and nutmeg. The baked vegetal custard filling may vary from light and silky to dense, depending on the recipe's ratio of sweet potato, milk and eggs."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Sweet potato pie is a traditional dessert pie originating in the Southern United States. It is often served during the American holiday season, especially at Thanksgiving and Christmas, in place of pumpkin pie, which is more traditional in other regions of the United States."
+    },
+    {
+      "type": "paragraph",
+      "text": "It is made in an open pie shell without a top crust. The filling consists of mashed sweet potatoes, evaporated milk, eggs, sugar, and spices such as cinnamon, ginger, and nutmeg. The baked vegetal custard filling may vary from light and silky to dense, depending on the recipe's ratio of sweet potato, milk and eggs."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "History"
+    },
+    {
+      "type": "paragraph",
+      "text": "Though creamy vegetable pie recipes date back to Medieval Europe, sweet potato pie appears in the southern United States from the early colonial days. The use of sweet potatoes in Southern and African-American cuisine traces back to Native American cuisine. The sweet potato, which is native to the Americas, was likely used by enslaved Africans as an alternative to the yam found in their homeland. Sweet potato pie applies European pie making customs to the preparation of sweet potatoes. Recipes for sweet potato pie first appeared in printed cookbooks in the 18th century, where it was included with savory vegetable dishes. By the 19th century, sweet potato pie was more commonly classified as a dessert. American Heritage (magazine) declared sweet potato pie the nation's \"most underrated pie\" elaborating, \"That something as lowly and simple as this native plant could be transformed into such a glorious feast is a perfect characterization of the American ideal.\""
+    },
+    {
+      "type": "paragraph",
+      "text": "One variation is the Hawaiian sweet potato haupia pie."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of custard desserts"
+    },
+    {
+      "type": "list",
+      "text": "Pie in American cuisine"
+    },
+    {
+      "type": "list",
+      "text": "List of pies, tarts and flans"
+    },
+    {
+      "type": "list",
+      "text": "List of sweet potato dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of regional dishes of the United States"
+    },
+    {
+      "type": "list",
+      "text": "Food portal"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q3246340",
+  "enTitle": "Sweet potato pie",
+  "entityDescription": "traditional side dish in the southern United States"
+}

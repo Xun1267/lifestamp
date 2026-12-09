@@ -1,0 +1,44 @@
+{
+  "language": "en",
+  "title": "Akpan (dessert)",
+  "revisionId": 1359188562,
+  "revisionAt": "2026-06-13T18:12:15Z",
+  "url": "https://en.wikipedia.org/wiki/Akpan_(dessert)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T12:55:41.040Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Akpan, also known as akassa,  is a fermented maize yogurt. A product of Togolese and Beninese cuisine, it is considered a dessert."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Akpan, also known as akassa,  is a fermented maize yogurt. A product of Togolese and Beninese cuisine, it is considered a dessert."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "Akpan is made by fermenting maize kernels or powder. The fermented maize is then bagged together with condensed milk and iced to create a sweet dessert. Some sources describe the dish as vegetable yogurt."
+    },
+    {
+      "type": "paragraph",
+      "text": "The dessert is popular in Benin and Togo. In Benin, the dish is referred to as Akassa. It has a small consumer base in France."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q30745703",
+  "enTitle": "Akpan (dessert)",
+  "entityDescription": "type of yogurt"
+}

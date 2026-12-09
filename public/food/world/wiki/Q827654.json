@@ -1,0 +1,108 @@
+{
+  "language": "en",
+  "title": "Lassi",
+  "revisionId": 1378554446,
+  "revisionAt": "2026-10-05T00:21:15Z",
+  "url": "https://en.wikipedia.org/wiki/Lassi",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:03:21.964Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Lassi (pronounced [ləsːi]) is a yogurt–based beverage with a smoothie-like consistency. The word 'lassi' for the drink is a borrowing from Hindi, first attested in 1882; its ultimate origin is unclear, and has been suggested as derived ultimately from Sanskrit lasya (stickiness) or rasah (juice)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Lassi is prepared by blending yogurt, water, and spices. In Punjab, where the drink originated, the yogurt is traditionally made from water buffalo milk. Variations include the addition of  salt, cumin or cardamom. Lassi is traditionally served in a clay cup known as kulhar. In the 21st century, lassi is commonly consumed in many world regions."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Lassi (pronounced [ləsːi]) is a yogurt–based beverage with a smoothie-like consistency. The word 'lassi' for the drink is a borrowing from Hindi, first attested in 1882; its ultimate origin is unclear, and has been suggested as derived ultimately from Sanskrit lasya (stickiness) or rasah (juice)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Lassi is prepared by blending yogurt, water, and spices. In Punjab, where the drink originated, the yogurt is traditionally made from water buffalo milk. Variations include the addition of  salt, cumin or cardamom. Lassi is traditionally served in a clay cup known as kulhar. In the 21st century, lassi is commonly consumed in many world regions."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Varieties"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Namkin / Namkeen lassi"
+    },
+    {
+      "type": "paragraph",
+      "text": "Namkin or namkeen (salty) lassi is made by adding salt, black pepper, cumin, and sugar to the yogurt-water mixture."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Lassi masalewal"
+    },
+    {
+      "type": "paragraph",
+      "text": "Lassi masalewal (spicy lassi) is made by adding ingredients such as almonds, ginger, green chilies, and pistachios to namkin lassi."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Meethi lassi"
+    },
+    {
+      "type": "paragraph",
+      "text": "Meethi (sweet) lassi is made by adding cardamom, rosewater, and saffron to the yogurt-water mixture."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Bhang lassi"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bhang lassi is a cannabis-infused drink that contains bhang, a liquid derivative of cannabis, which has effects similar to other eaten forms of cannabis. It is legal in many parts of India and mainly sold during Holi, when pakoras containing bhang are also sometimes eaten. Uttar Pradesh has licensed bhang shops where bhang lassi and other products can be bought."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Others"
+    },
+    {
+      "type": "paragraph",
+      "text": "Fruits such as mangos and strawberries may be added to the yogurt-water mixture to yield, for example, mango lassi and strawberry lassi."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Gallery"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Smoothie"
+    },
+    {
+      "type": "list",
+      "text": "List of yogurt-based dishes and beverages"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q827654",
+  "zhTitle": "拉西",
+  "enTitle": "Lassi",
+  "entityDescription": "yogurt-based drink from Indian subcontinent"
+}

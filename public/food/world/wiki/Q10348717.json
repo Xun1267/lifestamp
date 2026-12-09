@@ -1,0 +1,52 @@
+{
+  "language": "en",
+  "title": "Pernil",
+  "revisionId": 1376058997,
+  "revisionAt": "2026-09-21T20:03:19Z",
+  "url": "https://en.wikipedia.org/wiki/Pernil",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:09:10.703Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Pernil (pernil asado, pernil al horno, roast pork) is a slow-roasted marinated pork leg or pork shoulder common in Puerto Rico, Dominican Republic, Cuba, Colombia, Venezuela and Ecuador. Pernil is typically accompanied by rice and is commonly shared during Christmas."
+    },
+    {
+      "type": "paragraph",
+      "text": "The pork shoulder is used as a whole piece, with skin and bone. It is marinated the day prior to roasting with sofrito, salt and pepper, plus possibly additional spices (oregano and adobo). Sofrito is placed deep within the meat through small cuts. After marination the covered meat is slowly roasted initially in the oven for several hours, and, in the final phase, at a higher temperature with the cover off to get the skin crisp. When finished, the meat falls off the bone, and the crisp skin (cuero) is separated, cleared of fat, and can be served separately as cueritos (pork skin chips)."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Pernil (pernil asado, pernil al horno, roast pork) is a slow-roasted marinated pork leg or pork shoulder common in Puerto Rico, Dominican Republic, Cuba, Colombia, Venezuela and Ecuador. Pernil is typically accompanied by rice and is commonly shared during Christmas."
+    },
+    {
+      "type": "paragraph",
+      "text": "The pork shoulder is used as a whole piece, with skin and bone. It is marinated the day prior to roasting with sofrito, salt and pepper, plus possibly additional spices (oregano and adobo). Sofrito is placed deep within the meat through small cuts. After marination the covered meat is slowly roasted initially in the oven for several hours, and, in the final phase, at a higher temperature with the cover off to get the skin crisp. When finished, the meat falls off the bone, and the crisp skin (cuero) is separated, cleared of fat, and can be served separately as cueritos (pork skin chips)."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Jokbal"
+    },
+    {
+      "type": "list",
+      "text": "Griot (food)"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q10348717",
+  "enTitle": "Pernil",
+  "entityDescription": "slow-roasted marinated pork dish"
+}

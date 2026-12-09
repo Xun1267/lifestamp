@@ -1,0 +1,47 @@
+{
+  "language": "en",
+  "title": "Rougaille",
+  "revisionId": 1365832913,
+  "revisionAt": "2026-07-24T18:03:21Z",
+  "url": "https://en.wikipedia.org/wiki/Rougaille",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:13:13.255Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Rougaille, also written as rougail (and sometimes rougay), is a spiced tomato sauce common in the cuisines of Mauritius, Réunion, Seychelles, and other parts of the Francophone Indian Ocean and West Indies. It is a Creole dish, combining ingredients and characteristics from French, Asian and East African food cultures."
+    },
+    {
+      "type": "paragraph",
+      "text": "The flavour is characterised by the aromatics used, which typically include garlic, ginger, chilli peppers, thyme and other herbs, as well as the base ingredients of tomato and onion."
+    },
+    {
+      "type": "paragraph",
+      "text": "Rougaille can be served with a variety of ingredients, including fish, prawns or other seafood, meat, chicken, eggs, sausage, tofu or vegetables. It is used in main dishes, snacks and street foods, and as a dipping or table sauce."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Rougaille, also written as rougail (and sometimes rougay), is a spiced tomato sauce common in the cuisines of Mauritius, Réunion, Seychelles, and other parts of the Francophone Indian Ocean and West Indies. It is a Creole dish, combining ingredients and characteristics from French, Asian and East African food cultures."
+    },
+    {
+      "type": "paragraph",
+      "text": "The flavour is characterised by the aromatics used, which typically include garlic, ginger, chilli peppers, thyme and other herbs, as well as the base ingredients of tomato and onion."
+    },
+    {
+      "type": "paragraph",
+      "text": "Rougaille can be served with a variety of ingredients, including fish, prawns or other seafood, meat, chicken, eggs, sausage, tofu or vegetables. It is used in main dishes, snacks and street foods, and as a dipping or table sauce."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q3443152",
+  "enTitle": "Rougaille",
+  "entityDescription": "dish of Reunionese origin"
+}

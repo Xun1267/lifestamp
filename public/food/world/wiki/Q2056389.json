@@ -1,0 +1,52 @@
+{
+  "language": "en",
+  "title": "Pasulj",
+  "revisionId": 1379540992,
+  "revisionAt": "2026-10-10T15:59:40Z",
+  "url": "https://en.wikipedia.org/wiki/Pasulj",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T12:48:05.756Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Pasulj (from phaseolus; пасуљ), grah (грах) or grav (грав) is a bean stew or soup made of usually white, cranberry, pinto or  kidney beans, which is a popular dish in Balkan cuisine. It is normally prepared with meat, particularly smoked meat such as smoked bacon, sausage, and ham hock, and is a dish typically eaten in the winter months, especially around the Christmas period. Other commonly used ingredients include carrots and onions. Another version of the dish using baked beans is known as prebranac. The dish can be served both hot or cold, and it is typically served with a side of sour cream or ajvar, and bread."
+    },
+    {
+      "type": "paragraph",
+      "text": "It is sometimes known in English as Serbian bean soup, or Serbian baked beans and in German-speaking countries as Serbische Bohnensuppe (\"Serbian bean soup\"). Most Balkan countries have a variation of the dish. In Bulgaria it is known as bob or bob chorba, which literally means \"beans\" or \"bean soup\". In Hungary, it is known as paszulyleves/bableves (“bean soup”) or paszulyfőzelék/babfőzelék (“bean stew”). It can be in the form of a soup or with less liquid and baked. In North Macedonia, a spicy and thicker variant is known as tavče gravče (Тавче гравче; beans on a skillet), and greens such as celery and cabbage are often added. In Bosnia and Herzegovina, and Croatia, kajmak, a type of thick clotted cream is often added. The dish is believed to have roots in the Ottoman Empire, with the Turks believed to have brought beans to the Balkans."
+    },
+    {
+      "type": "paragraph",
+      "text": "The idiom prosto kao pasulj (\"simple as pasulj\"), equates to English as easy as pie and French simple comme chou."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Pasulj (from phaseolus; пасуљ), grah (грах) or grav (грав) is a bean stew or soup made of usually white, cranberry, pinto or  kidney beans, which is a popular dish in Balkan cuisine. It is normally prepared with meat, particularly smoked meat such as smoked bacon, sausage, and ham hock, and is a dish typically eaten in the winter months, especially around the Christmas period. Other commonly used ingredients include carrots and onions. Another version of the dish using baked beans is known as prebranac. The dish can be served both hot or cold, and it is typically served with a side of sour cream or ajvar, and bread."
+    },
+    {
+      "type": "paragraph",
+      "text": "It is sometimes known in English as Serbian bean soup, or Serbian baked beans and in German-speaking countries as Serbische Bohnensuppe (\"Serbian bean soup\"). Most Balkan countries have a variation of the dish. In Bulgaria it is known as bob or bob chorba, which literally means \"beans\" or \"bean soup\". In Hungary, it is known as paszulyleves/bableves (“bean soup”) or paszulyfőzelék/babfőzelék (“bean stew”). It can be in the form of a soup or with less liquid and baked. In North Macedonia, a spicy and thicker variant is known as tavče gravče (Тавче гравче; beans on a skillet), and greens such as celery and cabbage are often added. In Bosnia and Herzegovina, and Croatia, kajmak, a type of thick clotted cream is often added. The dish is believed to have roots in the Ottoman Empire, with the Turks believed to have brought beans to the Balkans."
+    },
+    {
+      "type": "paragraph",
+      "text": "The idiom prosto kao pasulj (\"simple as pasulj\"), equates to English as easy as pie and French simple comme chou."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q2056389",
+  "enTitle": "Pasulj",
+  "entityDescription": "Bean stew"
+}

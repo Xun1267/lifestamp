@@ -1,0 +1,275 @@
+{
+  "language": "en",
+  "title": "Burmese salads",
+  "revisionId": 1387986138,
+  "revisionAt": "2026-11-26T06:53:37Z",
+  "url": "https://en.wikipedia.org/wiki/Burmese_salads",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:13:33.262Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Burmese salads (Burmese: အသုပ်; transliterated athoke or athouk) are a diverse category of indigenous salads in Burmese cuisine. Burmese salads are made of cooked and raw ingredients that are mixed by hand to combine and balance a wide-ranging array of flavors and textures. Burmese salads are eaten as standalone snacks, as side dishes paired with Burmese curries, and as entrees. The most common or popular, the iconic laphet thoke (fermented tea leaf salad) is traditionally eaten as a palate cleanser at the end of a meal."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Burmese salads (Burmese: အသုပ်; transliterated athoke or athouk) are a diverse category of indigenous salads in Burmese cuisine. Burmese salads are made of cooked and raw ingredients that are mixed by hand to combine and balance a wide-ranging array of flavors and textures. Burmese salads are eaten as standalone snacks, as side dishes paired with Burmese curries, and as entrees. The most common or popular, the iconic laphet thoke (fermented tea leaf salad) is traditionally eaten as a palate cleanser at the end of a meal."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Ingredients"
+    },
+    {
+      "type": "paragraph",
+      "text": "Burmese salads are typically centered on one major ingredient, ranging from rice, noodles and cooked ingredients (e.g., Burmese fritters), to raw fruits and vegetables. Common starches used in Burmese salads include rice, egg noodles, rice vermicelli, rice noodles, and potatoes. Burmese salads may also feature raw vegetables and fruits, such as tomatoes, cabbage, onions, kaffir lime, long beans, and mangoes. Fermented ingredients, including lahpet (pickled tea leaves), ngapi (fish paste), pon ye gyi (fermented bean paste), and pickled ginger, also feature prominently in several classic Burmese salads."
+    },
+    {
+      "type": "paragraph",
+      "text": "The salad ingredients are dressed with various seasonings, including chili oil, garlic oil, and sesame oil, toasted chickpea flour, lime juice, fish sauce, tamarind paste, peanuts, and fried garlic, and then thoroughly mixed by hand. Aromatic fresh herbs like coriander, mint, lime leaves, and green onions are also used to garnish Burmese salads."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "List of Burmese salads"
+    },
+    {
+      "type": "paragraph",
+      "text": "While the repertoire of Burmese salads has not been codified, Burmese salads are invariably suffixed with the word \"-thoke\" (သုပ်; lit. 'to mix by hand') in the Burmese language. Burmese salads are typically named after the salad's central ingredient (such as pomelo, ginger, or others). Common Burmese salads are listed below."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Fermented products"
+    },
+    {
+      "type": "list",
+      "text": "Gyin thoke (ဂျင်းသုပ်; lit. 'ginger salad') – salad of shredded pickled ginger, with sesame seeds and assorted fried beans"
+    },
+    {
+      "type": "list",
+      "text": "Laphet thoke (လက်ဖက်သုပ်; lit. 'tea leaf salad') – a salad of pickled tea leaves with fried chickpeas, peanuts and garlic, toasted sesame, fresh garlic, tomato, green chili, crushed dried shrimps, dressed with peanut oil, fish sauce and lime"
+    },
+    {
+      "type": "list",
+      "text": "Ngachin thoke (ငါးချဉ်သုပ်) – a salad of ngachin (pressed sour fish), garlic, shallots, fresh chillies, and coriander"
+    },
+    {
+      "type": "list",
+      "text": "Ngapi thoke (ငါးပိသုပ်) – salad of ngapi (fermented fish paste)"
+    },
+    {
+      "type": "list",
+      "text": "Pon ye gyi thoke (ပုန်းရည်ကြီးသုပ်) – a salad from Upper Myanmar, featuring pon ye gyi (fermented bean paste), raw diced onions and shallots, and dried shrimp"
+    },
+    {
+      "type": "list",
+      "text": "Hsei be u thoke (ဆေးဘဲဥသုပ်; lit. 'medicinal duck egg salad') – a salad made with century eggs, raw shallots, and julienned cabbage and carrots"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Vegetables and herbs"
+    },
+    {
+      "type": "list",
+      "text": "Gazun ywet thoke (ကန်စွန်းရွက်သုပ်) – a salad made with blanched water spinach, lime juice, fried garlic and garlic oil, roasted rice powder and dried shrimp"
+    },
+    {
+      "type": "list",
+      "text": "Khayanchin thi thoke (ခရမ်းချဉ်သီးသုပ်; lit. 'tomato salad') – a salad made with raw tomatoes, raw shallots, and dried shrimp powder"
+    },
+    {
+      "type": "list",
+      "text": "Khayan thi miphok thoke (ခရမ်းသီးမီးဖုတ်သုပ်; lit. 'fire-baked eggplant salad') – a salad made with fire-roasted eggplant, shallots, and ngapi"
+    },
+    {
+      "type": "list",
+      "text": "Kyaukpwint thoke (ကျောက်ပွင့်သုပ်; lit. 'rock blossom salad') – a sour Rakhine salad made with kyaukpwint, an edible seaweed"
+    },
+    {
+      "type": "list",
+      "text": "Magyi ywet thoke (မန်ကျည်းရွက်သုပ်; lit. 'tamarind leaf salad') – an Upper Myanmar salad featuring tender blanched tamarind leaves, garlic, onions, roasted peanuts, and pounded dried shrimp"
+    },
+    {
+      "type": "list",
+      "text": "Mezali phu thoke (မယ်ဇလီဖူးသုပ်; lit. 'cassia flower bud salad') – a salad of freshly picked Siamese cassia flower buds, boiled potatoes, sliced onions, peanuts, and sesame seeds, traditionally eaten during the full moon day of Tazaungmon"
+    },
+    {
+      "type": "list",
+      "text": "Mon-la-u thoke (မုန်လာဥသုပ်; lit. 'radish salad') – a salad made with sliced radish, vinegar, and chilis"
+    },
+    {
+      "type": "list",
+      "text": "Myinkhwa ywet thoke (မြင်းခွာရွက်သုပ်; lit. 'pennywort leaf salad') – an herbal salad featuring pennywort leaves dressed with lime juice and fish sauce"
+    },
+    {
+      "type": "list",
+      "text": "Pethi thoke (ပဲသီးသုပ်; lit. 'green bean salad') – a salad of blanched and chopped green beans, and fried onions"
+    },
+    {
+      "type": "list",
+      "text": "Tama ywet thoke (တမာရွက်သုပ်) – a salad made with bitter neem leaves"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Fruits"
+    },
+    {
+      "type": "list",
+      "text": "Shauk thi thoke (ရှောက်သီးသုပ်; lit. 'citron salad') – a salad of sliced lemon or kaffir lime (no pith or rind), toasted chickpea flour, crushed roasted peanut, crushed dried shrimp, crushed dried chili, baked fish paste, cooked oil with onions (often served with kya zan hinga)"
+    },
+    {
+      "type": "list",
+      "text": "Kywegaw thi thoke (ကျွဲကောသီးသုပ်; lit. 'pomelo salad') – a salad of pomelo and shallots dressed in dried shrimp powder, chickpea flour, and fish sauce"
+    },
+    {
+      "type": "list",
+      "text": "Mayan thi thoke (မရမ်းသီးသုပ်နည်း; lit. 'marian plum salad') – a salad made with sour marian plums and dried shrimp"
+    },
+    {
+      "type": "list",
+      "text": "Ngapyawbu thoke (ငှက်ပျောဖူးသုပ်; lit. 'banana flower bud salad') – a salad of cooked banana flowers, peanuts, and sesame seeds"
+    },
+    {
+      "type": "list",
+      "text": "Thayet thi thoke (သရက်သီးသုပ်; lit. 'mango salad') – a salad of julienned green mangoes, mixed with dried shrimp, onions, garlic, and chilis"
+    },
+    {
+      "type": "list",
+      "text": "Thayet chin thoke (သရက်ချဉ်သုပ်; lit. 'sour mango salad') – Fermented green mango salad with onions, green chilli, roasted peanuts, sesame and peanut oil"
+    },
+    {
+      "type": "list",
+      "text": "Thinbaw thi thoke (သင်္ဘောသီးသုပ်; lit. 'papaya salad') – a salad of shredded green papaya, mixed with ground dried shrimp, onions, and fried garlic; tossed in garlic oil, lemon juice, and a little hot chili pepper"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Seafood and meat"
+    },
+    {
+      "type": "list",
+      "text": "Bazun thoke (ပုဇွန်သုပ်; lit. 'prawn salad') – pickled prawn salad"
+    },
+    {
+      "type": "list",
+      "text": "Kinmun thoke (ကင်းမွန်သုပ်; lit. 'cuttlefish salad') – a sour and spicy salad made with cooked cuttlefish"
+    },
+    {
+      "type": "list",
+      "text": "Kyettha thoke (ကြက်သားသုပ်; lit. 'chicken salad') – a salad of shredded chicken, tomatoes, and shallots dressed in chickpea flour, fish sauce, turmeric, and lime"
+    },
+    {
+      "type": "list",
+      "text": "Kyetchidauk thoke (ကြက်ခြေထောက်သုပ်; lit. 'chicken feet salad') – a sour and spicy salad made with chicken feet"
+    },
+    {
+      "type": "list",
+      "text": "Ngaphe thoke (ငါးဖယ်သုပ်; lit. 'fishcake salad') – a salad of bronze featherback fishcakes, diced raw shallots, and raw tomatoes"
+    },
+    {
+      "type": "list",
+      "text": "Nga baung thoke (ငါးပေါင်းသုပ်; lit. 'steamed fish salad') – mixed vegetables and prawn, wrapped in morinda leaves and banana leaves outside"
+    },
+    {
+      "type": "list",
+      "text": "Pyigyi nga thoke (ပြည်ကြီးငါးသုပ်; lit. 'squid salad') – a salad made with cooked squid"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Rice and noodles"
+    },
+    {
+      "type": "list",
+      "text": "Htamin thoke (ထမင်းသုပ်; lit. 'rice salad'‌) – Rice salad with tomato puree, potato, glass noodle, toasted chickpea flour, crushed toasted dried fermented beancake, crushed dried shrimp, crushed dried chilli, garlic and dressed with cooked peanut oil, fish sauce, lime or tamarind and coriander\nNattalin rice salad – A regional variation of rice salad from Bago Region's Nattalin, served with rice, sliced Burmese tofu, sliced onions, carrots, coriander, cabbage, roasted chickpea flour, fried crackers, roasted chili powder, eaten with garlic, fermented bean sprouts and fermented mango\nPadaung rice salad –  A regional variation of rice salad from Bago Region's Padaung, consisting of rice, fried tofu, and fried crackers\nPyay rice salad - A regional variation of rice salad from Bago Region's Pyay, served with rice, cellophane noodles, cabbage, potato, mushrooms and bean sprouts, pulverised dried shrimp, chickpea flour and roasted chili powder, fried tofu puffs, and dressed with garlic oil, tamarind juice, fish sauce\nThegon rice salad – A regional variation of rice salad from Bago Region's Thegon, served with potato, julienned green papaya, noodles, cellophane noodles, rice, chickpea flour, fried crackers, and fermented bean sprouts dressed in tamarind juice, garlic oil and chili oil, and traditionally served on Dipterocarpus tuberculatus leaves"
+    },
+    {
+      "type": "list",
+      "text": "Khauk swè thoke (ခေါက်ဆွဲသုပ်; lit. 'noodle salad'‌) – Wheat noodle salad with dried shrimps, shredded cabbage and carrots, dressed with fried peanut oil, fish sauce and lime"
+    },
+    {
+      "type": "list",
+      "text": "Kya zan thoke (ကြာဆံသုပ်; lit. 'glass noodle salad') – Glass vermicelli salad with boiled prawn julienne and mashed curried duck eggs and potatoes"
+    },
+    {
+      "type": "list",
+      "text": "Let thoke sone (လက်သုပ်စုံ; lit. 'assorted hand-mixed salad') – similar to htamin thoke with shredded green papaya, shredded carrot, ogonori sea moss, wheat noodles, and glass noodles"
+    },
+    {
+      "type": "list",
+      "text": "Mont di thoke (မုန့်တီသုပ်) – a variety of regional salads featuring rice vermicelli called mont di"
+    },
+    {
+      "type": "list",
+      "text": "Nan gyi thoke (နန်းကြီးသုပ်‌; lit. 'thick rice noodle salad') – Thick rice noodle salad with chickpea flour, chicken, fish cake (nga hpe), onions, coriander, spring onions, crushed dried chilli, dressed with fried crispy onion oil, fish sauce and lime"
+    },
+    {
+      "type": "list",
+      "text": "Nanbyagyi thoke (နန်းပြား‌ကြီးသုပ်; lit. 'flat rice noodle salad') – As above with tagliatelle."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Other"
+    },
+    {
+      "type": "list",
+      "text": "Pyay palata (ပြည်ပလာတာ) or Palata thoke (ပလာတာသုပ်) – a salad of hand-torn paratha in a spiced potato curry broth, served with fresh mint, julienned cabbage, and onions, from the town of Pyay"
+    },
+    {
+      "type": "list",
+      "text": "Samuza thoke (စမူဆာသုပ်‌; lit. 'samosa salad') – a salad of cut samosa pieces with onions, cabbage, fresh mint, light potato curry broth, masala, chili powder, salt and lime"
+    },
+    {
+      "type": "list",
+      "text": "Tophu thoke (တို့ဟူးသုပ်; lit. 'tofu salad') – a salad of Fresh Burmese tofu slices, dressed and garnished with peanut oil, dark soy sauce, garlic, and lime leaves"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Regional adaptations"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Mee kola"
+    },
+    {
+      "type": "paragraph",
+      "text": "Mee kola (Khmer: មីកូឡា or មីកុឡា), also known as Burmese-style noodles, is a Cambodian noodle dish that originated among the Kola people in the Pailin Province, who originally descended from Burmese migrants to Cambodia's northwest. The noodle salad consists of steamed rice vermicelli, cooked with soy sauce and garlic chives, and served with pickled vegetables (e.g., papaya, carrot, and cucumber), hard-boiled eggs, sweet garlic fish sauce, dried shrimp, and crushed peanuts, and garnished with lime and chili flakes. The dish has become a popular street food in Cambodia."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "India"
+    },
+    {
+      "type": "paragraph",
+      "text": "Following the 1962 Burmese coup d'état, over 300,000 Burmese Indians returned to their ancestral homes in India. Many refugees settled in the port city of Madras (now Chennai), where a community around Burma Bazaar in George Town formed. Burmese Indian refugees there became street hawkers, selling a dish locally called atho (அத்தோ), which is an adaptation of khauk swe thoke, the Burmese noodle salad. Atho is a mixture of noodles, shredded cabbage and onions garnished with tamarind, salt, fried onions, chili flakes, garlic and ajinomoto seasoning."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Media related to Salads of Myanmar at Wikimedia Commons"
+    }
+  ],
+  "wikidataId": "Q17010544",
+  "enTitle": "Burmese salads",
+  "entityDescription": "category of dishes in Burmese cuisine, made of cooked and raw ingredients mixed by hand"
+}

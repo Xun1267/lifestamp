@@ -1,0 +1,48 @@
+{
+  "language": "en",
+  "title": "Toast Skagen",
+  "revisionId": 1378427712,
+  "revisionAt": "2026-10-04T12:17:52Z",
+  "url": "https://en.wikipedia.org/wiki/Toast_Skagen",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:14:06.944Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Toast Skagen is a Swedish starter and food dish. It consists of pieces of toasted bread and a prawn salad called skagenröra, typically made with mayonnaise, sour cream and dill, sometimes dijon mustard, and garnished with roe.  Sometimes crab or crabsticks are substituted for prawns. The name of the dish stems from Skagen in Denmark, where it is also popular, but going under the name Skagenssalat. The dish was created by the Stockholm-based restaurateur and chef Tore Wretman. He introduced Toast Skagen to the public in the 1950s. It is a popular entrée and starter dish in the Nordics, especially during spring, summer and autumn."
+    },
+    {
+      "type": "paragraph",
+      "text": "The dish has been subject to various adaptations, including the crab/crabstick version, which is more popular during the Swedish and Finnish crab season from July to October."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Toast Skagen is a Swedish starter and food dish. It consists of pieces of toasted bread and a prawn salad called skagenröra, typically made with mayonnaise, sour cream and dill, sometimes dijon mustard, and garnished with roe.  Sometimes crab or crabsticks are substituted for prawns. The name of the dish stems from Skagen in Denmark, where it is also popular, but going under the name Skagenssalat. The dish was created by the Stockholm-based restaurateur and chef Tore Wretman. He introduced Toast Skagen to the public in the 1950s. It is a popular entrée and starter dish in the Nordics, especially during spring, summer and autumn."
+    },
+    {
+      "type": "paragraph",
+      "text": "The dish has been subject to various adaptations, including the crab/crabstick version, which is more popular during the Swedish and Finnish crab season from July to October."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of toast dishes"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q10699143",
+  "enTitle": "Toast Skagen",
+  "entityDescription": "Swedish toast dish"
+}

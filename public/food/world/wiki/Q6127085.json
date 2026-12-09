@@ -1,0 +1,70 @@
+{
+  "language": "en",
+  "title": "Jam roly-poly",
+  "revisionId": 1378825640,
+  "revisionAt": "2026-10-06T09:38:08Z",
+  "url": "https://en.wikipedia.org/wiki/Jam_roly-poly",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:08:46.715Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Jam roly-poly, shirt-sleeve pudding, dead man's arm or dead man's leg is a traditional British pudding probably first created in the early 19th century. It is a flat-rolled suet pudding, which is spread with jam and rolled up, similar to a Swiss roll, then steamed or baked and  traditionally served with custard. In days past, jam roly-poly was also known as shirt-sleeve pudding, because it was often steamed and served in an old shirt-sleeve, leading to the nicknames of dead-man's arm and dead man's leg. In the past it was known as roly poly pudding."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Jam roly-poly, shirt-sleeve pudding, dead man's arm or dead man's leg is a traditional British pudding probably first created in the early 19th century. It is a flat-rolled suet pudding, which is spread with jam and rolled up, similar to a Swiss roll, then steamed or baked and  traditionally served with custard. In days past, jam roly-poly was also known as shirt-sleeve pudding, because it was often steamed and served in an old shirt-sleeve, leading to the nicknames of dead-man's arm and dead man's leg. In the past it was known as roly poly pudding."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Description"
+    },
+    {
+      "type": "paragraph",
+      "text": "The first printed recipe for a rolled suet pudding with jam, marmalade or mincemeat appeared in Eliza Acton's book Modern Cookery for Private Families in 1845. William Makepeace Thackeray writing in his Notes of a journey from Cornhill to Grand Cairo in 1846, stated \"That lady I fancied I was looking at her, though, as far as I could see, she had the figure and complexion of a roly-poly pudding\", while the word Roly-Poly appeared in James Orchard Halliwell-Phillips, A dictionary of archaic and provincial words, Volume II in 1847. The same recipe featured in Mrs Beeton's cookery book, as roly-poly jam pudding. It is one of a range of puddings that are now considered part of the classic desserts of the mid 20th century British school dinners. Jam roly-poly is considered a modern British classic, alongside sticky toffee pudding and spotted dick. In Beatrix Potter's 1908 book The Tale of Samuel Whiskers or, The Roly-Poly Pudding, the character Tom Kitten is rolled into a pudding by the invading rats."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of steamed foods"
+    },
+    {
+      "type": "list",
+      "text": "Comfort food"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Jam Roly-Poly at the Wikibooks Cookbook subproject"
+    },
+    {
+      "type": "list",
+      "text": "Media related to Jam roly-poly at Wikimedia Commons"
+    },
+    {
+      "type": "list",
+      "text": "Eliza Acton's original recipe for a rolled pudding"
+    }
+  ],
+  "wikidataId": "Q6127085",
+  "enTitle": "Jam roly-poly",
+  "entityDescription": "traditional British pudding"
+}

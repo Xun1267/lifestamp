@@ -1,0 +1,32 @@
+{
+  "language": "zh",
+  "title": "豚汁",
+  "revisionId": 94878385,
+  "revisionAt": "2026-10-09T09:44:18Z",
+  "url": "https://zh.wikipedia.org/wiki/%E8%B1%9A%E6%B1%81",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:10:57.120Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "豚汁（日语：とんじる或ぶたじる），味噌猪肉汤是日本的一道家常菜肴，主要材料为猪肉、味噌及一些蔬菜，简单地说就是加入很多猪肉和蔬菜的味噌汤，但还是和味噌汤有所区别。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "豚汁（日语：とんじる或ぶたじる），味噌猪肉汤是日本的一道家常菜肴，主要材料为猪肉、味噌及一些蔬菜，简单地说就是加入很多猪肉和蔬菜的味噌汤，但还是和味噌汤有所区别。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考"
+    }
+  ],
+  "wikidataId": "Q1133745",
+  "zhTitle": "豚汁",
+  "enTitle": "Tonjiru",
+  "entityDescription": "Japanese soup"
+}

@@ -1,0 +1,53 @@
+{
+  "language": "en",
+  "title": "Barbajuan",
+  "revisionId": 1367906670,
+  "revisionAt": "2026-08-05T22:21:54Z",
+  "url": "https://en.wikipedia.org/wiki/Barbajuan",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T12:55:27.371Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Barbajuan (also spelled barbagiuan or barbagiuai) is an appetizer mainly found in the eastern part of the French Riviera, in the western part of Liguria and in Monaco. A kind of fritter stuffed with Swiss chard, rice and ricotta, among other ingredients. In Monaco, where it is especially eaten on the national day, 19 November. The word means Uncle John in western Ligurian and Monégasque dialect.\nOther fillings can include pumpkin, minced meat, leeks or eggs."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Barbajuan (also spelled barbagiuan or barbagiuai) is an appetizer mainly found in the eastern part of the French Riviera, in the western part of Liguria and in Monaco. A kind of fritter stuffed with Swiss chard, rice and ricotta, among other ingredients. In Monaco, where it is especially eaten on the national day, 19 November. The word means Uncle John in western Ligurian and Monégasque dialect.\nOther fillings can include pumpkin, minced meat, leeks or eggs."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of hors d'oeuvre"
+    },
+    {
+      "type": "list",
+      "text": "List of stuffed dishes"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Barbajuan recipe"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q2294743",
+  "enTitle": "Barbajuan",
+  "entityDescription": "southern European appetizer"
+}

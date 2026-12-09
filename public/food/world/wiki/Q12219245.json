@@ -1,0 +1,47 @@
+{
+  "language": "en",
+  "title": "Chorba frik",
+  "revisionId": 1381924925,
+  "revisionAt": "2026-10-25T17:17:06Z",
+  "url": "https://en.wikipedia.org/wiki/Chorba_frik",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T12:37:56.214Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Chorba frik (Arabic: شربة فريك) is a traditional soup prepared in Algeria and  Tunisia that is made with lamb or beef, vegetables, and frik, a type of wheat that has been harvested while still green and then roasted and rubbed to remove the outer husk. The resulting grain is then dried and can be stored for later use."
+    },
+    {
+      "type": "paragraph",
+      "text": "To make chorba frik, the meat is first browned in a pot with onions and garlic, and then water is added along with the vegetables, which often include carrots, celery, tomatoes, and chickpeas. Frik is added to the pot and simmered with the other ingredients until the soup is thick. Various spices and herbs such as turmeric, cumin, coriander, and mint are added to give the soup flavor."
+    },
+    {
+      "type": "paragraph",
+      "text": "Chorba frik is popular in Algeria particularly during the winter months and Ramadan. It is often served with bread on the side and is a staple of Algerian cuisine."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Chorba frik (Arabic: شربة فريك) is a traditional soup prepared in Algeria and  Tunisia that is made with lamb or beef, vegetables, and frik, a type of wheat that has been harvested while still green and then roasted and rubbed to remove the outer husk. The resulting grain is then dried and can be stored for later use."
+    },
+    {
+      "type": "paragraph",
+      "text": "To make chorba frik, the meat is first browned in a pot with onions and garlic, and then water is added along with the vegetables, which often include carrots, celery, tomatoes, and chickpeas. Frik is added to the pot and simmered with the other ingredients until the soup is thick. Various spices and herbs such as turmeric, cumin, coriander, and mint are added to give the soup flavor."
+    },
+    {
+      "type": "paragraph",
+      "text": "Chorba frik is popular in Algeria particularly during the winter months and Ramadan. It is often served with bread on the side and is a staple of Algerian cuisine."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q12219245",
+  "enTitle": "Chorba frik",
+  "entityDescription": "traditional soup prepared in Algeria and Tunisia"
+}

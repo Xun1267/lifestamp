@@ -1,0 +1,100 @@
+{
+  "language": "zh",
+  "title": "鳄梨酱",
+  "revisionId": 95984616,
+  "revisionAt": "2026-12-05T00:24:23Z",
+  "url": "https://zh.wikipedia.org/wiki/%E9%B3%84%E6%A2%A8%E9%85%B1",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:06:12.336Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "鳄梨酱（西班牙语：Guacamole，香港称为牛油果酱，台湾称为酪梨酱）是美洲阿兹特克文化里的传统调料，将鳄梨制成类似果酱的酱料，以便用来蘸着主食（如墨西哥薄饼，西班牙语：tortilla）吃。除了用鳄梨外，还可以加入洋葱、辣椒、大蒜等等。“Guacamole”一词在墨西哥西班牙语中发音近似“瓦卡莫雷”，而在美式英语中发音近似“瓜克莫利”。“莫莱”或“莫利”（mole）在阿兹特克人说的纳瓦特尔语的意思，就是“酱料”，这个字亦随着他们的文化而进入了墨西哥的西班牙语中。"
+    },
+    {
+      "type": "paragraph",
+      "text": "在美国，鳄梨酱很受欢迎，是年轻人开派对时经常准备的零食，用来和炸马铃薯片、炸玉米片等一起食用。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "鳄梨酱（西班牙语：Guacamole，香港称为牛油果酱，台湾称为酪梨酱）是美洲阿兹特克文化里的传统调料，将鳄梨制成类似果酱的酱料，以便用来蘸着主食（如墨西哥薄饼，西班牙语：tortilla）吃。除了用鳄梨外，还可以加入洋葱、辣椒、大蒜等等。“Guacamole”一词在墨西哥西班牙语中发音近似“瓦卡莫雷”，而在美式英语中发音近似“瓜克莫利”。“莫莱”或“莫利”（mole）在阿兹特克人说的纳瓦特尔语的意思，就是“酱料”，这个字亦随着他们的文化而进入了墨西哥的西班牙语中。"
+    },
+    {
+      "type": "paragraph",
+      "text": "在美国，鳄梨酱很受欢迎，是年轻人开派对时经常准备的零食，用来和炸马铃薯片、炸玉米片等一起食用。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "词源与发音"
+    },
+    {
+      "type": "paragraph",
+      "text": "鳄梨酱的西班牙语词是“Guacamole”，其源自古典纳瓦特尔语“āhuacamōlli”[aːwakaˈmoːlːi]，由词根“āhuacatl” [aːˈwakat͡ɬ]（鳄梨）+ “mōlli”[ˈmoːlːi]（酱）。"
+    },
+    {
+      "type": "paragraph",
+      "text": "“Guacamole”，在墨西哥西班牙语中发音是 [wakaˈmole]（近似于“瓦卡莫雷”）； 在美国英语中倾向于发音为 /ˌɡwɑːkəˈmoʊliː/（近似于“瓜克莫利”）；在英国英语中发音为 /ˌɡwɑːkəˈmoʊleɪ/（近似于“瓜克莫雷”）。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "莫莱酱"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部链接"
+    },
+    {
+      "type": "list",
+      "text": "California Avocado Commission press release about consumer avocado consumption"
+    },
+    {
+      "type": "list",
+      "text": "Guacamole site with recipes (from California)"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "食谱、烹饪资讯"
+    },
+    {
+      "type": "list",
+      "text": "Basic Guacamole （页面存档备份，存于互联网档案馆）"
+    },
+    {
+      "type": "list",
+      "text": "Roasted Green Chile Guacamole"
+    },
+    {
+      "type": "list",
+      "text": "Fast and Easy Guacamole"
+    },
+    {
+      "type": "list",
+      "text": "Guacamole at Authentic Mexican Recipes （页面存档备份，存于互联网档案馆）"
+    },
+    {
+      "type": "list",
+      "text": "The classic Guacamole dip"
+    }
+  ],
+  "wikidataId": "Q207968",
+  "zhTitle": "鳄梨酱",
+  "enTitle": "Guacamole",
+  "entityDescription": "Mexican avocado-based dip, spread, or salad"
+}

@@ -1,0 +1,32 @@
+{
+  "language": "zh",
+  "title": "阿亞卡",
+  "revisionId": 93745937,
+  "revisionAt": "2026-08-02T19:08:36Z",
+  "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E4%BA%9E%E5%8D%A1",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:11:54.683Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "阿亚卡（西班牙语：Hallaca，[aˈʝaka]），是委内瑞拉的一道传统菜肴，诞生于西班牙殖民美洲阶段（16–18 世纪），由玉米面团和炖牛肉、猪肉或鸡肉以及其他配料组成，素食者则会加入豆类。芭蕉粽折叠在芭蕉叶中，用绳子绑起来并煮熟。这道菜传统上在圣诞节期间供应，并且不同的区域的制作方法略有差异。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "阿亚卡（西班牙语：Hallaca，[aˈʝaka]），是委内瑞拉的一道传统菜肴，诞生于西班牙殖民美洲阶段（16–18 世纪），由玉米面团和炖牛肉、猪肉或鸡肉以及其他配料组成，素食者则会加入豆类。芭蕉粽折叠在芭蕉叶中，用绳子绑起来并煮熟。这道菜传统上在圣诞节期间供应，并且不同的区域的制作方法略有差异。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q3085085",
+  "zhTitle": "阿亞卡",
+  "enTitle": "Hallaca",
+  "entityDescription": "dish from Venezuela"
+}

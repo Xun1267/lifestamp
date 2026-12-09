@@ -1,0 +1,92 @@
+{
+  "language": "en",
+  "title": "Three Bean Salad",
+  "revisionId": 1351846566,
+  "revisionAt": "2026-04-30T14:24:29Z",
+  "url": "https://en.wikipedia.org/wiki/Three_Bean_Salad",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:09:39.462Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Three Bean Salad is a British comedy podcast launched in April 2021 by Benjamin Partridge, Mike Wozniak and Henry Paker.  It was voted Best Comedy Podcast at the Chortle Awards in March 2024."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Three Bean Salad is a British comedy podcast launched in April 2021 by Benjamin Partridge, Mike Wozniak and Henry Paker.  It was voted Best Comedy Podcast at the Chortle Awards in March 2024."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Format"
+    },
+    {
+      "type": "paragraph",
+      "text": "The show is a conversational podcast in which the three comedians \"riff on a different theme\" each episode, the themes being submitted by listeners. Topics have included biscuits, urban myths, whales, pencils, and time travel. While the episode's content is theoretically determined by the theme, it is not uncommon for conversation to drift, often dramatically, from the listener's suggestion."
+    },
+    {
+      "type": "paragraph",
+      "text": "The podcast is interspersed with jingles created by Partridge, which mark recurring segments, such as listener emails or frequently used topics such as Nigel Havers and flightless birds. Many episodes end with a different listener-submitted cover version of the show's theme tune with the regular jingles occasionally replaced by listener cover versions."
+    },
+    {
+      "type": "paragraph",
+      "text": "The podcast has staged a number of live performances, including at the Machynlleth Comedy Festival,, the London Podcast Festival and a 2025 UK tour."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Critical response"
+    },
+    {
+      "type": "paragraph",
+      "text": "The podcast has been described as \"whimsical, cutting and downright hilarious\" escapism, with \"easy rapport between its likeable hosts\" and a \"variety of impressive jingles\". Writing in November 2022, Patricia Nicol in The Sunday Times described it as a \"Pythonesque cult comedy show\" and called it a \"shaft of daft light amid the gloom.\" India Rakusen in The List in July 2023, described it as \"absolute nonsense; it’s utterly ridiculous and wonderful for it.\" Praise has come from fellow comedians with Rufus Hound telling Pod Bible Mag in January 2024, that it has him \"regularly laughing inappropriately on public transport\", and John Robins writing in The List magazine that \"getting to hear their brains all working together on zeitgeist topics such as submarines or flightless birds always makes me howl\". Wozniak's appearance on Taskmaster led to an increase in people listening to the podcast."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Awards"
+    },
+    {
+      "type": "paragraph",
+      "text": "In March 2024, it won in the Best Podcast category at the Chortle Awards."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Series overview"
+    },
+    {
+      "type": "paragraph",
+      "text": "The podcast is the subject of a dedicated fan wiki, which includes detailed summaries of each episode."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Three Bean Salad wiki"
+    },
+    {
+      "type": "list",
+      "text": "Three Bean Salad at IMDb"
+    },
+    {
+      "type": "list",
+      "text": "Three Bean Salad Shop"
+    }
+  ],
+  "wikidataId": "Q125017965",
+  "enTitle": "Three Bean Salad",
+  "entityDescription": "comedy podcast"
+}

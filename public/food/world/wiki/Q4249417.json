@@ -1,0 +1,142 @@
+{
+  "language": "en",
+  "title": "Qutab",
+  "revisionId": 1355415869,
+  "revisionAt": "2026-05-21T18:35:39Z",
+  "url": "https://en.wikipedia.org/wiki/Qutab",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T12:42:40.956Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Qutab, or Gutab is a traditional dish in Azerbaijani,  Turkmen and Turkish cuisine, made from thinly rolled dough that is filled with a variety of ingredients and cooked briefly on a convex griddle called a saj. This versatile and popular dish comes in many variations, with fillings ranging from savory meats, herbs, and pumpkin to more unconventional ingredients like minced sheep intestines. Usually served as an appetizer and comes in a small size. Some regions of Azerbaijan and Turkmenistan make larger versions where qutab then acts as a main course."
+    },
+    {
+      "type": "paragraph",
+      "text": "Qutab is known for its light yet flavorful nature, often served as a snack, appetizer, or light meal, accompanied by yogurt, sumac, or a dipping sauce. Its preparation requires skill to roll the dough thinly and fold it into the signature half-moon shape. It holds cultural significance in Turkmenistan, Turkey and Azerbaijan, often enjoyed during family gatherings or celebrations."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Qutab, or Gutab is a traditional dish in Azerbaijani,  Turkmen and Turkish cuisine, made from thinly rolled dough that is filled with a variety of ingredients and cooked briefly on a convex griddle called a saj. This versatile and popular dish comes in many variations, with fillings ranging from savory meats, herbs, and pumpkin to more unconventional ingredients like minced sheep intestines. Usually served as an appetizer and comes in a small size. Some regions of Azerbaijan and Turkmenistan make larger versions where qutab then acts as a main course."
+    },
+    {
+      "type": "paragraph",
+      "text": "Qutab is known for its light yet flavorful nature, often served as a snack, appetizer, or light meal, accompanied by yogurt, sumac, or a dipping sauce. Its preparation requires skill to roll the dough thinly and fold it into the signature half-moon shape. It holds cultural significance in Turkmenistan, Turkey and Azerbaijan, often enjoyed during family gatherings or celebrations."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Composition"
+    },
+    {
+      "type": "paragraph",
+      "text": "When the weather gets warmer, the number of dishes made from wild plants increases. Qutab is made by creating a stiff dough from flour, water, eggs, and salt. The dough is rolled into a thin circular layer and the middle of each circle filled with stuffing before finally being folded into a crescent shape. The resulting patties are griddled on both sides and served by pouring over butter on top. Gutab is usually served with yoghurt with green coriander, fennel and sumac."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Variations"
+    },
+    {
+      "type": "paragraph",
+      "text": "There are many variations of qutab: usually, pumpkin and greens are used as fillings. There are also Shamakhy qutab, Yashyl Qutab and Qarın qutabı, quzu qutabı (lamb), deve qutabi specific for Jorat settlement. They are regional variations of qutab in Turkmenistan and Azerbaijan."
+    },
+    {
+      "type": "paragraph",
+      "text": "There are several types of qutab, depending on the filling:"
+    },
+    {
+      "type": "list",
+      "text": "Meat Qutab: Ground lamb or beef, mixed with onions and herbs."
+    },
+    {
+      "type": "list",
+      "text": "Herb Qutab: Made with greens such as spinach, dill, and cilantro."
+    },
+    {
+      "type": "list",
+      "text": "Pumpkin Qutab: Mashed pumpkin spiced for flavor."
+    },
+    {
+      "type": "list",
+      "text": "Spinach Gutab: A Turkmen variety using spinach and spices."
+    },
+    {
+      "type": "list",
+      "text": "Intestine Qutab: Made using minced sheep intestines, often combined with meat and onions. A southern Azeri version."
+    },
+    {
+      "type": "paragraph",
+      "text": "Different regions of Turkmenistan and Azerbaijan have their own unique versions of qutab:"
+    },
+    {
+      "type": "list",
+      "text": "Shamakhi qutab: A regional variation from Shamakhi."
+    },
+    {
+      "type": "list",
+      "text": "Butternut gutab: A regional variation from Merv."
+    },
+    {
+      "type": "list",
+      "text": "Butternut squash gutab/Kädili Gutab: A regional variation from Ashgabat."
+    },
+    {
+      "type": "list",
+      "text": "Jorat qutab: Also known as \"Corat Qutabi,\" this version is smaller than the normal size and contains camel meat."
+    },
+    {
+      "type": "list",
+      "text": "Ganja qutab: Known as \"Kete\" in the western part of the country, it is much larger and includes greens or ground beef inside the dough."
+    },
+    {
+      "type": "list",
+      "text": "Çeburek Gutap: A fried Turkmen variety of gutab filled with meat."
+    },
+    {
+      "type": "list",
+      "text": "Nakhchivan qutab: Called \"Kete\" and has a rectangular shape. It is cooked in a clay oven called \"Tandir\"."
+    },
+    {
+      "type": "list",
+      "text": "Gyzzyrma Gutap: A cooked Turkmen variety that is filled with 10 different spices and meat."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Chiburekki"
+    },
+    {
+      "type": "list",
+      "text": "Gözleme"
+    },
+    {
+      "type": "list",
+      "text": "Haliva"
+    },
+    {
+      "type": "list",
+      "text": "Qottab"
+    },
+    {
+      "type": "list",
+      "text": "Zhingyalov hats"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q4249417",
+  "enTitle": "Qutab",
+  "entityDescription": "Azerbaijani dough dish"
+}

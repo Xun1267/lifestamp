@@ -1,0 +1,84 @@
+{
+  "language": "en",
+  "title": "Pastizz",
+  "revisionId": 1390196335,
+  "revisionAt": "2026-12-08T01:19:36Z",
+  "url": "https://en.wikipedia.org/wiki/Pastizz",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:09:09.240Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "A pastizz (pl.: pastizzi) is a traditional savoury pastry from Malta. Pastizzi usually have a filling either of ricotta (pastizzi tal-irkotta or pastizzi tal-ħaxu in Maltese) or curried peas (pastizzi tal-piżelli in Maltese). Pastizzi are a popular and well-known traditional Maltese food. It should not be confused with the Italian pastizz, better known as u' pastizz 'rtunnar."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "A pastizz (pl.: pastizzi) is a traditional savoury pastry from Malta. Pastizzi usually have a filling either of ricotta (pastizzi tal-irkotta or pastizzi tal-ħaxu in Maltese) or curried peas (pastizzi tal-piżelli in Maltese). Pastizzi are a popular and well-known traditional Maltese food. It should not be confused with the Italian pastizz, better known as u' pastizz 'rtunnar."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pastizzi are usually diamond-shaped or round (known as pastizzi tax-xema' in Maltese) and made with a pastry very much like the Greek filo pastry (although there is also a puff pastry version). The pastry is folded in different ways according to the filling, as a means of identification. Traditionally, ricotta pastizzi are folded down the middle, whereas pea pastizzi are folded down the side. In recent years, alternative pastizzi fillings have emerged, most notably chicken pastizzi, which can now be found in virtually all Maltese pastizzeriji alongside the two traditional flavours. Other short-lived or limited edition pastizzi fillings have included ricotta and truffle, Maltese sausage, and Nutella."
+    },
+    {
+      "type": "paragraph",
+      "text": "Pastizzi are typically baked on metal trays in electric or gas ovens in a pastizzerija, usually a small or family concern. They are also sold in bars, cafes and by street vendors. They are a popular breakfast in outer villages."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Culinary export"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pastizzi are also produced by Maltese immigrant communities in Australia, Canada, the UK, the US and most recently Rome. The first pastizzeria in Scotland opened in 2007."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "In the Maltese language"
+    },
+    {
+      "type": "paragraph",
+      "text": "Such is its popularity, the word pastizz has multiple meanings in Maltese. It is used as a euphemism for the vagina, due to its shape, and for describing someone as a \"pushover\". The Maltese idiom jinbiegħu bħall-pastizzi (selling like pastizzi) is equivalent to the English \"selling like hot cakes\", to describe a product which seems to have inexhaustible demand. Things which are jinħarġu bħall-pastizzi (coming out like pastizzi) can be said to be emerging at a fast rate, sometimes too quickly."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Maltese cuisine"
+    },
+    {
+      "type": "list",
+      "text": "Is-Serkin"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Malta`s official tourism portal - Food and Drink"
+    }
+  ],
+  "wikidataId": "Q3368487",
+  "enTitle": "Pastizz",
+  "entityDescription": "savory pastry from Malta filled with ricotta or mushy peas"
+}

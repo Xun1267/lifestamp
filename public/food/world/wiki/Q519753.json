@@ -1,0 +1,67 @@
+{
+  "language": "zh",
+  "title": "蒙古包子",
+  "revisionId": 93083470,
+  "revisionAt": "2026-06-16T03:24:44Z",
+  "url": "https://zh.wikipedia.org/wiki/%E8%92%99%E5%8F%A4%E5%8C%85%E5%AD%90",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:11:10.262Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "蒙古包子（蒙古语：Бууз ᠪᠤᠤᠵᠠ [pʊ́ːts(ə)]；布里亚特语：Бууза ᠪᠤᠤᠽᠠ [ˈbʊː(d)z(ɐ)]），又称“布里亚特包子”或“蒙古蒸饺”，是一种蒙古族的民族食品，也是蒙古新年的传统食品之一，做法类似汉族的小笼馒头或小笼包。"
+    },
+    {
+      "type": "paragraph",
+      "text": "蒙古包子所用面皮不加酵母（即“死面”），直接由面粉与水和成。包子的馅料一般为切丁的牛肉或羊肉、佐以香草或其它蔬菜进行腌制。包好的包子经过蒸熟之后便可食用。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "蒙古包子（蒙古语：Бууз ᠪᠤᠤᠵᠠ [pʊ́ːts(ə)]；布里亚特语：Бууза ᠪᠤᠤᠽᠠ [ˈbʊː(d)z(ɐ)]），又称“布里亚特包子”或“蒙古蒸饺”，是一种蒙古族的民族食品，也是蒙古新年的传统食品之一，做法类似汉族的小笼馒头或小笼包。"
+    },
+    {
+      "type": "paragraph",
+      "text": "蒙古包子所用面皮不加酵母（即“死面”），直接由面粉与水和成。包子的馅料一般为切丁的牛肉或羊肉、佐以香草或其它蔬菜进行腌制。包好的包子经过蒸熟之后便可食用。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "相关影视"
+    },
+    {
+      "type": "list",
+      "text": "2016年电影《舌尖上的新年》"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "另见"
+    },
+    {
+      "type": "list",
+      "text": "馍馍 (饺子)"
+    },
+    {
+      "type": "list",
+      "text": "饺子"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考来源"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部链接"
+    }
+  ],
+  "wikidataId": "Q519753",
+  "zhTitle": "蒙古包子",
+  "enTitle": "Buuz",
+  "entityDescription": "Mongolian steamed dumpling"
+}

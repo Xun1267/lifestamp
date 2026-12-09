@@ -1,0 +1,83 @@
+{
+  "language": "en",
+  "title": "Waldorf salad",
+  "revisionId": 1390121544,
+  "revisionAt": "2026-12-07T17:14:18Z",
+  "url": "https://en.wikipedia.org/wiki/Waldorf_salad",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:09:44.069Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "A Waldorf salad is a fruit and nut salad generally made of celery, fresh apples, walnuts, and grapes, dressed in mayonnaise, and traditionally served on a bed of lettuce as an appetizer or a light meal. The apples, celery, and grapes can all be green, which harmonizes the color palette of the dish."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "A Waldorf salad is a fruit and nut salad generally made of celery, fresh apples, walnuts, and grapes, dressed in mayonnaise, and traditionally served on a bed of lettuce as an appetizer or a light meal. The apples, celery, and grapes can all be green, which harmonizes the color palette of the dish."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "History"
+    },
+    {
+      "type": "paragraph",
+      "text": "Waldorf salad is named for the Waldorf-Astoria hotel in New York City, where it was first created for a charity ball given in honor of the St. Mary's Hospital for Children on March 13, 1896. The Waldorf-Astoria's maître d'hôtel, Oscar Tschirky, developed or inspired many of the hotel's signature dishes and is widely credited with creating the salad recipe. In 1896, the salad appeared in The Cook Book by \"Oscar of the Waldorf\"."
+    },
+    {
+      "type": "paragraph",
+      "text": "The original recipe was just apples, celery, and mayonnaise. It did not contain nuts, but they had been added by the time the recipe appeared in The Rector Cook Book in 1928."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Alternative versions"
+    },
+    {
+      "type": "paragraph",
+      "text": "Other ingredients such as chicken, turkey, and dried fruit (such as dates or raisins) are sometimes added. Updated versions of the salad sometimes change the dressing to a seasoned mayonnaise or a yogurt dressing. Modern Waldorf salad may also include the zest of oranges and/or lemons. Variations include a peanut butter and yogurt base, and one that replaces celery with cauliflower."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "In popular culture"
+    },
+    {
+      "type": "paragraph",
+      "text": "An American guest demanding a Waldorf salad featured prominently in a 1979 episode of the British sitcom Fawlty Towers. The salad is mentioned in the Cole Porter song \"You're the Top\"."
+    },
+    {
+      "type": "paragraph",
+      "text": "The salad is alluded to in the 2009 Mad Men episode \"Guy Walks Into an Advertising Agency\", when Conrad Hilton boasts to Don Draper about the Waldorf-Astoria's kitchen and its namesake salad."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of fruit dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of regional dishes of the United States"
+    },
+    {
+      "type": "list",
+      "text": "List of salads"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q209464",
+  "enTitle": "Waldorf salad",
+  "entityDescription": "fruit and nut salad"
+}

@@ -1,0 +1,31 @@
+{
+  "language": "en",
+  "title": "Matapa",
+  "revisionId": 1344298750,
+  "revisionAt": "2026-03-19T15:44:25Z",
+  "url": "https://en.wikipedia.org/wiki/Matapa",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:13:32.370Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Matapa or matata is a typical Mozambican dish, prepared with young cassava, pumpkin, or spinach leaves which are usually ground in a large wooden mortar and pestle before being cooked with peanuts, tomatoes, garlic, onion and coconut milk. Many matapa dishes incorporate cashew nuts,  crab, or shrimp. It is often served over rice."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Matapa or matata is a typical Mozambican dish, prepared with young cassava, pumpkin, or spinach leaves which are usually ground in a large wooden mortar and pestle before being cooked with peanuts, tomatoes, garlic, onion and coconut milk. Many matapa dishes incorporate cashew nuts,  crab, or shrimp. It is often served over rice."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q96742694",
+  "enTitle": "Matapa",
+  "entityDescription": "Mozambican dish"
+}

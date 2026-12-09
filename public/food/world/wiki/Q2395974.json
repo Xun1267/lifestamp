@@ -1,0 +1,66 @@
+{
+  "language": "en",
+  "title": "Ají de gallina",
+  "revisionId": 1385333729,
+  "revisionAt": "2026-11-12T21:10:11Z",
+  "url": "https://en.wikipedia.org/wiki/Aj%C3%AD_de_gallina",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:13:44.926Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Ají de gallina is a Peruvian chicken stew. The dish is considered a popular Peruvian comfort food, and the name translates to \"chicken chili\" or \"hen's chili\" in English. Ají de gallina is composed of a sofrito base made by sautéing red onion, garlic, and ají amarillo together, and adding shredded poached poultry and stock. The stew is then thickened with bread soaked in milk or evaporated milk, cheese such as parmesan, and ground nuts such as pecans or walnuts. \nAjí amarillo (\"yellow chili\") is a mildly spicy pepper native to South America, common in many Peruvian cuisine dishes. Ají de gallina is typically served with boiled potatoes and white rice, and garnished with black olives and hard-boiled egg."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Ají de gallina is a Peruvian chicken stew. The dish is considered a popular Peruvian comfort food, and the name translates to \"chicken chili\" or \"hen's chili\" in English. Ají de gallina is composed of a sofrito base made by sautéing red onion, garlic, and ají amarillo together, and adding shredded poached poultry and stock. The stew is then thickened with bread soaked in milk or evaporated milk, cheese such as parmesan, and ground nuts such as pecans or walnuts. \nAjí amarillo (\"yellow chili\") is a mildly spicy pepper native to South America, common in many Peruvian cuisine dishes. Ají de gallina is typically served with boiled potatoes and white rice, and garnished with black olives and hard-boiled egg."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "History"
+    },
+    {
+      "type": "paragraph",
+      "text": "Aji de gallina is believed to have evolved from manjar blanco or white dish, a combination of ground almonds, milk, sugar, and chicken or fish, first introduced to Spain by the Moors prior to the Reconquista. While in Europe white dish became a dessert after the Middle Ages (see blancmange), in colonial Peru the stew was combined with indigenous chili peppers to form a savory main dish. Oral histories say it was created by former chefs to the French aristocracy fleeing the French Revolution and finding new employment in the Viceroyalty of Peru. It was created using leftover chicken and potatoes, and other variants include using turkey or canned tuna."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of chicken dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of stews"
+    },
+    {
+      "type": "list",
+      "text": "Opor – Indonesian coconut milk dish"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Media related to Ají de gallina at Wikimedia Commons"
+    }
+  ],
+  "wikidataId": "Q2395974",
+  "enTitle": "Ají de gallina",
+  "entityDescription": "Peruvian dish"
+}

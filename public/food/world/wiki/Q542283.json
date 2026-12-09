@@ -1,0 +1,32 @@
+{
+  "language": "zh",
+  "title": "基輔雞",
+  "revisionId": 95983009,
+  "revisionAt": "2026-12-04T21:38:52Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%9F%BA%E8%BC%94%E9%9B%9E",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:05:33.811Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "基辅鸡（乌克兰语：котлета по-київськи，罗马化：kotleta po-kyivsky；俄语：котлета по-киевски），又称基辅炸鸡，是一道由鸡柳制成的菜肴，人们将鸡柳捣碎并放在冷黄油上，然后放上鸡蛋和面包屑，之后再油炸以及烘烤。这道菜在后苏联国家以及前东方集团中特别受欢迎。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "基辅鸡（乌克兰语：котлета по-київськи，罗马化：kotleta po-kyivsky；俄语：котлета по-киевски），又称基辅炸鸡，是一道由鸡柳制成的菜肴，人们将鸡柳捣碎并放在冷黄油上，然后放上鸡蛋和面包屑，之后再油炸以及烘烤。这道菜在后苏联国家以及前东方集团中特别受欢迎。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考文献"
+    }
+  ],
+  "wikidataId": "Q542283",
+  "zhTitle": "基輔雞",
+  "enTitle": "Chicken Kiev",
+  "entityDescription": "菜肴"
+}

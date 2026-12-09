@@ -1,0 +1,84 @@
+{
+  "language": "zh",
+  "title": "番茄肉醬",
+  "revisionId": 95374929,
+  "revisionAt": "2026-11-02T08:31:55Z",
+  "url": "https://zh.wikipedia.org/wiki/%E7%95%AA%E8%8C%84%E8%82%89%E9%86%AC",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:07:33.406Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "番茄肉酱（意大利语：ragù alla bolognese、法语：sauce bolognaise），或音译为博洛尼亚肉酱，是发源于意大利博洛尼亚，以肉为主原料，并搭配芳香食材（芹菜、洋葱和胡萝卜）制作的酱，通常还会加入番茄，搭配意式面食一起食用。ragù为意大利语肉酱的意思。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "番茄肉酱（意大利语：ragù alla bolognese、法语：sauce bolognaise），或音译为博洛尼亚肉酱，是发源于意大利博洛尼亚，以肉为主原料，并搭配芳香食材（芹菜、洋葱和胡萝卜）制作的酱，通常还会加入番茄，搭配意式面食一起食用。ragù为意大利语肉酱的意思。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "意式番茄肉酱"
+    },
+    {
+      "type": "paragraph",
+      "text": "1982年Accademia Italiana della Cucina（意大利料理学院）的博洛尼亚代表所发行的食谱记载，材料局限使用牛肉、意式烟肉（pancetta）、洋葱、胡萝卜、芹菜、番茄糊、肉炖清汤、红酒、些许牛奶或奶油。"
+    },
+    {
+      "type": "paragraph",
+      "text": "另一种作法是，使用牛肉或小牛肉之外，和入绞碎猪肉或猪肉香肠、鸡肉或鹅肉的肝脏，现今常另外加入黄油和橄榄油。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "搭配面食"
+    },
+    {
+      "type": "paragraph",
+      "text": "传统上因为肉酱比较重，主要搭配宽面、管面、蝴蝶面或贝壳面，比较容易附着，但在意大利以外的地区通常是搭配意粉。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "拿波里肉酱（Neapolitan ragù）"
+    },
+    {
+      "type": "list",
+      "text": "烟肉蛋面（carbonara）"
+    },
+    {
+      "type": "list",
+      "text": "意式肉酱（ragù）"
+    },
+    {
+      "type": "list",
+      "text": "热那亚酱（genovese）"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部链接"
+    },
+    {
+      "type": "paragraph",
+      "text": "维基共享资源上的相关多媒体资源：番茄肉酱"
+    }
+  ],
+  "wikidataId": "Q1162965",
+  "zhTitle": "番茄肉醬",
+  "enTitle": "Bolognese sauce",
+  "entityDescription": "醬料"
+}

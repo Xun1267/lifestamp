@@ -1,0 +1,44 @@
+{
+  "language": "zh",
+  "title": "菲律賓酸湯",
+  "revisionId": 69984728,
+  "revisionAt": "2022-02-03T13:06:59Z",
+  "url": "https://zh.wikipedia.org/wiki/%E8%8F%B2%E5%BE%8B%E8%B3%93%E9%85%B8%E6%B9%AF",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:07:30.015Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "菲律宾酸汤是菲律宾的一道汤品，其具有明显的酸味，而这股酸味一般由罗望子所带出，但也可以由其他食材所替代，例如番茄、番石榴、芒果等提供。除此之外也常使用鱼露调味。"
+    },
+    {
+      "type": "paragraph",
+      "text": "根据使用的肉类不同菲律宾酸汤有多个品种，可以使用鱼、虾、猪肉或牛肉等。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "菲律宾酸汤是菲律宾的一道汤品，其具有明显的酸味，而这股酸味一般由罗望子所带出，但也可以由其他食材所替代，例如番茄、番石榴、芒果等提供。除此之外也常使用鱼露调味。"
+    },
+    {
+      "type": "paragraph",
+      "text": "根据使用的肉类不同菲律宾酸汤有多个品种，可以使用鱼、虾、猪肉或牛肉等。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "烹调方法"
+    },
+    {
+      "type": "paragraph",
+      "text": "菲律宾酸汤通常使用肉或海鲜（例如鱼、猪肉、牛肉、鸡肉）和罗望子、番茄、大蒜、洋葱一起炖制。"
+    }
+  ],
+  "wikidataId": "Q3544562",
+  "zhTitle": "菲律賓酸湯",
+  "enTitle": "Sinigang",
+  "entityDescription": "Filipino sour soup"
+}

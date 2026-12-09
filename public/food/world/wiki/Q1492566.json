@@ -1,0 +1,32 @@
+{
+  "language": "zh",
+  "title": "黑豆飯",
+  "revisionId": 90172826,
+  "revisionAt": "2025-11-22T08:22:29Z",
+  "url": "https://zh.wikipedia.org/wiki/%E9%BB%91%E8%B1%86%E9%A3%AF",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:06:04.922Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "黑豆饭（西班牙语：Gallo Pinto）是中美洲的传统菜肴，最常见于哥斯达黎加和尼加拉瓜。由黑豆（也可使用红豆）混合白米蒸煮而成，通常会再加上其他配菜。Gallo Pinto在西班牙语中意为“斑点的公鸡”。据说这个名字起源于用黑豆或红豆煮饭而产生的多色或有斑点的外观。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "黑豆饭（西班牙语：Gallo Pinto）是中美洲的传统菜肴，最常见于哥斯达黎加和尼加拉瓜。由黑豆（也可使用红豆）混合白米蒸煮而成，通常会再加上其他配菜。Gallo Pinto在西班牙语中意为“斑点的公鸡”。据说这个名字起源于用黑豆或红豆煮饭而产生的多色或有斑点的外观。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q1492566",
+  "zhTitle": "黑豆飯",
+  "enTitle": "Gallo pinto",
+  "entityDescription": "Nicaraguan dish based on rice and beans"
+}

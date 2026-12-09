@@ -1,0 +1,72 @@
+{
+  "language": "zh",
+  "title": "威靈頓牛柳",
+  "revisionId": 95092063,
+  "revisionAt": "2026-10-16T14:22:57Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%A8%81%E9%9D%88%E9%A0%93%E7%89%9B%E6%9F%B3",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:05:21.792Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "惠灵顿牛排（英语：Beef Wellington）， 是一道英国料理，将菲力用大火煎上色后，包上一层有鹅肝酱或鸭肝酱的蘑菇泥（Duxelles），再包一层火腿后，用酥皮包裹并刷匀蛋黄液，入烤箱烤焗而成。这道菜式的名称相传是以威灵顿公爵命名。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "惠灵顿牛排（英语：Beef Wellington）， 是一道英国料理，将菲力用大火煎上色后，包上一层有鹅肝酱或鸭肝酱的蘑菇泥（Duxelles），再包一层火腿后，用酥皮包裹并刷匀蛋黄液，入烤箱烤焗而成。这道菜式的名称相传是以威灵顿公爵命名。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "由来"
+    },
+    {
+      "type": "paragraph",
+      "text": "相传惠灵顿牛排最早出现在滑铁卢战役后的一个庆功宴上。在1815年的拿破仑战争中，由威灵顿公爵领导的英军于滑铁卢战役打败拿破仑率领的法军，他的厨师特地做了这道料理欢迎公爵凯旋归来。"
+    },
+    {
+      "type": "paragraph",
+      "text": "厨师将公爵爱吃的菲力牛排、鹅肝、松露等食材，用酥皮包起来烘焙，让公爵吃一口就能够享用到所有最爱吃的食物。后来由于公爵太爱此餐点，要求厨师在每场家宴中都得准备这项美食，久而久之这道料理就被称为惠灵顿牛排。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "其他"
+    },
+    {
+      "type": "paragraph",
+      "text": "地狱厨房主持人戈登·拉姆齐的其中一道招牌菜便是惠灵顿牛排。此菜式因为2016年上映的电视剧《好先生》而在中国大陆爆红。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "第一代威灵顿公爵阿瑟·韦尔斯利"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部链接"
+    },
+    {
+      "type": "paragraph",
+      "text": "维基共享资源上的相关多媒体资源：惠灵顿牛排"
+    }
+  ],
+  "wikidataId": "Q1412680",
+  "zhTitle": "威靈頓牛柳",
+  "enTitle": "Beef Wellington",
+  "entityDescription": "filet steak with pâté and duxelles in puff pastry"
+}

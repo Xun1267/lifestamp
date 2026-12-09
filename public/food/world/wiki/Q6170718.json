@@ -1,0 +1,52 @@
+{
+  "language": "en",
+  "title": "Zaalouk",
+  "revisionId": 1387188862,
+  "revisionAt": "2026-11-22T23:40:39Z",
+  "url": "https://en.wikipedia.org/wiki/Zaalouk",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:13:30.673Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Zaalouk or zalouk (Berber: ⵣⴰⵄⵍⵓⴽ Moroccan Arabic: زعلوك, romanized: zaʿlūk) is a Moroccan salad of cooked eggplants and tomatoes. After being grilled, the eggplant is combined with the tomatoes and seasoned with spices and garlic."
+    },
+    {
+      "type": "paragraph",
+      "text": "Renowned American food writer Paula Wolfert, winner of multiple cookbook awards, described it as \"one of the best of all cooked Moroccan salads\"."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Zaalouk or zalouk (Berber: ⵣⴰⵄⵍⵓⴽ Moroccan Arabic: زعلوك, romanized: zaʿlūk) is a Moroccan salad of cooked eggplants and tomatoes. After being grilled, the eggplant is combined with the tomatoes and seasoned with spices and garlic."
+    },
+    {
+      "type": "paragraph",
+      "text": "Renowned American food writer Paula Wolfert, winner of multiple cookbook awards, described it as \"one of the best of all cooked Moroccan salads\"."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Baba ghanoush"
+    },
+    {
+      "type": "list",
+      "text": "Taktouka"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q6170718",
+  "enTitle": "Zaalouk",
+  "entityDescription": "Moroccan dish"
+}

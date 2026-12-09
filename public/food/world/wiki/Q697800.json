@@ -1,0 +1,57 @@
+{
+  "language": "zh",
+  "title": "波蘭餃子",
+  "revisionId": 95158821,
+  "revisionAt": "2026-10-19T04:32:54Z",
+  "url": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E8%98%AD%E9%A4%83%E5%AD%90",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:11:29.804Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "波兰饺子（波兰语：pierogi），其斯拉夫语词根“pir”表示欢宴。“rogi”是犄角（复数形式，单数是“róg”），取形为名。"
+    },
+    {
+      "type": "paragraph",
+      "text": "通常呈半圆形，和中国饺子外观类似。馅料分三大类，菜馅类、肉馅类、奶酪馅。以及包括菠菜、马铃薯、肉类、奶酪、蘑菇、德国酸菜。还有种以水果为馅的。以水煮熟为主。也有熟后再烤或煎成金黄色。饺子佐以奶酪、酸奶油或碎烟熏肉。"
+    },
+    {
+      "type": "paragraph",
+      "text": "在波兰克拉科夫有以该食物为主举办的饺子节。由于东欧移民的关系，也流行于美国和加拿大。\n波兰饺子的主保圣人是圣雅青。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "波兰饺子（波兰语：pierogi），其斯拉夫语词根“pir”表示欢宴。“rogi”是犄角（复数形式，单数是“róg”），取形为名。"
+    },
+    {
+      "type": "paragraph",
+      "text": "通常呈半圆形，和中国饺子外观类似。馅料分三大类，菜馅类、肉馅类、奶酪馅。以及包括菠菜、马铃薯、肉类、奶酪、蘑菇、德国酸菜。还有种以水果为馅的。以水煮熟为主。也有熟后再烤或煎成金黄色。饺子佐以奶酪、酸奶油或碎烟熏肉。"
+    },
+    {
+      "type": "paragraph",
+      "text": "在波兰克拉科夫有以该食物为主举办的饺子节。由于东欧移民的关系，也流行于美国和加拿大。\n波兰饺子的主保圣人是圣雅青。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "相关条目"
+    },
+    {
+      "type": "list",
+      "text": "斯洛伐克饺子"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "注释"
+    }
+  ],
+  "wikidataId": "Q697800",
+  "zhTitle": "波蘭餃子",
+  "enTitle": "Pierogi",
+  "entityDescription": "unleavened stuffed bun of Central and Eastern European origin"
+}

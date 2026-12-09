@@ -1,0 +1,65 @@
+{
+  "language": "en",
+  "title": "Manicotti",
+  "revisionId": 1381434872,
+  "revisionAt": "2026-10-22T13:32:45Z",
+  "url": "https://en.wikipedia.org/wiki/Manicotti",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:08:55.452Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Manicotti (the plural form of the Italian word manicotto; < manica, 'sleeve', + the augmentative ending, -otto) are a type of pasta in Italian and Italian-American cuisine. They are large pasta tubes intended to be stuffed and baked."
+    },
+    {
+      "type": "paragraph",
+      "text": "The filling is generally ricotta cheese mixed with chopped parsley, and possibly ground meat such as veal. They are served topped with tomato sauce."
+    },
+    {
+      "type": "paragraph",
+      "text": "Another traditional variation of manicotti that has been popular among older generations of Italian-Americans uses crespelle (Italian crêpes) instead of the dried pasta tubes, which have become more common in modern Italian-American cuisine."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Manicotti (the plural form of the Italian word manicotto; < manica, 'sleeve', + the augmentative ending, -otto) are a type of pasta in Italian and Italian-American cuisine. They are large pasta tubes intended to be stuffed and baked."
+    },
+    {
+      "type": "paragraph",
+      "text": "The filling is generally ricotta cheese mixed with chopped parsley, and possibly ground meat such as veal. They are served topped with tomato sauce."
+    },
+    {
+      "type": "paragraph",
+      "text": "Another traditional variation of manicotti that has been popular among older generations of Italian-Americans uses crespelle (Italian crêpes) instead of the dried pasta tubes, which have become more common in modern Italian-American cuisine."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of pasta"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Cannelloni VS Manicotti: What's the Difference? - Italian Garden."
+    }
+  ],
+  "wikidataId": "Q16903587",
+  "enTitle": "Manicotti",
+  "entityDescription": "type of tube pasta"
+}

@@ -1,0 +1,31 @@
+{
+  "language": "en",
+  "title": "Romazava",
+  "revisionId": 1291529677,
+  "revisionAt": "2025-05-21T20:19:24Z",
+  "url": "https://en.wikipedia.org/wiki/Romazava",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:13:06.006Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Romazava ([rumaˈzavə̥]) is the national dish of Madagascar, consisting of greens, zebu meat, tomatoes, and onions, typically accompanied by a portion of rice. An integral component of the stew is brèdes mafana, called anamalaho in Malagasy; the plant holds an acid amide called spilanthol in its buds that elicits a tingly, pungent, citrusy and mouth-numbing effect, inducing excessive saliva production."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Romazava ([rumaˈzavə̥]) is the national dish of Madagascar, consisting of greens, zebu meat, tomatoes, and onions, typically accompanied by a portion of rice. An integral component of the stew is brèdes mafana, called anamalaho in Malagasy; the plant holds an acid amide called spilanthol in its buds that elicits a tingly, pungent, citrusy and mouth-numbing effect, inducing excessive saliva production."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q3441149",
+  "enTitle": "Romazava",
+  "entityDescription": "Malagasy stew"
+}

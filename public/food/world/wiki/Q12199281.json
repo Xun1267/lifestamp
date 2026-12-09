@@ -1,0 +1,60 @@
+{
+  "language": "en",
+  "title": "Bint al-sahn",
+  "revisionId": 1339565021,
+  "revisionAt": "2026-02-21T04:55:52Z",
+  "url": "https://en.wikipedia.org/wiki/Bint_al-sahn",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:14:19.929Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Bint al-sahn (Arabic: بنت الصحن, romanized: Bint as-Saḥn, lit. 'daughter of the plate'), also known as sabayah, is a Yemeni pastry made from a dough, which is prepared by mixing white flour, eggs, yeast and clarified butter, known as samn (سمن). It is baked in multiple layers and typically served with honey and sprinkled with habbat as sowda (Nigella sativa, black cumin)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Bint al-sahn is one of the most popular Yemeni dishes (along with shai haleeb). It is often translated as honey cake into English, but in reality falls more under the category of a rich, flaky pastry which is served with honey and melted ghee. Like most breads, it is best served fresh and warm. Despite the simple ingredients, making the dough is technically challenging. For this reason, it is rarely found in Yemeni restaurants and it is something which is most often made at home. The most important thing is that the layers need to be paper-thin. In order to achieve this, the dough needs to be the right consistency and the dough balls must be allowed to relax so that it becomes easy to toss them out."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Bint al-sahn (Arabic: بنت الصحن, romanized: Bint as-Saḥn, lit. 'daughter of the plate'), also known as sabayah, is a Yemeni pastry made from a dough, which is prepared by mixing white flour, eggs, yeast and clarified butter, known as samn (سمن). It is baked in multiple layers and typically served with honey and sprinkled with habbat as sowda (Nigella sativa, black cumin)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Bint al-sahn is one of the most popular Yemeni dishes (along with shai haleeb). It is often translated as honey cake into English, but in reality falls more under the category of a rich, flaky pastry which is served with honey and melted ghee. Like most breads, it is best served fresh and warm. Despite the simple ingredients, making the dough is technically challenging. For this reason, it is rarely found in Yemeni restaurants and it is something which is most often made at home. The most important thing is that the layers need to be paper-thin. In order to achieve this, the dough needs to be the right consistency and the dough balls must be allowed to relax so that it becomes easy to toss them out."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Yemeni cuisine"
+    },
+    {
+      "type": "list",
+      "text": "List of desserts"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "list",
+      "text": "Food Cultures of the World Encyclopedia: [Four Volumes] - Ken Albala. p. 320."
+    },
+    {
+      "type": "list",
+      "text": "Departures and Arrivals – Eric Newby. p. 148."
+    }
+  ],
+  "wikidataId": "Q12199281",
+  "enTitle": "Bint al-sahn",
+  "entityDescription": "Yemeni pastry"
+}

@@ -1,0 +1,72 @@
+{
+  "language": "en",
+  "title": "Pollo a la brasa",
+  "revisionId": 1357307524,
+  "revisionAt": "2026-06-01T22:29:51Z",
+  "url": "https://en.wikipedia.org/wiki/Pollo_a_la_brasa",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:03:25.550Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Pollo a la brasa, pollo asado, blackened chicken, or charcoal chicken is a variety of rotisserie chicken associated with the cuisine of Peru."
+    },
+    {
+      "type": "paragraph",
+      "text": "The dish was developed by Roger Schuler, a Swiss resident of Chaclacayo, Lima, in 1950. Schuler was a Swiss national who found it difficult to return to his home country during World War II, and eventually settled in Lima, working in hotels and restaurants. He devised the method of pollo a la Brasa (on a spit over charcoal) with the assistance of his business partners after observing his cook's technique, and created the Granja Azul restaurant in Santa Clara, district of Ate, in Lima. The dish was initially seasoned only with salt, was served with large french fries and eaten by hand."
+    },
+    {
+      "type": "paragraph",
+      "text": "After receiving a large catering order, he sought out a fellow Swiss immigrant, Franz Ulrich, a metalworker who developed a type of rotisserie oven to allow high throughput that he named \"El rotombo\". Over time, additional spices were added, including rosemary, huacatay, black pepper, soy sauce, ají panca, and cumin, and it became acceptable to eat the dish with cutlery. The Schuler family still owns the Granja Azul, and a number of other restaurants around Peru, and Ulrich continued to produce rotisserie ovens. The modern version is almost always served with mayonnaise-based sauces, or a salsa known as ají."
+    },
+    {
+      "type": "paragraph",
+      "text": "Pollo a la brasa is found in eateries throughout the world and is considered a staple item in Peruvian fusion restaurants. It is considered a national dish of Peru: the average Peruvians eats it three times a month, and rotisserie chicken restaurants make up 40% of the domestic fast food industry."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Pollo a la brasa, pollo asado, blackened chicken, or charcoal chicken is a variety of rotisserie chicken associated with the cuisine of Peru."
+    },
+    {
+      "type": "paragraph",
+      "text": "The dish was developed by Roger Schuler, a Swiss resident of Chaclacayo, Lima, in 1950. Schuler was a Swiss national who found it difficult to return to his home country during World War II, and eventually settled in Lima, working in hotels and restaurants. He devised the method of pollo a la Brasa (on a spit over charcoal) with the assistance of his business partners after observing his cook's technique, and created the Granja Azul restaurant in Santa Clara, district of Ate, in Lima. The dish was initially seasoned only with salt, was served with large french fries and eaten by hand."
+    },
+    {
+      "type": "paragraph",
+      "text": "After receiving a large catering order, he sought out a fellow Swiss immigrant, Franz Ulrich, a metalworker who developed a type of rotisserie oven to allow high throughput that he named \"El rotombo\". Over time, additional spices were added, including rosemary, huacatay, black pepper, soy sauce, ají panca, and cumin, and it became acceptable to eat the dish with cutlery. The Schuler family still owns the Granja Azul, and a number of other restaurants around Peru, and Ulrich continued to produce rotisserie ovens. The modern version is almost always served with mayonnaise-based sauces, or a salsa known as ají."
+    },
+    {
+      "type": "paragraph",
+      "text": "Pollo a la brasa is found in eateries throughout the world and is considered a staple item in Peruvian fusion restaurants. It is considered a national dish of Peru: the average Peruvians eats it three times a month, and rotisserie chicken restaurants make up 40% of the domestic fast food industry."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Pollo al carbón, a similar Mexican dish"
+    },
+    {
+      "type": "list",
+      "text": "List of chicken dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of spit-roasted foods"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q3907609",
+  "enTitle": "Pollo a la brasa",
+  "entityDescription": "common Peruvian rotisserie chicken dish, originating in Lima in the 1950s"
+}

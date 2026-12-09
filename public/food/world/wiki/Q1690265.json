@@ -1,0 +1,32 @@
+{
+  "language": "zh",
+  "title": "立陶宛馬鈴薯布丁",
+  "revisionId": 95983047,
+  "revisionAt": "2026-12-04T21:40:41Z",
+  "url": "https://zh.wikipedia.org/wiki/%E7%AB%8B%E9%99%B6%E5%AE%9B%E9%A6%AC%E9%88%B4%E8%96%AF%E5%B8%83%E4%B8%81",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:11:03.381Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "立陶宛土豆布丁（立陶宛语：Kugelis，或称bulvių plokštainis）是立陶宛一道土豆菜肴，使用土豆、烟肉、牛奶、洋葱和鸡蛋，再用盐、胡椒粉及香料调味，常用的香料则包括月桂叶及墨角兰。将食材混合后放入烤箱烘烤，出炉后搭配酸奶油或皮肚一起食用。类似的菜肴有白俄罗斯的土豆巴布卡、犹太人的库格尔等。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "立陶宛土豆布丁（立陶宛语：Kugelis，或称bulvių plokštainis）是立陶宛一道土豆菜肴，使用土豆、烟肉、牛奶、洋葱和鸡蛋，再用盐、胡椒粉及香料调味，常用的香料则包括月桂叶及墨角兰。将食材混合后放入烤箱烘烤，出炉后搭配酸奶油或皮肚一起食用。类似的菜肴有白俄罗斯的土豆巴布卡、犹太人的库格尔等。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考文献"
+    }
+  ],
+  "wikidataId": "Q1690265",
+  "zhTitle": "立陶宛馬鈴薯布丁",
+  "enTitle": "Kugelis",
+  "entityDescription": "以馬鈴薯為主要食材的立陶宛鹹布丁"
+}

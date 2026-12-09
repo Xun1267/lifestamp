@@ -1,0 +1,75 @@
+{
+  "language": "zh",
+  "title": "古荷蘭燉肉",
+  "revisionId": 94397464,
+  "revisionAt": "2026-09-16T22:07:31Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E8%8D%B7%E8%98%AD%E7%87%89%E8%82%89",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:11:00.645Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "古荷兰炖肉（阿非利卡语：Potjiekos /ˈpɔɪkiːkɒs/）是南非的菜肴。Potjiekos直译为“小锅菜”，通常于户外烹煮。"
+    },
+    {
+      "type": "paragraph",
+      "text": "传统上是用一种圆形、三脚的铸铁锅Potjie烹煮的，这种锅具起源自荷兰锅，于17世纪由荷兰人带入南非，至今在整个南部非洲的家庭与村庄中依然普遍可见。锅子通常使用少量木柴或木炭加热；若燃料短缺，也可能使用卷曲的干草，甚至是晒干的动物粪便作为燃料。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "古荷兰炖肉（阿非利卡语：Potjiekos /ˈpɔɪkiːkɒs/）是南非的菜肴。Potjiekos直译为“小锅菜”，通常于户外烹煮。"
+    },
+    {
+      "type": "paragraph",
+      "text": "传统上是用一种圆形、三脚的铸铁锅Potjie烹煮的，这种锅具起源自荷兰锅，于17世纪由荷兰人带入南非，至今在整个南部非洲的家庭与村庄中依然普遍可见。锅子通常使用少量木柴或木炭加热；若燃料短缺，也可能使用卷曲的干草，甚至是晒干的动物粪便作为燃料。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "历史"
+    },
+    {
+      "type": "paragraph",
+      "text": "古荷兰炖肉起源于“牛车大迁徙”（Voortrekkers）时期，最初是一种使用野味和蔬菜（如能取得）煮成的炖菜。当拓荒者在迁徙时狩猎到野味时，就会加入锅中一起烹煮。较大的骨头也会一同加入，以增稠汤汁。每天马车停下时，就会将锅子置于火上慢炖。新骨头会取代旧骨，新鲜肉品也会补上吃掉的部分。可用的野味包括鹿、珍珠鸡等家禽、疣猪、兔子等。"
+    },
+    {
+      "type": "paragraph",
+      "text": "传统上，古荷兰炖肉食谱包括肉类、蔬菜（如红萝卜、高丽菜、花椰菜或南瓜）、淀粉类食材（如米饭或马铃薯），并与荷兰-马来香料（即早期南非多元文化融合而成的特色调味风格）一同慢炖而成。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "食材与作法"
+    },
+    {
+      "type": "paragraph",
+      "text": "首先在锅中加入食用油，放在火上加热至滚热。接着加入肉类，通常是羊肉或猪肉。肉类会加入香料调味，并常会加入酒以增添风味——多为啤酒、雪利酒，或甜点酒。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "另见"
+    },
+    {
+      "type": "list",
+      "text": "火锅"
+    },
+    {
+      "type": "list",
+      "text": "永久浓汤"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考文献"
+    }
+  ],
+  "wikidataId": "Q2920954",
+  "zhTitle": "古荷蘭燉肉",
+  "enTitle": "Potjiekos",
+  "entityDescription": "South African stew prepared in a round, cast iron, three-legged pot"
+}

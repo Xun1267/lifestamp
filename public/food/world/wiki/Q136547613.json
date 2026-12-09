@@ -1,0 +1,44 @@
+{
+  "language": "en",
+  "title": "Sisikolo",
+  "revisionId": 1332591916,
+  "revisionAt": "2026-01-12T18:47:52Z",
+  "url": "https://en.wikipedia.org/wiki/Sisikolo",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:14:00.614Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Sisikolo, also known as Koa / Koa'a soup, is a unique and traditional stew from the Solomon Islands. Not much is known about this unique dish to the lack of research and the isolation of the country. The main ingredient of the dish is Koa, the fruit of Bruguiera gymnorhiza, coconuts, fish, and onions, along with other ingredients sometimes added.  Within the gastronomy of the people of Langa Langa Lagoon, there is a type of dish that Sisikolo is a part of, called Koa dishes; e.g. Milk Koa, Koa Soup.  Yellowfin tuna is most commonly used, but any meat/protein can be used. It is commonly served with traditional savory cassava pudding."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Sisikolo, also known as Koa / Koa'a soup, is a unique and traditional stew from the Solomon Islands. Not much is known about this unique dish to the lack of research and the isolation of the country. The main ingredient of the dish is Koa, the fruit of Bruguiera gymnorhiza, coconuts, fish, and onions, along with other ingredients sometimes added.  Within the gastronomy of the people of Langa Langa Lagoon, there is a type of dish that Sisikolo is a part of, called Koa dishes; e.g. Milk Koa, Koa Soup.  Yellowfin tuna is most commonly used, but any meat/protein can be used. It is commonly served with traditional savory cassava pudding."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Bruguiera gymnorhiza"
+    },
+    {
+      "type": "list",
+      "text": "Cuisine of Solomon Islands"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q136547613",
+  "enTitle": "Sisikolo",
+  "entityDescription": "traditional Solomon food"
+}

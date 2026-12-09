@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "title": "Ifisashi",
+  "revisionId": 1390195012,
+  "revisionAt": "2026-12-08T01:13:27Z",
+  "url": "https://en.wikipedia.org/wiki/Ifisashi",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:14:22.505Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Ifisashi (in Bemba) or visashi (in Chinyanja) is a traditional Zambian dish prepared with greens and peanuts. Ifisashi is most often eaten with nshima. It is considered a vegetarian dish, but meat can be added if desired. Ifisashi is a dish best enjoyed hot and is often served as a main course. In Zambia, ifisashi is accompanied by cereals such as millet, sorghum, rice, cassava, or yam when nshima is not available."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Ifisashi (in Bemba) or visashi (in Chinyanja) is a traditional Zambian dish prepared with greens and peanuts. Ifisashi is most often eaten with nshima. It is considered a vegetarian dish, but meat can be added if desired. Ifisashi is a dish best enjoyed hot and is often served as a main course. In Zambia, ifisashi is accompanied by cereals such as millet, sorghum, rice, cassava, or yam when nshima is not available."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "To cook ifisashi, ingredients such as roasted peanuts, chopped onion, tomatoes, greens, peanut oil, and water are used. The most common greens used are pumpkin leaves, sweet potato leaves, beet greens, mustard greens, spinach, collard greens, and kale. The peanuts are first ground. The ground peanuts, onion, and tomatoes are added to the boiling water. Then, the greens are added. The mixture is cooked until it reaches a thicker consistency."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q109039280",
+  "enTitle": "Ifisashi",
+  "entityDescription": "Zambian food"
+}

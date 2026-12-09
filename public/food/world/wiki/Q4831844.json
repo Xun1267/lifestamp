@@ -1,0 +1,68 @@
+{
+  "language": "zh",
+  "title": "肉丸",
+  "revisionId": 91264970,
+  "revisionAt": "2026-01-26T05:24:21Z",
+  "url": "https://zh.wikipedia.org/wiki/%E8%82%89%E4%B8%B8",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:11:41.201Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "肉丸泛指以切碎了的肉类为主而做成的球形食品，在世界各地都有不同特色的肉丸制法，例如西方国家的有些种类的肉丸会混有面包碎、洋葱、香料或鸡蛋。中餐中有很多肉丸类的食品，如狮子头或贡丸。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "肉丸泛指以切碎了的肉类为主而做成的球形食品，在世界各地都有不同特色的肉丸制法，例如西方国家的有些种类的肉丸会混有面包碎、洋葱、香料或鸡蛋。中餐中有很多肉丸类的食品，如狮子头或贡丸。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "世界各地的肉丸"
+    },
+    {
+      "type": "list",
+      "text": "狮子头"
+    },
+    {
+      "type": "list",
+      "text": "鱼丸"
+    },
+    {
+      "type": "list",
+      "text": "墨鱼丸"
+    },
+    {
+      "type": "list",
+      "text": "牛肉丸"
+    },
+    {
+      "type": "list",
+      "text": "山竹牛肉球"
+    },
+    {
+      "type": "list",
+      "text": "肉团子"
+    },
+    {
+      "type": "list",
+      "text": "瑞典肉丸（Köttbullar）在各地的宜家家具大部分分店的食堂都有售买，是一种瑞典的传统美食。"
+    },
+    {
+      "type": "list",
+      "text": "贡丸"
+    },
+    {
+      "type": "list",
+      "text": "花枝丸"
+    }
+  ],
+  "wikidataId": "Q4831844",
+  "zhTitle": "肉丸",
+  "enTitle": "Meatball",
+  "entityDescription": "食物"
+}

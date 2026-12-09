@@ -1,0 +1,49 @@
+{
+  "language": "zh",
+  "title": "四喜丸子",
+  "revisionId": 85847396,
+  "revisionAt": "2025-01-28T01:18:07Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%9B%9B%E5%96%9C%E4%B8%B8%E5%AD%90",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:06:34.171Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "四喜丸子为中国的一道名菜，为鲁菜的代表菜之一。"
+    },
+    {
+      "type": "paragraph",
+      "text": "四喜丸子从外观上来说，由四个较大的肉丸以及其他辅料组成。四喜丸子的做法与狮子头基本一致，只是四喜丸子限用四个肉丸。主要用料为猪肉馅、鸡蛋、葱花等。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "四喜丸子为中国的一道名菜，为鲁菜的代表菜之一。"
+    },
+    {
+      "type": "paragraph",
+      "text": "四喜丸子从外观上来说，由四个较大的肉丸以及其他辅料组成。四喜丸子的做法与狮子头基本一致，只是四喜丸子限用四个肉丸。主要用料为猪肉馅、鸡蛋、葱花等。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "狮子头"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考文献"
+    }
+  ],
+  "wikidataId": "Q752388",
+  "zhTitle": "四喜丸子",
+  "enTitle": "Kofta",
+  "entityDescription": "Middle Eastern and South Asian meatballs"
+}

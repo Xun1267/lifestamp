@@ -1,0 +1,133 @@
+{
+  "language": "zh",
+  "title": "肉卷",
+  "revisionId": 95982271,
+  "revisionAt": "2026-12-04T20:32:46Z",
+  "url": "https://zh.wikipedia.org/wiki/%E8%82%89%E5%8D%B7",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:06:35.749Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "肉卷（英语：Meatloaf），又名烘肉卷，是用绞肉及其他香料所制成的菜式。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "肉卷（英语：Meatloaf），又名烘肉卷，是用绞肉及其他香料所制成的菜式。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "历史"
+    },
+    {
+      "type": "paragraph",
+      "text": "肉卷在西方的起源可以追溯到古代地中海世界，类似的菜式早于公元5世纪的古罗马烹饪书《阿匹西尤》（Apicius）中已有记载，传统的肉卷在德国及比利时都颇受欢迎，制作方法亦与荷兰的肉丸有点近似。现代美式烘肉卷的菜谱至19世纪才出现据传由宾夕凡尼亚州的德裔美国人手中改良得来。在经济大萧条期间，肉卷成为不少美国家庭的廉价蛋白质来源。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "制作方法（西式）"
+    },
+    {
+      "type": "list",
+      "text": "将肉类搅碎，可以使用牛肉、小牛肉、猪肉、羊肉、鹿肉或鸡肉"
+    },
+    {
+      "type": "list",
+      "text": "加入洋葱粒、蒜茸、干碎葱、碎百里香、燕麦片或面包屑"
+    },
+    {
+      "type": "list",
+      "text": "再加入鸡蛋及牛奶混合拌匀"
+    },
+    {
+      "type": "list",
+      "text": "以适量的盐和黑胡椒调味"
+    },
+    {
+      "type": "list",
+      "text": "把肉团放在烤盘上"
+    },
+    {
+      "type": "list",
+      "text": "烤箱预热375 °F（191 °C），烤40-45分钟，取出放凉后切片"
+    },
+    {
+      "type": "list",
+      "text": "食用前淋上番茄酱及红糖煮成的酱汁"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "各种肉卷"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "潮汕肉卷"
+    },
+    {
+      "type": "paragraph",
+      "text": "也称肉饼，常切片食用。猪肉为主料，搭配荸荠（马蹄）、葱蒜等配料，用腐皮（豆腐皮）包裹后油炸或煎制而成。"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "奥地利"
+    },
+    {
+      "type": "paragraph",
+      "text": "当地称之为Faschierter Braten，烤制前卷上火腿，常以马铃薯泥作配菜。"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "比利时"
+    },
+    {
+      "type": "paragraph",
+      "text": "佛莱明语称之为vleesbrood，直译为肉面包，法语为pain de viande；热食时佐以酱汁，冷食配面包。"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "保加利亚"
+    },
+    {
+      "type": "paragraph",
+      "text": "保加利亚语为Руло Стефани，肉卷内藏水煮蛋。"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "古巴"
+    },
+    {
+      "type": "paragraph",
+      "text": "又名pulpeta，以牛肉碎及火腿碎制成，肉卷内藏水煮蛋，在炉面上煮熟。因美国情景喜剧《天才老爹》（The Cosby Show）第三季第二集《Food for Thought》而闻名 。"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "丹麦"
+    },
+    {
+      "type": "paragraph",
+      "text": "丹麦语为forloren hare，肉卷铺上一层咸肉，伴以红莓酱及马铃薯泥食用。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考"
+    }
+  ],
+  "wikidataId": "Q3807565",
+  "zhTitle": "肉卷",
+  "enTitle": "Meatloaf",
+  "entityDescription": "dish of ground meat formed into a loaf shape"
+}

@@ -1,0 +1,40 @@
+{
+  "language": "zh",
+  "title": "百果餡餅",
+  "revisionId": 93655656,
+  "revisionAt": "2026-07-26T12:25:29Z",
+  "url": "https://zh.wikipedia.org/wiki/%E7%99%BE%E6%9E%9C%E9%A4%A1%E9%A4%85",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:06:39.034Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "百果馅饼（Mince pie）是英国的节日甜点，通常会在圣诞节和新年期间制作和食用。内馅称为mincemeat，由切丁的果干、种子和各种香料混合而成。在圣诞节期间吃百果馅饼这一传统可以追溯到13世纪，十字军东征归来，把中东的一些食谱带回国，其中就包括了肉糜、水果乾和香料混合而成的食物，不过现今的馅料一般已不含肉类。中世纪的英国人认为，人们从圣诞日（12月25日）起到第十二夜主显日的12天里每天吃一个百果馅饼，将在新的一年12个月中生活快乐。"
+    },
+    {
+      "type": "paragraph",
+      "text": "有一都市传说认为圣诞节当日食用百果馅饼是非法的，原因出自于17世纪，当时为减少暴食行为而制定的过时法律。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "百果馅饼（Mince pie）是英国的节日甜点，通常会在圣诞节和新年期间制作和食用。内馅称为mincemeat，由切丁的果干、种子和各种香料混合而成。在圣诞节期间吃百果馅饼这一传统可以追溯到13世纪，十字军东征归来，把中东的一些食谱带回国，其中就包括了肉糜、水果乾和香料混合而成的食物，不过现今的馅料一般已不含肉类。中世纪的英国人认为，人们从圣诞日（12月25日）起到第十二夜主显日的12天里每天吃一个百果馅饼，将在新的一年12个月中生活快乐。"
+    },
+    {
+      "type": "paragraph",
+      "text": "有一都市传说认为圣诞节当日食用百果馅饼是非法的，原因出自于17世纪，当时为减少暴食行为而制定的过时法律。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q14552548",
+  "zhTitle": "百果餡餅",
+  "enTitle": "Mince pie",
+  "entityDescription": "British sweet pie, filled with a mixture of dried fruits and spices, traditionally served during the Christmas season"
+}

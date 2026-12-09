@@ -1,0 +1,52 @@
+{
+  "language": "zh",
+  "title": "西班牙冷湯",
+  "revisionId": 90471220,
+  "revisionAt": "2025-12-04T06:14:31Z",
+  "url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E7%8F%AD%E7%89%99%E5%86%B7%E6%B9%AF",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:11:39.783Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "西班牙冷汤（西班牙语：Gazpacho）又称西班牙冻汤、西班牙凉菜汤，是炎热地区夏天常见的凉菜，呈液体状，故称为汤。此餐点源于西班牙南部的安达卢西亚。在哥伦布“发现”新大陆，把番茄和辣椒带到欧洲前，只是隔夜面包、盐、橄榄油、大蒜、醋的混合物。"
+    },
+    {
+      "type": "paragraph",
+      "text": "但新的材料仍然不是食谱的必要元素。在它的发源地，有各种不加番茄的冷汤。其中一种称为白冷汤（Ajoblanco Malagueño），只是在原始食谱中加入了杏仁。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "西班牙冷汤（西班牙语：Gazpacho）又称西班牙冻汤、西班牙凉菜汤，是炎热地区夏天常见的凉菜，呈液体状，故称为汤。此餐点源于西班牙南部的安达卢西亚。在哥伦布“发现”新大陆，把番茄和辣椒带到欧洲前，只是隔夜面包、盐、橄榄油、大蒜、醋的混合物。"
+    },
+    {
+      "type": "paragraph",
+      "text": "但新的材料仍然不是食谱的必要元素。在它的发源地，有各种不加番茄的冷汤。其中一种称为白冷汤（Ajoblanco Malagueño），只是在原始食谱中加入了杏仁。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部链接"
+    },
+    {
+      "type": "list",
+      "text": "历史与食谱"
+    },
+    {
+      "type": "list",
+      "text": "食谱"
+    },
+    {
+      "type": "list",
+      "text": "西班牙菜食谱 （页面存档备份，存于互联网档案馆）"
+    }
+  ],
+  "wikidataId": "Q202677",
+  "zhTitle": "西班牙冷湯",
+  "enTitle": "Gazpacho",
+  "entityDescription": "cold soup from Spain and Portugal"
+}

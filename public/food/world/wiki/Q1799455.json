@@ -1,0 +1,95 @@
+{
+  "language": "en",
+  "title": "Lablabi",
+  "revisionId": 1388717479,
+  "revisionAt": "2026-11-29T18:24:02Z",
+  "url": "https://en.wikipedia.org/wiki/Lablabi",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:14:12.575Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Lablabi or lablebi (لبلابي) is a traditional Tunisian dish based on chickpeas in a thin garlic- and cumin-flavored broth, served over small pieces of stale crusty bread. It is a staple comfort food in Tunisia and is also found in variations in Iraq and other parts of the Middle East."
+    },
+    {
+      "type": "paragraph",
+      "text": "The name may derive from the Turkish word leblebi, meaning grilled chickpeas."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Lablabi or lablebi (لبلابي) is a traditional Tunisian dish based on chickpeas in a thin garlic- and cumin-flavored broth, served over small pieces of stale crusty bread. It is a staple comfort food in Tunisia and is also found in variations in Iraq and other parts of the Middle East."
+    },
+    {
+      "type": "paragraph",
+      "text": "The name may derive from the Turkish word leblebi, meaning grilled chickpeas."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Variations"
+    },
+    {
+      "type": "list",
+      "text": "Hergma: A traditional version made with cow's trotters, adding richness to the broth."
+    },
+    {
+      "type": "list",
+      "text": "Bizerte Lablabi: A sandwich variation popular in northern Tunisia, made by stuffing a baguette with the chickpea mixture and toppings."
+    },
+    {
+      "type": "list",
+      "text": "Iraqi Lablabi: A simple dish of chickpeas in broth."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cultural significance"
+    },
+    {
+      "type": "paragraph",
+      "text": "Lablabi was originally a winter breakfast dish, but it is now enjoyed at any time of the day, year-round. It is particularly popular among young people as a late-night meal, often consumed to mitigate the effects of alcohol after a night out."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Nutritional information"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of Middle Eastern dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of African dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of legume dishes"
+    },
+    {
+      "type": "list",
+      "text": "Berber cuisine"
+    },
+    {
+      "type": "list",
+      "text": "Hergma"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q1799455",
+  "enTitle": "Lablabi",
+  "entityDescription": "Tunisian dish based on chickpeas"
+}

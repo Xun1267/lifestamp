@@ -1,0 +1,78 @@
+{
+  "language": "zh",
+  "title": "芝士通心粉",
+  "revisionId": 95982262,
+  "revisionAt": "2026-12-04T20:32:26Z",
+  "url": "https://zh.wikipedia.org/wiki/%E8%8A%9D%E5%A3%AB%E9%80%9A%E5%BF%83%E7%B2%89",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:11:51.977Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "奶酪通心粉（美式、加拿大英语：Macaroni and Cheese，简称：mac n cheese，英式英语：Macaroni cheese）是一道源自英国的菜肴，由通心粉与奶酪烘烤而成，奶酪常使用切达奶酪，并且可以加入其他食材，如面包屑、肉类或蔬菜。这道菜在十九世纪传入北美地区，深受美国人和加拿大人喜爱，在美国公认是疗愈美食。"
+    },
+    {
+      "type": "paragraph",
+      "text": "传统的奶酪通心粉是用烤箱烤焗，但是也可以用锅子在炉上烹调，或者使用调理包。奶酪通常先与白酱（Béchamel sauce）一起烹煮，做成奶酪白汁（Mornay sauce）再加入意大利面。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "奶酪通心粉（美式、加拿大英语：Macaroni and Cheese，简称：mac n cheese，英式英语：Macaroni cheese）是一道源自英国的菜肴，由通心粉与奶酪烘烤而成，奶酪常使用切达奶酪，并且可以加入其他食材，如面包屑、肉类或蔬菜。这道菜在十九世纪传入北美地区，深受美国人和加拿大人喜爱，在美国公认是疗愈美食。"
+    },
+    {
+      "type": "paragraph",
+      "text": "传统的奶酪通心粉是用烤箱烤焗，但是也可以用锅子在炉上烹调，或者使用调理包。奶酪通常先与白酱（Béchamel sauce）一起烹煮，做成奶酪白汁（Mornay sauce）再加入意大利面。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "历史"
+    },
+    {
+      "type": "paragraph",
+      "text": "早在14世纪的意大利就出现记载使用意大利面与奶酪制作的砂锅菜的食谱，＂Liber de Coquina＂是中世纪最早的食谱之一，记载了一道帕马森干酪和意大利面菜肴。另外一种称作＂makerouns＂的奶酪意大利面砂锅菜则载于中世纪著名的英文食谱＂Forme of Cury＂，这本书也是14世纪的食谱。新鲜的手切意大利面，夹在融化的奶油和乳酪间，这道以中古英语记载的食谱翻成中文如下："
+    },
+    {
+      "type": "paragraph",
+      "text": "揉制面团，轧得极薄并切成小块。放入滚水煮熟。削好乳酪后倒入奶油基底，上面放上意大利面，然后上桌。"
+    },
+    {
+      "type": "paragraph",
+      "text": "第一本记载奶酪通心粉的现代食谱是伊丽莎白·拉法尔德出版于1770年的\"The Experienced English Housekeeper\"。做法是用切达奶酪和白酱一起烹煮，做成法式的奶酪白汁（Mornay sauce）再混入通心粉，撒上帕马森干酪，然后烤至金黄冒泡。另一份1784年的食谱则写着通心粉必须先煮熟，沥干水分后再放到平底煎锅里。然后才加入高脂鲜奶油和＂一块沾满面粉的奶油＂，而且一定要煮五分钟再盛盘、洒上帕马森干酪和胡椒。维多利亚时代著名的食谱＂Mrs Beeton's Book of Household Management＂举出通心粉的两种作法，表示这种面常与乳酪一起食用。其中一个写道："
+    },
+    {
+      "type": "paragraph",
+      "text": "通心粉（口感应软嫩弹牙，并保持原有形状；万一煮太久面会烂掉）在使用明火或烤炉把面包屑烤得酥黄之前，还要添加最后一次融化的奶油，以及更多奶酪、胡椒和面包屑。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部链接"
+    },
+    {
+      "type": "paragraph",
+      "text": "维基共享资源上的相关多媒体资源：奶酪通心粉"
+    },
+    {
+      "type": "list",
+      "text": "A brief history of mac and cheese （页面存档备份，存于互联网档案馆）, commentary on National Public Radio"
+    },
+    {
+      "type": "list",
+      "text": "Steingarten, Jeffrey (1997). The Man Who Ate Everything. New York: Vintage. ISBN 0-375-70202-4. The chapter, \"Back of the Box\", was first published in 1992. :)"
+    }
+  ],
+  "wikidataId": "Q378341",
+  "zhTitle": "芝士通心粉",
+  "enTitle": "Macaroni and cheese",
+  "entityDescription": "pasta dish"
+}

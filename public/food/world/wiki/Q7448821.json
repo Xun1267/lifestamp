@@ -1,0 +1,85 @@
+{
+  "language": "en",
+  "title": "Selsko meso",
+  "revisionId": 1350332949,
+  "revisionAt": "2026-04-21T09:22:38Z",
+  "url": "https://en.wikipedia.org/wiki/Selsko_meso",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:13:38.725Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Selsko meso (Macedonian: селско месо, \"village meat\") is a Macedonian pork and mushroom stew, also found in the cuisine of Bulgaria. Typical ingredients include pork, onions, smoked meat, ground beef, tomatoes, cream cheese, mushrooms, peppers, spices, wine, and salt. It is traditionally prepared in a clay pot."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Selsko meso (Macedonian: селско месо, \"village meat\") is a Macedonian pork and mushroom stew, also found in the cuisine of Bulgaria. Typical ingredients include pork, onions, smoked meat, ground beef, tomatoes, cream cheese, mushrooms, peppers, spices, wine, and salt. It is traditionally prepared in a clay pot."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Ingredients"
+    },
+    {
+      "type": "list",
+      "text": "Pork"
+    },
+    {
+      "type": "list",
+      "text": "Onion pieces"
+    },
+    {
+      "type": "list",
+      "text": "Smoked meat"
+    },
+    {
+      "type": "list",
+      "text": "Ground beef"
+    },
+    {
+      "type": "list",
+      "text": "Tomatoes/Ketchup"
+    },
+    {
+      "type": "list",
+      "text": "Cream cheese"
+    },
+    {
+      "type": "list",
+      "text": "Mushrooms"
+    },
+    {
+      "type": "list",
+      "text": "Peppers, spices and salt"
+    },
+    {
+      "type": "list",
+      "text": "Wine"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Macedonian cuisine"
+    },
+    {
+      "type": "list",
+      "text": "List of mushroom dishes"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q7448821",
+  "enTitle": "Selsko meso",
+  "entityDescription": "Balkan pork and mushroom stew"
+}

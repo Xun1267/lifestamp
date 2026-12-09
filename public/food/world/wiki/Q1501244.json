@@ -1,0 +1,88 @@
+{
+  "language": "en",
+  "title": "Vegetable soup",
+  "revisionId": 1322910793,
+  "revisionAt": "2025-11-18T15:31:19Z",
+  "url": "https://en.wikipedia.org/wiki/Vegetable_soup",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:03:32.205Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Vegetable soup is a common soup prepared using vegetables (including leaf vegetables, and sometimes loosely mushrooms) as primary ingredients. It dates to ancient history, and in modern times is also a mass-produced food product."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Vegetable soup is a common soup prepared using vegetables (including leaf vegetables, and sometimes loosely mushrooms) as primary ingredients. It dates to ancient history, and in modern times is also a mass-produced food product."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Overview"
+    },
+    {
+      "type": "paragraph",
+      "text": "Vegetable soup is prepared using vegetables, leafy greens, mushrooms, and roots as the main ingredients. Vegetable soup can be prepared as a stock- or cream-based soup. Basic ingredients in addition to vegetables can include beef, fish, beans and legumes, grains, tofu, noodles and pasta, vegetable broth or stock, milk, cream, water, olive or vegetable oil, seasonings, salt and pepper, among others. Some vegetable soups are pureed and run through a sieve, straining them to create a smooth texture. It is typically served hot, although some, such as gazpacho, are typically served cold. Vegetable soup is sometimes served as a starter or appetizer dish."
+    },
+    {
+      "type": "paragraph",
+      "text": "Vegetable soup is mass-produced in canned, frozen, dried, powdered, and instant varieties."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "History"
+    },
+    {
+      "type": "paragraph",
+      "text": "Vegetable soup dates to ancient history. A 5th-century Roman cookbook included a recipe for \"a forerunner of onion soup.\" Broth is mentioned by approximately the year 1000 and potage by the 1400s. Clifford Wright has stated that cabbage soup was important in medieval Italian cuisine."
+    },
+    {
+      "type": "paragraph",
+      "text": "In central Appalachia, vegetable soup, also referred to as winter vegetable soup and country soup, is a traditional staple food and common dish during the months of December–February among Appalachian highlanders."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of ancient dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of soups"
+    },
+    {
+      "type": "list",
+      "text": "List of vegetable dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of vegetable soups"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Media related to Vegetable soups at Wikimedia Commons"
+    }
+  ],
+  "wikidataId": "Q1501244",
+  "zhTitle": "蔬菜湯",
+  "enTitle": "Vegetable soup",
+  "entityDescription": "soup with vegetables"
+}

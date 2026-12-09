@@ -1,0 +1,60 @@
+{
+  "language": "en",
+  "title": "Chotpoti",
+  "revisionId": 1386224558,
+  "revisionAt": "2026-11-17T09:51:19Z",
+  "url": "https://en.wikipedia.org/wiki/Chotpoti",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:08:24.779Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Chotpoti (Bengali: চটপটি Côṭpôṭi), is a Bengali street food popular in Bangladesh, mostly in urban areas. The word 'chotpoti' translates to 'spicy' (as in, having many different spices, not simply 'hot')."
+    },
+    {
+      "type": "paragraph",
+      "text": "The dish consists mainly of potatoes, dubli, onions and is usually topped with additional diced chillies or grated boiled eggs. Other common toppings include tamarind chutney, coriander leaves, cumin, and crispy puri. It is usually served hot and tastes both spicy and sour at the same time. One can choose to make it more spicy or sour or balanced, according to their taste, by asking the shopkeeper."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Chotpoti (Bengali: চটপটি Côṭpôṭi), is a Bengali street food popular in Bangladesh, mostly in urban areas. The word 'chotpoti' translates to 'spicy' (as in, having many different spices, not simply 'hot')."
+    },
+    {
+      "type": "paragraph",
+      "text": "The dish consists mainly of potatoes, dubli, onions and is usually topped with additional diced chillies or grated boiled eggs. Other common toppings include tamarind chutney, coriander leaves, cumin, and crispy puri. It is usually served hot and tastes both spicy and sour at the same time. One can choose to make it more spicy or sour or balanced, according to their taste, by asking the shopkeeper."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Bhelpuri"
+    },
+    {
+      "type": "list",
+      "text": "Chaat"
+    },
+    {
+      "type": "list",
+      "text": "Chaat masala"
+    },
+    {
+      "type": "list",
+      "text": "Phuchka"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q5105407",
+  "enTitle": "Chotpoti",
+  "entityDescription": "Snacks"
+}

@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "title": "Tsuivan",
+  "revisionId": 1381598994,
+  "revisionAt": "2026-10-23T16:07:39Z",
+  "url": "https://en.wikipedia.org/wiki/Tsuivan",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:13:28.757Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Tsuivan (Mongolian: Цуйван) is a Mongolian handmade white butter noodle dish with meat and vegetables. It is one of Mongolia's most popular dishes."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Tsuivan (Mongolian: Цуйван) is a Mongolian handmade white butter noodle dish with meat and vegetables. It is one of Mongolia's most popular dishes."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Etymology"
+    },
+    {
+      "type": "paragraph",
+      "text": "The word tsuivan derives from the Chinese 炒餅 (chǎobǐng), literally \"fried shredded pancake\""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q21658410",
+  "enTitle": "Tsuivan",
+  "entityDescription": "Mongolian noodle dish with meat and vegetables"
+}

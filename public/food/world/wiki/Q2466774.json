@@ -1,0 +1,109 @@
+{
+  "language": "en",
+  "title": "Moambe",
+  "revisionId": 1275586737,
+  "revisionAt": "2025-02-13T22:07:23Z",
+  "url": "https://en.wikipedia.org/wiki/Moambe",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:12:16.177Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Palm butter or palm cream, frequently known as moambe, mwambe or nyembwe, is an ingredient made from the pericarp (not the seeds) of palm nuts, the fruit of the African oil palm (Elaeis guineensis) tree. It forms an important ingredient in stews and sauces in African cuisine."
+    },
+    {
+      "type": "paragraph",
+      "text": "Dishes made with the sauce often include peanuts, peanut sauce, or peanut butter. The meat usually used in the dishes is chicken but other meats, such as beef, fish, mutton, or any wild game meat, such as crocodile or venison, are used as well. Moambe chicken is considered a national dish of three African countries."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Palm butter or palm cream, frequently known as moambe, mwambe or nyembwe, is an ingredient made from the pericarp (not the seeds) of palm nuts, the fruit of the African oil palm (Elaeis guineensis) tree. It forms an important ingredient in stews and sauces in African cuisine."
+    },
+    {
+      "type": "paragraph",
+      "text": "Dishes made with the sauce often include peanuts, peanut sauce, or peanut butter. The meat usually used in the dishes is chicken but other meats, such as beef, fish, mutton, or any wild game meat, such as crocodile or venison, are used as well. Moambe chicken is considered a national dish of three African countries."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Regional variations"
+    },
+    {
+      "type": "paragraph",
+      "text": "In order to make palm butter, palm nuts are boiled and then pounded. The pulp is mixed with water, sieved and boiled again. Canned palm soup base, also called sauce graine or noix de palme may be substituted."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Angola"
+    },
+    {
+      "type": "paragraph",
+      "text": "In Angola, the dish is called moamba de galinha and is considered a national dish as well. It is usually served with funge, a manioc purée, and can be made with fish on occasions."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Democratic Republic of the Congo"
+    },
+    {
+      "type": "paragraph",
+      "text": "In western regions of the Democratic Republic of the Congo, mwambi or mwambe (Lingala: mwǎmba) is the name given to the sauce of palm oil or peanuts. Poulet à la Moambé, \"chicken in a moambe sauce\", is also considered the Congo's national dish."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Gabon"
+    },
+    {
+      "type": "paragraph",
+      "text": "In Gabon, the sauce is usually called nyembwe, from the Myene word for palm oil. The most important dish using nyembwe is nyembwe chicken (French: poulet [au] nyembwe or poulet [au] gnemboue) which is considered a national dish of Gabon."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Palm oil"
+    },
+    {
+      "type": "list",
+      "text": "List of sauces"
+    },
+    {
+      "type": "list",
+      "text": "List of stews"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Jessica B. Harris \"Recipe for Mwambe Beef.\" The Africa Cookbook: Tastes of a Continent. Reprinted at The Global Gourmet website.  Retrieved 10 March 2009."
+    },
+    {
+      "type": "list",
+      "text": "Nyembwe Sauce Recipe at Celtnet Recipes website.  Retrieved 10 March 2009."
+    },
+    {
+      "type": "list",
+      "text": "Poulet Nyembwe (Nyembwe Chicken) Recipe at Celtnet Recipes website.  Retrieved 10 March 2009."
+    }
+  ],
+  "wikidataId": "Q2466774",
+  "enTitle": "Moambe",
+  "entityDescription": "ingredient made from palm nuts"
+}

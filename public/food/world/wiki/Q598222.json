@@ -1,0 +1,40 @@
+{
+  "language": "zh",
+  "title": "比哥斯",
+  "revisionId": 82478345,
+  "revisionAt": "2024-05-02T08:23:39Z",
+  "url": "https://zh.wikipedia.org/wiki/%E6%AF%94%E5%93%A5%E6%96%AF",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:11:28.660Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "比哥斯（Bigos），又被称为猎人炖肉，是一种流行于波兰、立陶宛、白俄罗斯和乌克兰的代表性菜肴。"
+    },
+    {
+      "type": "paragraph",
+      "text": "比哥斯的做法是将切好的高丽菜、德国酸菜和肉类及炒过的洋葱、香菇一起炖煮，时间长达2至3天。比哥斯被誉为是波兰的国菜。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "比哥斯（Bigos），又被称为猎人炖肉，是一种流行于波兰、立陶宛、白俄罗斯和乌克兰的代表性菜肴。"
+    },
+    {
+      "type": "paragraph",
+      "text": "比哥斯的做法是将切好的高丽菜、德国酸菜和肉类及炒过的洋葱、香菇一起炖煮，时间长达2至3天。比哥斯被誉为是波兰的国菜。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q598222",
+  "zhTitle": "比哥斯",
+  "enTitle": "Bigos",
+  "entityDescription": "波蘭料理"
+}

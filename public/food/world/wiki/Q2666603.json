@@ -1,0 +1,49 @@
+{
+  "language": "zh",
+  "title": "恰米強克捲",
+  "revisionId": 95565157,
+  "revisionAt": "2026-11-13T05:43:41Z",
+  "url": "https://zh.wikipedia.org/wiki/%E6%81%B0%E7%B1%B3%E5%BC%B7%E5%85%8B%E6%8D%B2",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:05:41.966Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "恰米强克卷（英语：Chimichanga）又称吉米包,是墨西哥卷饼的一种，流行于美国西南部及墨西哥西北部。通常在玉米饼粉中夹多种原材料，包括稻米、干酪、豆类、machaca（干肉）、carne adobada（腌肉）、carne seca（干牛肉）、鸡块，再将其折叠装入矩形包装内，最后进行炸制而成。可搭配萨尔萨酱、鳄梨酱、酸奶油或奶酪食用。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "恰米强克卷（英语：Chimichanga）又称吉米包,是墨西哥卷饼的一种，流行于美国西南部及墨西哥西北部。通常在玉米饼粉中夹多种原材料，包括稻米、干酪、豆类、machaca（干肉）、carne adobada（腌肉）、carne seca（干牛肉）、鸡块，再将其折叠装入矩形包装内，最后进行炸制而成。可搭配萨尔萨酱、鳄梨酱、酸奶油或奶酪食用。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "起源"
+    },
+    {
+      "type": "paragraph",
+      "text": "关于其起源尚无定论。"
+    },
+    {
+      "type": "paragraph",
+      "text": "有说法认为，1922年，亚利桑那州El Charro餐厅创始人莫妮卡·弗林一次无意将玉米卷饼放入油炸锅里，本准备吐出西班牙语脏话“chi……”，又旋即改口为“chimichanga”（西班牙语：thingamajig，意为“无名氏”），是为其来源。"
+    },
+    {
+      "type": "paragraph",
+      "text": "Macayo's Mexican Kitchen创办者伍迪·约翰逊则宣称自己在1946年首创了恰米强克卷。当时他在原餐厅Woody's El Nido试着将墨西哥卷饼放入油炸锅之中炸制，结果大受欢迎。故在1952年创办Macayo's之时，将其作为招牌美食之一。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q2666603",
+  "zhTitle": "恰米強克捲",
+  "enTitle": "Chimichanga",
+  "entityDescription": "Mexican or Southwestern American dish consisting of a deep-fried burrito"
+}

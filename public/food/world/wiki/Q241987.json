@@ -1,0 +1,55 @@
+{
+  "language": "zh",
+  "title": "鹰嘴豆泥",
+  "revisionId": 95109813,
+  "revisionAt": "2026-10-17T06:22:06Z",
+  "url": "https://zh.wikipedia.org/wiki/%E9%B9%B0%E5%98%B4%E8%B1%86%E6%B3%A5",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:06:17.435Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "鹰嘴豆泥（阿拉伯语：حمص بطحينة，罗马化：ḥummuṣ bi-ṭaḥīna）为一种中东特色前菜，为鹰嘴豆磨成泥后拌入芝麻酱、橄榄油、辣椒、大蒜及柠檬汁等调料而成，多拌以蔬菜、面包和烤肉一同食用。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "鹰嘴豆泥（阿拉伯语：حمص بطحينة，罗马化：ḥummuṣ bi-ṭaḥīna）为一种中东特色前菜，为鹰嘴豆磨成泥后拌入芝麻酱、橄榄油、辣椒、大蒜及柠檬汁等调料而成，多拌以蔬菜、面包和烤肉一同食用。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "营养信息"
+    },
+    {
+      "type": "paragraph",
+      "text": "作为主材料的鹰嘴豆含有膳食纤维、蛋白质、维生素B、锰及其他营养成分。\n因为各地都有其独特的食谱，所以实际上的营养含量会有差异，主要因鹰嘴豆、芝麻酱跟水的比例而变化。"
+    },
+    {
+      "type": "paragraph",
+      "text": "鹰嘴豆为低升糖指数(低GI)食物，肠道会减缓吸收碳水化合物的速度，使分解后的糖份缓慢且稳定释放至血液中，不容易造成饥饿感，进而达到控制饮食的效果。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考书目"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "延伸阅读"
+    }
+  ],
+  "wikidataId": "Q241987",
+  "zhTitle": "鹰嘴豆泥",
+  "enTitle": "Hummus",
+  "entityDescription": "莱万丁鸡豆酱"
+}

@@ -1,0 +1,86 @@
+{
+  "language": "en",
+  "title": "Pelau",
+  "revisionId": 1385878043,
+  "revisionAt": "2026-11-15T19:26:04Z",
+  "url": "https://en.wikipedia.org/wiki/Pelau",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:13:48.047Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Pelau is a traditional rice dish from the West Indies. Its main ingredients typically include meat (usually chicken or beef), rice, pigeon peas or cowpeas, coconut milk and sugar. Various vegetables and spices may be added. Common spices used in the dish are cardamom, cloves, cumin, and coriander. The meat is caramelised in brown sugar along with onion and garlic and the other ingredients are then added one by one, resulting in a dark brown stew."
+    },
+    {
+      "type": "paragraph",
+      "text": "An alternative preparation method is to sauté the meat, precook the rice, prepare the dish and bake it in the oven. Side dishes are optional; coleslaw is a typical choice."
+    },
+    {
+      "type": "paragraph",
+      "text": "Pelau shares its origins with pilaf (from Persian pilāw پلاو), a rice dish from Central Asia, the Middle East, East Africa, South Asia, and Spain, home of the original version of paella. Pelau is a Creole dish. When Trinidad was under Spanish colonial rule, Indian indentured servants passed down their version of the dish to African slaves who transformed it. The caramelisation of the meat goes back to African preparation traditions. Over time, the basic method of preparing pilaf, the caramelisation of meat and influences of the Trinidadian cuisine (especially with regard to available ingredients) mingled into today's pelau."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Pelau is a traditional rice dish from the West Indies. Its main ingredients typically include meat (usually chicken or beef), rice, pigeon peas or cowpeas, coconut milk and sugar. Various vegetables and spices may be added. Common spices used in the dish are cardamom, cloves, cumin, and coriander. The meat is caramelised in brown sugar along with onion and garlic and the other ingredients are then added one by one, resulting in a dark brown stew."
+    },
+    {
+      "type": "paragraph",
+      "text": "An alternative preparation method is to sauté the meat, precook the rice, prepare the dish and bake it in the oven. Side dishes are optional; coleslaw is a typical choice."
+    },
+    {
+      "type": "paragraph",
+      "text": "Pelau shares its origins with pilaf (from Persian pilāw پلاو), a rice dish from Central Asia, the Middle East, East Africa, South Asia, and Spain, home of the original version of paella. Pelau is a Creole dish. When Trinidad was under Spanish colonial rule, Indian indentured servants passed down their version of the dish to African slaves who transformed it. The caramelisation of the meat goes back to African preparation traditions. Over time, the basic method of preparing pilaf, the caramelisation of meat and influences of the Trinidadian cuisine (especially with regard to available ingredients) mingled into today's pelau."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of rice dishes"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Further reading"
+    },
+    {
+      "type": "list",
+      "text": "Fraser, Mark (January 9, 2015). \"Making a Trini pelau\". Daily Express. Retrieved August 9, 2017."
+    },
+    {
+      "type": "list",
+      "text": "Donato, Al (October 2, 2016). \"Pelau Is A Trinidadian One-Pot Wonder Dish, Says Chef Roger Mooking\". HuffPost Canada. Retrieved August 9, 2017."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Video tutorial, part 1"
+    },
+    {
+      "type": "list",
+      "text": "Video tutorial, part 2"
+    },
+    {
+      "type": "list",
+      "text": "Preparation instructions"
+    }
+  ],
+  "wikidataId": "Q17590922",
+  "enTitle": "Pelau",
+  "entityDescription": "rice dish of the West Indies"
+}

@@ -1,0 +1,46 @@
+{
+  "language": "zh",
+  "title": "魚湯麵",
+  "revisionId": 96022538,
+  "revisionAt": "2026-12-08T04:26:23Z",
+  "url": "https://zh.wikipedia.org/wiki/%E9%AD%9A%E6%B9%AF%E9%BA%B5",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:11:12.653Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "鱼汤面（缅甸语：မုန့်ဟင်းခါး，罗马化：mun.hang: hka:, 国际音标：[mo̰ʊɰ̃hɪ́ɰ̃ɡá]）或称鱼汤米线，是缅甸的传统小吃，汤底以多种香料和鱼熬成，将米粉烫熟，再加上配料；汤底的配料因地域的不同而有所变化，但总体来说差异不大，通常包含鱼肉、鸭蛋以及黄豆粉。鱼汤面被视为缅甸的国菜，在缅甸街头经常可见小贩挑着扁担贩售。缅甸人比较喜欢当作早餐。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "鱼汤面（缅甸语：မုန့်ဟင်းခါး，罗马化：mun.hang: hka:, 国际音标：[mo̰ʊɰ̃hɪ́ɰ̃ɡá]）或称鱼汤米线，是缅甸的传统小吃，汤底以多种香料和鱼熬成，将米粉烫熟，再加上配料；汤底的配料因地域的不同而有所变化，但总体来说差异不大，通常包含鱼肉、鸭蛋以及黄豆粉。鱼汤面被视为缅甸的国菜，在缅甸街头经常可见小贩挑着扁担贩售。缅甸人比较喜欢当作早餐。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "历史"
+    },
+    {
+      "type": "paragraph",
+      "text": "鱼汤面起源已不可考，盛行可追溯至19世纪末期。1885年，在第三次英缅战争中，缅甸最后一个王朝贡榜王朝灭亡，多年的战争消耗了缅甸人民的体力与财力，同时英国殖民政府的民族政策改变了缅甸原有的小农经济体系，许多缅甸居民因此陷入贫穷的状态，当时价格便宜、营养丰富的鱼汤面便成为许多底层人民果腹的料理。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "图片集"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q1188066",
+  "zhTitle": "魚湯麵",
+  "enTitle": "Mohinga",
+  "entityDescription": "Burmese dish consisting of rice noodle and fish soup"
+}

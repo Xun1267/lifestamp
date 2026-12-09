@@ -1,0 +1,48 @@
+{
+  "language": "en",
+  "title": "Pepián",
+  "revisionId": 1312309843,
+  "revisionAt": "2025-09-19T22:44:14Z",
+  "url": "https://en.wikipedia.org/wiki/Pepi%C3%A1n",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:12:40.193Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Pepián is a thick meat stew from Guatemala. It is one of the oldest and most recognizable dishes of Guatemalan cuisine having as its origin the influences from Guatemala's colonial past and the indigenous cuisine. The meat-based stew, thickened with gourd seeds, can be made with beef or chicken (beef is more common in urban centers). Traditional recipes include tomatillo, tomato and hot chili. Guatemalan restaurants in the United States usually consider the dish to be of Maya origin. It is a popular street food in Guatemalan cities."
+    },
+    {
+      "type": "paragraph",
+      "text": "In Guatemala, it is considered a national dish. Pipián is a similar dish from Mexican cuisine."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Pepián is a thick meat stew from Guatemala. It is one of the oldest and most recognizable dishes of Guatemalan cuisine having as its origin the influences from Guatemala's colonial past and the indigenous cuisine. The meat-based stew, thickened with gourd seeds, can be made with beef or chicken (beef is more common in urban centers). Traditional recipes include tomatillo, tomato and hot chili. Guatemalan restaurants in the United States usually consider the dish to be of Maya origin. It is a popular street food in Guatemalan cities."
+    },
+    {
+      "type": "paragraph",
+      "text": "In Guatemala, it is considered a national dish. Pipián is a similar dish from Mexican cuisine."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of stews"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q17624886",
+  "enTitle": "Pepián",
+  "entityDescription": "Guatemalan stew"
+}

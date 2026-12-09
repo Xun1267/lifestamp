@@ -1,0 +1,70 @@
+{
+  "language": "zh",
+  "title": "什锦饭",
+  "revisionId": 95918098,
+  "revisionAt": "2026-11-30T05:59:34Z",
+  "url": "https://zh.wikipedia.org/wiki/%E4%BB%80%E9%94%A6%E9%A5%AD",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:02:58.865Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "什錦飯（英語：Jambalaya）是一種用白飯和蝦仁和牡蠣、火腿或雞肉烹煮而成並用調味料和香料調味，美國路易斯安那州克里奥尔語區域烹飪的食物飯菜，源自于西班牙大锅饭，最早的書籍文獻紀錄出現在1837年由作者Fortuné Chailan出版的法國普羅旺斯的普羅旺斯方言著作Lou paysan oou théâtré。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "什錦飯（英語：Jambalaya）是一種用白飯和蝦仁和牡蠣、火腿或雞肉烹煮而成並用調味料和香料調味，美國路易斯安那州克里奥尔語區域烹飪的食物飯菜，源自于西班牙大锅饭，最早的書籍文獻紀錄出現在1837年由作者Fortuné Chailan出版的法國普羅旺斯的普羅旺斯方言著作Lou paysan oou théâtré。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "節慶"
+    },
+    {
+      "type": "paragraph",
+      "text": "1968年路易斯安那州州長John McKeithen宣布路易斯安那州的岡薩雷斯（Gonzales）為世界各地Jambalaya首都。每年春天在岡薩雷斯，舉行什錦飯節日活動慶祝。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "什錦炒飯"
+    },
+    {
+      "type": "list",
+      "text": "鸡杂饭"
+    },
+    {
+      "type": "list",
+      "text": "秋葵湯飯"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部链接"
+    },
+    {
+      "type": "list",
+      "text": "素食什锦饭（英文） （页面存档备份，存于互联网档案馆）"
+    },
+    {
+      "type": "list",
+      "text": "教你怎样做120人份的什锦饭（英文）"
+    },
+    {
+      "type": "list",
+      "text": "什锦饭的历史（英文） （页面存档备份，存于互联网档案馆）"
+    }
+  ],
+  "wikidataId": "Q1364509",
+  "zhTitle": "什锦饭",
+  "enTitle": "Jambalaya",
+  "entityDescription": "Louisiana Creole and Cajun rice dish of meat and vegetables mixed with rice"
+}

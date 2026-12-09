@@ -1,0 +1,53 @@
+{
+  "language": "zh",
+  "title": "賽普勒斯烤肉",
+  "revisionId": 89974438,
+  "revisionAt": "2025-11-13T22:49:18Z",
+  "url": "https://zh.wikipedia.org/wiki/%E8%B3%BD%E6%99%AE%E5%8B%92%E6%96%AF%E7%83%A4%E8%82%89",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:10:32.799Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "塞浦路斯烤肉（希腊语：σούβλα）是一道来自塞浦路斯的流行菜肴，为串在长烤肉串上的大块烤肉。很多地区出现了自己的烹饪方法，其中以来自莱斯村的莱西奥蒂基苏瓦拉这一衍生菜肴较为流行。塞浦路斯人主要在庆祝圣诞节、复活节等节日时食用塞浦路斯烤肉。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "塞浦路斯烤肉（希腊语：σούβλα）是一道来自塞浦路斯的流行菜肴，为串在长烤肉串上的大块烤肉。很多地区出现了自己的烹饪方法，其中以来自莱斯村的莱西奥蒂基苏瓦拉这一衍生菜肴较为流行。塞浦路斯人主要在庆祝圣诞节、复活节等节日时食用塞浦路斯烤肉。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "另见"
+    },
+    {
+      "type": "list",
+      "text": "塞浦路斯美食"
+    },
+    {
+      "type": "list",
+      "text": "希腊菜"
+    },
+    {
+      "type": "list",
+      "text": "烧烤"
+    },
+    {
+      "type": "list",
+      "text": "阿萨多"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考文献"
+    }
+  ],
+  "wikidataId": "Q7571549",
+  "zhTitle": "賽普勒斯烤肉",
+  "enTitle": "Souvla",
+  "entityDescription": "一种来自塞浦路斯的流行菜肴（肉类）"
+}

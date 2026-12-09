@@ -1,0 +1,44 @@
+{
+  "language": "en",
+  "title": "Soupe kandia",
+  "revisionId": 1387938759,
+  "revisionAt": "2026-11-26T02:38:41Z",
+  "url": "https://en.wikipedia.org/wiki/Soupe_kandia",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:12:40.973Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Soup kandia (also soupe kandja or kandia soup) is a West African soup or sauce widely consumed in countries such as Côte d'Ivoire, Guinea, Senegal, and Mali. It is especially prevalent among Mandinka, Wolof, and Dioula communities. The dish is primarily made with okra (ladies' fingers), which gives it a slimy texture, and is often flavoured with palm oil, smoked or dried fish, and local seasonings. It likely shares a historical origin with gumbo and pepper pot soup."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Soup kandia (also soupe kandja or kandia soup) is a West African soup or sauce widely consumed in countries such as Côte d'Ivoire, Guinea, Senegal, and Mali. It is especially prevalent among Mandinka, Wolof, and Dioula communities. The dish is primarily made with okra (ladies' fingers), which gives it a slimy texture, and is often flavoured with palm oil, smoked or dried fish, and local seasonings. It likely shares a historical origin with gumbo and pepper pot soup."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "The main ingredient in soup kandia is okra, known in Senegal as kandia. The okra is typically sliced thinly and simmered until it becomes soft and releases a viscous, mucilaginous substance. Other common ingredients include palm oil, onion, garlic, fresh or dried chili peppers, tomatoes, smoked or dried fish, crayfish or shrimp, meat, and bouillon."
+    },
+    {
+      "type": "paragraph",
+      "text": "Soupe kandia is traditionally served on a starch such as rice, fufu (cassava or plantain mash), tô (millet or sorghum paste), and acheke (fermented cassava couscous). The soup is usually eaten as a communal meal and is served in both everyday households and on special occasions."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q25383130",
+  "enTitle": "Soupe kandia",
+  "entityDescription": "Senegalese okra soup"
+}

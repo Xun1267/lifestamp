@@ -1,0 +1,79 @@
+{
+  "language": "en",
+  "title": "Khao piak sen",
+  "revisionId": 1378851037,
+  "revisionAt": "2026-10-06T14:07:47Z",
+  "url": "https://en.wikipedia.org/wiki/Khao_piak_sen",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:12:53.584Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Khao piak sen (Lao: ເຂົ້າປຽກເສັ້ນ, pronounced [kʰȁ(ː)w.pȉak sȅn]; lit. 'wet rice strands') is a rice noodle soup that is a part of traditional Lao cuisine. It is often made in large batches to eat with a large group of people. It is sometimes prepared using pork belly. Chopsticks are commonly used to consume the soup, and it is commonly eaten as a breakfast dish. Khao piak sen is also similar to the Vietnamese noodle soup known as bánh canh.  Both khao piak sen and bánh canh noodles are thick and chewy like udon noodles."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Khao piak sen (Lao: ເຂົ້າປຽກເສັ້ນ, pronounced [kʰȁ(ː)w.pȉak sȅn]; lit. 'wet rice strands') is a rice noodle soup that is a part of traditional Lao cuisine. It is often made in large batches to eat with a large group of people. It is sometimes prepared using pork belly. Chopsticks are commonly used to consume the soup, and it is commonly eaten as a breakfast dish. Khao piak sen is also similar to the Vietnamese noodle soup known as bánh canh.  Both khao piak sen and bánh canh noodles are thick and chewy like udon noodles."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Recipe"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Broth"
+    },
+    {
+      "type": "paragraph",
+      "text": "The broth for Khao piak sen is usually made from pork, chicken or both. The broth is simmered with galangal, lemongrass, and kaffir lime leaves. In addition, some also simmer the broth with garlic cooked in oil."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Noodles"
+    },
+    {
+      "type": "paragraph",
+      "text": "The noodles in Khao piak sen are thick and chewy, the fresh noodles add a lot of starch to the overall dish. The noodles are made of rice flour, tapioca starch, and water. The noodles cook directly in the broth, releasing starches that give khao piak sen its distinct consistency. When served, the noodle soup is garnished with shredded chicken, sliced green onions, chopped cilantro, cabbage, fried garlic, fried shallots, lime, fried garlic chili and/or fish sauce. Bean sprouts are sometimes added, and the broth is sometimes paired with youtiao."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of soups"
+    },
+    {
+      "type": "list",
+      "text": "Rice noodles"
+    },
+    {
+      "type": "list",
+      "text": "Udon noodles"
+    },
+    {
+      "type": "list",
+      "text": "Bánh canh noodles"
+    },
+    {
+      "type": "list",
+      "text": "Khao piak sen recipes"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q25052449",
+  "enTitle": "Khao piak sen",
+  "entityDescription": "southeast Asian noodle soup originating from Laos"
+}

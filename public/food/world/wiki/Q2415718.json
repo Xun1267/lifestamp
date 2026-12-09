@@ -1,0 +1,86 @@
+{
+  "language": "en",
+  "title": "Panzanella",
+  "revisionId": 1373404557,
+  "revisionAt": "2026-09-05T19:57:07Z",
+  "url": "https://en.wikipedia.org/wiki/Panzanella",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:09:05.370Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Panzanella (Italian: [pantsaˈnɛlla]) or panmolle (Italian: [pamˈmɔlle]) is a Tuscan and Umbrian chopped salad of soaked stale bread, onions and tomatoes that is popular in the summer. It often includes cucumbers, sometimes basil and is dressed with olive oil and vinegar."
+    },
+    {
+      "type": "paragraph",
+      "text": "It is also popular in other parts of central Italy."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Panzanella (Italian: [pantsaˈnɛlla]) or panmolle (Italian: [pamˈmɔlle]) is a Tuscan and Umbrian chopped salad of soaked stale bread, onions and tomatoes that is popular in the summer. It often includes cucumbers, sometimes basil and is dressed with olive oil and vinegar."
+    },
+    {
+      "type": "paragraph",
+      "text": "It is also popular in other parts of central Italy."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "History"
+    },
+    {
+      "type": "paragraph",
+      "text": "The 16th-century artist and poet Bronzino sings the praises of onions with oil and vinegar served with toast and, a page later, speaks of a salad of onions, purslane, and cucumbers. This is often interpreted as a description of panzanella."
+    },
+    {
+      "type": "paragraph",
+      "text": "The name is believed to be a portmanteau of \"pane\", Italian for 'bread', and \"zanella\", a deep plate in which it is served."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Ingredients"
+    },
+    {
+      "type": "paragraph",
+      "text": "Panzanella was based on onions, not tomatoes, until the 20th century."
+    },
+    {
+      "type": "paragraph",
+      "text": "Modern panzanella is generally made of stale bread soaked in water and squeezed dry, red onions, tomatoes, olive oil, vinegar, salt, and pepper. Cucumbers and basil are often added."
+    },
+    {
+      "type": "paragraph",
+      "text": "Optional ingredients include lettuce, olives, mozzarella, white wine, capers, anchovies, celery, carrots, red wine, tuna, parsley, boiled egg,  mint, bell peppers, lemon juice, and garlic. These ingredients are sometimes used, but Florentine traditionalists disapprove."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of bread dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of salads"
+    },
+    {
+      "type": "list",
+      "text": "Fattoush"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q2415718",
+  "enTitle": "Panzanella",
+  "entityDescription": "salad"
+}

@@ -1,0 +1,66 @@
+{
+  "language": "zh",
+  "title": "塔馬利 (食品)",
+  "revisionId": 95985211,
+  "revisionAt": "2026-12-05T01:28:31Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%A1%94%E9%A6%AC%E5%88%A9_(%E9%A3%9F%E5%93%81)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:10:51.518Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "塔马利（西班牙语：Tamal；英语：Tamale；纳瓦特尔语：tamalli，另称玉米粽或墨西哥粽）为中南美一种传统主食，由马萨或玉米面包裹在玉米壳或香蕉叶的外皮中蒸熟，外皮在吃之前丢弃。馅料有肉、奶酪、水果、蔬菜、辣椒或任何根据口味提前作好的食物。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "塔马利（西班牙语：Tamal；英语：Tamale；纳瓦特尔语：tamalli，另称玉米粽或墨西哥粽）为中南美一种传统主食，由马萨或玉米面包裹在玉米壳或香蕉叶的外皮中蒸熟，外皮在吃之前丢弃。馅料有肉、奶酪、水果、蔬菜、辣椒或任何根据口味提前作好的食物。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "名称"
+    },
+    {
+      "type": "paragraph",
+      "text": "其音译“塔马利”源自英语 Tamale，是西班牙语 Tamal（复数形Tamales）的英语化版本。Tamal 来自纳瓦特尔语词“Tamalli”意思是“包裹”。"
+    },
+    {
+      "type": "paragraph",
+      "text": "英语中的“Tamale”是“Tamales”的反构式，英语将-e视为词干的一部分，而不是复数后缀-es的一部分。"
+    },
+    {
+      "type": "paragraph",
+      "text": "在中美洲，因其历史上的语言多样性导致塔马利出现了很多不同的词，其中许多词仍然在使用。"
+    },
+    {
+      "type": "paragraph",
+      "text": "因塔马利与中国的粽子非常相似，所以在汉字文化圈常将其译作玉米“粽”。相反，在一些较熟悉玉米粽的地区，有时则会把粽子翻译成“Chinese tamale”、“Tamales chinos”，即“中式塔马利”之意。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "历史"
+    },
+    {
+      "type": "paragraph",
+      "text": "玉米粽起源于公元前8000到5000年的中美洲，其制作可能在远古已经从危地马拉和墨西哥的土著文化传播到拉丁美洲其他地区。根据考古学家卡尔·陶布、威廉·萨图诺和大卫·斯图亚特的说法，他们在危地马拉佩滕的圣巴托洛壁画中找到了图片参考，该壁画可追溯至公元100年左右。"
+    },
+    {
+      "type": "paragraph",
+      "text": "阿兹特克和玛雅文明，以及更远古的奥尔梅克和托尔特克文明，已有使用玉米粽作为便携口粮的记录，用于行军、狩猎以及长途旅行。阿兹特克人、玛雅人、奥尔梅克人和托尔特克人都认为自己是玉米人，所以以玉米为主要材料的奥尔梅克在他们的仪式和节日中发挥了重要作用。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考文献"
+    }
+  ],
+  "wikidataId": "Q1147853",
+  "zhTitle": "塔馬利 (食品)",
+  "enTitle": "Tamale",
+  "entityDescription": "corn-based food from Mesoamerica, traditionally wrapped in corn husks or banana leaves"
+}

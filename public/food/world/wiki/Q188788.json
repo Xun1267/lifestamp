@@ -1,0 +1,62 @@
+{
+  "language": "zh",
+  "title": "油炸鷹嘴豆餅",
+  "revisionId": 94893105,
+  "revisionAt": "2026-10-09T22:36:10Z",
+  "url": "https://zh.wikipedia.org/wiki/%E6%B2%B9%E7%82%B8%E9%B7%B9%E5%98%B4%E8%B1%86%E9%A4%85",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:06:00.970Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "炸豆丸子（阿拉伯语：فلافل [falaːfil] ，希伯来语：פלאפל，英语：falafel /fəˈlɑːfəl/），又名中东蔬菜球、油炸鹰嘴豆饼，是中东一带的菜色，用鹰嘴豆或蚕豆泥加上调味料所做成的。"
+    },
+    {
+      "type": "paragraph",
+      "text": "以色列人会加上番茄，黄瓜和蛋黄酱等等的调味料当作三明治的馅料，阿拉伯人与犹太人（巴勒斯坦人）同样爱吃。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "炸豆丸子（阿拉伯语：فلافل [falaːfil] ，希伯来语：פלאפל，英语：falafel /fəˈlɑːfəl/），又名中东蔬菜球、油炸鹰嘴豆饼，是中东一带的菜色，用鹰嘴豆或蚕豆泥加上调味料所做成的。"
+    },
+    {
+      "type": "paragraph",
+      "text": "以色列人会加上番茄，黄瓜和蛋黄酱等等的调味料当作三明治的馅料，阿拉伯人与犹太人（巴勒斯坦人）同样爱吃。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "历史"
+    },
+    {
+      "type": "paragraph",
+      "text": "油炸鹰嘴豆饼的起源有争议，通常认为它起源于埃及，最早是科普特人在大斋期作为肉的替代物使用的。由于亚历山大城是港口城市，这种食物就随着传播到了中东。随后这种食物传播到了黎凡特，在这里鹰嘴豆取代了蚕豆。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "其他条目"
+    },
+    {
+      "type": "list",
+      "text": "缅甸豆腐"
+    },
+    {
+      "type": "list",
+      "text": "鹰嘴豆"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q188788",
+  "zhTitle": "油炸鷹嘴豆餅",
+  "enTitle": "Falafel",
+  "entityDescription": "Middle Eastern fried bean dish"
+}

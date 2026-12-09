@@ -1,0 +1,35 @@
+{
+  "language": "zh",
+  "title": "波拉尼 (阿富汗)",
+  "revisionId": 87626381,
+  "revisionAt": "2025-06-06T19:09:41Z",
+  "url": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E6%8B%89%E5%B0%BC_(%E9%98%BF%E5%AF%8C%E6%B1%97)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T12:36:33.624Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "波拉尼（普什图语：بولانی），是阿富汗一种素面包，塞入马铃薯，菠菜，扁豆，南瓜，或韭菜等各种馅料，用火烤或煎，配乳酩食用。"
+    },
+    {
+      "type": "paragraph",
+      "text": "这种面包通常在特殊场合，例如生日聚会，订婚派对或节日制作。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "波拉尼（普什图语：بولانی），是阿富汗一种素面包，塞入马铃薯，菠菜，扁豆，南瓜，或韭菜等各种馅料，用火烤或煎，配乳酩食用。"
+    },
+    {
+      "type": "paragraph",
+      "text": "这种面包通常在特殊场合，例如生日聚会，订婚派对或节日制作。"
+    }
+  ],
+  "wikidataId": "Q4938933",
+  "zhTitle": "波拉尼 (阿富汗)",
+  "enTitle": "Bolani",
+  "entityDescription": "flat-bread from Afghanistan"
+}

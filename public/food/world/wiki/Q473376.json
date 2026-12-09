@@ -1,0 +1,83 @@
+{
+  "language": "en",
+  "title": "Bamischijf",
+  "revisionId": 1377828163,
+  "revisionAt": "2026-10-01T10:21:21Z",
+  "url": "https://en.wikipedia.org/wiki/Bamischijf",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T12:55:40.114Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "A bamischijf (Dutch pronunciation: [ˈbaːmisxɛif] ) is a Dutch snack consisting of a disc (Dutch: schijf) of bami, breaded and deep-fried. It is a Dutch modification of the Chinese-Indonesian noodle dish bakmi goreng. A nasischijf (Dutch pronunciation: [ˈnɑsisxɛif] ) is a similar dish made with nasi goreng."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "A bamischijf (Dutch pronunciation: [ˈbaːmisxɛif] ) is a Dutch snack consisting of a disc (Dutch: schijf) of bami, breaded and deep-fried. It is a Dutch modification of the Chinese-Indonesian noodle dish bakmi goreng. A nasischijf (Dutch pronunciation: [ˈnɑsisxɛif] ) is a similar dish made with nasi goreng."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "The filling is prepared using a base of cooked bami.  The ingredients are similar to those for bami goreng: vegetables and meat, with Indonesian spices and sauces. The noodles are packed as thick as possible so that the product's filling becomes dough-like in consistency.  This mass is formed into a sausage roll, from which slices are cut. These slices are breaded and fried."
+    },
+    {
+      "type": "paragraph",
+      "text": "Much of this snack's production takes place in factories, where the product is prepared and then frozen, before being shipped to snackbars."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Variations"
+    },
+    {
+      "type": "paragraph",
+      "text": "Other varieties of bamischijf are usually named after their shape: bamiblok (bami block), bamibal (bami ball) and bamihap (bami bite). Another variation is the nasischijf (nasi slice), which consists of nasi rather than bami."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Nasischijf"
+    },
+    {
+      "type": "paragraph",
+      "text": "The nasischijf (or nasibal when in ball form, or nasidisk in a disk shape) is a deep-fried snack consisting of nasi goreng encased in a breadcrumb coating. It is primarily popular in the Netherlands and Belgium. A similar snack, the bamischijf, replaces nasi goreng with bami goreng as the main ingredient."
+    },
+    {
+      "type": "paragraph",
+      "text": "The nasischijf originated from the Indonesian influence on Dutch cuisine, likely emerging in the 1950s as a way for toko (Indonesian-style stores) or snack bars to repurpose leftover rice. This influence reflects the broader incorporation of Indonesian flavors and ingredients into Dutch snacks following Indonesia's colonial history with the Netherlands."
+    },
+    {
+      "type": "paragraph",
+      "text": "The production process begins with cooking rice, which is then seasoned with spices to create the flavorful nasi goreng mixture. This rice mixture is formed into 'sausages' about 7 cm long, which are then sliced into rounds or balls and coated in breadcrumbs. The nasischijven are initially briefly deep-fried before being frozen. Once ready to serve, they are deep-fried again at cafeterias or snack bars."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Bakmi"
+    },
+    {
+      "type": "list",
+      "text": "Indonesian cuisine"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q473376",
+  "enTitle": "Bamischijf",
+  "entityDescription": "Dutch snack"
+}

@@ -1,0 +1,82 @@
+{
+  "language": "en",
+  "title": "Pasta primavera",
+  "revisionId": 1369824222,
+  "revisionAt": "2026-08-17T11:34:58Z",
+  "url": "https://en.wikipedia.org/wiki/Pasta_primavera",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:09:06.902Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Pasta primavera (lit. 'spring pasta') is an Italian-American dish that consists of pasta in a cream sauce and fresh vegetables, invented in the 1970s."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Pasta primavera (lit. 'spring pasta') is an Italian-American dish that consists of pasta in a cream sauce and fresh vegetables, invented in the 1970s."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Origins"
+    },
+    {
+      "type": "paragraph",
+      "text": "In 1975, New York restaurateur Sirio Maccioni flew to the Canadian summer home of Italian Baron Carlo Amato, Shangri-La Ranch on Roberts Island, Nova Scotia. Maccioni and his two top chefs began experimenting with game and fish, but eventually the baron and his guests wanted something different. Maccioni then mixed butter, cream and cheese, with vegetables and pasta and brought the recipe back to New York City, U.S."
+    },
+    {
+      "type": "paragraph",
+      "text": "The fame of pasta primavera traces back to Maccioni's New York City restaurant Le Cirque, where it first appeared as an unlisted special, before it was made famous through a 1977 article in The New York Times by Craig Claiborne and Pierre Franey, which included a recipe for the dish."
+    },
+    {
+      "type": "paragraph",
+      "text": "The invention of the dish is contested. Le Cirque co-owner Sirio Maccioni claimed that his wife Egidiana threw it together from ingredients on hand during a trip to Nova Scotia. Edward Giobbi, an amateur cook himself, claims to have shown Maccioni and Jean Vergnes, then executive chef at Le Cirque, a similar dish, which Vergnes then slightly modified. Chef Franco Brigandi claims to have invented it while the maitre at Il Gatto Pardo Ristorante in New York City and prepared it for Bob Lape on WABC-TV, before his dish was requested to be cooked by other culinary practitioners."
+    },
+    {
+      "type": "paragraph",
+      "text": "Maccioni states that Vergnes and his subsequent French chefs refused to allow pasta to be served at Le Cirque, so the many requests for the dish had to be satisfied with a pot set up in a hallway to cook pasta, and plates were finished in the dining room by wait staff away from the chefs' watchful eyes."
+    },
+    {
+      "type": "paragraph",
+      "text": "The combination of lightly cooked vegetables and pasta, which Claiborne and Franey hailed as \"by far, the most talked-about dish in Manhattan\", is widely recognized as one of the signature developments of American cuisine in the 1970s."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of pasta"
+    },
+    {
+      "type": "list",
+      "text": "List of pasta dishes"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "A recipe hosted on Food Network"
+    },
+    {
+      "type": "list",
+      "text": "the original Claibrone/Franey recipe"
+    }
+  ],
+  "wikidataId": "Q7142950",
+  "enTitle": "Pasta primavera",
+  "entityDescription": "American dish consisting of pasta and fresh vegetables"
+}

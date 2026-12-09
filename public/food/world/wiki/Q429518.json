@@ -1,0 +1,87 @@
+{
+  "language": "en",
+  "title": "Cordon bleu (dish)",
+  "revisionId": 1389350226,
+  "revisionAt": "2026-12-03T05:37:52Z",
+  "url": "https://en.wikipedia.org/wiki/Cordon_bleu_(dish)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:08:16.549Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "A cordon bleu consists of a thin cutlet of meat (typically veal, chicken, or pork) that is pounded thin, stuffed with ham and cheese, rolled, then breaded and pan-fried or deep-fried. Veal cordon bleu is the traditional version, while chicken cordon bleu is the most popular modern variant."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "A cordon bleu consists of a thin cutlet of meat (typically veal, chicken, or pork) that is pounded thin, stuffed with ham and cheese, rolled, then breaded and pan-fried or deep-fried. Veal cordon bleu is the traditional version, while chicken cordon bleu is the most popular modern variant."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Name"
+    },
+    {
+      "type": "paragraph",
+      "text": "The French term cordon bleu is translated as \"blue ribbon\". According to Larousse Gastronomique, the cordon bleu \"was originally a wide blue ribbon worn by members of the highest order of knighthood, L'Ordre des chevaliers du Saint-Esprit, instituted by Henri III of France in 1578. By extension, the term has since been applied to food preparation to a very high standard and by outstanding cooks. The analogy no doubt arose from the similarity between the sash worn by the knights and the ribbons (generally blue) of a cook's apron.\""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "History"
+    },
+    {
+      "type": "paragraph",
+      "text": "The exact origin of cordon bleu is unclear. The most accepted theory is that a female Valaisian cook in Switzerland created the recipe out of necessity to serve a large number of guests in one shift. However, its origin can also be traced back to a cooking competition in France in 1930, where the winning dish was named \"le Cordon Bleu\"."
+    },
+    {
+      "type": "paragraph",
+      "text": "Another theory suggests that a Swiss cook prepared a dish on the SS Bremen in 1933 to celebrate the achievement of a new record. Having just won a blue ribbon for his new record, the captain decided to ask the cook for a new dish: the cordon bleu, which the cook may have brought back from France or Switzerland."
+    },
+    {
+      "type": "paragraph",
+      "text": "The cordon bleu was first mentioned in a cookbook from 1949. The earliest reference to \"veal Cordon Bleu\" is in the Los Angeles Times in 1958, while similar veal recipes are found from at least 1955."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Variants"
+    },
+    {
+      "type": "paragraph",
+      "text": "There are many variations of the recipe involving cutlet, cheese, and meat. A popular way to prepare chicken cordon bleu is to butterfly a chicken breast, place a thin slice of ham inside, along with a thin slice of a soft, easily melted cheese. The chicken breast is then rolled into a roulade, coated in bread crumbs, and then deep-fried. Other variations exist with the chicken baked rather than fried."
+    },
+    {
+      "type": "paragraph",
+      "text": "Other common variations include omitting the bread crumbs, wrapping the ham around the chicken, or using bacon in place of ham."
+    },
+    {
+      "type": "paragraph",
+      "text": "A similar dish popular in the Asturias province of Spain is cachopo, a deep-fried cutlet of veal, beef or chicken wrapped around a filling of Serrano ham and cheese. In Spain, a version made usually with just two slices of ham and cheese, although it can also be found with chicken or pork loin added, is often called san jacobo."
+    },
+    {
+      "type": "paragraph",
+      "text": "A common variant in Uruguay and Argentina is the milanesa rellena. It consists of two beef or chicken fillets passed through beaten egg, later, stuffed with cooked ham and mozzarella cheese and superimposed like a sandwich. Once this is done, they are again passed through beaten eggs and breadcrumbs, to be fried or baked. It is usually served with papas fritas (french fries) as a garnish."
+    },
+    {
+      "type": "paragraph",
+      "text": "In Muslim-majority countries, halal versions of cordon bleu are popular, with beef or mutton replacing ham."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q429518",
+  "enTitle": "Cordon bleu (dish)",
+  "entityDescription": "meat and cheese dish"
+}

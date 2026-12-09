@@ -1,0 +1,54 @@
+{
+  "language": "zh",
+  "title": "翻轉蛋糕",
+  "revisionId": 88118208,
+  "revisionAt": "2025-07-05T15:44:09Z",
+  "url": "https://zh.wikipedia.org/wiki/%E7%BF%BB%E8%BD%89%E8%9B%8B%E7%B3%95",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:07:13.970Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "翻转蛋糕（英语：Upside-down cake），是将本来在蛋糕表面上的水果，例如切片凤梨等先放在平底锅，然后才将蛋糕粉浆倒进去再放入烤箱烘焙，此时蛋糕是上下翻转的状态。"
+    },
+    {
+      "type": "paragraph",
+      "text": "烘焙完成，将平底锅从烤箱取出，用比平底锅稍大的餐盘把蛋糕倒扣出来，蛋糕就回复本来上下没有翻转，凤梨片在蛋糕上面的正常状态了。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "翻转蛋糕（英语：Upside-down cake），是将本来在蛋糕表面上的水果，例如切片凤梨等先放在平底锅，然后才将蛋糕粉浆倒进去再放入烤箱烘焙，此时蛋糕是上下翻转的状态。"
+    },
+    {
+      "type": "paragraph",
+      "text": "烘焙完成，将平底锅从烤箱取出，用比平底锅稍大的餐盘把蛋糕倒扣出来，蛋糕就回复本来上下没有翻转，凤梨片在蛋糕上面的正常状态了。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "图集"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "蛋糕列表"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q7899264",
+  "zhTitle": "翻轉蛋糕",
+  "enTitle": "Upside-down cake",
+  "entityDescription": "type of cake"
+}

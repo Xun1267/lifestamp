@@ -1,0 +1,92 @@
+{
+  "language": "zh",
+  "title": "歐洽塔",
+  "revisionId": 89888447,
+  "revisionAt": "2025-11-09T23:28:30Z",
+  "url": "https://zh.wikipedia.org/wiki/%E6%AD%90%E6%B4%BD%E5%A1%94",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:06:15.386Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "欧洽塔（西班牙语：horchata，加泰罗尼亚语：orxata）是原产于西班牙巴伦西亚的一种饮品，其原料包括扁桃、大米、大麦和油莎草的块茎。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "欧洽塔（西班牙语：horchata，加泰罗尼亚语：orxata）是原产于西班牙巴伦西亚的一种饮品，其原料包括扁桃、大米、大麦和油莎草的块茎。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "西班牙"
+    },
+    {
+      "type": "paragraph",
+      "text": "在西班牙，这种饮料通常被归类为orxata de xufes(horchata de chufas)，由油莎草块茎、水和糖调配而成。首先创造这种饮品的，是巴伦西亚地区的居民。通常是冰饮，在吃点心时供应。在巴伦西亚地区设有这种饮品的审查机关（页面存档备份，存于互联网档案馆），来确保产品的品质。其中，以Alboraia村优良的制作品质最为出名。发明欧洽塔的是穆斯林，当他们占领西班牙南部地区时发明了这种饮料。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "拉丁美洲"
+    },
+    {
+      "type": "paragraph",
+      "text": "在墨西哥菜中，欧洽塔是一种以大米为主原料的饮品。虽然这种饮品通常是浓稠的白色，但不一定需要牛奶，用扁桃代替也有一样的效果。其它原料通常包括糖、肉桂、青柠、橘子和香草。墨西哥的欧洽塔通常是在自家制作，但现在也有即溶粉末和即饮包装在市面上贩售。在美国，墨西哥餐厅供应的欧洽塔反而比西班牙欧洽塔（horchata de chufas）更为人所知。"
+    },
+    {
+      "type": "paragraph",
+      "text": "厄瓜多尔的欧洽塔和墨西哥类似，但使用芝麻来替代扁桃，且不使用大米，颜色为半透明的红色。在萨尔瓦多，欧洽塔通常不仅用芝麻调味，还使用可可和肉桂。为了保护人类健康、防止可能误导或欺诈消费者的行为，2006年3月17日，萨尔瓦多国家科学技术委员会公布了制备欧洽塔饮料的的强制标准。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "语源"
+    },
+    {
+      "type": "paragraph",
+      "text": "这种饮品的名字来自于加泰罗尼亚语的orxata, 可能是来自ordiata，由ordi（大麦）而来。扁桃糖浆在法文和英文（orgeat）、意大利文（orzata）、苏里南荷兰文（orgeade）中，语源也相同，但是其中没有一个是用大麦制成的。 （页面存档备份，存于互联网档案馆）"
+    },
+    {
+      "type": "paragraph",
+      "text": "而根据民间传说，orxata这个字是来自于阿拉贡王国（Aragón）的国王海梅一世（Jaime I）。在他征服巴伦西亚之后，有个阿拉伯女孩给了他一杯欧洽塔。据说他大叫：Això és or, xata!（这是黄金啊，姑娘！）。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "奇恰酒"
+    },
+    {
+      "type": "list",
+      "text": "米浆"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部链接"
+    },
+    {
+      "type": "list",
+      "text": "墨西哥欧洽塔的食谱(1)（页面存档备份，存于互联网档案馆） 英文"
+    },
+    {
+      "type": "list",
+      "text": "墨西哥欧洽塔的食谱(2)（页面存档备份，存于互联网档案馆） 英文"
+    },
+    {
+      "type": "list",
+      "text": "欧洲欧洽塔及其类似饮品的介绍(附有18世纪的欧洽塔做法) （页面存档备份，存于互联网档案馆） 英文"
+    }
+  ],
+  "wikidataId": "Q2889371",
+  "zhTitle": "歐洽塔",
+  "enTitle": "Horchata",
+  "entityDescription": "a traditional, non-alcoholic beverage popular in Spain and Latin America, known for its creamy, sweet, and refreshing taste, often made from rice, cinnamon, and sugar in Mexico, or tiger nuts in Spain"
+}

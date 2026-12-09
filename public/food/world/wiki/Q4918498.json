@@ -1,0 +1,83 @@
+{
+  "language": "en",
+  "title": "Bistek",
+  "revisionId": 1388993193,
+  "revisionAt": "2026-12-01T06:57:38Z",
+  "url": "https://en.wikipedia.org/wiki/Bistek",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:08:06.384Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Bistek (from Spanish: bistec, \"beefsteak\"), also known as bistek tagalog or karne frita, is a Filipino dish consisting of thinly sliced beefsteak braised in soy sauce, calamansi juice, garlic, ground black pepper, and onions cut into rings. It is a common staple in the Tagalog and Western Visayan regions of the Philippines. It is eaten over white rice."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Bistek (from Spanish: bistec, \"beefsteak\"), also known as bistek tagalog or karne frita, is a Filipino dish consisting of thinly sliced beefsteak braised in soy sauce, calamansi juice, garlic, ground black pepper, and onions cut into rings. It is a common staple in the Tagalog and Western Visayan regions of the Philippines. It is eaten over white rice."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Description"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bistek tagalog is made of strips of beef sirloin or tenderloin, usually flattened with a meat tenderizing tool, it is marinated then braised in soy sauce, calamansi juice (or some other citrus fruit like lime or lemon), smashed whole garlic cloves, ground black pepper, bay leaves, caramelized red onion rings, and (optionally) muscovado or brown sugar. In some recipes, fresh white onion rings are used instead to preserve its crunchiness."
+    },
+    {
+      "type": "paragraph",
+      "text": "In the Western Visayas, bistek tagalog is known as karne frita (also spelled carne frita, literally \"fried meat\" in Spanish), not to be confused with the breaded cutlet (milanesa), which is also called carne frita in the Philippines. It is cooked identically to the Tagalog version, but differs in that it is always cooked with sugar."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Variations"
+    },
+    {
+      "type": "paragraph",
+      "text": "A modern version of bistek is bistek na baboy (\"pork bistek\"; bistig babi in Kapampangan), in which pork—pork chops or pork belly slices—is used instead of beef. Other modern versions can also use slices of chicken or filleted fish."
+    },
+    {
+      "type": "paragraph",
+      "text": "Vegan versions can also substitute beef with tofu."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Similar dishes"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bistec encebollado is a similar dish found throughout other Spanish-speaking countries. It differs from bistek tagalog in that it does not use soy sauce or citrus juices, but uses vinegar and various local herbs and ingredients instead. Other similar dishes include the bistec de Palomilla of Cuba, bistec a caballo of Colombia, and the bistec ranchero of Mexico."
+    },
+    {
+      "type": "paragraph",
+      "text": "In the Marianas Islands, Bistek is prepared similarly to Filipino Bistek, but is often made with vinegar instead of citrus juice. Achiote is also added and is typically served with peas."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "adobo (Filipino dish)"
+    },
+    {
+      "type": "list",
+      "text": "List of Philippine dishes"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q4918498",
+  "enTitle": "Bistek",
+  "entityDescription": "Filipino beef dish"
+}

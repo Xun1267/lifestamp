@@ -1,0 +1,86 @@
+{
+  "language": "en",
+  "title": "Chicken 65",
+  "revisionId": 1387988822,
+  "revisionAt": "2026-11-26T07:06:22Z",
+  "url": "https://en.wikipedia.org/wiki/Chicken_65",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:08:15.041Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Chicken 65 is a spicy, deep-fried chicken dish originating from Hotel Buhari, Chennai, India, as an entrée, or quick snack. The flavour of the dish can be attributed to red chillies, but the exact set of ingredients for the recipe can vary. Although it is now commonly prepared with boneless chicken, it was originally prepared with bone-in chicken. Chicken 65 is usually served with an onion and lemon garnish. Vegetarian variants such as \"Paneer 65\" or \"Gobhi 65\" use paneer or cauliflower instead. While the name \"Chicken 65\" is universally used to refer to the dish, there are many different theories claiming its origins."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Chicken 65 is a spicy, deep-fried chicken dish originating from Hotel Buhari, Chennai, India, as an entrée, or quick snack. The flavour of the dish can be attributed to red chillies, but the exact set of ingredients for the recipe can vary. Although it is now commonly prepared with boneless chicken, it was originally prepared with bone-in chicken. Chicken 65 is usually served with an onion and lemon garnish. Vegetarian variants such as \"Paneer 65\" or \"Gobhi 65\" use paneer or cauliflower instead. While the name \"Chicken 65\" is universally used to refer to the dish, there are many different theories claiming its origins."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Origins"
+    },
+    {
+      "type": "paragraph",
+      "text": "Chicken 65 was introduced in 1965 by the Buhari Hotel, which gave the dish its name. It is credited to the hotel's founder, A. M. Buhari, who regularly added new dishes to the menu. The hotel later followed the same naming convention with Chicken 78, Chicken 82 and Chicken 90."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Myths"
+    },
+    {
+      "type": "paragraph",
+      "text": "The dish's popularity has produced several unsupported explanations of its name, which conflict with the hotel's own account:"
+    },
+    {
+      "type": "list",
+      "text": "It was a simple meal created for Indian soldiers in 1965."
+    },
+    {
+      "type": "list",
+      "text": "It was the 65th item on a menu."
+    },
+    {
+      "type": "list",
+      "text": "The chicken is marinated for 65 days."
+    },
+    {
+      "type": "list",
+      "text": "The chicken must be 65 days old."
+    },
+    {
+      "type": "list",
+      "text": "The chicken is cut into 65 pieces."
+    },
+    {
+      "type": "list",
+      "text": "The recipe contains 65 chilli peppers."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of chicken dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of deep-fried foods"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q2450914",
+  "enTitle": "Chicken 65",
+  "entityDescription": "spicy, deep-fried chicken dish from India, usually served with onion and lemon garnish"
+}

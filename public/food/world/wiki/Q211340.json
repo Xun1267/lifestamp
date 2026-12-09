@@ -1,0 +1,41 @@
+{
+  "language": "zh",
+  "title": "皮塔饼",
+  "revisionId": 94617921,
+  "revisionAt": "2026-09-28T04:40:02Z",
+  "url": "https://zh.wikipedia.org/wiki/%E7%9A%AE%E5%A1%94%E9%A5%BC",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:07:42.363Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "皮塔饼（英语：Pita），又称阿拉伯薄面包（阿拉伯语：الخبز العربي、Arabic thin bread）或口袋饼，是一种圆形口袋状面食，广泛流行于希腊、土耳其、巴尔干半岛、地中海东部地区和阿拉伯半岛。皮塔饼中的“口袋”是由蒸汽膨胀形成，面饼冷却后变得平坦，中间留下一个口袋。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "皮塔饼（英语：Pita），又称阿拉伯薄面包（阿拉伯语：الخبز العربي、Arabic thin bread）或口袋饼，是一种圆形口袋状面食，广泛流行于希腊、土耳其、巴尔干半岛、地中海东部地区和阿拉伯半岛。皮塔饼中的“口袋”是由蒸汽膨胀形成，面饼冷却后变得平坦，中间留下一个口袋。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "连结"
+    },
+    {
+      "type": "list",
+      "text": "如何制作皮塔饼 - wikiHow （页面存档备份，存于互联网档案馆）"
+    }
+  ],
+  "wikidataId": "Q211340",
+  "zhTitle": "皮塔饼",
+  "enTitle": "Pita",
+  "entityDescription": "soft, slightly leavened flatbread baked from wheat flour"
+}

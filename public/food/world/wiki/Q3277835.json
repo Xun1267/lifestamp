@@ -1,0 +1,62 @@
+{
+  "language": "en",
+  "title": "Pastel de choclo",
+  "revisionId": 1369910062,
+  "revisionAt": "2026-08-17T23:36:27Z",
+  "url": "https://en.wikipedia.org/wiki/Pastel_de_choclo",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:12:14.661Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Pastel de choclo (\"corn pie\" or \"corn cake\") is a South American dish made from sweetcorn or choclo. It is similar to the pastel de elote found in Mexican cuisine and to the English corn pudding. The filling usually contains ground beef, chicken, raisins, black olives, onions, or slices of hard boiled egg. It is traditional in the cuisines of Argentina, Bolivia, Chile, Colombia, Ecuador, Paraguay, Peru, and Uruguay. An early Chilean description of a dish corresponding to pastel de choclo appeared in Claudio Gay's 1862 Historia física y política de Chile: Agricultura, which described a filling of minced lamb, sometimes mixed with chicken, covered with ground corn seasoned with sugar, fat, chili and other condiments."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Pastel de choclo (\"corn pie\" or \"corn cake\") is a South American dish made from sweetcorn or choclo. It is similar to the pastel de elote found in Mexican cuisine and to the English corn pudding. The filling usually contains ground beef, chicken, raisins, black olives, onions, or slices of hard boiled egg. It is traditional in the cuisines of Argentina, Bolivia, Chile, Colombia, Ecuador, Paraguay, Peru, and Uruguay. An early Chilean description of a dish corresponding to pastel de choclo appeared in Claudio Gay's 1862 Historia física y política de Chile: Agricultura, which described a filling of minced lamb, sometimes mixed with chicken, covered with ground corn seasoned with sugar, fat, chili and other condiments."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pastel de choclo is prepared with sweetcorn ground into a paste. It is then seasoned with ground basil that is blended into the corn. The mixture is pre-cooked with milk and a little lard and used as a topping for the filling. The filling, known as \"pino\", contains minced beef cooked with onions, paprika, other spices, and sometimes chicken, is also used as a filling for traditional Chilean empanadas. The pino is laid in the bottom of the paila with slices of hard boiled egg, olives and raisins."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "In popular culture"
+    },
+    {
+      "type": "paragraph",
+      "text": "The Argentinian poet Florencio Escardó wrote the following ode to pastel de choclo, published in 1876:"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of maize dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of porridges"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q3277835",
+  "enTitle": "Pastel de choclo",
+  "entityDescription": "South American savory sweet corn pie"
+}

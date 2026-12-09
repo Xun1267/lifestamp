@@ -1,0 +1,32 @@
+{
+  "language": "zh",
+  "title": "巴西水滴餃",
+  "revisionId": 95435275,
+  "revisionAt": "2026-11-07T01:39:56Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E8%A5%BF%E6%B0%B4%E6%BB%B4%E9%A4%83",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:10:21.401Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "巴西水滴饺（葡萄牙语：Coxinha）是一种起源于19世纪巴西圣保罗州利梅拉的巴西小吃，由切碎或撕碎的鸡肉制成，外裹面团，塑造成类似水滴的形状，再裹上面糊并油炸而成。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "巴西水滴饺（葡萄牙语：Coxinha）是一种起源于19世纪巴西圣保罗州利梅拉的巴西小吃，由切碎或撕碎的鸡肉制成，外裹面团，塑造成类似水滴的形状，再裹上面糊并油炸而成。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考文献"
+    }
+  ],
+  "wikidataId": "Q2634653",
+  "zhTitle": "巴西水滴餃",
+  "enTitle": "Coxinha",
+  "entityDescription": "popular food in Brazil"
+}

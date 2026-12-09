@@ -1,0 +1,116 @@
+{
+  "language": "zh",
+  "title": "炒蛋",
+  "revisionId": 95585874,
+  "revisionAt": "2026-11-14T07:02:14Z",
+  "url": "https://zh.wikipedia.org/wiki/%E7%82%92%E8%9B%8B",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:07:23.948Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "炒蛋是一种蛋的烹调方法，通常是把拌匀的蛋黄和蛋白的蛋液放入加热后的热油锅中炒制而成的一道菜。"
+    },
+    {
+      "type": "paragraph",
+      "text": "炒滑蛋有时也会加入牛奶或奶油，也可以加入各种不同的配料，例如烟肉、火腿、蘑菇等。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "炒蛋是一种蛋的烹调方法，通常是把拌匀的蛋黄和蛋白的蛋液放入加热后的热油锅中炒制而成的一道菜。"
+    },
+    {
+      "type": "paragraph",
+      "text": "炒滑蛋有时也会加入牛奶或奶油，也可以加入各种不同的配料，例如烟肉、火腿、蘑菇等。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "制作方法"
+    },
+    {
+      "type": "paragraph",
+      "text": "生蛋要先将蛋白和蛋黄打散搅匀成蛋液，搅拌过程中可以加入诸如高汤、奶油、牛奶、清水或者食用油等来让蛋的口感更柔和，添加的量一般来说是每只蛋加两勺（约30毫升），也可以加入盐、胡椒和其他的调料来调味。"
+    },
+    {
+      "type": "paragraph",
+      "text": "烹调前要先热锅并涂抹黄油，将蛋液倒入平底锅中之后蛋液会迅速凝固，使用小火，之后不停的搅拌翻动。持续的不断翻动蛋液的话，可以做出的蛋更松软。火越小，翻动次数越少，做出来的蛋越更像奶油一样凝固。"
+    },
+    {
+      "type": "paragraph",
+      "text": "当大部分的蛋液都成型之后，加入的配料（如火腿、香草或奶酪）会在小火下包进蛋里，蛋液在离火之后应该再煎一会，这样可以让蛋产生像奶油一般的粘稠感。如果蛋里流出了液体，这表示之前煎得不够，或者加入了含有大量水分并烹调过度的蔬菜。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "其他方法"
+    },
+    {
+      "type": "paragraph",
+      "text": "在之前的方法中小火烹调是最理想的，还有一种就是用蒸的方法，这种方法不需要很大的改动就可以直接食用。直接将蛋液倒入锅子中，并且在加热时搅拌，而不是在加热之前。这种方法可以防止蛋糊掉，并且可以保证蛋的松软。而这种方法在“古典厨房”里被经常使用，并且可以保证鸡蛋的口感，但这种方法太费时。炒蛋也可以用烤的方法来烹制，将原料放入金属制碗中，并交替搅拌和烘烤，直到做成想要的样子为止。"
+    },
+    {
+      "type": "paragraph",
+      "text": "用微波炉来制作炒蛋也是可以的，只是烹调过程中会产生小的爆破声，并且需要经常停下来搅拌。这种做法方便且快速，但要注意避免烹调过度，而且做出来的可能会比传统方法做出来的还要差。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "食用方法"
+    },
+    {
+      "type": "paragraph",
+      "text": "传统的高级料理会把菜肴盛入深底银盘（Deep silver dish）中上桌，也可以装入挖空了的法式布莉欧（Brioche）或者馅饼（Tartlets）里。如果是吃早饭的话，炒蛋经常和着吐司面包、薯饼、薄煎饼、烟肉肉、火腿或者香肠一起吃。和炒蛋一起吃的酱料有棕酱（HP sauce）、番茄酱、辣酱和辣酱油（Worcestershire sauce）等。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    },
+    {
+      "type": "list",
+      "text": "Escoffier, Georges Auguste. Escoffier: The Complete Guide to the Art of Modern Cookery. Translated by H. L. Cracknell and R.J. Kaufmann. New York: John Wiley and Sons, 2002"
+    },
+    {
+      "type": "list",
+      "text": "McGee, Harold. On Food and Cooking: The Science and Lore of the Kitchen. New York: Scribner, 2004."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "煎蛋"
+    },
+    {
+      "type": "list",
+      "text": "荷包蛋"
+    },
+    {
+      "type": "list",
+      "text": "太阳蛋"
+    },
+    {
+      "type": "list",
+      "text": "水煮嫩蛋"
+    },
+    {
+      "type": "list",
+      "text": "滚水蛋"
+    },
+    {
+      "type": "list",
+      "text": "煎蛋卷"
+    }
+  ],
+  "wikidataId": "Q668855",
+  "zhTitle": "炒蛋",
+  "enTitle": "Scrambled eggs",
+  "entityDescription": "將蛋炒成的一道菜"
+}

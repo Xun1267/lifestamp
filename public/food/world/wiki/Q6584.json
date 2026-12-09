@@ -1,0 +1,49 @@
+{
+  "language": "zh",
+  "title": "香料酒",
+  "revisionId": 93655630,
+  "revisionAt": "2026-07-26T12:24:24Z",
+  "url": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%96%99%E9%85%92",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:06:43.060Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "香料酒（英语：mulled wine）是一类以葡萄酒和香辛料为原料的热饮酒，一般使用红葡萄酒为原料（热红酒），但也有使用白葡萄酒的香料酒。部分香料酒没有酒精度数。"
+    },
+    {
+      "type": "paragraph",
+      "text": "在德国和法国等欧洲国家，香料酒是万圣节和圣诞节等秋冬节日时期的必备饮料。由于在加热过程中会有部分酒精挥发，有时会在煮制后再加入兰姆酒等蒸馏酒，酒精含量一般不超过15%。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "香料酒（英语：mulled wine）是一类以葡萄酒和香辛料为原料的热饮酒，一般使用红葡萄酒为原料（热红酒），但也有使用白葡萄酒的香料酒。部分香料酒没有酒精度数。"
+    },
+    {
+      "type": "paragraph",
+      "text": "在德国和法国等欧洲国家，香料酒是万圣节和圣诞节等秋冬节日时期的必备饮料。由于在加热过程中会有部分酒精挥发，有时会在煮制后再加入兰姆酒等蒸馏酒，酒精含量一般不超过15%。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "北欧热红酒"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q6584",
+  "zhTitle": "香料酒",
+  "enTitle": "Mulled wine",
+  "entityDescription": "red wine along with various spices and perhaps fruit or raisins"
+}

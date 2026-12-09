@@ -1,0 +1,57 @@
+{
+  "language": "zh",
+  "title": "鍋巴",
+  "revisionId": 93906762,
+  "revisionAt": "2026-08-15T18:00:34Z",
+  "url": "https://zh.wikipedia.org/wiki/%E9%8D%8B%E5%B7%B4",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:10:54.707Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "锅巴又可称作米锅巴，粤语又叫做饭焦，锅底饭（枪底饭、铛底焦饭），是炊饭时黏在锅底的焦层，一种小吃。通常由米、黄豆、小米等谷物制成，口感略为松脆、有些许焦味。是中国北方地区较为常见的一种休闲食品。"
+    },
+    {
+      "type": "paragraph",
+      "text": "一些使用石锅、铁锅或者砂锅等锅具高温烹饪的米饭或者米食（如石锅拌饭、煲仔饭、釜饭）也同样会非人为、或者人为的在锅底产生锅巴，有时亦被餐厅做为招徕顾客的卖点。"
+    },
+    {
+      "type": "paragraph",
+      "text": "锅巴也常在川菜中拿来炖菜、煮汤，如锅巴肉片。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "锅巴又可称作米锅巴，粤语又叫做饭焦，锅底饭（枪底饭、铛底焦饭），是炊饭时黏在锅底的焦层，一种小吃。通常由米、黄豆、小米等谷物制成，口感略为松脆、有些许焦味。是中国北方地区较为常见的一种休闲食品。"
+    },
+    {
+      "type": "paragraph",
+      "text": "一些使用石锅、铁锅或者砂锅等锅具高温烹饪的米饭或者米食（如石锅拌饭、煲仔饭、釜饭）也同样会非人为、或者人为的在锅底产生锅巴，有时亦被餐厅做为招徕顾客的卖点。"
+    },
+    {
+      "type": "paragraph",
+      "text": "锅巴也常在川菜中拿来炖菜、煮汤，如锅巴肉片。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "锅巴菜"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q7435296",
+  "zhTitle": "鍋巴",
+  "enTitle": "Scorched rice",
+  "entityDescription": "食品"
+}

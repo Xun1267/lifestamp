@@ -1,0 +1,66 @@
+{
+  "language": "en",
+  "title": "Bake and shark",
+  "revisionId": 1379057192,
+  "revisionAt": "2026-10-07T17:37:33Z",
+  "url": "https://en.wikipedia.org/wiki/Bake_and_shark",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T12:55:19.611Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Bake and shark is a traditional fast food dish of Trinidadian cuisine prepared using fried flatbread, shark meat and additional ingredients. It is a classic street food dish that is sold at a multitude of food stalls and cookshops all over Trinidad and Tobago."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Bake and shark is a traditional fast food dish of Trinidadian cuisine prepared using fried flatbread, shark meat and additional ingredients. It is a classic street food dish that is sold at a multitude of food stalls and cookshops all over Trinidad and Tobago."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "It consists of a fried flatbread (\"bake\") filled with fried pieces of shark meat and various other ingredients and sauces. Before frying, the shark meat is either seasoned with a herb blend and breaded, or marinated in a mix of lemon juice, onion, garlic, thyme and Capsicum chinense. Popular additional ingredients are lettuce, coleslaw, tomatoes or pineapple; liquid condiments commonly used are mustard, ketchup, garlic sauce, chili sauce or a sauce made from culantro. In Trinidad, bake and shark is widely associated with Maracas beach on the Northern coast as it features a multitude of bake and shark stands, and the needed shark is caught in the offshore surf."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Environmental problems"
+    },
+    {
+      "type": "paragraph",
+      "text": "As apex predators, sharks are of high importance for the ocean as an ecosystem. Through overfishing, many shark species are endangered. Apart from ethical problems this also causes economic problems as the demand for shark meat in Trinidad cannot be covered any more. Often catfish and ray are used as substitutes and are declared incorrectly. In return, bake and shark stalls sometimes advertise for using shark meat instead of cheaper alternatives."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Bake and shark recipe on Caribbeanpot.com"
+    },
+    {
+      "type": "list",
+      "text": "Video by the Culinary Institute of America"
+    },
+    {
+      "type": "list",
+      "text": "How to make Bake and Shark video by Classic Bakes"
+    }
+  ],
+  "wikidataId": "Q15785303",
+  "enTitle": "Bake and shark",
+  "entityDescription": "traditional Trinidadian fast food dish"
+}

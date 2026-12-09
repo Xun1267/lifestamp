@@ -1,0 +1,48 @@
+{
+  "language": "en",
+  "title": "Suaasat",
+  "revisionId": 1379485244,
+  "revisionAt": "2026-10-10T07:18:08Z",
+  "url": "https://en.wikipedia.org/wiki/Suaasat",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:12:37.156Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Suaasat (Greenlandic pronunciation: [suaːsat]) is a traditional Greenlandic soup.  It is traditionally made from seal meat, but can also be made from whale, caribou, or seabirds."
+    },
+    {
+      "type": "paragraph",
+      "text": "The soup often includes onions and potatoes and is simply seasoned with salt, black pepper, and bay leaves. The soup is often thickened with rice or by soaking barley in the water overnight so that the starches leach into the water."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Suaasat (Greenlandic pronunciation: [suaːsat]) is a traditional Greenlandic soup.  It is traditionally made from seal meat, but can also be made from whale, caribou, or seabirds."
+    },
+    {
+      "type": "paragraph",
+      "text": "The soup often includes onions and potatoes and is simply seasoned with salt, black pepper, and bay leaves. The soup is often thickened with rice or by soaking barley in the water overnight so that the starches leach into the water."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Sources"
+    },
+    {
+      "type": "list",
+      "text": "Harlan Walker. Disappearing foods: studies in foods and dishes at risk: proceedings of the Oxford Symposium on Food and Cookery 1994.  Proceedings of the Oxford Symposium on Food Series.  Prospect, 1995. ISBN 0-907325-62-9, ISBN 978-0-907325-62-8. Pg 89"
+    }
+  ],
+  "wikidataId": "Q7630428",
+  "enTitle": "Suaasat",
+  "entityDescription": "Greenlandic soup"
+}

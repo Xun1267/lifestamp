@@ -1,0 +1,79 @@
+{
+  "language": "en",
+  "title": "Croque monsieur",
+  "revisionId": 1386098148,
+  "revisionAt": "2026-11-16T22:42:49Z",
+  "url": "https://en.wikipedia.org/wiki/Croque_monsieur",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:08:31.705Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "A croque monsieur (French pronunciation: [kʁɔk məsjø], croque = \"crunch\", monsieur = \"mister, gentleman\") is a hot sandwich made with ham and cheese."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "A croque monsieur (French pronunciation: [kʁɔk məsjø], croque = \"crunch\", monsieur = \"mister, gentleman\") is a hot sandwich made with ham and cheese."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "History"
+    },
+    {
+      "type": "paragraph",
+      "text": "There are references to the dish before the end of the 19th century. In 1891, La Revue Athlétique mentions them:"
+    },
+    {
+      "type": "paragraph",
+      "text": "It is late and we are very hungry. What should we do for lunch? Ham becomes monotonous in the long run. The Diplomat, who is a bit of a gourmand, and in this he resembles Talleyrand, has an idea. \"Let's make croque-monsieurs\". Quickly, the toast, the butter, the Gruyère cheese, the ham, a little cayenne pepper and we are at work. One cuts, another butters, the third puts it all together into sandwiches that Vincent fries in the pan.\nThey are exquisite, the croque-monsieurs, a little big perhaps, made for the jaws of giants, but who cares? We eat them, we come back to them, we are delighted."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "A croque monsieur is traditionally made with baked or boiled ham and sliced cheese between slices of pain de mie, topped with grated cheese and lightly salted and peppered, and then baked in an oven or fried in a frying pan. The bread may optionally be browned by grilling after being dipped in beaten egg. Traditionally Gruyère is used, but sometimes Comté or Emmental cheese as well. Some brasseries also add béchamel sauce."
+    },
+    {
+      "type": "paragraph",
+      "text": "Croque monsieur may be baked or fried so that the cheese topping melts and forms a crust."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Variations"
+    },
+    {
+      "type": "paragraph",
+      "text": "A croque monsieur served with a poached or lightly fried egg on top is known as a croque madame (or, in parts of Normandy, as a croque-à-cheval). Jacques Pépin maintains that a croque madame is made with chicken in place of ham. According to the Petit Robert dictionary, the name dates to around 1960. The name croque-mademoiselle is associated with its lighter, vegetarian version: made of the same bread, but with ordinary melting cheese, accompanied with chives, cucumber and lettuce."
+    },
+    {
+      "type": "paragraph",
+      "text": "In the United States, the Monte Cristo (a ham-and-cheese sandwich often dipped in egg and fried) is popular fare in diners."
+    },
+    {
+      "type": "paragraph",
+      "text": "Variants of the sandwich with substitutions or additional ingredients are given names modeled on the original croque-monsieur, for example:"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q738",
+  "enTitle": "Croque monsieur",
+  "entityDescription": "baked or fried ham and cheese sandwich"
+}

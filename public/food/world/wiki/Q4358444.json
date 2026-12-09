@@ -1,0 +1,117 @@
+{
+  "language": "en",
+  "title": "Lancashire hotpot",
+  "revisionId": 1388102378,
+  "revisionAt": "2026-11-26T16:26:53Z",
+  "url": "https://en.wikipedia.org/wiki/Lancashire_hotpot",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:08:50.912Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Lancashire hotpot is a stew originating in Lancashire in North West England. It consists of lamb or mutton and onion, topped with sliced potatoes  and slowly baked in a pot at a low heat."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Lancashire hotpot is a stew originating in Lancashire in North West England. It consists of lamb or mutton and onion, topped with sliced potatoes  and slowly baked in a pot at a low heat."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "History and etymology"
+    },
+    {
+      "type": "paragraph",
+      "text": "In the 17th century, the word \"hotpot\" referred to a hot drink—a mixture of ale and spirits, or sweetened spiced ale. An early use of the term to mean a meat stew was in The Liverpool Telegraph in 1836: \"hashes, and fricassees, and second-hand Irish hot-pots\" and the Oxford English Dictionary (OED) cites the dish as being served in Liverpool in 1842. The Oxford Companion to Food (OCF) cites Elizabeth Gaskell's 1854 novel North and South, depicting hot-pot as the most prized dish among cotton workers in a northern town."
+    },
+    {
+      "type": "paragraph",
+      "text": "The OED gives the etymology as \"hot adj. + pot n.\", and cites the analogous French term pot-au-feu. The OCF refers to earlier forms of the term: \"hotchpotch\" (a mixed dish, typically a meat and vegetable stew) and \"hotchpot\", from the medieval French hochepot. A Book of Cookrye (1591) gives a recipe for hodgepodge, using \"neck of mutton or a fat rump of beef\", cooked and served in a broth thickened with bread. The term \"hotchpotch\" for a stew continued into the 19th century: Mrs Beeton (1861) gives a recipe under that name for a beef and onion stew in beer."
+    },
+    {
+      "type": "paragraph",
+      "text": "Hotpot became associated with Lancashire. In the OCF the food historian Roy Shipperbottom writes:"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "The recipe usually calls for a mix of mutton (nowadays more frequently lamb) and onions covered with sliced potato, and slowly baked in a pot containing stock or sometimes water. Some early recipes add lamb kidneys or oysters to the dish."
+    },
+    {
+      "type": "paragraph",
+      "text": "The traditional Lancashire hotpot dish is tall, round, and straight-sided, with a lid. Regardless of the baking dish, the lid should fit tightly. Lancashire hotpot is traditionally served with pickled red cabbage."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Notes"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Sources"
+    },
+    {
+      "type": "list",
+      "text": "Beeton, Isabella (1861). The Book of Household Management. London: S.O. Beeton. OCLC 1045333327."
+    },
+    {
+      "type": "list",
+      "text": "Gaskell, Elizabeth (1951). North and South. London: John Lehman. OCLC 1897946."
+    },
+    {
+      "type": "list",
+      "text": "Shipperbottom, Roy (2014). \"hotpot\". In Alan Davidson; Tom Jaine (eds.). Oxford Companion to Food (third ed.). Oxford: Oxford University Press. ISBN 978-0-19-104072-6."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Sunday roast"
+    },
+    {
+      "type": "list",
+      "text": "Hodge-Podge"
+    },
+    {
+      "type": "list",
+      "text": "Pot roast"
+    },
+    {
+      "type": "list",
+      "text": "Scotch broth"
+    },
+    {
+      "type": "list",
+      "text": "List of meat and potato dishes"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "History of Lancashire Hotpot at Foods of England"
+    }
+  ],
+  "wikidataId": "Q4358444",
+  "enTitle": "Lancashire hotpot",
+  "entityDescription": "English stew from Lancashire, England"
+}

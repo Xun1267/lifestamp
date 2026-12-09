@@ -1,0 +1,32 @@
+{
+  "language": "zh",
+  "title": "卡馬",
+  "revisionId": 89910954,
+  "revisionAt": "2025-11-10T23:23:31Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E9%A6%AC",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:10:40.702Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "卡马（爱沙尼亚语：kama，芬兰语：talkkuna，俄语：Толокно）是一种流行于爱沙尼亚和芬兰的传统食物。卡马是大麦粉、裸麦粉、燕麦粉和豌豆粉的混合物。燕麦粉有时可以被小麦粉取代，有时黑豆粉也会被加入其中。由于卡马不易变质，易于携带，可以和黄油或猪肉等搅拌后迅速作为充饥零食使用。卡马本身已经经过加工，因此不需要再加热。卡马现在也被用来制作甜点。卡马经常在早餐时和牛奶或优格一起食用。卡马被视为爱沙尼亚的国民级食品，可以在一些礼品店买到。在爱沙尼亚和芬兰的口语中，卡马可以指“东西”，但有时也可以指麻醉剂。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "卡马（爱沙尼亚语：kama，芬兰语：talkkuna，俄语：Толокно）是一种流行于爱沙尼亚和芬兰的传统食物。卡马是大麦粉、裸麦粉、燕麦粉和豌豆粉的混合物。燕麦粉有时可以被小麦粉取代，有时黑豆粉也会被加入其中。由于卡马不易变质，易于携带，可以和黄油或猪肉等搅拌后迅速作为充饥零食使用。卡马本身已经经过加工，因此不需要再加热。卡马现在也被用来制作甜点。卡马经常在早餐时和牛奶或优格一起食用。卡马被视为爱沙尼亚的国民级食品，可以在一些礼品店买到。在爱沙尼亚和芬兰的口语中，卡马可以指“东西”，但有时也可以指麻醉剂。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q134213",
+  "zhTitle": "卡馬",
+  "enTitle": "Kama (food)",
+  "entityDescription": "traditional Estonian, Finnish and Slavic finely milled flour mixture"
+}

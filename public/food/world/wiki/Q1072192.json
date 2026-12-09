@@ -1,0 +1,53 @@
+{
+  "language": "zh",
+  "title": "巴巴加努吉",
+  "revisionId": 92442472,
+  "revisionAt": "2026-04-27T22:24:55Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E5%B7%B4%E5%8A%A0%E5%8A%AA%E5%90%89",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:05:17.852Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "巴巴加努吉（Moutabbal或Baba ghanoush），又称巴巴咖奴氏、巴巴嘎努吉，是用茄泥、橄榄油、柠檬汁、蒜泥、芝麻酱制成的一种前菜，一般和皮塔饼一同食用，流行在黎凡特地区，尤其是叙利亚。这个名称的来源不明，baba ghanoush的字面意思是“放纵的父亲”，但ghanoush也可能是人名。"
+    },
+    {
+      "type": "paragraph",
+      "text": "传统作法将茄子放在火上烤熟，使它产生烟熏味。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "巴巴加努吉（Moutabbal或Baba ghanoush），又称巴巴咖奴氏、巴巴嘎努吉，是用茄泥、橄榄油、柠檬汁、蒜泥、芝麻酱制成的一种前菜，一般和皮塔饼一同食用，流行在黎凡特地区，尤其是叙利亚。这个名称的来源不明，baba ghanoush的字面意思是“放纵的父亲”，但ghanoush也可能是人名。"
+    },
+    {
+      "type": "paragraph",
+      "text": "传统作法将茄子放在火上烤熟，使它产生烟熏味。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "变化"
+    },
+    {
+      "type": "paragraph",
+      "text": "在波斯湾阿拉伯国家会另外加入孜然和香菜籽。在以色列，麻酱被替换成美乃滋。"
+    },
+    {
+      "type": "paragraph",
+      "text": "这道菜在埃及以及欧美国家，大多被称为Baba ghanoush，但是在原产地黎凡特，这道菜叫作Moutabbal，而Baba ghanoush指的是另一道菜，不加麻酱，而是加入蕃茄和石榴糖浆。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考来源"
+    }
+  ],
+  "wikidataId": "Q1072192",
+  "zhTitle": "巴巴加努吉",
+  "enTitle": "Baba ghanoush",
+  "entityDescription": "Levantine appetizer consisting of finely chopped roasted eggplant, olive oil, lemon juice, various seasonings, and tahini"
+}

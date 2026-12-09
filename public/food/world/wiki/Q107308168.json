@@ -1,0 +1,63 @@
+{
+  "language": "en",
+  "title": "Vepřo knedlo zelo",
+  "revisionId": 1379078073,
+  "revisionAt": "2026-10-07T20:28:52Z",
+  "url": "https://en.wikipedia.org/wiki/Vep%C5%99o_knedlo_zelo",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:12:25.142Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Vepřo knedlo zelo (Czech: [vɛpr̝̊o knɛdlo zɛlo]; lit.Tooltip literal translation \"pork, dumpling, sauerkraut\") is the name of one of the national dishes of the Czech Republic. It consists of three primary ingredients:"
+    },
+    {
+      "type": "list",
+      "text": "roast pork, usually lean, sliced"
+    },
+    {
+      "type": "list",
+      "text": "dumpling, either potato or bread, also sliced"
+    },
+    {
+      "type": "list",
+      "text": "steamed white (or less often red) sauerkraut"
+    },
+    {
+      "type": "paragraph",
+      "text": "The three items are placed separately on a plate, and the pork is covered with its own juice. The dish is believed to have German origins and is also commonly eaten in Slovakia and Austria."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Vepřo knedlo zelo (Czech: [vɛpr̝̊o knɛdlo zɛlo]; lit.Tooltip literal translation \"pork, dumpling, sauerkraut\") is the name of one of the national dishes of the Czech Republic. It consists of three primary ingredients:"
+    },
+    {
+      "type": "list",
+      "text": "roast pork, usually lean, sliced"
+    },
+    {
+      "type": "list",
+      "text": "dumpling, either potato or bread, also sliced"
+    },
+    {
+      "type": "list",
+      "text": "steamed white (or less often red) sauerkraut"
+    },
+    {
+      "type": "paragraph",
+      "text": "The three items are placed separately on a plate, and the pork is covered with its own juice. The dish is believed to have German origins and is also commonly eaten in Slovakia and Austria."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q107308168",
+  "enTitle": "Vepřo knedlo zelo",
+  "entityDescription": "Czech national dish"
+}

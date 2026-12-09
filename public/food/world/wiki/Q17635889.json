@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "title": "Kak'ik",
+  "revisionId": 1352194519,
+  "revisionAt": "2026-05-02T18:10:11Z",
+  "url": "https://en.wikipedia.org/wiki/Kak%27ik",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:12:39.376Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Kak'ik is a soup made from a type of turkey called \"chompipe\" and is typical of Guatemalan cuisine. It is a pre-Hispanic food, and the name is of Mayan origin: it derives from the Q'eqchi' words kak (red) and ik (hot or very spicy). In 2007, it was declared part of the \"Intangible Cultural Heritage of the Nation\"."
+    },
+    {
+      "type": "paragraph",
+      "text": "Although there are regional variations, the traditional recipe of the Las Verapaces region includes chompipe, garlic, onion, peppermint, coriander and Eryngium foetidum  (zamat) leaves. The red color is due to the ground annatto."
+    },
+    {
+      "type": "paragraph",
+      "text": "Its red color can be associated with the blood that was used in pre-Columbian ritual sacrifices."
+    },
+    {
+      "type": "paragraph",
+      "text": "It is generally accompanied with rice, white tamales wrapped in Calathea lutea (mashán) leaves, chili and a cocoa drink."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Kak'ik is a soup made from a type of turkey called \"chompipe\" and is typical of Guatemalan cuisine. It is a pre-Hispanic food, and the name is of Mayan origin: it derives from the Q'eqchi' words kak (red) and ik (hot or very spicy). In 2007, it was declared part of the \"Intangible Cultural Heritage of the Nation\"."
+    },
+    {
+      "type": "paragraph",
+      "text": "Although there are regional variations, the traditional recipe of the Las Verapaces region includes chompipe, garlic, onion, peppermint, coriander and Eryngium foetidum  (zamat) leaves. The red color is due to the ground annatto."
+    },
+    {
+      "type": "paragraph",
+      "text": "Its red color can be associated with the blood that was used in pre-Columbian ritual sacrifices."
+    },
+    {
+      "type": "paragraph",
+      "text": "It is generally accompanied with rice, white tamales wrapped in Calathea lutea (mashán) leaves, chili and a cocoa drink."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q17635889",
+  "enTitle": "Kak'ik",
+  "entityDescription": "Guatemalan turkey leg stew"
+}

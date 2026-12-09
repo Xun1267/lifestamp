@@ -1,0 +1,56 @@
+{
+  "language": "en",
+  "title": "Spaghetti alla Nerano",
+  "revisionId": 1347683840,
+  "revisionAt": "2026-04-08T03:47:18Z",
+  "url": "https://en.wikipedia.org/wiki/Spaghetti_alla_Nerano",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:09:30.103Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Spaghetti alla Nerano is a pasta dish invented in the village of Nerano, on the Sorrento Peninsula, made with spaghetti, fried zucchini, provolone del Monaco, Parmesan, extra virgin olive oil, black pepper, garlic, basil, and salt. It is similar to pasta alla Norma."
+    },
+    {
+      "type": "paragraph",
+      "text": "Among the many attributions circulating, the main one points to a restaurant owner named Maria Grazia in the mid-1950s. The dish has gained popularity beyond the village of Nerano."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Spaghetti alla Nerano is a pasta dish invented in the village of Nerano, on the Sorrento Peninsula, made with spaghetti, fried zucchini, provolone del Monaco, Parmesan, extra virgin olive oil, black pepper, garlic, basil, and salt. It is similar to pasta alla Norma."
+    },
+    {
+      "type": "paragraph",
+      "text": "Among the many attributions circulating, the main one points to a restaurant owner named Maria Grazia in the mid-1950s. The dish has gained popularity beyond the village of Nerano."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of pasta"
+    },
+    {
+      "type": "list",
+      "text": "List of pasta dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of squash and pumpkin dishes"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q51127905",
+  "enTitle": "Spaghetti alla Nerano",
+  "entityDescription": "pasta dish"
+}

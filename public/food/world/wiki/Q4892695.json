@@ -1,0 +1,108 @@
+{
+  "language": "en",
+  "title": "Bermuda fish chowder",
+  "revisionId": 1326200879,
+  "revisionAt": "2025-12-07T18:18:26Z",
+  "url": "https://en.wikipedia.org/wiki/Bermuda_fish_chowder",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T12:47:05.049Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Bermuda fish chowder is a chowder soup that is considered the national dish of Bermuda. Its basic ingredients are fish, tomatoes and onions seasoned with black rum and hot sauce. The recipe is believed to have been created in the 17th century by English colonists in Bermuda."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Bermuda fish chowder is a chowder soup that is considered the national dish of Bermuda. Its basic ingredients are fish, tomatoes and onions seasoned with black rum and hot sauce. The recipe is believed to have been created in the 17th century by English colonists in Bermuda."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Recipes"
+    },
+    {
+      "type": "paragraph",
+      "text": "The basic ingredients of Bermuda fish chowder are fish stock, fish fillets, and tomato puree. Other ingredients are typically vegetables and herbs and spices."
+    },
+    {
+      "type": "paragraph",
+      "text": "There are many variations spun off of the basic ingredients.  One recipe uses one cup of chopped onion, celery, and carrot as well as diced pork hocks and a dash of Worcestershire sauce. Another uses white fish fillets (either cod, grouper, tilefish, or snapper), onions, carrots, celery, minced garlic, unsalted butter, bay leaf, thyme, allspice, Worcestershire sauce, black rum and sherry pepper sauce. Other types of fish can be used like rock fish or sea bass."
+    },
+    {
+      "type": "paragraph",
+      "text": "The consistency of Bermuda fish chowder is much lighter than chowders that are thickened with milk or cream. It is sometimes compared with bouillabaisse."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Traditional condiments"
+    },
+    {
+      "type": "paragraph",
+      "text": "Traditional recipes are seasoned with black rum, and \"sherry peppers sauce\", a hot sauce made of pimentos marinated in sherry and spices. Locally manufactured Outerbridge's Original Sherry Peppers Sauce is one of Bermuda's few exports. A 1990 LA Times article states that \"there is a saying on the island\" that Bermuda fish chowder must include Outerbridge's sauce. Black Seal Rum made by Bermudan distiller Gosling Brothers is also considered the traditional rum to flavour the soup."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "History"
+    },
+    {
+      "type": "paragraph",
+      "text": "The recipe is believed to have been created in the 17th century by English colonists in Bermuda. Sherry peppers sauce is also a Bermudan tradition dating from that period.  Called \"peppers wine\", it was used by sailors to make spoiled food more palatable."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Bouillabaisse"
+    },
+    {
+      "type": "list",
+      "text": "Gumbo"
+    },
+    {
+      "type": "list",
+      "text": "Fish chowder"
+    },
+    {
+      "type": "list",
+      "text": "List of soups"
+    },
+    {
+      "type": "list",
+      "text": "List of stews"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Bermuda’s Fish Chowder from WestJet Airlines' magazine"
+    },
+    {
+      "type": "list",
+      "text": "Bermuda fish chowder description from Frommer's 2011 Bermuda travel guide"
+    },
+    {
+      "type": "list",
+      "text": "Recipe Archived 29 August 2019 at the Wayback Machine from the Gosling's Rum website."
+    }
+  ],
+  "wikidataId": "Q4892695",
+  "enTitle": "Bermuda fish chowder",
+  "entityDescription": "Bermuda chowder soup"
+}

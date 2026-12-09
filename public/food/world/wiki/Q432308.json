@@ -1,0 +1,65 @@
+{
+  "language": "zh",
+  "title": "万卡约土豆",
+  "revisionId": 90164005,
+  "revisionAt": "2025-11-22T00:19:53Z",
+  "url": "https://zh.wikipedia.org/wiki/%E4%B8%87%E5%8D%A1%E7%BA%A6%E5%9C%9F%E8%B1%86",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:03:02.729Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "万卡约土豆（西班牙语：Papa a la huancaína）是一道秘鲁开胃菜，由新鲜白奶酪和经过炒制或烤制的秘鲁黄椒、红洋葱和大蒜制成的辛辣奶油酱煮成的土豆菜肴，传统的万卡伊纳土豆都以巴坦来制作。虽然这道菜的名字来源于秘鲁中部高地利马的城市万卡约，但它已成为全秘鲁平日和休息日的佳肴。"
+    },
+    {
+      "type": "paragraph",
+      "text": "它一般为冷盘，辅佐莴苣作为开胃菜，并用黑橄榄、甜玉米粒和水煮蛋作点缀。"
+    },
+    {
+      "type": "paragraph",
+      "text": "秘鲁南部（如库斯科、普诺、阿雷基帕）的居民烹饪万卡约土豆使用奥科帕酱而非万卡约酱，并配上新鲜烤花生、炸洋葱和西红柿、秘鲁黄椒、奶油或炼乳、碎饼干或干面包、盐、和印加孔雀草。"
+    },
+    {
+      "type": "paragraph",
+      "text": "因为万卡约土豆为冷菜，故为秘鲁人最喜欢的野餐和旅行食物。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "万卡约土豆（西班牙语：Papa a la huancaína）是一道秘鲁开胃菜，由新鲜白奶酪和经过炒制或烤制的秘鲁黄椒、红洋葱和大蒜制成的辛辣奶油酱煮成的土豆菜肴，传统的万卡伊纳土豆都以巴坦来制作。虽然这道菜的名字来源于秘鲁中部高地利马的城市万卡约，但它已成为全秘鲁平日和休息日的佳肴。"
+    },
+    {
+      "type": "paragraph",
+      "text": "它一般为冷盘，辅佐莴苣作为开胃菜，并用黑橄榄、甜玉米粒和水煮蛋作点缀。"
+    },
+    {
+      "type": "paragraph",
+      "text": "秘鲁南部（如库斯科、普诺、阿雷基帕）的居民烹饪万卡约土豆使用奥科帕酱而非万卡约酱，并配上新鲜烤花生、炸洋葱和西红柿、秘鲁黄椒、奶油或炼乳、碎饼干或干面包、盐、和印加孔雀草。"
+    },
+    {
+      "type": "paragraph",
+      "text": "因为万卡约土豆为冷菜，故为秘鲁人最喜欢的野餐和旅行食物。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考文献"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部链接"
+    },
+    {
+      "type": "list",
+      "text": "维基教科书中有关Cookbook:Papas a la Huancaína的文本"
+    }
+  ],
+  "wikidataId": "Q432308",
+  "zhTitle": "万卡约土豆",
+  "enTitle": "Papa a la huancaína",
+  "entityDescription": "Peruvian appetizer of boiled yellow potatoes in a spicy, creamy sauce"
+}

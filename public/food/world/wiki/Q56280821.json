@@ -1,0 +1,75 @@
+{
+  "language": "en",
+  "title": "Maraq (dish)",
+  "revisionId": 1378742087,
+  "revisionAt": "2026-10-06T00:13:30Z",
+  "url": "https://en.wikipedia.org/wiki/Maraq_(dish)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:12:27.408Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Maraq (Arabic: مرق) is a broth or soup dish commonly eaten in the Greater Somalia region and the Arabian Peninsula. It can also be found in Indonesia."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Maraq (Arabic: مرق) is a broth or soup dish commonly eaten in the Greater Somalia region and the Arabian Peninsula. It can also be found in Indonesia."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Etymology"
+    },
+    {
+      "type": "paragraph",
+      "text": "The word itself simply means \"broth\" in Arabic and Somali. It can also refer to a soup or stew in Somali."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "An everyday, home cooked meal, the process of cooking maraq would usually begin by boiling some meat with some spices and the broth with sautéed onions, garlic, ginger, and vegetables. After the meat is tender and cooked, it is served on a bed of rice. The resulting maraq broth can either be poured on top of the rice or served in a bowl on the side. It is also common to squeeze fresh lime into the maraq as it cools down for additional flavor."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Types"
+    },
+    {
+      "type": "paragraph",
+      "text": "There are different types of maraq in Somali cuisine with the most popular being maraq ari (lamb soup) and maraq digaag (chicken soup), both of which can be eaten with a side of muufo (flatbread) or on its own. The broth from the maraq may also be used as a base for rice. Fahfah is a soup eaten in Djibouti and northern Somalia consisting of goat meat with vegetables and green chili. Non-meat variations of maraq include maraq qudaar (vegetable stew) and maraq misir (red lentil soup)."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of chicken dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of lamb dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of seafood dishes"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q56280821",
+  "enTitle": "Maraq (dish)",
+  "entityDescription": "broth soup"
+}

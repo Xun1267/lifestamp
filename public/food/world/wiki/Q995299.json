@@ -1,0 +1,49 @@
+{
+  "language": "zh",
+  "title": "羊起司麵疙瘩",
+  "revisionId": 93600541,
+  "revisionAt": "2026-07-22T01:21:30Z",
+  "url": "https://zh.wikipedia.org/wiki/%E7%BE%8A%E8%B5%B7%E5%8F%B8%E9%BA%B5%E7%96%99%E7%98%A9",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:11:36.507Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "羊奶酪猫耳朵（斯洛伐克语：Bryndzové halušky）是斯洛伐克的国家代表食物之一。羊奶酪猫耳朵由奶酪猫耳朵（煮熟的马铃薯块，外观类近玉棋）与中东欧羊奶酪（软质羊奶酪）制成，主要材料为马铃薯、面粉、盐与羊奶酪，可选附加材料包括熟熏猪肉脂肪或烟肉，以及细香葱或葱。"
+    },
+    {
+      "type": "paragraph",
+      "text": "传统上，在吃羊奶酪猫耳朵时会一起喝羊乳清。图雷茨卡会举办一年一度的羊奶酪猫耳朵节，活动内容包括大胃王比赛。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "羊奶酪猫耳朵（斯洛伐克语：Bryndzové halušky）是斯洛伐克的国家代表食物之一。羊奶酪猫耳朵由奶酪猫耳朵（煮熟的马铃薯块，外观类近玉棋）与中东欧羊奶酪（软质羊奶酪）制成，主要材料为马铃薯、面粉、盐与羊奶酪，可选附加材料包括熟熏猪肉脂肪或烟肉，以及细香葱或葱。"
+    },
+    {
+      "type": "paragraph",
+      "text": "传统上，在吃羊奶酪猫耳朵时会一起喝羊乳清。图雷茨卡会举办一年一度的羊奶酪猫耳朵节，活动内容包括大胃王比赛。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "斯特拉帕奇基"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q995299",
+  "zhTitle": "羊起司麵疙瘩",
+  "enTitle": "Bryndzové halušky",
+  "entityDescription": "traditional Slovak dish"
+}

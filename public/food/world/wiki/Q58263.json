@@ -1,0 +1,91 @@
+{
+  "language": "zh",
+  "title": "火腿蛋鬆餅",
+  "revisionId": 95008650,
+  "revisionAt": "2026-10-13T17:07:56Z",
+  "url": "https://zh.wikipedia.org/wiki/%E7%81%AB%E8%85%BF%E8%9B%8B%E9%AC%86%E9%A4%85",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:05:58.621Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "本尼迪克蛋（英语：Eggs Benedict），是一种美式早餐或早午餐料理，通常以切半、烘烤过的英式玛芬为底，上方放上火腿或烟肉、水波蛋，并淋上荷兰酱。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "本尼迪克蛋（英语：Eggs Benedict），是一种美式早餐或早午餐料理，通常以切半、烘烤过的英式玛芬为底，上方放上火腿或烟肉、水波蛋，并淋上荷兰酱。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "起源"
+    },
+    {
+      "type": "paragraph",
+      "text": "本尼迪克蛋的起源一直没有定论，关于创制者的说法包括纽约餐厅顾客的回忆、亲属转述和餐厅自身的首创主张。饮食史资料汇编《The Food Timeline》整理了这些互不一致的说法及其文献来源。"
+    },
+    {
+      "type": "paragraph",
+      "text": "阿道夫·迈耶（Adolphe Meyer）1898年的《Eggs, and How to Use Them》第43页已收录名为“à la Benedict”的做法：将小马芬切半烘烤，放上火腿和水波蛋，再淋上荷兰酱。"
+    },
+    {
+      "type": "paragraph",
+      "text": "1942年，《纽约客》杂志“街谈巷议”专栏刊登了莱缪尔·班尼迪克的回忆。据该报道，他于1894年因宿醉到华尔道夫酒店用早餐，点了奶油吐司、煎烟肉、两颗水波蛋和荷兰酱，自行组合成这道料理。酒店的服务员领班奥斯卡·奇尔基随后将其加入早餐和午餐菜单，但用火腿替代烟肉，并以烘烤过的英式玛芬替代吐司。该报道发表于所述事件发生48年后，是多年后的回忆记述。"
+    },
+    {
+      "type": "paragraph",
+      "text": "爱德华·P·蒙哥马利于1967年致信《纽约时报》美食评论家克雷格·克莱本，称本尼迪克蛋由伊莱亚斯·康奈利·班尼迪克创制。他表示，食谱由母亲提供，而母亲又从自己的兄弟——班尼迪克的朋友处取得。因此，这一说法来自食谱的家族传承与转述。"
+    },
+    {
+      "type": "paragraph",
+      "text": "曼哈顿下城戴尔莫尼科餐厅曾在菜单中称，本尼迪克蛋于1860年由该餐厅首创；2016年的菜单保留了这一表述。其现行菜单则将首创时间表述为1860年代。这些年代均为餐厅对自身料理历史的主张；关于料理起源的文献仍存在不同说法。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "食材"
+    },
+    {
+      "type": "paragraph",
+      "text": "面包基底："
+    },
+    {
+      "type": "paragraph",
+      "text": "英式玛芬（English muffin）是一种以酵母发酵、通常在煎板或平底锅上烘熟的扁圆面包，食用前可横向分成两半，再加以烘烤。它与使用杯状模具烘焙的美式玛芬（muffin）是不同的食物。"
+    },
+    {
+      "type": "paragraph",
+      "text": "部分食谱将 English muffin 译为“英式松饼”，容易使读者误认为与由面糊制成、两面煎熟的美式松饼（pancake）、在松饼模具中烤制的格子松饼（waffle）是相同食物。"
+    },
+    {
+      "type": "paragraph",
+      "text": "蛋的烹调方式："
+    },
+    {
+      "type": "paragraph",
+      "text": "本料理使用水波蛋（poached egg）：先将鸡蛋敲开，再把去壳的蛋放入微滚的水中加热，使蛋白凝固、蛋黄保持液状。1942年《纽约客》的相关记述使用的原文也是“poached eggs”。其作法与带壳煮熟的水煮蛋不同；台湾亦有“水煮荷包蛋”的译名。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "变化"
+    },
+    {
+      "type": "paragraph",
+      "text": "以熏三文鱼搭配水波蛋、英式玛芬与荷兰酱的做法，称为“皇家本尼迪克蛋（Eggs royale）”；以菠菜搭配水波蛋、英式玛芬与荷兰酱的做法，则称为“佛罗伦萨蛋（Eggs Florentine）”。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q58263",
+  "zhTitle": "火腿蛋鬆餅",
+  "enTitle": "Eggs Benedict",
+  "entityDescription": "蛋類食品"
+}

@@ -1,0 +1,48 @@
+{
+  "language": "zh",
+  "title": "希臘慢燉羊肉",
+  "revisionId": 95376923,
+  "revisionAt": "2026-11-02T10:30:59Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%B8%8C%E8%87%98%E6%85%A2%E7%87%89%E7%BE%8A%E8%82%89",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:10:32.111Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "希腊慢炖羊肉，俗称小偷羊肉或小偷羊，自字面Kleftiko （希腊语：κλέφτικο，发音：[ˈkleftiko]；土耳其语：fırın kebab）所意“贼”、“偷来”解，有时会写作lamb kleftiko，是希腊一道传统慢烤腌羊肉菜肴，通常与马铃薯一起烹调和食用。也可以加入菜椒、洋葱和奶酪。"
+    },
+    {
+      "type": "paragraph",
+      "text": "菜名来自klephts，指14至19世纪奥斯曼帝国统治希腊时期的一群希腊强盗或民兵。kleftiko和klephts这两个词都与kleptomania（偷窃癖）和kleptocracy（盗贼统治）同源，而且都源自于同一个古希腊字根κλέπτω，意为“偷窃”。据传当时为避免被发现，klephts会将肉放在有盖的洞或地下坑里，用炭火烤制。现代食谱则将kleftiko描述为用羊皮纸包裹后放入烤箱烤制的羊肉。"
+    },
+    {
+      "type": "paragraph",
+      "text": "除了希腊，kleftiko在塞浦路斯也是一道非常受欢迎的菜肴。2019年，联合国教科文组织将 kleftiko 列入塞浦路斯非物质文化遗产名录。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "希腊慢炖羊肉，俗称小偷羊肉或小偷羊，自字面Kleftiko （希腊语：κλέφτικο，发音：[ˈkleftiko]；土耳其语：fırın kebab）所意“贼”、“偷来”解，有时会写作lamb kleftiko，是希腊一道传统慢烤腌羊肉菜肴，通常与马铃薯一起烹调和食用。也可以加入菜椒、洋葱和奶酪。"
+    },
+    {
+      "type": "paragraph",
+      "text": "菜名来自klephts，指14至19世纪奥斯曼帝国统治希腊时期的一群希腊强盗或民兵。kleftiko和klephts这两个词都与kleptomania（偷窃癖）和kleptocracy（盗贼统治）同源，而且都源自于同一个古希腊字根κλέπτω，意为“偷窃”。据传当时为避免被发现，klephts会将肉放在有盖的洞或地下坑里，用炭火烤制。现代食谱则将kleftiko描述为用羊皮纸包裹后放入烤箱烤制的羊肉。"
+    },
+    {
+      "type": "paragraph",
+      "text": "除了希腊，kleftiko在塞浦路斯也是一道非常受欢迎的菜肴。2019年，联合国教科文组织将 kleftiko 列入塞浦路斯非物质文化遗产名录。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考来源"
+    }
+  ],
+  "wikidataId": "Q56293139",
+  "zhTitle": "希臘慢燉羊肉",
+  "enTitle": "Kleftiko",
+  "entityDescription": "Greek meat dish"
+}

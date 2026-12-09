@@ -1,0 +1,74 @@
+{
+  "language": "en",
+  "title": "Riz gras",
+  "revisionId": 1352797106,
+  "revisionAt": "2026-05-06T09:25:45Z",
+  "url": "https://en.wikipedia.org/wiki/Riz_gras",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:12:04.316Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Riz gras or riz au gras is a rice-based dish in Beninese, Burkinabé, Guinean, Ivorian, and Togolese cuisines, in West Africa. It is also prepared in other African countries, such as Senegal, where it is called tiebou djen and is prepared with significant amounts of fish and meat. This dish can be considered a variation of what is known as jollof rice in English-speaking West Africa."
+    },
+    {
+      "type": "paragraph",
+      "text": "Riz gras is often served at parties in urban areas of Burkina Faso. Riz gras is prepared with significant amounts of meat and vegetables, and is usually served with the meat and chunks of vegetables presented atop the rice. Additional ingredients used include tomatoes, eggplant, bell peppers, carrots, cabbage, onion, garlic, meat or vegetable stock, oil and salt."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Riz gras or riz au gras is a rice-based dish in Beninese, Burkinabé, Guinean, Ivorian, and Togolese cuisines, in West Africa. It is also prepared in other African countries, such as Senegal, where it is called tiebou djen and is prepared with significant amounts of fish and meat. This dish can be considered a variation of what is known as jollof rice in English-speaking West Africa."
+    },
+    {
+      "type": "paragraph",
+      "text": "Riz gras is often served at parties in urban areas of Burkina Faso. Riz gras is prepared with significant amounts of meat and vegetables, and is usually served with the meat and chunks of vegetables presented atop the rice. Additional ingredients used include tomatoes, eggplant, bell peppers, carrots, cabbage, onion, garlic, meat or vegetable stock, oil and salt."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Gallery"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of rice dishes"
+    },
+    {
+      "type": "list",
+      "text": "Sindhi biryani"
+    },
+    {
+      "type": "list",
+      "text": "Burkinabe cuisine"
+    },
+    {
+      "type": "list",
+      "text": "Ceebu jën"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Media related to Riz gras at Wikimedia Commons"
+    }
+  ],
+  "wikidataId": "Q27825880",
+  "enTitle": "Riz gras",
+  "entityDescription": "West African dish"
+}

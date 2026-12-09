@@ -1,0 +1,32 @@
+{
+  "language": "zh",
+  "title": "魚湯",
+  "revisionId": 83081497,
+  "revisionAt": "2024-06-18T04:32:04Z",
+  "url": "https://zh.wikipedia.org/wiki/%E9%AD%9A%E6%B9%AF",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:10:46.856Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "鱼汤是一种将食用鱼、海鲜与蔬菜、高汤、蔬果汁、水或其他液体混合制成的食物。鱼汤与炖鱼相似，在某些情况下，两者之间可能没有明显的区别；不过鱼汤相较于炖鱼来说含有更多的液体。中式的鱼汤呈奶白色，其制作工序包括：将鱼身打鳞、移除内脏、洗掉所有鱼血，用姜片起镬，然后将鱼煎香煎透，再倒入热水，蛋白质及脂肪便会溶解于水中。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "鱼汤是一种将食用鱼、海鲜与蔬菜、高汤、蔬果汁、水或其他液体混合制成的食物。鱼汤与炖鱼相似，在某些情况下，两者之间可能没有明显的区别；不过鱼汤相较于炖鱼来说含有更多的液体。中式的鱼汤呈奶白色，其制作工序包括：将鱼身打鳞、移除内脏、洗掉所有鱼血，用姜片起镬，然后将鱼煎香煎透，再倒入热水，蛋白质及脂肪便会溶解于水中。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考文献"
+    }
+  ],
+  "wikidataId": "Q5454668",
+  "zhTitle": "魚湯",
+  "enTitle": "Fish soup",
+  "entityDescription": "soup with fish"
+}

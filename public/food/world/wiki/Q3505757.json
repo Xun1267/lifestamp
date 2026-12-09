@@ -1,0 +1,49 @@
+{
+  "language": "zh",
+  "title": "炒驯鹿肉",
+  "revisionId": 89915427,
+  "revisionAt": "2025-11-11T03:58:41Z",
+  "url": "https://zh.wikipedia.org/wiki/%E7%82%92%E9%A9%AF%E9%B9%BF%E8%82%89",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:10:46.139Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "炒驯鹿肉（芬兰语：poronkäristys）是源自拉普兰的著名菜肴。通常用驯鹿背上的肉或肉排做成的，驯鹿肉颜色深厚及低脂肪。准备时先把驯鹿肉切成薄片（把肉冰冻或解冻至零度左右最容易切），然后在平底锅里用脂肪油炒。传统上是用驯鹿的脂肪油，但现今也可以用猪油和黄油，或因健康原因用植物油。炒时添加胡椒和盐，炒后再添加少许水或者啤酒煮一会儿。"
+    },
+    {
+      "type": "paragraph",
+      "text": "在食用时传统上配马铃薯泥和越橘碎泥或者红莓苔子，有时也添配越橘果酱。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "炒驯鹿肉（芬兰语：poronkäristys）是源自拉普兰的著名菜肴。通常用驯鹿背上的肉或肉排做成的，驯鹿肉颜色深厚及低脂肪。准备时先把驯鹿肉切成薄片（把肉冰冻或解冻至零度左右最容易切），然后在平底锅里用脂肪油炒。传统上是用驯鹿的脂肪油，但现今也可以用猪油和黄油，或因健康原因用植物油。炒时添加胡椒和盐，炒后再添加少许水或者啤酒煮一会儿。"
+    },
+    {
+      "type": "paragraph",
+      "text": "在食用时传统上配马铃薯泥和越橘碎泥或者红莓苔子，有时也添配越橘果酱。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考文献"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部链接"
+    },
+    {
+      "type": "list",
+      "text": "这就是芬兰：舌尖上的芬兰 （页面存档备份，存于互联网档案馆）"
+    }
+  ],
+  "wikidataId": "Q3505757",
+  "zhTitle": "炒驯鹿肉",
+  "enTitle": "Sautéed reindeer",
+  "entityDescription": "traditional meal from Lapland and Sakha (Yakutia)"
+}

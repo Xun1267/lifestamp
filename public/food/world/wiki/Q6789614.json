@@ -1,0 +1,66 @@
+{
+  "language": "en",
+  "title": "Matar paneer",
+  "revisionId": 1389517756,
+  "revisionAt": "2026-12-04T04:30:41Z",
+  "url": "https://en.wikipedia.org/wiki/Matar_paneer",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:08:56.180Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Mattar paneer (Hindi: मटर पनीर), also known as matar paneer, muttar paneer, and mutter paneer, is a modern restaurant-style vegetarian North Indian dish consisting of peas and paneer in a tomato-based sauce, spiced with garam masala. The dish is also enjoyed in various Indian diaspora communities; notably those in Guyana and Trinidad and Tobago."
+    },
+    {
+      "type": "paragraph",
+      "text": "It is often served with rice and an Indian type of bread (naan, paratha, poori, or roti, depending on the region). Various other ingredients are often added, such as potato (aloo), corn, yogurt or cream."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Mattar paneer (Hindi: मटर पनीर), also known as matar paneer, muttar paneer, and mutter paneer, is a modern restaurant-style vegetarian North Indian dish consisting of peas and paneer in a tomato-based sauce, spiced with garam masala. The dish is also enjoyed in various Indian diaspora communities; notably those in Guyana and Trinidad and Tobago."
+    },
+    {
+      "type": "paragraph",
+      "text": "It is often served with rice and an Indian type of bread (naan, paratha, poori, or roti, depending on the region). Various other ingredients are often added, such as potato (aloo), corn, yogurt or cream."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Similar dishes"
+    },
+    {
+      "type": "list",
+      "text": "Chhanar koraishutir dalna is a Bengali-style chhena (cottage cheese) gravy recipe prepared with green peas and potatoes."
+    },
+    {
+      "type": "list",
+      "text": "Chhena matar tarkari is a dish originating from Odisha."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Gallery"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of legume dishes"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q6789614",
+  "enTitle": "Matar paneer",
+  "entityDescription": "Indian cheese and peas dish"
+}

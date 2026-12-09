@@ -1,0 +1,31 @@
+{
+  "language": "en",
+  "title": "Isombe",
+  "revisionId": 1379173812,
+  "revisionAt": "2026-10-08T10:20:13Z",
+  "url": "https://en.wikipedia.org/wiki/Isombe",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:13:47.248Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Isombe is a vegetable stew dish from Rwanda. It is believed to have originated in the Democratic Republic of the Congo. Vegetables grown in Rwanda are used to prepare isombe, with cassava leaves being the primary ingredient. Peanut butter is usually added to the stew. Other ingredients include tomatoes, onions, coriander, and garlic. Stock from meat bones are also used as an ingredient. The leaves are chopped and boiled with the other ingredients. Peanut butter is added last. It is usually eaten with some type of ugali, rice and beans or bread. Isombe is also eaten in Burundi."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Isombe is a vegetable stew dish from Rwanda. It is believed to have originated in the Democratic Republic of the Congo. Vegetables grown in Rwanda are used to prepare isombe, with cassava leaves being the primary ingredient. Peanut butter is usually added to the stew. Other ingredients include tomatoes, onions, coriander, and garlic. Stock from meat bones are also used as an ingredient. The leaves are chopped and boiled with the other ingredients. Peanut butter is added last. It is usually eaten with some type of ugali, rice and beans or bread. Isombe is also eaten in Burundi."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q134817183",
+  "enTitle": "Isombe",
+  "entityDescription": "popular stew in Rwanda"
+}

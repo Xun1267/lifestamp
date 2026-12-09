@@ -1,0 +1,76 @@
+{
+  "language": "zh",
+  "title": "千層麵",
+  "revisionId": 94760672,
+  "revisionAt": "2026-10-04T22:40:27Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%8D%83%E5%B1%A4%E9%BA%B5",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:02:59.608Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "千层面，又名宽条面，是一种面食，特点是用多张宽如手帕的大面皮叠起来，内层夹上多种成分如奶酪、意式肉酱（素食版可用菠菜代替）、蔬菜，经焗制调味而成，顶层可覆盖碎奶酪。烘制而成，然后切成二三寸见方的小块分食。水分非常大。意大利人一般称之为Lasagne （意大利语：[laˈzaɲɲe]，单数形式Lasagna，意大利语：[laˈzaɲɲa]），此字源自希腊文Lasanon，后来被罗马人引申成煮食炉，意大利人再借用此字指千层面，有时亦会叫作Lasagne al forno（千层面在焗炉），多会配合马苏里拉奶酪、帕尔马森奶酪或利可他乳水奶酪，而且有许多食谱会加入白汁作为调味。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "千层面，又名宽条面，是一种面食，特点是用多张宽如手帕的大面皮叠起来，内层夹上多种成分如奶酪、意式肉酱（素食版可用菠菜代替）、蔬菜，经焗制调味而成，顶层可覆盖碎奶酪。烘制而成，然后切成二三寸见方的小块分食。水分非常大。意大利人一般称之为Lasagne （意大利语：[laˈzaɲɲe]，单数形式Lasagna，意大利语：[laˈzaɲɲa]），此字源自希腊文Lasanon，后来被罗马人引申成煮食炉，意大利人再借用此字指千层面，有时亦会叫作Lasagne al forno（千层面在焗炉），多会配合马苏里拉奶酪、帕尔马森奶酪或利可他乳水奶酪，而且有许多食谱会加入白汁作为调味。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "起源"
+    },
+    {
+      "type": "paragraph",
+      "text": "千层面普遍被视作意大利的食品，但有关这种面食起源目前仍众说纷纭。在英国，14世纪时一种名叫Loseyns的近似食品，曾是英王理查二世的宫廷御膳，但此一说法曾受意大利驻英大使非议。北欧地区中，从维京人时代开始已进食一种Langkake的食品，被指可能是千层面的前身。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "流行文化"
+    },
+    {
+      "type": "paragraph",
+      "text": "在《加菲猫》漫画中，千层面是加菲猫最爱的食品之一。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参看"
+    },
+    {
+      "type": "list",
+      "text": "意大利菜"
+    },
+    {
+      "type": "list",
+      "text": "意式面食"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部链接"
+    },
+    {
+      "type": "list",
+      "text": "Cooking For Engineers: Meat Lasagna（页面存档备份，存于互联网档案馆） - 图片食谱"
+    },
+    {
+      "type": "list",
+      "text": "Lasagna recipe（页面存档备份，存于互联网档案馆） - 食谱"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考"
+    }
+  ],
+  "wikidataId": "Q20034",
+  "zhTitle": "千層麵",
+  "enTitle": "Lasagna",
+  "entityDescription": "layered pasta dish"
+}

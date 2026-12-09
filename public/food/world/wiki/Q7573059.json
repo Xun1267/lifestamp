@@ -1,0 +1,39 @@
+{
+  "language": "en",
+  "title": "Spanakorizo",
+  "revisionId": 1337559874,
+  "revisionAt": "2026-02-10T04:56:38Z",
+  "url": "https://en.wikipedia.org/wiki/Spanakorizo",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:09:30.846Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Spanakorizo (Greek: σπανακόρυζο, \"spinach rice\") is a Greek vegetarian dish of spinach and rice. A pilaf, it is described as a typical Greek country dish that may be eaten hot or cold."
+    },
+    {
+      "type": "paragraph",
+      "text": "A typical recipe includes long-grain rice and fresh spinach along with dill, fresh mint, salt, black pepper, onion, and olive oil, often served with feta cheese and lemon. Wine pairings that have been suggested are simple white wines such as Tsantali Agiorgitiko, Boutari Lac des Roches, or retsina."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Spanakorizo (Greek: σπανακόρυζο, \"spinach rice\") is a Greek vegetarian dish of spinach and rice. A pilaf, it is described as a typical Greek country dish that may be eaten hot or cold."
+    },
+    {
+      "type": "paragraph",
+      "text": "A typical recipe includes long-grain rice and fresh spinach along with dill, fresh mint, salt, black pepper, onion, and olive oil, often served with feta cheese and lemon. Wine pairings that have been suggested are simple white wines such as Tsantali Agiorgitiko, Boutari Lac des Roches, or retsina."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q7573059",
+  "enTitle": "Spanakorizo",
+  "entityDescription": "Greek food"
+}

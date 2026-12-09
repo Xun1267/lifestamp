@@ -1,0 +1,41 @@
+{
+  "language": "zh",
+  "title": "西檸雞",
+  "revisionId": 94462373,
+  "revisionAt": "2026-09-20T12:58:58Z",
+  "url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%AA%B8%E9%9B%9E",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:11:13.930Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "西柠鸡，又称西柠煎软鸡、西柠软鸡、西柠鸡脯，是一道中国粤菜，以柠檬汁及炸鸡肉煮成。西柠鸡流行于广东及香港，也是欧美唐人街中餐馆常见菜式，被认为是中西合璧的菜式。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "西柠鸡，又称西柠煎软鸡、西柠软鸡、西柠鸡脯，是一道中国粤菜，以柠檬汁及炸鸡肉煮成。西柠鸡流行于广东及香港，也是欧美唐人街中餐馆常见菜式，被认为是中西合璧的菜式。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "橙花鸡"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q1074136",
+  "zhTitle": "西檸雞",
+  "enTitle": "Lemon chicken",
+  "entityDescription": "chicken dish"
+}

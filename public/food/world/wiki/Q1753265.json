@@ -1,0 +1,53 @@
+{
+  "language": "en",
+  "title": "Skordalia",
+  "revisionId": 1367959957,
+  "revisionAt": "2026-08-06T05:43:20Z",
+  "url": "https://en.wikipedia.org/wiki/Skordalia",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:09:27.768Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Skordalia (alternatively skordhalia or skorthalia) (Greek: σκορδαλιά [skorðaˈʎa], also called αλιάδα, aliada/aliatha) is a thick purée in Greek cuisine, made of garlic in a base of potatoes, walnuts, almonds or liquid-soaked stale bread mixed with olive oil in to make a smooth emulsion, to which some vinegar is added. It is usually made in a mortar and pestle. Skordalia is served as a garnish or side dish. It is mainly served with batter-fried cod, especially during Lent and on the Greek national holiday of March 25th. In the Anglosphere, it is promoted as a dip."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Skordalia (alternatively skordhalia or skorthalia) (Greek: σκορδαλιά [skorðaˈʎa], also called αλιάδα, aliada/aliatha) is a thick purée in Greek cuisine, made of garlic in a base of potatoes, walnuts, almonds or liquid-soaked stale bread mixed with olive oil in to make a smooth emulsion, to which some vinegar is added. It is usually made in a mortar and pestle. Skordalia is served as a garnish or side dish. It is mainly served with batter-fried cod, especially during Lent and on the Greek national holiday of March 25th. In the Anglosphere, it is promoted as a dip."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Overview"
+    },
+    {
+      "type": "paragraph",
+      "text": "Skordalia is the modern equivalent of ancient skorothalmi. The name, on the other hand, may be a pleonastic compound of Greek σκόρδο [ˈskorðo] 'garlic' and Italian agliata [aʎˈʎaːta] 'garlicky'."
+    },
+    {
+      "type": "paragraph",
+      "text": "Skordalia is usually served with batter-fried fish (notably salt cod, μπακαλιάρος), fried vegetables (notably eggplant and zucchini), poached fish, or boiled vegetables (notably beets).  It is sometimes used as a dip."
+    },
+    {
+      "type": "paragraph",
+      "text": "Variants of skordalia may include eggs as the emulsifier, omitting or reducing the bulk ingredient, which makes for a result similar to the Provençal aïoli and Catalan allioli. In the Ionian Islands, cod stock and lemon are usually added instead of vinegar, and then skordalia is eaten as a main dish."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q1753265",
+  "enTitle": "Skordalia",
+  "entityDescription": "potato-based dish"
+}

@@ -1,0 +1,66 @@
+{
+  "language": "en",
+  "title": "Chicken Marengo",
+  "revisionId": 1390088950,
+  "revisionAt": "2026-12-07T11:51:44Z",
+  "url": "https://en.wikipedia.org/wiki/Chicken_Marengo",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:08:21.072Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Chicken Marengo is a French dish consisting of a chicken sautéed in oil with garlic and tomato, garnished with fried eggs and crayfish. The dish is similar to chicken à la Provençale, but with the addition of egg and crayfish, which are traditional to chicken Marengo but are now often omitted. The original dish was named to celebrate the Battle of Marengo, a Napoleonic victory of June 1800."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Chicken Marengo is a French dish consisting of a chicken sautéed in oil with garlic and tomato, garnished with fried eggs and crayfish. The dish is similar to chicken à la Provençale, but with the addition of egg and crayfish, which are traditional to chicken Marengo but are now often omitted. The original dish was named to celebrate the Battle of Marengo, a Napoleonic victory of June 1800."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "History"
+    },
+    {
+      "type": "paragraph",
+      "text": "According to a popular myth, the dish was first made after Napoleon defeated the Austrian army at the Battle of Marengo at Marengo south of Alessandria, Italy, when his chef Dunand foraged in the town for ingredients (because the supply wagons were too distant) and created the dish from what he could gather. According to this legend, Napoleon enjoyed the dish so much he had it served to him after every battle, and when Dunand was later better-supplied and substituted mushrooms for crayfish and added wine to the recipe, Napoleon refused to accept it, believing that a change would bring him bad luck."
+    },
+    {
+      "type": "paragraph",
+      "text": "This colorful story, however, is probably myth; Alan Davidson writes that there would have been no access to tomatoes at that time, and the first published recipe for the dish omits them. The more plausible explanation for the origin of the dish is that it was created by a restaurant chef in Paris to honor Napoleon's victory."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Recipe"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pellegrino Artusi's recipe in his  Science of Cooking and the Art of Eating Well is as follows (it lacks tomatoes, crayfish and eggs):"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of chicken dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of French dishes"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Notes"
+    }
+  ],
+  "wikidataId": "Q1522729",
+  "enTitle": "Chicken Marengo",
+  "entityDescription": "chicken dish"
+}

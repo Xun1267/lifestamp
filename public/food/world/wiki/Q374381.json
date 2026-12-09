@@ -1,0 +1,32 @@
+{
+  "language": "zh",
+  "title": "焦糖酱布丁",
+  "revisionId": 95241196,
+  "revisionAt": "2026-10-24T16:19:26Z",
+  "url": "https://zh.wikipedia.org/wiki/%E7%84%A6%E7%B3%96%E9%85%B1%E5%B8%83%E4%B8%81",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:05:42.821Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "焦糖酱布丁（法语：Crème caramel，法语发音：[kʁɛm kaʁamɛl]）大致上是一种淋上焦糖的蛋奶布丁。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "焦糖酱布丁（法语：Crème caramel，法语发音：[kʁɛm kaʁamɛl]）大致上是一种淋上焦糖的蛋奶布丁。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q374381",
+  "zhTitle": "焦糖酱布丁",
+  "enTitle": "Crème caramel",
+  "entityDescription": "custard dessert with soft caramel on top"
+}

@@ -1,0 +1,81 @@
+{
+  "language": "en",
+  "title": "Seekh kebab",
+  "revisionId": 1376329486,
+  "revisionAt": "2026-09-23T13:55:04Z",
+  "url": "https://en.wikipedia.org/wiki/Seekh_kebab",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:09:24.007Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Seekh kebab is a type of kebab from the Indian subcontinent. It is made with  Indian spices, spiced minced or ground meat, usually lamb, beef, or chicken, formed into cylinders on skewers and grilled. It is typically cooked on a mangal or barbecue, or in a tandoor. Seekh kebabs are prepared in homes and restaurants throughout the Indian subcontinent."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Seekh kebab is a type of kebab from the Indian subcontinent. It is made with  Indian spices, spiced minced or ground meat, usually lamb, beef, or chicken, formed into cylinders on skewers and grilled. It is typically cooked on a mangal or barbecue, or in a tandoor. Seekh kebabs are prepared in homes and restaurants throughout the Indian subcontinent."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Description"
+    },
+    {
+      "type": "paragraph",
+      "text": "Seekh kebabs are soft and succulent, seasoned with various spices such as ginger, garlic, green chilli pepper, powdered chilli and garam masala, as well as lemon juice, coriander (cilantro) and mint leaves. Sometimes extra fats are added to further enhance the flavor. Seekh kebabs are typically served with raita, salad, onion slices, lemon wedges or green chutney and eaten with naans or parathas."
+    },
+    {
+      "type": "paragraph",
+      "text": "Some well-known seekh kebab variants are gola kabab, tunde ke kabab, kakori kebab and gilafi seekh kebab. Vegetarian seekh kebabs common in India are made with beans, carrots, potatoes, cauliflower and green peas."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Shish kebab"
+    },
+    {
+      "type": "list",
+      "text": "Kabab koobideh"
+    },
+    {
+      "type": "list",
+      "text": "Kofta"
+    },
+    {
+      "type": "list",
+      "text": "List of kebabs"
+    },
+    {
+      "type": "list",
+      "text": "Mititei"
+    },
+    {
+      "type": "list",
+      "text": "Sausage"
+    },
+    {
+      "type": "list",
+      "text": "Souvlaki"
+    },
+    {
+      "type": "list",
+      "text": "Shish kofta"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q55632802",
+  "enTitle": "Seekh kebab",
+  "entityDescription": "type of skewered kebab"
+}

@@ -1,0 +1,74 @@
+{
+  "language": "en",
+  "title": "Fish amok",
+  "revisionId": 1377459087,
+  "revisionAt": "2026-09-29T14:04:24Z",
+  "url": "https://en.wikipedia.org/wiki/Fish_amok",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:12:07.067Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Fish amok or amok trey (Khmer: អាម៉ុកត្រី [ʔaːmok trəj]) is a Khmer steamed fish curry (amok) with a mousse-like consistency, considered one of Cambodia's national dishes. Fish amok is believed to have been a royal Khmer dish dating back to the Khmer Empire, although some question it originating in Cambodia."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Fish amok or amok trey (Khmer: អាម៉ុកត្រី [ʔaːmok trəj]) is a Khmer steamed fish curry (amok) with a mousse-like consistency, considered one of Cambodia's national dishes. Fish amok is believed to have been a royal Khmer dish dating back to the Khmer Empire, although some question it originating in Cambodia."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Ingredients"
+    },
+    {
+      "type": "paragraph",
+      "text": "Usually, goby, snakehead or catfish is used; however, they are also sometimes substituted with cod, snapper, barramundi, salmon, whiting, or perch. The fish fillets are rubbed with or marinated in a freshly-made yellow or green kroeung mixed with coconut cream or coconut milk and eggs. The curry mixture is placed in a banana leaf container with great morinda leaves at the bottom and steamed for around 20 to 30 minutes until the curry achieves a mousse-like consistency. Great morinda leaves can also be substituted with Swiss chard leaves if not available."
+    },
+    {
+      "type": "paragraph",
+      "text": "Fish amok is served hot usually in either banana leaf containers or coconut shells and eaten with steamed rice.\nMany restaurants in Cambodia also serve less traditional versions of amok with chicken, tofu, or beef instead of fish. Other deviations include the use of a store-bought herb paste, other types of kroeung, more liquid consistency and cooking instead of steaming."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Pepes"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Amok Trei/Fish Amok. 1 May 2021. Cambodianess."
+    },
+    {
+      "type": "list",
+      "text": "Make Amok, Fish Curry Steamed In Banana Leaves. 25 April 2021. Munchies. Vice Media via YouTube"
+    },
+    {
+      "type": "list",
+      "text": "Rachel Gray. Everything you ever wanted to know about Cambodian fish amok. February 2019. Jetstar"
+    },
+    {
+      "type": "list",
+      "text": "Luke Nguyen. Royal seafood amok. 25 June 2015. Special Broadcasting Service"
+    }
+  ],
+  "wikidataId": "Q4350424",
+  "enTitle": "Fish amok",
+  "entityDescription": "Cambodian steamed fish curry"
+}

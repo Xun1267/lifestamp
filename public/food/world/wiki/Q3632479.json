@@ -1,0 +1,60 @@
+{
+  "language": "en",
+  "title": "Shahi paneer",
+  "revisionId": 1381906348,
+  "revisionAt": "2026-10-25T15:12:53Z",
+  "url": "https://en.wikipedia.org/wiki/Shahi_paneer",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:09:03.126Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Shahi paneer is a preparation of paneer in a creamy curry sauce. Native to the Indian subcontinent, it has a thick gravy with cream, tomatoes and Indian spices."
+    },
+    {
+      "type": "paragraph",
+      "text": "The dish is prepared by emulsifying tomatoes, onions, ground cashews, ghee (clarified butter), and cream into a smooth, rich curry, which is then simmered with cubes of paneer and a blend of aromatic spices."
+    },
+    {
+      "type": "paragraph",
+      "text": "Similar dishes include paneer butter masala and kadai paneer. Paneer butter masala differs from shahi paneer in that whole spices are used in paneer butter masala, whereas shahi paneer generally has a sweeter taste by comparison."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Shahi paneer is a preparation of paneer in a creamy curry sauce. Native to the Indian subcontinent, it has a thick gravy with cream, tomatoes and Indian spices."
+    },
+    {
+      "type": "paragraph",
+      "text": "The dish is prepared by emulsifying tomatoes, onions, ground cashews, ghee (clarified butter), and cream into a smooth, rich curry, which is then simmered with cubes of paneer and a blend of aromatic spices."
+    },
+    {
+      "type": "paragraph",
+      "text": "Similar dishes include paneer butter masala and kadai paneer. Paneer butter masala differs from shahi paneer in that whole spices are used in paneer butter masala, whereas shahi paneer generally has a sweeter taste by comparison."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Paneer makhani"
+    },
+    {
+      "type": "list",
+      "text": "List of Indian dishes"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q3632479",
+  "enTitle": "Shahi paneer",
+  "entityDescription": "cheese curry"
+}

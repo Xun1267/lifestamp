@@ -1,0 +1,109 @@
+{
+  "language": "zh",
+  "title": "血腸",
+  "revisionId": 95901089,
+  "revisionAt": "2026-11-29T11:23:54Z",
+  "url": "https://zh.wikipedia.org/wiki/%E8%A1%80%E8%85%B8",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:10:43.175Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "血肠是香肠的一种，主要成分为动物的血，混入一些肉及脂肪。在欧洲国家，血肠主要使用猪血和牛血，羊血则较少使用，家禽的血则几乎不使用。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "血肠是香肠的一种，主要成分为动物的血，混入一些肉及脂肪。在欧洲国家，血肠主要使用猪血和牛血，羊血则较少使用，家禽的血则几乎不使用。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "地区分布"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "亚洲"
+    },
+    {
+      "type": "paragraph",
+      "text": "亚洲不少地方的人都喜欢吃血肠。"
+    },
+    {
+      "type": "paragraph",
+      "text": "血肠曾经为居住于中国东北的满族和锡伯族祭祀祖先神灵所用，现在为当地传统家常菜，也是东北特色菜之一。这类血肠绝大多数用猪血制成，其制作过程大致是用盐反复揉搓清洗干净猪小肠，一端用线扎住，把新鲜猪血、盐、花椒等用料从另一端灌入肠中，再大火沸煮即可。制作精良的血肠营养丰富，是深受满族人喜爱的一道传统美食，常和酸菜、白肉等一同炖煮，在冬日里食用。近年血肠在其它季节也较常见。"
+    },
+    {
+      "type": "paragraph",
+      "text": "藏族牧民也喜欢吃血肠。居住于内蒙古西部的蒙古族居民用新鲜的羊血配以白面、葱花等制作血肠。"
+    },
+    {
+      "type": "paragraph",
+      "text": "血肠在台湾屏东县排湾族与鲁凯族居民中也是一种尊贵的菜品。"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "欧洲"
+    },
+    {
+      "type": "paragraph",
+      "text": "在葡萄牙菜中，血肠是一种常见的食品。"
+    },
+    {
+      "type": "paragraph",
+      "text": "在英国（特别是苏格兰），血肠切片是英式早餐常见食物。血肠通常被切为矮圆柱体，主色调为黑色，故被英国人称为“黑布丁”（Black Pudding）。血肠制作的成分除了猪血或牛血外，还可以含有猪肉、鸭肉及肥猪肉等。另外还有一种源自苏格兰的与“黑布丁”非常相似的“白布丁”（White Pudding），唯一区别是不含血，仅由肉类和脂肪制作而成。"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "美洲"
+    },
+    {
+      "type": "paragraph",
+      "text": "一种加有猪肉、猪肝和米饭的味道浓重的成串香肠，是路易斯安那州法国裔克利奥尔人烹调方法中的一种经典菜式。来自意大利和比利时的移民也有烹调血肠的传统。"
+    },
+    {
+      "type": "paragraph",
+      "text": "在南美也有类似的血肠，是西班牙移民带去的。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "类似食品"
+    },
+    {
+      "type": "list",
+      "text": "猪血糕"
+    },
+    {
+      "type": "list",
+      "text": "米灌肠"
+    },
+    {
+      "type": "list",
+      "text": "糯米肠"
+    },
+    {
+      "type": "list",
+      "text": "猪红"
+    },
+    {
+      "type": "list",
+      "text": "黑布丁"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q154482",
+  "zhTitle": "血腸",
+  "enTitle": "Blood sausage",
+  "entityDescription": "香肠的一种，肠衣内灌血"
+}

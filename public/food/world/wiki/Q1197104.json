@@ -1,0 +1,41 @@
+{
+  "language": "zh",
+  "title": "庫莎麗",
+  "revisionId": 95964067,
+  "revisionAt": "2026-12-03T12:25:51Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%BA%AB%E8%8E%8E%E9%BA%97",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:06:28.538Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "库莎丽（埃及阿拉伯语：كشري，罗马化：koshari，国际音标：[ˈkoʃæɾi]）是埃及的一种小吃，用长意大利面和通心面混合，并加入大米、小扁豆、番茄酱、鹰嘴豆、炸洋葱、大蒜汁、辣椒酱和辣椒粉等。其历史始于19世纪中叶。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "库莎丽（埃及阿拉伯语：كشري，罗马化：koshari，国际音标：[ˈkoʃæɾi]）是埃及的一种小吃，用长意大利面和通心面混合，并加入大米、小扁豆、番茄酱、鹰嘴豆、炸洋葱、大蒜汁、辣椒酱和辣椒粉等。其历史始于19世纪中叶。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部连接"
+    },
+    {
+      "type": "list",
+      "text": "维基共享资源上的相关多媒体资源：库莎丽"
+    }
+  ],
+  "wikidataId": "Q1197104",
+  "zhTitle": "庫莎麗",
+  "enTitle": "Koshary",
+  "entityDescription": "Egyptian dish"
+}

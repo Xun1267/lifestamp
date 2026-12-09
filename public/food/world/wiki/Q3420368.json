@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "title": "Ravitoto",
+  "revisionId": 1305288793,
+  "revisionAt": "2025-08-11T05:02:27Z",
+  "url": "https://en.wikipedia.org/wiki/Ravitoto",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:13:05.311Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Ravitoto (French: ravitoto [ravˈtutʷ]) is a traditional dish in Malagasy cuisine. Ravitoto means 'crushed cassava leaves'. These are specifically sweet cassava leaves pounded with a mortar or meat grinder. It is cooked with garlic and very fatty pork. In other societies, coconut milk is used instead to cook cassava leaves, like mataba in the Comoros. Dried fish or small shrimp, called tsivaki, can be added."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Ravitoto (French: ravitoto [ravˈtutʷ]) is a traditional dish in Malagasy cuisine. Ravitoto means 'crushed cassava leaves'. These are specifically sweet cassava leaves pounded with a mortar or meat grinder. It is cooked with garlic and very fatty pork. In other societies, coconut milk is used instead to cook cassava leaves, like mataba in the Comoros. Dried fish or small shrimp, called tsivaki, can be added."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Daun ubi tumbuk"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q3420368",
+  "enTitle": "Ravitoto",
+  "entityDescription": "Cassava leaf"
+}

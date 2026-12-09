@@ -1,0 +1,104 @@
+{
+  "language": "en",
+  "title": "Dundee cake",
+  "revisionId": 1378282454,
+  "revisionAt": "2026-10-03T20:27:29Z",
+  "url": "https://en.wikipedia.org/wiki/Dundee_cake",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:08:35.995Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Dundee cake is a traditional Scottish fruit cake."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Dundee cake is a traditional Scottish fruit cake."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Ingredients"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dundee cake recipes often incorporate ingredients like butter, sugar, lemon zest, orange zest, marmalade, flour, baking powder, eggs, milk, dried fruit, glacé cherries, candied citrus peel, currants, sultanas, ground almonds and, finally, blanched almonds for a decorative finish.\nThe only ingredients allowed according to the Protected Geographical Indication (PGI) application for Dundee cake are as follows: salted butter, sugar (caster, granulated, light or dark soft brown), eggs, thick peel Seville oranges (concentrated or other), finely grated orange zest, plain cake flour,  sherry (optional), ground almonds (optional), sultanas, whole blanched almonds or split almonds."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "History"
+    },
+    {
+      "type": "paragraph",
+      "text": "The original commercial development of the cake began in Dundee in the late 18th century in the shop of Janet Keiller  but according to legend was originally made for Mary, Queen of Scots in the 16th century. It was mass-produced by the marmalade company Keiller's marmalade who have been claimed to be the originators of the term \"Dundee cake\". However, similar fruit cakes were produced throughout Scotland. A popular story is that Mary Queen of Scots did not like glacé cherries in her cakes, so the cake was first made for her, as a fruit cake that used blanched almonds and not cherries. The top of the cake is typically decorated with concentric circles of almonds. The cakes are sold in   United Kingdom supermarkets."
+    },
+    {
+      "type": "paragraph",
+      "text": "The cake was also made and marketed in British India, and in independent India after 1947, by Britannia Industries and its successor firms. After 1980, the cake was withdrawn from the market; however, it continued to be supplied privately as a corporate Christmas gift by the maker."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Recognition"
+    },
+    {
+      "type": "paragraph",
+      "text": "Queen Elizabeth II was reported to favour Dundee cake at tea-time."
+    },
+    {
+      "type": "paragraph",
+      "text": "In The Gathering Storm, Winston Churchill is depicted as a fan of the Dundee cake."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Scottish cuisine"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "\"Single Dundee cake recipe sought\". BBC. 6 August 2012. Retrieved 22 November 2017."
+    },
+    {
+      "type": "list",
+      "text": "Traditional Dundee Cake — Delia Online"
+    },
+    {
+      "type": "list",
+      "text": "Dundee cake recipe — The Hairy Bikers"
+    },
+    {
+      "type": "list",
+      "text": "Dundee cake recipe — BBC Good Food"
+    },
+    {
+      "type": "list",
+      "text": "Dundee cake recipe — Good Housekeeping"
+    },
+    {
+      "type": "list",
+      "text": "Dundee Cake Recipe — UK Recipes"
+    }
+  ],
+  "wikidataId": "Q867610",
+  "enTitle": "Dundee cake",
+  "entityDescription": "Scottish fruit cake"
+}

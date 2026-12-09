@@ -1,0 +1,72 @@
+{
+  "language": "zh",
+  "title": "啦喉赫",
+  "revisionId": 94298947,
+  "revisionAt": "2026-09-11T13:00:54Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%95%A6%E5%96%89%E8%B5%AB",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:10:34.984Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "啦喉赫（阿拉伯语：لحوح，索马里语：Laxoox，希伯来语：לחוח）是起源于也门、索马里和吉布提的面饼， 在索马里兰格外有名。它与埃塞俄比亚的英杰拉有些类似，但体积较小。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "啦喉赫（阿拉伯语：لحوح，索马里语：Laxoox，希伯来语：לחוח）是起源于也门、索马里和吉布提的面饼， 在索马里兰格外有名。它与埃塞俄比亚的英杰拉有些类似，但体积较小。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "制作"
+    },
+    {
+      "type": "paragraph",
+      "text": "制作中使用中筋面粉、低筋面粉、酵母、温水、少许的盐等材料。用手加以敲打混合直到变软，然后放一个晚上使之发酵。啦喉赫一般在早上或傍晚食用。"
+    },
+    {
+      "type": "paragraph",
+      "text": "传统上，烘烤用的炉应该是一种被称作taawa的金属质圆形炉子，但在没有的情况下也可以使用普通平底锅代替。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "食用方法"
+    },
+    {
+      "type": "paragraph",
+      "text": "在也门，啦喉赫经常在流动摊位出售。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "英杰拉"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部链接"
+    },
+    {
+      "type": "list",
+      "text": "Recipe for Yemeni 'Lahoch'（页面存档备份，存于互联网档案馆）"
+    }
+  ],
+  "wikidataId": "Q1809371",
+  "zhTitle": "啦喉赫",
+  "enTitle": "Lahoh",
+  "entityDescription": "spongy bread originated from Yemen"
+}

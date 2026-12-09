@@ -1,0 +1,69 @@
+{
+  "language": "en",
+  "title": "Ribollita",
+  "revisionId": 1369899887,
+  "revisionAt": "2026-08-17T22:00:31Z",
+  "url": "https://en.wikipedia.org/wiki/Ribollita",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:03:26.320Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Ribollita (lit. 'reboiled') is a Tuscan panade (a variety of bread soup) made with bread and vegetables, often from leftovers. There are many variations, but it usually contains cannellini beans, lacinato kale, cabbage and inexpensive vegetables such as carrot, beans, chard, celery, potatoes and onion. It is often baked in a clay pot."
+    },
+    {
+      "type": "paragraph",
+      "text": "Like most Tuscan cuisine, the soup has peasant origins. It was originally made by reheating (or reboiling) large amounts of minestrone or vegetable soup leftover from the previous day with stale bread. This occurred most frequently on Fridays, as it was eaten as a fasting food. Some sources date it to the Middle Ages, when the servants gathered up food-soaked bread trenchers from feudal lords' banquets and boiled them for their dinners. The dish is first documented in 1910, in L'arte cucinaria in Italia by Alberto Cougnet."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Ribollita (lit. 'reboiled') is a Tuscan panade (a variety of bread soup) made with bread and vegetables, often from leftovers. There are many variations, but it usually contains cannellini beans, lacinato kale, cabbage and inexpensive vegetables such as carrot, beans, chard, celery, potatoes and onion. It is often baked in a clay pot."
+    },
+    {
+      "type": "paragraph",
+      "text": "Like most Tuscan cuisine, the soup has peasant origins. It was originally made by reheating (or reboiling) large amounts of minestrone or vegetable soup leftover from the previous day with stale bread. This occurred most frequently on Fridays, as it was eaten as a fasting food. Some sources date it to the Middle Ages, when the servants gathered up food-soaked bread trenchers from feudal lords' banquets and boiled them for their dinners. The dish is first documented in 1910, in L'arte cucinaria in Italia by Alberto Cougnet."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of Italian soups"
+    },
+    {
+      "type": "list",
+      "text": "List of vegetable soups"
+    },
+    {
+      "type": "list",
+      "text": "List of bread dishes"
+    },
+    {
+      "type": "list",
+      "text": "Minestrone"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Ribollita recipe Archived 2012-06-14 at the Wayback Machine"
+    }
+  ],
+  "wikidataId": "Q1559248",
+  "enTitle": "Ribollita",
+  "entityDescription": "Tuscan kale soup"
+}

@@ -1,0 +1,67 @@
+{
+  "language": "en",
+  "title": "Khao khua",
+  "revisionId": 1387780506,
+  "revisionAt": "2026-11-25T11:57:59Z",
+  "url": "https://en.wikipedia.org/wiki/Khao_khua",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:12:54.360Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Khao khua (Lao: ເຂົ້າຂົ້ວ, pronounced [kʰȁw kʰȕa]) is a Lao toasted rice powder made from dry-roasted glutinous rice grains that are ground into a coarse powder. Originating in Laos, it is a staple ingredient in Lao cuisine, where it adds a nutty, smoky aroma, subtle crunch, and helps thicken sauces or absorb excess moisture in dishes. Khao khua is particularly prominent in traditional salads like laab (also spelled larb or laap), considered the national dish of Laos, as well as nam tok and various dipping sauces such as jaew."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Khao khua (Lao: ເຂົ້າຂົ້ວ, pronounced [kʰȁw kʰȕa]) is a Lao toasted rice powder made from dry-roasted glutinous rice grains that are ground into a coarse powder. Originating in Laos, it is a staple ingredient in Lao cuisine, where it adds a nutty, smoky aroma, subtle crunch, and helps thicken sauces or absorb excess moisture in dishes. Khao khua is particularly prominent in traditional salads like laab (also spelled larb or laap), considered the national dish of Laos, as well as nam tok and various dipping sauces such as jaew."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Etymology"
+    },
+    {
+      "type": "paragraph",
+      "text": "The name \"khao khua\" derives from Lao words: \"khao\" (ເຂົ້າ) meaning \"rice,\" and \"khua\" (ຂົ້ວ) meaning \"to dry-roast\" or \"to toast\" in a pan without oil. This reflects the simple preparation method of toasting raw rice grains until aromatic and browned. In some contexts, it is also referred to as \"toasted sticky rice powder,\" \"roasted rice powder,\" or \"ground roasted rice.\""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "History and cultural significance"
+    },
+    {
+      "type": "paragraph",
+      "text": "Khao khua originates primarily from Laos, where it is widely used in traditional cuisine, especially in laab, the national dish. It was later adopted and integrated into the dishes of northeastern Thailand's Isan region due to shared Lao ethnic and cultural influences. The powder is used in recipes for laab and yam yai among the works of Chaleunsilp Phia Sing (1898-1967), who served as the Master of Ceremonies and royal chef at the Luang Prabang palace to the kings of Laos."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "Khao khua is prepared by dry-toasting uncooked glutinous rice (also known as sticky or sweet rice) in a skillet or wok over medium-low heat for 10-25 minutes, stirring constantly until the rice has an even, golden-brown color and popcorn-like aroma. The rice is then cooled completely to prevent caking during grinding. It is ground into a coarse powder using a mortar and pestle, spice grinder, or blender, aiming for a gritty texture rather than a fine flour. Optional aromatics like makrut lime leaves, lemongrass, or galangal slices can be added during toasting for fragrance, though plain versions are common for purity. Jasmine rice is sometimes substituted if sticky rice is unavailable, producing a different texture and flavor. The powder keeps in an airtight container for months."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Culinary uses"
+    },
+    {
+      "type": "paragraph",
+      "text": "Khao khua is primarily used in meat-based salads and sauces in Lao and Isan cuisines. It is a defining component in laab, added at the end to preserve crunch while balancing lime, fish sauce, chilies, and herbs with its nutty depth. It also features in nam tok (grilled meat salad), soups, and spicy dipping sauces like jeow (also spelled jaew), where it lends a crunchy texture and smoky-nutty flavor to varieties such as jeow mak kham (tamarind jeow) or jeow khao. Adaptations appear in neighboring cuisines, but it remains most prominent in Lao and Isan contexts."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q10825918",
+  "enTitle": "Khao khua",
+  "entityDescription": "foodstuff in Southeast Asian cuisines"
+}

@@ -1,0 +1,79 @@
+{
+  "language": "zh",
+  "title": "腌制三文鱼",
+  "revisionId": 89985574,
+  "revisionAt": "2025-11-14T11:38:37Z",
+  "url": "https://zh.wikipedia.org/wiki/%E8%85%8C%E5%88%B6%E4%B8%89%E6%96%87%E9%B1%BC",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:11:24.470Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "腌制三文鱼（瑞典语：Gravlax或gravad lax，丹麦语：gravad laks，挪威语：gravlaks，芬兰语：graavilohi）是一道菜名，在北欧地区非常盛行。用糖、盐及莳萝腌制三文鱼，作为前菜、搭配面包作为点心或搭配马铃薯作主食都是常见选择。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "腌制三文鱼（瑞典语：Gravlax或gravad lax，丹麦语：gravad laks，挪威语：gravlaks，芬兰语：graavilohi）是一道菜名，在北欧地区非常盛行。用糖、盐及莳萝腌制三文鱼，作为前菜、搭配面包作为点心或搭配马铃薯作主食都是常见选择。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "历史"
+    },
+    {
+      "type": "paragraph",
+      "text": "腌制三文鱼这一菜肴源于早期渔夫将刚捕获的三文鱼放入沙坑并用食盐腌制，从而使得三文鱼稍有发酵并得以保存。Gravlax这一名称在瑞典语中是“grav”（意为坟墓）和“lax”（意为三文鱼）的拼合词，指代这种埋在沙坑中的三文鱼。"
+    },
+    {
+      "type": "paragraph",
+      "text": "现今的腌制三文鱼不再依靠发酵，而是将三文鱼放置在食盐、糖和莳萝混合的腌料中腌制数日，但仍然保留gravlax这一名称。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "熏三文鱼"
+    },
+    {
+      "type": "list",
+      "text": "鲙"
+    },
+    {
+      "type": "list",
+      "text": "俾斯麦腌鱼"
+    },
+    {
+      "type": "list",
+      "text": "渍鲑鱼"
+    },
+    {
+      "type": "list",
+      "text": "瑞典盐腌鲱鱼"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部链接"
+    },
+    {
+      "type": "list",
+      "text": "腌制三文鱼 （页面存档备份，存于互联网档案馆）"
+    }
+  ],
+  "wikidataId": "Q252630",
+  "zhTitle": "腌制三文鱼",
+  "enTitle": "Gravlax",
+  "entityDescription": "北歐菜式"
+}

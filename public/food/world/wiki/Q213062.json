@@ -1,0 +1,27 @@
+{
+  "language": "zh",
+  "title": "肉排",
+  "revisionId": 95259333,
+  "revisionAt": "2026-10-25T12:20:07Z",
+  "url": "https://zh.wikipedia.org/wiki/%E8%82%89%E6%8E%92",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:10:42.248Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "肉排（香港称为肉扒或简称扒），是将片状的肉以油煎或烧烤方式烹调的料理，大部分使用陆地动物制成牛排、猪排、羊排、鸡排等，也有像鳕鱼之类的鱼排。肉排可以加入酱汁调理，或是绞碎做成汉堡排。英语“steak”和日语“ステーキ”当没有特别注明时，通常指的是牛排。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "肉排（香港称为肉扒或简称扒），是将片状的肉以油煎或烧烤方式烹调的料理，大部分使用陆地动物制成牛排、猪排、羊排、鸡排等，也有像鳕鱼之类的鱼排。肉排可以加入酱汁调理，或是绞碎做成汉堡排。英语“steak”和日语“ステーキ”当没有特别注明时，通常指的是牛排。"
+    }
+  ],
+  "wikidataId": "Q213062",
+  "zhTitle": "肉排",
+  "enTitle": "Steak",
+  "entityDescription": "食物"
+}

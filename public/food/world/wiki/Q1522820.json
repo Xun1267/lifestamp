@@ -1,0 +1,41 @@
+{
+  "language": "zh",
+  "title": "吉巴尼察",
+  "revisionId": 90829254,
+  "revisionAt": "2025-12-25T08:32:23Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%90%89%E5%B7%B4%E5%B0%BC%E5%AF%9F",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:11:34.174Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "吉巴尼察（塞尔维亚语：Гибаница）是一种来自赛尔维亚的传统糕点，风行于巴尔干半岛，通常使用鸡蛋与起司制成，口味从甜的到咸的都有，是一种简单的喜庆千层蛋糕。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "吉巴尼察（塞尔维亚语：Гибаница）是一种来自赛尔维亚的传统糕点，风行于巴尔干半岛，通常使用鸡蛋与起司制成，口味从甜的到咸的都有，是一种简单的喜庆千层蛋糕。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "历史"
+    },
+    {
+      "type": "paragraph",
+      "text": "原本吉巴尼察这个词于17世纪时在巴尔干地区指的是一个姓氏。在第二次世界大战期间，于南斯拉夫森林内躲避纳粹德国的塞尔维亚南斯拉夫祖国军即使用来自当地农民提供的食材制作吉巴尼察。1941年时，特别制作了一种搭配马铃薯与奶油的吉巴尼察，以提供给在拉夫纳戈拉进行会面南斯拉夫人民解放军和游击队指挥官与南斯拉夫祖国军领导者。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "资料来源"
+    }
+  ],
+  "wikidataId": "Q1522820",
+  "zhTitle": "吉巴尼察",
+  "enTitle": "Gibanica",
+  "entityDescription": "Serbian dish made from filo, white cheese, and eggs"
+}

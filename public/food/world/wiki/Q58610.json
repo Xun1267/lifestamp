@@ -1,0 +1,87 @@
+{
+  "language": "en",
+  "title": "Dal makhani",
+  "revisionId": 1388860309,
+  "revisionAt": "2026-11-30T15:01:00Z",
+  "url": "https://en.wikipedia.org/wiki/Dal_makhani",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:08:34.042Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Dal makhani (Punjabi pronunciation: [daːl ˈmək.kʰə.ni]) is a dish originating in the Punjab region. A relatively modern variation of traditional lentil dishes, it is made with urad dal (black beans) and other pulses, and includes butter and cream."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Dal makhani (Punjabi pronunciation: [daːl ˈmək.kʰə.ni]) is a dish originating in the Punjab region. A relatively modern variation of traditional lentil dishes, it is made with urad dal (black beans) and other pulses, and includes butter and cream."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Etymology"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dal means lentils or pulses. Makhan is the Punjabi word for butter. Makhani means buttery."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "History"
+    },
+    {
+      "type": "paragraph",
+      "text": "Kundan Lal Jaggi and Kundan Lal Gujral were both Punjabi Hindu migrants from Peshawar, who had already invented the butter chicken in the Moti Mahal restaurant, in the Daryaganj neighborhood of Old Delhi, during the early 1950s, after the Partition of India. They were now looking to create a vegetarian dish that would complement it."
+    },
+    {
+      "type": "paragraph",
+      "text": "A regular diner at the restaurant that Jaggi and Gujral ran suggested that something exciting could be created out of urad dal commonly used in traditional dishes, leading to the invention of dal makhani."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dal makhani is traditionally prepared by first soaking urad dal and red kidney beans (rajma) overnight. The soaked lentils and beans are then boiled or pressure-cooked until tender."
+    },
+    {
+      "type": "paragraph",
+      "text": "Separately, a tadka (tempered oil mixture) is prepared by heating ghee in a pot, then adding onions, a bay leaf, and an optional cardamom pod. The onions are sautéed until golden brown, and ginger-garlic paste is added until the raw aroma dissipates. Tomato puree, Kashmiri chili powder, and garam masala are stirred into the mixture and cooked until the oil separates."
+    },
+    {
+      "type": "paragraph",
+      "text": "The boiled lentils and beans are then combined with the masala and simmered on low heat, occasionally mashing some of the lentils to achieve a creamy texture. Kasuri methi (dried fenugreek leaves) and butter are added toward the end, and the dish is cooked until thick and creamy."
+    },
+    {
+      "type": "paragraph",
+      "text": "Dal makhani is typically garnished with a small amount of cream or yogurt and chopped coriander. It is commonly served with jeera rice (cumin-flavored rice) or naan."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of legume dishes"
+    },
+    {
+      "type": "list",
+      "text": "Punjabi cuisine"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q58610",
+  "enTitle": "Dal makhani",
+  "entityDescription": "dish originating from the Indian subcontinent"
+}

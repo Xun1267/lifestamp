@@ -1,0 +1,61 @@
+{
+  "language": "en",
+  "title": "Yam ring",
+  "revisionId": 1369987158,
+  "revisionAt": "2026-08-18T12:30:07Z",
+  "url": "https://en.wikipedia.org/wiki/Yam_ring",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:13:10.506Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Yam ring (Chinese: 芋头圈; pinyin: yùtou quān), also known as yam basket, taro basket or prosperity basket (Chinese: 佛钵; pinyin: fúbō; Jyutping: fat6but3), is a Singaporean dish consisting of a deep-fried ring of mashed taro filled with separately stir-fried ingredients. Originally a vegetarian dish, it is now commonly served with chicken or seafood, and is a staple at tze char restaurants."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Yam ring (Chinese: 芋头圈; pinyin: yùtou quān), also known as yam basket, taro basket or prosperity basket (Chinese: 佛钵; pinyin: fúbō; Jyutping: fat6but3), is a Singaporean dish consisting of a deep-fried ring of mashed taro filled with separately stir-fried ingredients. Originally a vegetarian dish, it is now commonly served with chicken or seafood, and is a staple at tze char restaurants."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "History"
+    },
+    {
+      "type": "paragraph",
+      "text": "The dish is commonly credited to Hooi Kok Wai, the founder of the Dragon Phoenix Restaurant in Singapore and one of the \"Four Heavenly Kings of Cantonese Cuisine\" in the 1960s, chefs who cooked Cantonese–style dishes with local Singaporean ingredients in Singapore."
+    },
+    {
+      "type": "paragraph",
+      "text": "According to the legend, Chef Hooi invented the dish in 1958 to impress the vegetarian nuns who had brought up his orphaned wife-to-be, Leong Ah Lin. The shape of the dish also resembles the alms bowl used by Buddhist monks, leading to its Chinese name, which literally translates as \"fragrant Buddha bowl\"."
+    },
+    {
+      "type": "paragraph",
+      "text": "Lai Wah Restaurant, set up by two other Heavenly Kings, also claims credit for inventing the dish."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Taro dumpling"
+    },
+    {
+      "type": "list",
+      "text": "Singaporean cuisine"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q107739566",
+  "enTitle": "Yam ring",
+  "entityDescription": "Singaporean dish"
+}

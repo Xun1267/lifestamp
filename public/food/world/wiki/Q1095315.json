@@ -1,0 +1,111 @@
+{
+  "language": "en",
+  "title": "Toum",
+  "revisionId": 1388805019,
+  "revisionAt": "2026-11-30T04:55:47Z",
+  "url": "https://en.wikipedia.org/wiki/Toum",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:09:41.005Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Salsat toum (Arabic for 'garlic sauce'), also known as toumiya (Arabic: ثومية) or simply toum (ثوم  'garlic'), is a garlic sauce common to the Levant. It is similar to the Provençal aioli. There are many variations; a common one contains garlic, salt, olive oil or vegetable oil, and lemon juice, traditionally crushed together using a wooden mortar and pestle. There is also a popular variation in Lebanon where mint is added; it is called zeit wa toum ('oil and garlic')."
+    },
+    {
+      "type": "paragraph",
+      "text": "Salsat toum is used as a dip, especially with french fries, chicken, and artichoke, and in Levantine sandwiches, especially those containing chicken. It is also commonly served with grilled chicken dishes, and can be served with almost any meat dish."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Salsat toum (Arabic for 'garlic sauce'), also known as toumiya (Arabic: ثومية) or simply toum (ثوم  'garlic'), is a garlic sauce common to the Levant. It is similar to the Provençal aioli. There are many variations; a common one contains garlic, salt, olive oil or vegetable oil, and lemon juice, traditionally crushed together using a wooden mortar and pestle. There is also a popular variation in Lebanon where mint is added; it is called zeit wa toum ('oil and garlic')."
+    },
+    {
+      "type": "paragraph",
+      "text": "Salsat toum is used as a dip, especially with french fries, chicken, and artichoke, and in Levantine sandwiches, especially those containing chicken. It is also commonly served with grilled chicken dishes, and can be served with almost any meat dish."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Etymology"
+    },
+    {
+      "type": "paragraph",
+      "text": "Toum means \"garlic\" in Arabic (ثوم  ṯūm). The sauce goes by many names in Arabic, including, in addition to the above: مثومة (muṯawama) and ثومية (ṯūmiyya)."
+    },
+    {
+      "type": "paragraph",
+      "text": "19th-century Orientalist Reinhart Dozy described muthawwamah (مثومة) as a \"white sauce made from garlic and cheese\" in his 1881 dictionary titled Supplément aux dictionnaires arabes."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "Toum is traditionally prepared by crushing fresh garlic cloves with salt in a mortar and pestle, often using a wooden pestle, until they form a smooth paste. Oil is then incorporated gradually while the mixture is continuously crushed and stirred. This method requires patience because the oil must be added slowly for the sauce to develop its characteristic thick, creamy consistency. Today, food processors are commonly used as a faster alternative, allowing larger quantities to be prepared with less manual effort. Some recipes also use blenders, although the resulting texture can vary depending on the equipment."
+    },
+    {
+      "type": "paragraph",
+      "text": "To make toum, the garlic is ground until it turns into paste and oil is slowly streamed into the mix. The mixture is pulsed until it emulsifies, with lemon juice or other ingredients often added to help with the emulsion."
+    },
+    {
+      "type": "paragraph",
+      "text": "Traditional toum is naturally vegan because its basic ingredients are garlic, salt, oil, and sometimes lemon juice and water; it does not require eggs or dairy products to achieve its creamy consistency. However, some contemporary recipes add egg whites to help stabilize the emulsion or make preparation easier. Other variations incorporate mayonnaise to produce a milder, creamier sauce. These additions distinguish such versions from the traditional egg-free preparation and mean that they are not necessarily vegan."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Garlic sauces:\nAioli – West Mediterranean sauce of garlic and oil\nAgliata – Italian garlic sauce and condiment\nMujdei – Romanian garlic and vegetable oil sauce\nSkordalia – Thick garlic sauce in Greek cuisine"
+    },
+    {
+      "type": "list",
+      "text": "List of Middle Eastern dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of dips"
+    },
+    {
+      "type": "list",
+      "text": "List of garlic dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of sauces"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Toum at the Wikibooks Cookbook subproject"
+    },
+    {
+      "type": "list",
+      "text": "Media related to Toum at Wikimedia Commons"
+    },
+    {
+      "type": "list",
+      "text": "The dictionary definition of toum at Wiktionary"
+    }
+  ],
+  "wikidataId": "Q1095315",
+  "enTitle": "Toum",
+  "entityDescription": "garlic sauce or dip common in the Levant"
+}

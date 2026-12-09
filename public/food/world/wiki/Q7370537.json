@@ -1,0 +1,70 @@
+{
+  "language": "zh",
+  "title": "约翰面包",
+  "revisionId": 96013708,
+  "revisionAt": "2026-12-07T09:57:52Z",
+  "url": "https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BF%B0%E9%9D%A2%E5%8C%85",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:07:21.172Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "约翰面包（马来语：Roti John）是一种地道的马六甲蛋饼，流行于马来西亚、文莱及新加坡。起源地：马六甲"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "约翰面包（马来语：Roti John）是一种地道的马六甲蛋饼，流行于马来西亚、文莱及新加坡。起源地：马六甲"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "配料"
+    },
+    {
+      "type": "paragraph",
+      "text": "约翰面包以碎肉（鸡肉或羊肉）、洋葱、蛋、辣酱配以长法包制成，但亦有配以薄饼的版本，或沙丁鱼取代碎肉的版本。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参见"
+    },
+    {
+      "type": "list",
+      "text": "马来西亚菜"
+    },
+    {
+      "type": "list",
+      "text": "恩潘纳达"
+    },
+    {
+      "type": "list",
+      "text": "咖喱角"
+    },
+    {
+      "type": "list",
+      "text": "咖喱饺"
+    },
+    {
+      "type": "list",
+      "text": "酥皮"
+    },
+    {
+      "type": "list",
+      "text": "康沃尔肉馅饼"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考文献"
+    }
+  ],
+  "wikidataId": "Q7370537",
+  "zhTitle": "约翰面包",
+  "enTitle": "Roti john",
+  "entityDescription": "Malay traditional sandwich, popular in Indonesia, Malaysia and Singapore"
+}

@@ -1,0 +1,27 @@
+{
+  "language": "zh",
+  "title": "南非咖哩麵包",
+  "revisionId": 64624695,
+  "revisionAt": "2021-03-05T05:50:37Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E9%9D%9E%E5%92%96%E5%93%A9%E9%BA%B5%E5%8C%85",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T12:55:04.840Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "南非咖喱面包（英语：Bunny chow）是一种流行于南非的食品，由中间挖空的面包加入咖喱制成。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "南非咖喱面包（英语：Bunny chow）是一种流行于南非的食品，由中间挖空的面包加入咖喱制成。"
+    }
+  ],
+  "wikidataId": "Q4997887",
+  "zhTitle": "南非咖哩麵包",
+  "enTitle": "Bunny chow",
+  "entityDescription": "South African dish consisting of a hollowed-out loaf of white bread filled with curry"
+}

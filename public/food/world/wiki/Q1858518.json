@@ -1,0 +1,32 @@
+{
+  "language": "zh",
+  "title": "羅比奧 (食品)",
+  "revisionId": 89934502,
+  "revisionAt": "2025-11-11T22:59:49Z",
+  "url": "https://zh.wikipedia.org/wiki/%E7%BE%85%E6%AF%94%E5%A5%A7_(%E9%A3%9F%E5%93%81)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:10:48.357Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "罗比奥（格鲁吉亚语：ლობიო）是一道传统乔治亚料理，其主要原料是各种豆类（经过煮或炖），以及香菜、核桃、大蒜和洋葱。罗比奥有多个种类，既可冷食也可热食。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "罗比奥（格鲁吉亚语：ლობიო）是一道传统乔治亚料理，其主要原料是各种豆类（经过煮或炖），以及香菜、核桃、大蒜和洋葱。罗比奥有多个种类，既可冷食也可热食。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q1858518",
+  "zhTitle": "羅比奧 (食品)",
+  "enTitle": "Lobio",
+  "entityDescription": "traditional Georgian stew"
+}

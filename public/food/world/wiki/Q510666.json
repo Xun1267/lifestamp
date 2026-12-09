@@ -1,0 +1,41 @@
+{
+  "language": "zh",
+  "title": "印尼炒飯",
+  "revisionId": 94881283,
+  "revisionAt": "2026-10-09T11:54:09Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%B0%BC%E7%82%92%E9%A3%AF",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:06:44.408Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "印尼炒饭（印尼语：Nasi Goreng）是东南亚的一种炒饭，流行于印尼、马来西亚及新加坡。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "印尼炒饭（印尼语：Nasi Goreng）是东南亚的一种炒饭，流行于印尼、马来西亚及新加坡。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "作法"
+    },
+    {
+      "type": "paragraph",
+      "text": "在白饭中加入甜酱油、罗望子、虾米等炒制而成，佐以多种配料，包括沙嗲串烧、黄瓜、印尼虾饼及煎鸡蛋。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q510666",
+  "zhTitle": "印尼炒飯",
+  "enTitle": "Nasi goreng",
+  "entityDescription": "Malay, Javanese and Chinese Southeast Asia fried rice"
+}

@@ -1,0 +1,78 @@
+{
+  "language": "en",
+  "title": "Raclette",
+  "revisionId": 1377296465,
+  "revisionAt": "2026-09-28T19:31:48Z",
+  "url": "https://en.wikipedia.org/wiki/Raclette",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:09:16.046Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Raclette (, French: [ʁaklɛt] ) is a dish of Swiss origin, also popular in other countries, based on heating cheese and scraping off the melted part, then typically served with boiled potatoes. Raclette is historically a dish originating from the canton of Valais in Switzerland. This cheese from Valais benefits from an AOP. Raclette cheese is also a Swiss-type cheese marketed specifically to be used for this dish."
+    },
+    {
+      "type": "paragraph",
+      "text": "Raclette is also served as street food, but often with bread instead of potatoes."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Raclette (, French: [ʁaklɛt] ) is a dish of Swiss origin, also popular in other countries, based on heating cheese and scraping off the melted part, then typically served with boiled potatoes. Raclette is historically a dish originating from the canton of Valais in Switzerland. This cheese from Valais benefits from an AOP. Raclette cheese is also a Swiss-type cheese marketed specifically to be used for this dish."
+    },
+    {
+      "type": "paragraph",
+      "text": "Raclette is also served as street food, but often with bread instead of potatoes."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "History"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dishes of melted cheese were mentioned in medieval texts from Swiss convents as early as 1291. Melted cheese was originally consumed by peasants in the mountainous Alpine regions of the cantons of Valais and Fribourg (Switzerland), and Savoie and Haute-Savoie (France). It was then known in the German-speaking part of Switzerland as Bratchäs or Bratkäse, \"roasted cheese\". Traditionally, cow herders carried cheese with them when they were moving cows to or from pastures up in the mountains. In the evening, the cheese would be placed next to a campfire for softening, then scraped onto bread. Melting raclette-type cheese in front of a fire is attested in Valais as early as 1574. Since 1875, the French term raclette is commonly used for this dish. At the 1909 Cantonal Exhibition of Sion, raclette was promoted as a national dish of Valais. Raclette eventually gained national (and international) popularity from the 1964 National Exhibition."
+    },
+    {
+      "type": "paragraph",
+      "text": "In Valais, raclette is typically served with potatoes, cornichons (fermented, pickled cucumbers), pickled onions, black tea, other warm beverages, or Fendant wine. A popular French option is to serve it with white wine, such as Savoy wine, but Riesling and pinot gris are also common. Traditionally, it is consumed with black tea, since a warm beverage is considered to aid digestion."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Dish"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raclette is a dish native to parts of Switzerland. The raclette cheese round is heated, either in front of a fire or by a special machine, then scraped onto diners' plates."
+    },
+    {
+      "type": "paragraph",
+      "text": "A modern way of serving raclette otherwise, known as raclonette, involves an electric table-top grill with small pans, known as coupelles, in which slices of raclette cheese are melted."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Culinary Heritage of Switzerland"
+    },
+    {
+      "type": "list",
+      "text": "Fondue, a different Swiss dish based on cheese melted in a pot"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q20748",
+  "enTitle": "Raclette",
+  "entityDescription": "A Swiss national dish"
+}

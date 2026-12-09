@@ -1,0 +1,32 @@
+{
+  "language": "zh",
+  "title": "糖蜜撻",
+  "revisionId": 80500477,
+  "revisionAt": "2024-01-15T05:18:50Z",
+  "url": "https://zh.wikipedia.org/wiki/%E7%B3%96%E8%9C%9C%E6%92%BB",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:07:50.701Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "糖蜜挞（Treacle tart），是一种用糖蜜制成的挞，源自英国。已知糖蜜挞的历史可以追溯至自19世纪后期英国作家Mary Jewry的食谱中。糖蜜挞这一食物曾出现在唐顿庄园的第3季第1集中。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "糖蜜挞（Treacle tart），是一种用糖蜜制成的挞，源自英国。已知糖蜜挞的历史可以追溯至自19世纪后期英国作家Mary Jewry的食谱中。糖蜜挞这一食物曾出现在唐顿庄园的第3季第1集中。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考文献"
+    }
+  ],
+  "wikidataId": "Q7836557",
+  "zhTitle": "糖蜜撻",
+  "enTitle": "Treacle tart",
+  "entityDescription": "British desert"
+}

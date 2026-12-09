@@ -1,0 +1,61 @@
+{
+  "language": "en",
+  "title": "Tinga (dish)",
+  "revisionId": 1389203303,
+  "revisionAt": "2026-12-02T09:10:46Z",
+  "url": "https://en.wikipedia.org/wiki/Tinga_(dish)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:13:15.049Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Tinga (Spanish: tinga de pollo) is a Mexican dish made with shredded chicken in a sauce made from tomatoes, chipotle chilis in adobo, and sliced onions. Some Mexican versions of tinga use beef instead of chicken. It is often served on a tostada and accompanied by a layer of refried beans. It can be topped with avocado slices, crumbled cheese, Mexican crema, and salsa. Traditionally, Tinga uses the breast or thigh of the chicken, however there are often times different parts of the chicken are used depending on the makeup of the dish."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Tinga (Spanish: tinga de pollo) is a Mexican dish made with shredded chicken in a sauce made from tomatoes, chipotle chilis in adobo, and sliced onions. Some Mexican versions of tinga use beef instead of chicken. It is often served on a tostada and accompanied by a layer of refried beans. It can be topped with avocado slices, crumbled cheese, Mexican crema, and salsa. Traditionally, Tinga uses the breast or thigh of the chicken, however there are often times different parts of the chicken are used depending on the makeup of the dish."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Origin"
+    },
+    {
+      "type": "paragraph",
+      "text": "Although tinga is consumed throughout central and southern Mexico today, it is presumed to have a Pueblan origin. The first known published recipe for tinga appears in the 1881 cookbook Pueblan Cooking (La cocinera poblana)."
+    },
+    {
+      "type": "paragraph",
+      "text": "In recent years this cuisine has been expanding across the borders and can be found in most Mexican restaurants. Determining the exact place \"tinga\" originated is difficult due to the lack of sufficient records and information about the dish."
+    },
+    {
+      "type": "paragraph",
+      "text": "In his Dictionary of Mexicanisms (1895), Francisco J. Santamaría defines \"tinga\" as a colloquial term to refer to something \"vulgar\" or \"disorderly\", though he does not give the etymology of the word."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of Mexican dishes"
+    },
+    {
+      "type": "list",
+      "text": "Pueblan cuisine"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q17090617",
+  "enTitle": "Tinga (dish)",
+  "entityDescription": "Mexican chicken dish"
+}

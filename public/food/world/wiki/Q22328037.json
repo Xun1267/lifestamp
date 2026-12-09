@@ -1,0 +1,75 @@
+{
+  "language": "en",
+  "title": "Nyama choma",
+  "revisionId": 1357825942,
+  "revisionAt": "2026-06-04T22:13:39Z",
+  "url": "https://en.wikipedia.org/wiki/Nyama_choma",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:12:50.968Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Nyama Choma is a specialty of grilled or barbecued goat meat or cattle meat. Roasted meat is very popular in Tanzania and Kenya, where it is considered the national dish. The expression nyama choma means \"barbecue meat\" in Kiswahili. Nyama choma gatherings are informal with people convening around an open fire for any special occasion and at any occasion with a grill. Thus it is a social custom in much of Eastern Africa."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Nyama Choma is a specialty of grilled or barbecued goat meat or cattle meat. Roasted meat is very popular in Tanzania and Kenya, where it is considered the national dish. The expression nyama choma means \"barbecue meat\" in Kiswahili. Nyama choma gatherings are informal with people convening around an open fire for any special occasion and at any occasion with a grill. Thus it is a social custom in much of Eastern Africa."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nyama choma traditions are very different from that of a barbecue, even if the method of food preparation is much similar.\nIn Kenya, goat meat is preferred, but beef is also used. Wood and charcoal is seen as the best method to cook the meat as compared to gas grills."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Consumption"
+    },
+    {
+      "type": "paragraph",
+      "text": "It is available in both roadside inns and larger restaurants. It is traditionally eaten with hands."
+    },
+    {
+      "type": "paragraph",
+      "text": "The side dishes are varied, but the most classic are salad kachumbari and ugali."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Notes and references"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Bibliography"
+    },
+    {
+      "type": "list",
+      "text": "Juliana Letara, James MacGregor et Ced Hesse, Estimating the Economic Significance of Pastoralism: The example of the « nyama choma » sector in Tanzania, International Institute for Environment and Development (IIED), Edinburgh, November 2006, 20 p. [lire en ligne]."
+    },
+    {
+      "type": "list",
+      "text": "Coco Wiseman, « Nyama choma (Kenyan grilled meat) », in African Cookbook: Coco Cooks Kenya, Springwood emedia ISBN 9781301841554."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Annexes"
+    },
+    {
+      "type": "list",
+      "text": "Braai"
+    }
+  ],
+  "wikidataId": "Q22328037",
+  "enTitle": "Nyama choma",
+  "entityDescription": "grilled goat meat"
+}

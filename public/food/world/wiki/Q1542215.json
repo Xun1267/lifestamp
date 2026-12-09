@@ -1,0 +1,133 @@
+{
+  "language": "en",
+  "title": "Pastitsio",
+  "revisionId": 1388639685,
+  "revisionAt": "2026-11-29T04:09:18Z",
+  "url": "https://en.wikipedia.org/wiki/Pastitsio",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:09:08.467Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Pastitsio (Greek: παστίτσιο, pastítsio) is a baked pasta dish with ground meat and béchamel sauce from the Ionian Islands in Greece. Variations of the dish are found in other countries near the Mediterranean."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Pastitsio (Greek: παστίτσιο, pastítsio) is a baked pasta dish with ground meat and béchamel sauce from the Ionian Islands in Greece. Variations of the dish are found in other countries near the Mediterranean."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Name and origin"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pastitsio takes its name from the Venetian pasticcio, a large family of baked savory pies that may be based on meat, fish, or pasta, with many documented recipes from the early 16th century, and continuing to modern times. Italian versions include a pastry crust; some include béchamel."
+    },
+    {
+      "type": "paragraph",
+      "text": "The word pasticcio is attested by the 16th century as \"any manner of pastie or pye\" and comes from the vulgar Latin word pastīcium derived from pasta, and means \"pie\", and has developed the figurative meanings of \"a mess\", \"a tough situation\", or a pastiche."
+    },
+    {
+      "type": "paragraph",
+      "text": "The name of an Italian version, lasagna, made with flat pasta, comes from Latin lasanum, \"cooking pot\"."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Greece"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nikolaos Tselementes, a French-trained Greek chef of the early 20th century, created the au gratin version with  béchamel. Tselementes' published version is now ubiquitous. It has a bottom layer of bucatini or other tubular pasta, with cheese or egg as a binder and a middle layer of ground beef (or a mix of ground beef and ground pork) with tomato sauce, cinnamon and cloves. The top layer is a béchamel or a Mornay sauce, with spices like nutmeg or allspice. Grated cheese is often sprinkled on top. Pastitsio is a common dish, and is often served as a main course, with a salad. Other versions, with fillings of pasta, liver, meat, eggs, and cheese (similar to most Italian pasticcio recipes), which were wrapped in pastry, are not found in modern Greek cuisine."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Egypt"
+    },
+    {
+      "type": "paragraph",
+      "text": "The Egyptian version is called مكرونة بالبشاميل macarona bil-bechamel in Egyptian Arabic, i.e. \"macaroni with béchamel\". The dish is typically made with penne or macaroni pasta, a minced-meat sauce with tomato and onion, and a white sauce often enriched with Rumi cheese. Egg or cheese (cheddar and mozzarella) may also be baked on top. The dish was introduced to Egypt by Greek and Italian immigrants in the 19th century."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Malta"
+    },
+    {
+      "type": "paragraph",
+      "text": "In Malta, timpana (the name probably derived from timballo) is made by tossing parboiled macaroni in a tomato sauce containing a small amount of minced beef or corned beef, bound with a mixture of raw egg and grated cheese. Hard-boiled eggs are sometimes added. The macaroni is then enclosed in a pastry case or lid before being baked. A similar dish without the pastry casing is imqarrun."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Moussaka"
+    },
+    {
+      "type": "list",
+      "text": "Lasagna"
+    },
+    {
+      "type": "list",
+      "text": "Pastelón"
+    },
+    {
+      "type": "list",
+      "text": "Timballo"
+    },
+    {
+      "type": "list",
+      "text": "Chili mac"
+    },
+    {
+      "type": "list",
+      "text": "Achma"
+    },
+    {
+      "type": "list",
+      "text": "List of casserole dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of pasta dishes"
+    },
+    {
+      "type": "list",
+      "text": "Elder Pastitsios"
+    },
+    {
+      "type": "list",
+      "text": "Su böreği"
+    },
+    {
+      "type": "list",
+      "text": "Etli makarna"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Sources"
+    },
+    {
+      "type": "list",
+      "text": "Babiniotis, Georgios (2005). Λεξικό της Νέας Ελληνικής Γλώσσας. Athens: Κέντρο Λεξικολογίας."
+    }
+  ],
+  "wikidataId": "Q1542215",
+  "enTitle": "Pastitsio",
+  "entityDescription": "Greek baked pasta dish"
+}

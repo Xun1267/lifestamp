@@ -1,0 +1,27 @@
+{
+  "language": "zh",
+  "title": "伊朗碎肉烤串",
+  "revisionId": 89916012,
+  "revisionAt": "2025-11-11T04:27:16Z",
+  "url": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E6%9C%97%E7%A2%8E%E8%82%89%E7%83%A4%E4%B8%B2",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T12:54:59.042Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "伊朗碎肉烤串（波斯语：کباب کوبیده）是一种伊朗式的烤肉串，用绞碎的牛肉或羊肉制成，用盐、大蒜、黑胡椒、香芹粉等调味，一般和番茄或洋葱一起食用。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "伊朗碎肉烤串（波斯语：کباب کوبیده）是一种伊朗式的烤肉串，用绞碎的牛肉或羊肉制成，用盐、大蒜、黑胡椒、香芹粉等调味，一般和番茄或洋葱一起食用。"
+    }
+  ],
+  "wikidataId": "Q8215673",
+  "zhTitle": "伊朗碎肉烤串",
+  "enTitle": "Kabab koobideh",
+  "entityDescription": "Persian cuisine"
+}

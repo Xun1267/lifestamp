@@ -1,0 +1,37 @@
+{
+  "language": "zh",
+  "title": "邋遢喬",
+  "revisionId": 88659974,
+  "revisionAt": "2025-08-09T19:35:52Z",
+  "url": "https://zh.wikipedia.org/wiki/%E9%82%8B%E9%81%A2%E5%96%AC",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:07:31.136Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "邋塌乔 （sloppy joe）是一种美国的传统快餐，以其味道丰富和松散的口感而闻名。通常情况下，这款三明治会很肉汁且食用时比较滑腻，因此得名“Sloppy Joe”。制作使用 碎牛肉、洋葱、番茄酱或番茄酱、伍斯特酱和其他调味料组成的肉末，并放在汉堡面包上。 关于三明治的起源有不同的记录所以存在一些争议。 其中一种流行的观点是它起源于美国的多个地区。一些人认为这款三明治可能源自于俄亥俄州，而其他人则认为来自路易斯安那州或俄克拉荷马州。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "邋塌乔 （sloppy joe）是一种美国的传统快餐，以其味道丰富和松散的口感而闻名。通常情况下，这款三明治会很肉汁且食用时比较滑腻，因此得名“Sloppy Joe”。制作使用 碎牛肉、洋葱、番茄酱或番茄酱、伍斯特酱和其他调味料组成的肉末，并放在汉堡面包上。 关于三明治的起源有不同的记录所以存在一些争议。 其中一种流行的观点是它起源于美国的多个地区。一些人认为这款三明治可能源自于俄亥俄州，而其他人则认为来自路易斯安那州或俄克拉荷马州。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "历史"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q2095632",
+  "zhTitle": "邋遢喬",
+  "enTitle": "Sloppy joe",
+  "entityDescription": "Variety of sandwich made with ground meat"
+}

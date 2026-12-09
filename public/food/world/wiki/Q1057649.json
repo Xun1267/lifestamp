@@ -1,0 +1,41 @@
+{
+  "language": "zh",
+  "title": "唐杜里雞",
+  "revisionId": 94882235,
+  "revisionAt": "2026-10-09T12:39:26Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%94%90%E6%9D%9C%E9%87%8C%E9%9B%9E",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:07:45.130Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "唐杜里鸡（旁遮普语：ਤੰਦੂਰੀ ਚਿਕਨ/ਤੰਦੂਰੀ ਮੁਰਗਾ，罗马化：taṃdūrī cikana/taṃdūrī muragā；英文：tandoori chicken），意译为土炉烤鸡，中文又常称为唐多里鸡、天多利鸡，俗称印度烤鸡，是一种流行于南亚地区的烤鸡，使用香料及酸奶把鸡腌成红色，再放进馕坑（Tandoor）的泥窑内烤制而成。起源于印度西北部的旁遮普邦，于1920年代由当地一名厨师Kundana Lāla Guzarāla发明。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "唐杜里鸡（旁遮普语：ਤੰਦੂਰੀ ਚਿਕਨ/ਤੰਦੂਰੀ ਮੁਰਗਾ，罗马化：taṃdūrī cikana/taṃdūrī muragā；英文：tandoori chicken），意译为土炉烤鸡，中文又常称为唐多里鸡、天多利鸡，俗称印度烤鸡，是一种流行于南亚地区的烤鸡，使用香料及酸奶把鸡腌成红色，再放进馕坑（Tandoor）的泥窑内烤制而成。起源于印度西北部的旁遮普邦，于1920年代由当地一名厨师Kundana Lāla Guzarāla发明。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部连接"
+    },
+    {
+      "type": "list",
+      "text": "Tandoori Chicken 印度烤鸡，《头条日报》，2009年3月12日"
+    }
+  ],
+  "wikidataId": "Q1057649",
+  "zhTitle": "唐杜里雞",
+  "enTitle": "Tandoori chicken",
+  "entityDescription": "Indian subcontinent chicken dish"
+}

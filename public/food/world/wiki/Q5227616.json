@@ -1,0 +1,61 @@
+{
+  "language": "en",
+  "title": "Date square",
+  "revisionId": 1386800562,
+  "revisionAt": "2026-11-20T17:58:05Z",
+  "url": "https://en.wikipedia.org/wiki/Date_square",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:08:35.105Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "A date square is a Canadian dessert or bar cookie made of cooked dates with an oatmeal crumb topping. In the western provinces it is known as matrimonial cake. In Eastern Canada, it can also be known as date crumbles. It is often found in coffee shops as a sweet snack food. Sometimes nuts are added to the base layer or crumb topping, or other alterations. There can also be candied peel added to the date stuffing for a contrasting texture."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "A date square is a Canadian dessert or bar cookie made of cooked dates with an oatmeal crumb topping. In the western provinces it is known as matrimonial cake. In Eastern Canada, it can also be known as date crumbles. It is often found in coffee shops as a sweet snack food. Sometimes nuts are added to the base layer or crumb topping, or other alterations. There can also be candied peel added to the date stuffing for a contrasting texture."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "History"
+    },
+    {
+      "type": "paragraph",
+      "text": "The date square is known as a traditional dish of Newfoundland."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of desserts"
+    },
+    {
+      "type": "list",
+      "text": "Canadian cuisine"
+    },
+    {
+      "type": "list",
+      "text": "List of cakes"
+    },
+    {
+      "type": "list",
+      "text": "Food portal"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q5227616",
+  "enTitle": "Date square",
+  "entityDescription": "Canadian date cookie"
+}

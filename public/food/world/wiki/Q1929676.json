@@ -1,0 +1,32 @@
+{
+  "language": "zh",
+  "title": "巴西炖菜",
+  "revisionId": 95358200,
+  "revisionAt": "2026-11-01T03:52:59Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E8%A5%BF%E7%82%96%E8%8F%9C",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:10:24.603Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "巴西炖菜是一种巴西菜，也是一种海鲜炖菜。巴西炖菜通常以虾或鱼为主要食材，以番茄、洋葱、蒜、青柠和芫荽为底料。根据地区差异，巴西一些地方还会加入胭脂树红、棕榈油和椰浆。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "巴西炖菜是一种巴西菜，也是一种海鲜炖菜。巴西炖菜通常以虾或鱼为主要食材，以番茄、洋葱、蒜、青柠和芫荽为底料。根据地区差异，巴西一些地方还会加入胭脂树红、棕榈油和椰浆。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考文献"
+    }
+  ],
+  "wikidataId": "Q1929676",
+  "zhTitle": "巴西炖菜",
+  "enTitle": "Moqueca",
+  "entityDescription": "Brazilian dish"
+}

@@ -1,0 +1,73 @@
+{
+  "language": "en",
+  "title": "Bouneschlupp",
+  "revisionId": 1375287301,
+  "revisionAt": "2026-09-16T23:07:58Z",
+  "url": "https://en.wikipedia.org/wiki/Bouneschlupp",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T12:55:25.070Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Bouneschlupp is a traditional Luxembourgish green bean soup with potatoes, bacon, and onions."
+    },
+    {
+      "type": "paragraph",
+      "text": "Although Bouneschlupp is considered a Luxembourgish national dish, it can also be found in Saarland (Germany), Gaume, Arelerland (Belgium), and Lorraine (France)."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Bouneschlupp is a traditional Luxembourgish green bean soup with potatoes, bacon, and onions."
+    },
+    {
+      "type": "paragraph",
+      "text": "Although Bouneschlupp is considered a Luxembourgish national dish, it can also be found in Saarland (Germany), Gaume, Arelerland (Belgium), and Lorraine (France)."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Cuisine of Luxembourg"
+    },
+    {
+      "type": "list",
+      "text": "List of bean soups"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Recipe 1 for Bouneschlupp (in English)"
+    },
+    {
+      "type": "list",
+      "text": "Recipe 2 for Bouneschlupp (in French)"
+    },
+    {
+      "type": "list",
+      "text": "Recipe 3 for Bouneschlupp Archived 2015-07-03 at the Wayback Machine (in French)"
+    },
+    {
+      "type": "list",
+      "text": "Recipe 4 for Bouneschlupp (in German)"
+    }
+  ],
+  "wikidataId": "Q2922200",
+  "enTitle": "Bouneschlupp",
+  "entityDescription": "European bean soup"
+}

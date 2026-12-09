@@ -1,0 +1,48 @@
+{
+  "language": "en",
+  "title": "Passatelli",
+  "revisionId": 1301978901,
+  "revisionAt": "2025-07-22T18:52:52Z",
+  "url": "https://en.wikipedia.org/wiki/Passatelli",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:13:49.929Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Passatelli are a pasta formed of bread crumbs, eggs, grated Parmesan cheese, and in some regions lemon, and nutmeg; it is typically cooked in chicken broth. Typically, it is found mainly in Romagna, Pesaro and Urbino province (northern Marche), Ancona province (central Marche) and other regions of Italy, such as Umbria."
+    },
+    {
+      "type": "paragraph",
+      "text": "Passatelli is made by passing the dough through a potato ricer, often into a boiling broth."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Passatelli are a pasta formed of bread crumbs, eggs, grated Parmesan cheese, and in some regions lemon, and nutmeg; it is typically cooked in chicken broth. Typically, it is found mainly in Romagna, Pesaro and Urbino province (northern Marche), Ancona province (central Marche) and other regions of Italy, such as Umbria."
+    },
+    {
+      "type": "paragraph",
+      "text": "Passatelli is made by passing the dough through a potato ricer, often into a boiling broth."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of pasta"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q1136702",
+  "enTitle": "Passatelli",
+  "entityDescription": "typical pasta from Romagna"
+}

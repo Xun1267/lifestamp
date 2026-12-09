@@ -1,0 +1,99 @@
+{
+  "language": "en",
+  "title": "Standing rib roast",
+  "revisionId": 1384133518,
+  "revisionAt": "2026-11-06T19:42:38Z",
+  "url": "https://en.wikipedia.org/wiki/Standing_rib_roast",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:09:12.895Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "A standing rib roast, also known as prime rib, is a cut of beef from the primal rib, one of the primal cuts of beef. While the entire primal rib section comprises ribs six through 12, a standing rib roast may contain anywhere from two to seven ribs."
+    },
+    {
+      "type": "paragraph",
+      "text": "It is most often roasted \"standing\" on the rib bones so that the meat does not touch the pan. An alternative cut removes the top end of the ribs for easier carving."
+    },
+    {
+      "type": "paragraph",
+      "text": "Rib-eye steaks are cut from a standing rib, boned with most of the fat and lesser muscles removed."
+    },
+    {
+      "type": "paragraph",
+      "text": "While the cut is often referred to as \"prime rib\", the USDA does not require the cut to be derived from USDA Prime grade beef."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "A standing rib roast, also known as prime rib, is a cut of beef from the primal rib, one of the primal cuts of beef. While the entire primal rib section comprises ribs six through 12, a standing rib roast may contain anywhere from two to seven ribs."
+    },
+    {
+      "type": "paragraph",
+      "text": "It is most often roasted \"standing\" on the rib bones so that the meat does not touch the pan. An alternative cut removes the top end of the ribs for easier carving."
+    },
+    {
+      "type": "paragraph",
+      "text": "Rib-eye steaks are cut from a standing rib, boned with most of the fat and lesser muscles removed."
+    },
+    {
+      "type": "paragraph",
+      "text": "While the cut is often referred to as \"prime rib\", the USDA does not require the cut to be derived from USDA Prime grade beef."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Characteristics"
+    },
+    {
+      "type": "paragraph",
+      "text": "A slice of standing rib roast will include portions of the so-called \"eye\" of the rib, as well as the outer, fat-marbled muscle (spinalis dorsi) known as the \"cap.\" The traditional preparation for a standing rib roast is to rub the outside of the roast with salt and seasonings and slow-roast with dry heat. It also may be grilled or cooked sous vide."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Gallery"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of steak dishes"
+    },
+    {
+      "type": "list",
+      "text": "British and American cuts of beef"
+    },
+    {
+      "type": "list",
+      "text": "Food portal"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "The Meat Buyer's Guide, North American Meat Processors Association."
+    },
+    {
+      "type": "list",
+      "text": "Cooking For Engineers: Prime Rib"
+    }
+  ],
+  "wikidataId": "Q749499",
+  "enTitle": "Standing rib roast",
+  "entityDescription": "steak"
+}

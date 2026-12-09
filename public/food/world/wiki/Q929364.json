@@ -1,0 +1,32 @@
+{
+  "language": "zh",
+  "title": "達八",
+  "revisionId": 82193807,
+  "revisionAt": "2024-04-08T03:20:57Z",
+  "url": "https://zh.wikipedia.org/wiki/%E9%81%94%E5%85%AB",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:11:14.857Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "达八（尼泊尔语：दालभात dālbhāt，英语：Dal Bhat），是尼泊尔的一种传统食品。它包含豆汤（dāl）、米饭（bhāt）、咖喱马铃薯、炒挂菜等饭菜，类似套餐。人们多用手直接抓食。它是大多数尼泊尔人的主食之一，被誉为尼泊尔的国民美食。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "达八（尼泊尔语：दालभात dālbhāt，英语：Dal Bhat），是尼泊尔的一种传统食品。它包含豆汤（dāl）、米饭（bhāt）、咖喱马铃薯、炒挂菜等饭菜，类似套餐。人们多用手直接抓食。它是大多数尼泊尔人的主食之一，被誉为尼泊尔的国民美食。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "脚注"
+    }
+  ],
+  "wikidataId": "Q929364",
+  "zhTitle": "達八",
+  "enTitle": "Dal bhat",
+  "entityDescription": "Lentil and rice dish"
+}

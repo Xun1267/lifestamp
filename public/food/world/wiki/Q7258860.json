@@ -1,0 +1,74 @@
+{
+  "language": "en",
+  "title": "Puff-puff",
+  "revisionId": 1389866886,
+  "revisionAt": "2026-12-06T04:45:14Z",
+  "url": "https://en.wikipedia.org/wiki/Puff-puff",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:09:13.659Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Puff-puff is a traditional snack made of fried dough and eaten across West and Central Africa. The name \"puff-puff\" is from Nigeria; as listed below, many other names and varieties of the pastry exist."
+    },
+    {
+      "type": "paragraph",
+      "text": "Puff-puffs are generally made of dough containing flour, yeast, sugar, butter, salt, water and eggs (which are optional), and deep-fried in vegetable oil to a golden-brown color. Baking powder can be used as a replacement for yeast, but yeast is a better option. After frying, puff-puffs can be rolled in sugar. Like the French beignet and the Italian zeppole, puff-puffs can be rolled in any spice or flavoring such as cinnamon, vanilla and nutmeg. They may be served with a fruit dip of strawberry or raspberry."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Puff-puff is a traditional snack made of fried dough and eaten across West and Central Africa. The name \"puff-puff\" is from Nigeria; as listed below, many other names and varieties of the pastry exist."
+    },
+    {
+      "type": "paragraph",
+      "text": "Puff-puffs are generally made of dough containing flour, yeast, sugar, butter, salt, water and eggs (which are optional), and deep-fried in vegetable oil to a golden-brown color. Baking powder can be used as a replacement for yeast, but yeast is a better option. After frying, puff-puffs can be rolled in sugar. Like the French beignet and the Italian zeppole, puff-puffs can be rolled in any spice or flavoring such as cinnamon, vanilla and nutmeg. They may be served with a fruit dip of strawberry or raspberry."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Varieties and other names"
+    },
+    {
+      "type": "paragraph",
+      "text": "In Francophone West Africa it is known as gato in Guinea and Mali (from the French gateau) and beignet in Senegal and Cameroon, as well as in The Gambia. A common Senegalese variety uses millet flour rather than wheat. Cameroonians accompany beignets with beans."
+    },
+    {
+      "type": "paragraph",
+      "text": "Other names for the dish include buffloaf (or bofrot) in Ghana, botokoin in Togo, bofloto in the Ivory Coast, mikate in Congo, micate or bolinho in Angola, fungasa in Chad, legemat in Sudan, kala in Liberia, and vetkoek, amagwinya, or magwinya in South Africa, Botswana and Zimbabwe, and burmasa in Burkina Faso. The prominence of this dish stretches even to the southern and eastern edges of Africa, where it is mostly known as mandazi."
+    },
+    {
+      "type": "paragraph",
+      "text": "A similar dish can be found in Tonga and Samoa, where it is known as keke‘isite or panikeke (literally, yeast cake). The recipe is almost identical to that of puff-puff; however, it is sometimes fried in shortening or drippings instead of vegetable oil."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Further reading"
+    },
+    {
+      "type": "list",
+      "text": "Akubor, Peter (April 2004). \"Protein contents, physical and sensory properties of African snack foods (cake, chin-chin and puff-puff) prepared from cowpea-wheat flour blends\". International Journal of Food Science & Technology. 39 (4): 419. doi:10.1111/j.1365-2621.2004.00771.x."
+    },
+    {
+      "type": "list",
+      "text": "Patent, Greg. A Baker's Odyssey: Celebrating Time-Honored Recipes from America's Rich Immigrant Heritage."
+    }
+  ],
+  "wikidataId": "Q7258860",
+  "enTitle": "Puff-puff",
+  "entityDescription": "deep-fried sweet dough, significant to West Africa, especially Nigeria"
+}

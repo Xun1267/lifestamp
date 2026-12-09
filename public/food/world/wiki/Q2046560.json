@@ -1,0 +1,32 @@
+{
+  "language": "zh",
+  "title": "蘸醬",
+  "revisionId": 95423355,
+  "revisionAt": "2026-11-06T01:19:29Z",
+  "url": "https://zh.wikipedia.org/wiki/%E8%98%B8%E9%86%AC",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:05:25.887Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "蘸酱（英语：Dipping sauce）是食物的调味品，常用在手指食物和开胃菜中。人们使用各种形式的蘸酱历史已经超过数千年。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "蘸酱（英语：Dipping sauce）是食物的调味品，常用在手指食物和开胃菜中。人们使用各种形式的蘸酱历史已经超过数千年。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q2046560",
+  "zhTitle": "蘸醬",
+  "enTitle": "Dipping sauce",
+  "entityDescription": "type of condiment"
+}

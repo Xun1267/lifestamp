@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "title": "Qurutob",
+  "revisionId": 1384275666,
+  "revisionAt": "2026-11-07T13:13:58Z",
+  "url": "https://en.wikipedia.org/wiki/Qurutob",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:14:09.311Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Qurutob (Tajik: қурутоб) is a dish of Tajik cuisine. Sometimes described as a \"bread salad\", it is created using qurut, dried balls of cheese, which are soaked in water; the resulting liquid, salty in flavor, is used as the base of the dish. Strips of fatir, a type of flatbread, are then placed on top. The mixture is served on large plates, and is usually topped with a variety of vegetables, such as onions, cucumbers, tomatoes, or herbs; meat or chili peppers are also sometimes seen as garnishes. Qurutob is a shared dish, meant to be eaten with the hands."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Qurutob (Tajik: қурутоб) is a dish of Tajik cuisine. Sometimes described as a \"bread salad\", it is created using qurut, dried balls of cheese, which are soaked in water; the resulting liquid, salty in flavor, is used as the base of the dish. Strips of fatir, a type of flatbread, are then placed on top. The mixture is served on large plates, and is usually topped with a variety of vegetables, such as onions, cucumbers, tomatoes, or herbs; meat or chili peppers are also sometimes seen as garnishes. Qurutob is a shared dish, meant to be eaten with the hands."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "paragraph",
+      "text": "QURUTOB. - КУРУТОБИ ХОНАБАДУШОН. Globe Edit. 2025. (In Tajik. Resume: In English and Russian). - 77 pp.\nhttps://www.academia.edu/129004846/QURUTOB_%D0%9A%D0%A3%D0%A0%D0%A3%D0%A2%D0%9E%D0%91%D0%98_%D0%A5%D0%9E%D0%9D%D0%90%D0%91%D0%90%D0%94%D0%A3%D0%A8%D0%9E%D0%9D_Globe_Edit_2025_In_Tajik_Resume_In_English_and_Russian_77_pp"
+    }
+  ],
+  "wikidataId": "Q13202368",
+  "enTitle": "Qurutob",
+  "entityDescription": "dish of Tajik cuisine"
+}

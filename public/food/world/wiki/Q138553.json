@@ -1,0 +1,32 @@
+{
+  "language": "zh",
+  "title": "啤酒烤牛肉",
+  "revisionId": 94575965,
+  "revisionAt": "2026-09-26T04:44:15Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%95%A4%E9%85%92%E7%83%A4%E7%89%9B%E8%82%89",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T12:45:30.221Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "啤酒烤肉（carbonnades）是一道比利时的传统菜肴。做法是将牛肉在啤酒中煮过之后淋上带有甜味的酱汁和香料。啤酒烤肉经常和炸薯条一起食用。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "啤酒烤肉（carbonnades）是一道比利时的传统菜肴。做法是将牛肉在啤酒中煮过之后淋上带有甜味的酱汁和香料。啤酒烤肉经常和炸薯条一起食用。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q138553",
+  "zhTitle": "啤酒烤牛肉",
+  "enTitle": "Flemish stew",
+  "entityDescription": "traditional sweet-sour beef and onion stew made with beer"
+}

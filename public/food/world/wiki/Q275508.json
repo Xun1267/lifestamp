@@ -1,0 +1,148 @@
+{
+  "language": "zh",
+  "title": "凱撒沙拉",
+  "revisionId": 90460367,
+  "revisionAt": "2025-12-03T18:17:02Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%87%B1%E6%92%92%E6%B2%99%E6%8B%89",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:05:28.520Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "凯撒沙拉是一道沙拉。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "凯撒沙拉是一道沙拉。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "历史"
+    },
+    {
+      "type": "paragraph",
+      "text": "凯撒·卡狄尼在1924年发明了凯撒沙拉。卡狄尼是个墨西哥蒂华纳（Tijuana）的意式餐馆老板兼主厨，他住在圣迭戈，但为了避开禁酒令（Prohibition）而在蒂华纳工作。关于沙拉发明的故事有许多种版本，最常见的说法是，在有次七月四日那天，餐厅耗尽了厨房内所有的东西，因此卡狄尼用他仅剩的食材，并以他的天赋异禀，制作出了凯撒沙拉。另一个说法是说，沙拉是为了一群好莱坞明星在周末派对后所制作出的。在现今的墨西哥蒂华纳，凯撒饭店（Hotel Caesar）已经不再经营餐馆，但重新装修的饭店旁边的酒吧与餐馆近来也按照传统开始提供凯撒沙拉（2007年1月10日）。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "食谱"
+    },
+    {
+      "type": "paragraph",
+      "text": "一份凯撒沙拉通常由下列食材料理制作："
+    },
+    {
+      "type": "list",
+      "text": "长叶莴苣（romaine lettuce）"
+    },
+    {
+      "type": "list",
+      "text": "焗面包粒"
+    },
+    {
+      "type": "list",
+      "text": "柠檬汁"
+    },
+    {
+      "type": "list",
+      "text": "刚压扁的蒜头"
+    },
+    {
+      "type": "list",
+      "text": "芥末，粉状或膏状"
+    },
+    {
+      "type": "list",
+      "text": "橄榄油"
+    },
+    {
+      "type": "list",
+      "text": "磨碎的帕尔马森奶酪（Parmesan cheese）"
+    },
+    {
+      "type": "list",
+      "text": "生的、半熟或滚熟的蛋黄"
+    },
+    {
+      "type": "list",
+      "text": "磨碎的黑胡椒"
+    },
+    {
+      "type": "list",
+      "text": "辣酱油"
+    },
+    {
+      "type": "paragraph",
+      "text": "在《来自茱莉亚·蔡尔德的厨房》（From Julia Child's Kitchen）这本书中，茱莉亚·蔡尔德叙述了在1924年当她还小时，在卡狄尼餐厅吃到凯撒沙拉的经验。几年后，为了重现原版的食谱，她找到了卡狄尼的女儿，罗莎·卡狄尼（Rosa Cardini）。罗莎·卡狄尼的食谱与下列连结的那些食谱所有不同。特别的是，莴苣是盖满整盘的，因为茎叶的关系会看起来鼓鼓的，而且得用手拿着吃，沙拉顶多加上白煮蛋，但不会有鳀鱼。与多数人认知不同的是，原本的凯撒沙拉食谱并没有包含鳀鱼，淡淡的鳀鱼味是来自辣酱油的关系，卡狄尼事实上不喜欢在他的沙拉中加入鳀鱼，但有些现今的食谱上都包含了鳀鱼切片或是鳀鱼酱的材料。"
+    },
+    {
+      "type": "paragraph",
+      "text": "有些食谱包含了多种食材，如芥末调味料、鳄梨、蕃茄、烟肉碎片、大蒜丁香，或鳀鱼。许多餐厅提供更有料的沙拉，像是洒满烤鸡肉、烤三文鱼或烤虾的凯撒沙拉。今日，在许多意式餐厅和一些墨西哥餐馆都会提供凯撒沙拉，有些墨西哥餐馆可能偶尔会将面包丁换成玉米饼条（tortilla），或是用Cotija奶酪来替代巴马奶酪（味道相似）。"
+    },
+    {
+      "type": "paragraph",
+      "text": "卡狄尼家族早期将原版的食谱申请注册，而且瓶装的卡狄尼凯撒沙拉酱仍然可以买得到，但没有鳀鱼。其他瓶装的形式现在也有在贩售，包括Morgan's和Newman's Own。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "生蛋和沙门氏菌"
+    },
+    {
+      "type": "paragraph",
+      "text": "许多人担心凯撒沙拉酱的卫生安全，因为其中的食材：生蛋，其常被发现有感染沙门氏菌的危险，这跟许多类似的调味酱如蛋黄酱也有一样的顾虑，虽然在大多数的情况下，酸性的pH值认为足以杀死细菌。然而，一些后来版本的食谱讲求使用半熟蛋或低温杀菌的蛋，但即使餐厅制作的凯撒沙拉换成切片、煮熟的蛋，仍无法避免偶尔发生的沙门氏菌感染。今日，许多食谱省去了蛋，并调理成凯撒油醋（vinaigrette），酸奶也可以用来替代蛋并保有奶油状的质感。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "延伸阅读"
+    },
+    {
+      "type": "list",
+      "text": "食物命名列表"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部链接"
+    },
+    {
+      "type": "list",
+      "text": "How to make a Caesar Salad（页面存档备份，存于互联网档案馆） - Youtube video \"How to make a Caesar Salad\" at the original Hotel Caesar in Tijuana, B.C., Mexico."
+    },
+    {
+      "type": "list",
+      "text": "Salad (Caesar)（页面存档备份，存于互联网档案馆） - A classic recipe, also notable in making use of the phrase \". . . à la Pete Townshend (without all the booze and deafness, of course).\""
+    },
+    {
+      "type": "list",
+      "text": "Alton Brown's version - Alton Brown (of the cooking show Good Eats) provides this recipe that attempts to be true to the original."
+    },
+    {
+      "type": "list",
+      "text": "Ensalada César at the Baja California tourism site (in Spanish)."
+    },
+    {
+      "type": "list",
+      "text": "History of Salads（页面存档备份，存于互联网档案馆）."
+    },
+    {
+      "type": "list",
+      "text": "名菜故事：凯撒沙拉的由来-"
+    },
+    {
+      "type": "list",
+      "text": "History of the Caesar Salad （页面存档备份，存于互联网档案馆）"
+    }
+  ],
+  "wikidataId": "Q275508",
+  "zhTitle": "凱撒沙拉",
+  "enTitle": "Caesar salad",
+  "entityDescription": "salad of romaine lettuce and croutons"
+}

@@ -1,0 +1,69 @@
+{
+  "language": "en",
+  "title": "Silpancho",
+  "revisionId": 1381017300,
+  "revisionAt": "2026-10-19T13:33:42Z",
+  "url": "https://en.wikipedia.org/wiki/Silpancho",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T12:47:46.004Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Silpancho (original Quechua word: Sillp'anchu) is a popular Bolivian food from the city of Cochabamba. When prepared properly, this tends to be a large and fulfilling meal with a diversity of carbohydrates and fats. It consists of a base layer of rice, usually white, followed by a layer of boiled and sliced potatoes. Next, a thin layer of breaded, pounded meat is followed by a layer of chopped tomato. In addition, onion, beet and parsley are mixed together and topped with either one or two fried eggs."
+    },
+    {
+      "type": "paragraph",
+      "text": "Variants including dicing and cooking the meat over the rice cooked instead of remaining in steak form. Another variant is to place pico de gallo on top of the eggs instead of parsley, onion and beets. Another variant marinates the meat using ingredients including soy sauce."
+    },
+    {
+      "type": "paragraph",
+      "text": "Silpancho can be found in a type of sandwich called \"Trancapecho\", containing all the ingredients (even rice)."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Silpancho (original Quechua word: Sillp'anchu) is a popular Bolivian food from the city of Cochabamba. When prepared properly, this tends to be a large and fulfilling meal with a diversity of carbohydrates and fats. It consists of a base layer of rice, usually white, followed by a layer of boiled and sliced potatoes. Next, a thin layer of breaded, pounded meat is followed by a layer of chopped tomato. In addition, onion, beet and parsley are mixed together and topped with either one or two fried eggs."
+    },
+    {
+      "type": "paragraph",
+      "text": "Variants including dicing and cooking the meat over the rice cooked instead of remaining in steak form. Another variant is to place pico de gallo on top of the eggs instead of parsley, onion and beets. Another variant marinates the meat using ingredients including soy sauce."
+    },
+    {
+      "type": "paragraph",
+      "text": "Silpancho can be found in a type of sandwich called \"Trancapecho\", containing all the ingredients (even rice)."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Milanesa"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "\"What is Silpancho?\". Retrieved 3 March 2013."
+    },
+    {
+      "type": "list",
+      "text": "\"How to Make Bolivian Silpancho\". Retrieved 3 March 2013."
+    }
+  ],
+  "wikidataId": "Q3131529",
+  "enTitle": "Silpancho",
+  "entityDescription": "Bolivian dish"
+}

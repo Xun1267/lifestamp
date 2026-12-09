@@ -1,0 +1,61 @@
+{
+  "language": "en",
+  "title": "Torta Tre Monti",
+  "revisionId": 1355732504,
+  "revisionAt": "2026-05-23T16:10:27Z",
+  "url": "https://en.wikipedia.org/wiki/Torta_Tre_Monti",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:13:51.538Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Torta Tre Monti (lit. 'Three Mountains Cake') is a traditional Sammarinese cake made of layers of thin waffled wafers adhered together by chocolate or hazelnut crème. The final product is covered in chocolate fondant. It is similar to other layered desserts common to San Marino, this one being representative of the Three Towers of San Marino."
+    },
+    {
+      "type": "paragraph",
+      "text": "In San Marino, the torta has been commercially produced by La Serenissima since 1942. The bakery markets both a full-size cake and snack-size version, in addition to a variation that includes coffee."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Torta Tre Monti (lit. 'Three Mountains Cake') is a traditional Sammarinese cake made of layers of thin waffled wafers adhered together by chocolate or hazelnut crème. The final product is covered in chocolate fondant. It is similar to other layered desserts common to San Marino, this one being representative of the Three Towers of San Marino."
+    },
+    {
+      "type": "paragraph",
+      "text": "In San Marino, the torta has been commercially produced by La Serenissima since 1942. The bakery markets both a full-size cake and snack-size version, in addition to a variation that includes coffee."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of cakes"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "La Serenissima home page"
+    },
+    {
+      "type": "list",
+      "text": "Production  process video"
+    }
+  ],
+  "wikidataId": "Q3995799",
+  "enTitle": "Torta Tre Monti",
+  "entityDescription": "Traditional Sammarinese cake"
+}

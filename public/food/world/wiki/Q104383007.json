@@ -1,0 +1,32 @@
+{
+  "language": "zh",
+  "title": "糖醋",
+  "revisionId": 91630138,
+  "revisionAt": "2026-02-22T12:41:48Z",
+  "url": "https://zh.wikipedia.org/wiki/%E7%B3%96%E9%86%8B",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:07:40.693Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "糖醋是中国菜里面的一种烧法，涉及多种风格的酱汁、菜肴和烹饪方法，基本上就是醋和糖的混合物，也可根据需要加入其他调味料以调节色泽及味道。自唐朝以来，中国、东亚、东南亚的菜肴都有引入糖醋，从中世纪英格兰饮食也出现糖醋。 欧洲和美洲也有糖醋。糖醋菜肴在中国有着悠久的历史。唐代的《烧尾宴食单》里面就有提到糖醋菜肴。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "糖醋是中国菜里面的一种烧法，涉及多种风格的酱汁、菜肴和烹饪方法，基本上就是醋和糖的混合物，也可根据需要加入其他调味料以调节色泽及味道。自唐朝以来，中国、东亚、东南亚的菜肴都有引入糖醋，从中世纪英格兰饮食也出现糖醋。 欧洲和美洲也有糖醋。糖醋菜肴在中国有着悠久的历史。唐代的《烧尾宴食单》里面就有提到糖醋菜肴。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考文献"
+    }
+  ],
+  "wikidataId": "Q104383007",
+  "zhTitle": "糖醋",
+  "enTitle": "Sweet and sour",
+  "entityDescription": "cooking method"
+}

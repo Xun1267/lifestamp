@@ -1,0 +1,31 @@
+{
+  "language": "zh",
+  "title": "喬爾巴",
+  "revisionId": 90019753,
+  "revisionAt": "2025-11-16T03:45:52Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%96%AC%E7%88%BE%E5%B7%B4",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:11:09.440Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "乔尔巴（罗马尼亚语：Ciorbă）是罗马尼亚的一种传统菜肴，做法和羊汤类似。乔尔巴是一种汤类食物，带有酸味，内含各种蔬菜和肉类。乔尔巴的原料多样，如土豆、牛肚、鱼丸、韭菜、肌肉、牛肉等食材都可以加入乔尔巴。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "乔尔巴（罗马尼亚语：Ciorbă）是罗马尼亚的一种传统菜肴，做法和羊汤类似。乔尔巴是一种汤类食物，带有酸味，内含各种蔬菜和肉类。乔尔巴的原料多样，如土豆、牛肚、鱼丸、韭菜、肌肉、牛肉等食材都可以加入乔尔巴。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q2021346",
+  "zhTitle": "喬爾巴",
+  "entityDescription": "Romanian or Moldovan sour soup"
+}

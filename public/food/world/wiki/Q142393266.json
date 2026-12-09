@@ -1,0 +1,2840 @@
+{
+  "language": "en",
+  "title": "Japanese pitch accent rules",
+  "revisionId": 1385488154,
+  "revisionAt": "2026-11-13T14:46:26Z",
+  "url": "https://en.wikipedia.org/wiki/Japanese_pitch_accent_rules",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:13:24.582Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "This article is an non-exhaustive list of rules that govern the Japanese pitch accent as spoken in Tokyo."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "This article is an non-exhaustive list of rules that govern the Japanese pitch accent as spoken in Tokyo."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Particles and auxiliaries"
+    },
+    {
+      "type": "paragraph",
+      "text": "When a noun, verb or adjective precedes a particle (助詞, joshi) or an auxiliary (助動詞, jodōshi), they may form together a minor phrase. Each particle/auxiliary or group of particles/auxiliaries has its own accentual behavior that can be classified as follows:"
+    },
+    {
+      "type": "list",
+      "text": "Behavior type:\nRecessive: The particle or auxiliary does not alter the accent of the preceding word. The word determines the accent of the entire phrase, and if it is accented, the particle either has a low contour or forms its own minor phrase.\nDominant: The particle or auxiliary determines the accent of the phrase, overriding whatever accent the preceding word has.\nType-preserving (式保存型, shikihozongata): The auxiliary combines with a conjugational verbal form, typically the irrealis (未然形, mizenkei). This form is a bound morpheme, incapable of existing on its own, much less having accent. An auxiliary combining with it preserves the underlying accent type of the original verb."
+    },
+    {
+      "type": "list",
+      "text": "Accent type:\nUnaccented: The particle or auxiliary has no accent of its own.\nAccented: The particle or auxiliary has accent which surfaces only if it is dominant, or if it is recessive and the preceding word is unaccented."
+    },
+    {
+      "type": "paragraph",
+      "text": "An accented recessive particle or particle sequence can form its own downstepped minor phrase after an accented word, although this is less likely if the word is final-accented and the particle is initial-accented:"
+    },
+    {
+      "type": "paragraph",
+      "text": "More details on the interactions between particles or auxiliaries and nouns, verbs and adjectives are listed below."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Particle + particle"
+    },
+    {
+      "type": "paragraph",
+      "text": "In general, when a particle follows another particle, they form together a single accented minor phrase, as exemplifed in the table above. The first particle's last mora becomes the nucleus. Some of these have become idiomatic conjunctions: /té mo, dé mo, dé wa → ʑáR → ʑa, tó ka, tó mo, ní mo, nó de/ etc. Some more examples:"
+    },
+    {
+      "type": "list",
+      "text": "kore (此れ; 'this thing'): /koɾe → koɾe ni → koɾe ní wa, koɾe kaɾa → koɾe kaɾá de mo/"
+    },
+    {
+      "type": "list",
+      "text": "nani (何; 'what'): /náni → náni o → náni o ka ~ náni | ó ka/"
+    },
+    {
+      "type": "list",
+      "text": "kitto (屹度; 'surely'): /ki̥Qto → ki̥Qtó ka/"
+    },
+    {
+      "type": "list",
+      "text": "mizu (水; 'water'): /mizɯ → mizɯ de → mizɯ dé sae/"
+    },
+    {
+      "type": "list",
+      "text": "hana (花; 'a flower'): /haná → haná de → haná de sae/"
+    },
+    {
+      "type": "list",
+      "text": "haru (春; 'springtime'): /háɾɯ → háɾɯ de → háɾɯ de sae ~ háɾɯ | dé sae/"
+    },
+    {
+      "type": "list",
+      "text": "amai (甘い; 'is sweet'): /amai → amai dake → amai daké no/"
+    },
+    {
+      "type": "list",
+      "text": "umai (旨い; 'is tasty'): /umái → umái dake → umái dake no ~ umái | daké no/"
+    },
+    {
+      "type": "list",
+      "text": "yari (遣り; 'giving to someone else'): /jaɾi → jaQte → jaQté sae/"
+    },
+    {
+      "type": "list",
+      "text": "yomi (読み; 'reading'): /jómi → jóNde → jóNde kaɾa/"
+    },
+    {
+      "type": "paragraph",
+      "text": "The particles to, kiri, shika and dake alternatively does not add accent to their preceding particle:"
+    },
+    {
+      "type": "list",
+      "text": "tori (鳥; 'a bird'): /toɾi → toɾi ka → toɾi ká to ~ toɾi ka to/"
+    },
+    {
+      "type": "list",
+      "text": "mizu (水; 'water'): /mizɯ → mizɯ de → mizɯ dé dake ~ mizɯ de dake/"
+    },
+    {
+      "type": "list",
+      "text": "naki (泣き; 'crying'): /naki → naite → naité dake ~ naite dake/"
+    },
+    {
+      "type": "list",
+      "text": "warau (笑う; 'laughs'): /waɾaɯ → waɾaɯ to → waɾaɯ tó ɕi̥ka ~ waɾaɯ to ɕi̥ka/"
+    },
+    {
+      "type": "paragraph",
+      "text": "The accent of the particles kurai / gurai, dokoro and bakari can alternatively surface:"
+    },
+    {
+      "type": "list",
+      "text": "hito (人; 'a person'): /hi̥toɾi → hi̥to to → hi̥to tó bakaɾi ~ hi̥to to bákaɾi/"
+    },
+    {
+      "type": "list",
+      "text": "uchi (内; 'the inside'): /ɯcɕi → ɯcɕi ni → ɯcɕi ní bakaɾi ~ ɯcɕi ni bákaɾi/"
+    },
+    {
+      "type": "list",
+      "text": "naki (泣き; 'crying'): /naki → naite → naité bakaɾi ~ naite bákaɾi/"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Auxiliary + particle"
+    },
+    {
+      "type": "paragraph",
+      "text": "Verb-like and adjective-like auxiliaries simply follow the rules of verb and adjective accent before particles:"
+    },
+    {
+      "type": "list",
+      "text": "naku (泣く; 'cries'): /nakɯ → nakaɾeɾɯ → nakaɾeɾɯ to, nakaɾe → nakaɾete/"
+    },
+    {
+      "type": "list",
+      "text": "yomu (読む; 'reads'): /jómɯ → jomaɾéɾɯ → jomaɾéɾɯ to, jomáɾe → jomáɾete/"
+    },
+    {
+      "type": "list",
+      "text": "arau (洗う; 'washes'): /aɾaɯ → aɾawaseɾɯ → aɾawaseɾɯ to, aɾawase → aɾawase náɡaɾa ~ aɾawase naɡaɾa/"
+    },
+    {
+      "type": "list",
+      "text": "narau (習う; 'learns'): /naɾáɯ → naɾawaséɾɯ → naɾawaséɾɯ to, naɾawáse → naɾawase náɡaɾa/"
+    },
+    {
+      "type": "paragraph",
+      "text": "The particle to can remove accent from hortatives:"
+    },
+    {
+      "type": "list",
+      "text": "kiru (着る; 'wears clothes'): /kiɾɯ → kijóR → kijóR to sɯɾɯ ~ kijoR to sɯɾɯ/"
+    },
+    {
+      "type": "list",
+      "text": "naku (泣く; 'cries'): /nakɯ → nakóR → nakóR to sɯɾɯ ~ nakoR to sɯɾɯ, nakɯ mái → nakɯ mai to sɯɾɯ/"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Particle + auxiliary"
+    },
+    {
+      "type": "paragraph",
+      "text": "In general, when an auxiliary follows another particle, they form together a single accented minor phrase. The particle's last mora becomes the nucleus. Some of these have become idiomatic conjunctions: /dá ɡa, dá kaɾa/ etc. Some more examples:"
+    },
+    {
+      "type": "list",
+      "text": "soko (其処; 'that place'): /soko → soko de → soɾe dé da/"
+    },
+    {
+      "type": "list",
+      "text": "sore (其れ; 'that thing'): /soɾe → soɾe ni → soɾe ní desɯ/"
+    },
+    {
+      "type": "list",
+      "text": "otoko (男; 'a male person'): /otokó → otokó ni → otokó ni desɯ/"
+    },
+    {
+      "type": "list",
+      "text": "haru (春; 'springtime'): /háɾɯ → háɾɯ ni → háɾɯ ni desɯ ~ háɾɯ | ní desɯ/"
+    },
+    {
+      "type": "list",
+      "text": "kitto (屹度; 'surely'): /ki̥Qto → ki̥Qtó da, ki̥Qtó desɯ/"
+    },
+    {
+      "type": "list",
+      "text": "kore (此れ; 'this thing'): /koɾe → koɾe kaɾa → soɾe kaɾá daɾoR ~ soɾe kaɾá | daɾóR/"
+    },
+    {
+      "type": "list",
+      "text": "nani (何; 'what'): /náni → náni joɾi → náni joɾi da ~ náni | jóɾi da/"
+    },
+    {
+      "type": "list",
+      "text": "sake (酒; 'liquor'): /sake → sake dake → sake daké da/"
+    },
+    {
+      "type": "list",
+      "text": "amai (甘い; 'is sweet'): /amai → amai dake → amai daké da/"
+    },
+    {
+      "type": "list",
+      "text": "umai (旨い; 'is tasty'): /umái → umái dake → umái dake da ~ umái | daké da/"
+    },
+    {
+      "type": "list",
+      "text": "naku (鳴く; 'cries'): /nakɯ → nakɯ̥ to → nakɯ̥ tó da, nakɯ́ no → nakɯ́ no daɾoR ~ nakɯ́ no | daɾóR, nakɯ máde → nakɯ máde | désɯ, nakɯ dake → nakɯ daké daɾoR ~ nakɯ daké | daɾóR/"
+    },
+    {
+      "type": "list",
+      "text": "taberu (食べる; 'eats'): /tabéɾɯ → tabéɾɯ to → tabéɾɯ to desɯ ~ tabéɾɯ | tó desɯ, tabéɾɯ no → tabéɾɯ no daɾoR ~ tabéɾɯ no | daɾóR, tabéɾɯ made ~ tabéɾɯ máde → tabéɾɯ made desɯ ~ tabéɾɯ | máde | désɯ, tabéɾɯ dake → tabéɾɯ dake desɯ ~ tabéɾɯ | daké desɯ/"
+    },
+    {
+      "type": "paragraph",
+      "text": "The accent of the auxiliaries yō (da), rashī and gotoshi can alternatively surface:"
+    },
+    {
+      "type": "list",
+      "text": "tori (鳥; 'a bird'): /toɾi → toɾi to → toɾi tó ɾaɕiR ~ toɾi tó | ɾaɕíR ~ toɾi to ɾaɕíR/"
+    },
+    {
+      "type": "list",
+      "text": "hana (花; 'a flower'): /haná → haná to → haná to ɾaɕiR ~ haná to | ɾaɕíR ~ hana to ɾaɕíR/"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Auxiliary + auxiliary"
+    },
+    {
+      "type": "paragraph",
+      "text": "Verb-like and adjective-like auxiliaries simply follow the rules of verb and adjective accent before auxiliaries:"
+    },
+    {
+      "type": "list",
+      "text": "arau (洗う; 'washes'): /aɾaɯ → aɾawaseɾɯ → aɾawaseɾaɾeɾɯ, aɾawase → aɾawaseta → aɾawaseta daɾóR ~ aɾawasetá daɾoR ~ aɾawasetá | daɾóR/"
+    },
+    {
+      "type": "list",
+      "text": "narau (習う; 'learns'): /naɾáɯ → naɾawaséɾɯ → naɾawaseɾaɾéɾɯ, naɾawáse → naɾawáseta → naɾawáseta daɾoR ~ naɾawáseta | daɾóR/"
+    },
+    {
+      "type": "list",
+      "text": "naki (泣き; 'crying'): /naki → naki̥tai ~ naki̥tái → naki̥tai daɾóR ~ naki̥taí daɾoR → naki̥tái daɾoR ~ naki̥taí | daɾóR → naki̥tái | daɾóR/"
+    },
+    {
+      "type": "list",
+      "text": "yomi (読み; 'reading'): /jómi → jomitái → jomitái daɾoR ~ jomitái | daɾóR/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Nouns"
+    },
+    {
+      "type": "paragraph",
+      "text": "Here are some rough percentage ratios in correspondence with the mora counts of nouns (0 means unaccented, +1 initial-accented, −1 final-accented, −2 penultimate-accented, −3 antepenultimate-accented and −4 preantepenultimate-accented):"
+    },
+    {
+      "type": "list",
+      "text": "Unimorae: +1:0 → 70:30"
+    },
+    {
+      "type": "list",
+      "text": "Bimorae: +1:−1:0 → 60:20:20"
+    },
+    {
+      "type": "list",
+      "text": "Trimorae: +1:−2:−1:0 → 40:10:10:50 (10% is either 0 or +1)"
+    },
+    {
+      "type": "list",
+      "text": "Quadrimorae: +1:−3:−2:0 → 10:10:10:70"
+    },
+    {
+      "type": "list",
+      "text": "Quinquemorae: −4:−3:−2:0 → 10:50:10:30"
+    },
+    {
+      "type": "list",
+      "text": "Sexamorae: −4:−3:−2:0 → 35:35:10:20"
+    },
+    {
+      "type": "paragraph",
+      "text": "One of the principal rules that govern nouns is known as the \"antepenultimate rule\" (−3の規則, mainasu san no kisoku; lit. 'the minus 3 rule'), which dictates a \"default\" location for the accent nucleus, which is either the actual antepenultimate mora (−3), or the preantepenultimate mora (−4) due to a leftward shift away from the deficient antepenultimate mora (see Japanese pitch accent § Accent shifts; also compare Latin's penultimate rule). Even native speakers rely on this rule, among others, to guess how to pronounce newly borrowed or unfamiliar simplex or compound nouns, even completely made-up ones such as /aiɯ́eo, kakikɯ̥́keko, akasátana, hamajáɾawa/. As the above statistics show, the antepenultimate rule accounts for the high number of quinquemoraic or longer (pre)antepenultimate-accented nouns. It is also highly productive among recent loanwords of any length (although unimorae and bimorae do not have room for an antepenultimate mora and are thus necessarily initial-accented) and will continue to be so as more words are imported into the Japanese language."
+    },
+    {
+      "type": "paragraph",
+      "text": "Quadrimoraic nouns are predominantly (70%) unaccented. Unaccentedness is also typical in high-frequency words, and even a normally accented word can be deaccentuated by an individual if they use it frequently enough; for example, the word gitā (ギター) can be pronounced unaccented as /ɡitaR/ by a guitar lover, instead of accented as /ɡítaR/. Quadrimoraic clippings are overwhelmingly unaccented and their number is on the increase."
+    },
+    {
+      "type": "paragraph",
+      "text": "Older speakers are more likely to have final-accented quinquemorae, and penultimate-accented sexamorae ending in special morae, both of which younger speakers are making (pre)antepenultimate-accented (the dagger † marks obsolete or obsolescent accent):"
+    },
+    {
+      "type": "list",
+      "text": "ishidatami (石畳; 'stone paving'): /†iɕidatamí ~ iɕidátami/"
+    },
+    {
+      "type": "list",
+      "text": "mizuguruma (水車; 'a waterwheel'): /†mizɯɡɯɾɯmá ~ mizɯɡɯ́ɾɯma/"
+    },
+    {
+      "type": "list",
+      "text": "yakidōfu (焼き豆腐; 'broiled tofu'): /†jakidoRɸɯ́ ~ jakidóRɸɯ/"
+    },
+    {
+      "type": "list",
+      "text": "sumōtori (相撲取り; 'a sumo wrestler'): /†sɯmoRtoɾí ~ sɯmóRtoɾi/"
+    },
+    {
+      "type": "list",
+      "text": "ishidōrō (石灯籠; 'a stone lantern'): /†iɕidoɾóR ~ iɕidóRɾoR/"
+    },
+    {
+      "type": "list",
+      "text": "aodaishō (青大将; 'a Japanese rat snake'): /†aodaiɕóR ~ aodáiɕoR ~ aodaiɕoR/"
+    },
+    {
+      "type": "list",
+      "text": "aotenjō (青天井; 'the blue vault of heaven'): /†aoteNʑóR ~ aotéNʑoR/"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Simplex Sino-Japanese nouns"
+    },
+    {
+      "type": "paragraph",
+      "text": "Over half of simplex Sino-Japanese nouns (spelt with a single kanji), especially infrequent ones, are initial-accented. The following are rough percentages in correspondence with mora counts, as well as some representative examples. Note that there are items with variant patterns, some of which may be used for different meanings:"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Modifier–head compound nouns"
+    },
+    {
+      "type": "paragraph",
+      "text": "This subsection deals with modifier–head compound nouns, with the modifier being the first component and the head being the second. Henceforth:"
+    },
+    {
+      "type": "list",
+      "text": "A \"short\" component:\nIf native, is bimoraic or shorter: ya (屋), yama (山), etc.\nIf Sino-Japanese, has one kanji (monomorphematic): ‑ka (化), etc."
+    },
+    {
+      "type": "list",
+      "text": "A \"long\" component:\nIf native, is trimoraic or longer: yanagi (柳), kumiai (組合), etc.\nIf Sino-Japanese, has two or more kanji (dimorphematic or longer): shugi (主義), kaisha (会社), kairyū (海流), etc."
+    },
+    {
+      "type": "list",
+      "text": "A short compound consists of only short components, and a long compound contains at least one long component. Note that a short compound can become a long component in a long compound."
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Short compounds"
+    },
+    {
+      "type": "paragraph",
+      "text": "Short compound nouns are accentually difficult to predict, as their accent correlates with the modifiers and/or the heads, in terms of mora counts and/or original accent."
+    },
+    {
+      "type": "heading",
+      "level": 5,
+      "text": "Native heads"
+    },
+    {
+      "type": "heading",
+      "level": 6,
+      "text": "Unimoraic modifier + native head"
+    },
+    {
+      "type": "paragraph",
+      "text": "The compound tends to have the same accent type as the modifier and retain its nucleus:"
+    },
+    {
+      "type": "list",
+      "text": "Originally unaccented modifiers:\nke + ha → keba (毛+羽→毛羽; 'feathers + a feather → fuzz'): /ke + ha → ke-ba/\nka + ya → kaya (蚊+屋→蚊帳; 'a mosquito + a house → a mosquito net'): /ka + já → ka-ja/\nha + ne → hane (羽+根→羽根; 'a feather + a root → a feather'): /ha + né → ha-ne/\nto + kuchi → toguchi (戸+口→戸口; 'a door + a door → the doorway'): /to + kɯ̥cɕi → to-ɡɯcɕi/\ncha + hako → chabako (茶+箱→茶箱; 'tea + box → a tea box'): /cɕa + hako → cɕa-bako/\nke + mono → kemono (毛+物→獣; 'hair + a thing → a beast'): /ke + monó → ke-mono/\nne + iro → neiro (音+色→音色; 'sound + a color → timbre'): /ne + iɾó → ne-iɾo/\nna + mae → namae (名+前→名前; 'a name + before → a name'): /na + máe → na-mae/\nhi + kage → hikage (日+陰→日陰; 'the sun + shade → shade'): /hi + káɡe → hi̥-kaɡe/\nho + fune → hobune (帆+船→帆船; 'a sail + a watercraft → a sailboat'): /ho ~ hó + ɸɯ́ne → ho-bɯne/\nko + inu → koinu (子+犬→子犬; 'a child + a dog → a puppy'): /ko + inɯ́ → ko-inɯ/"
+    },
+    {
+      "type": "list",
+      "text": "Originally accented modifiers:\ni + to → ido (井+戸→井戸; 'a well + a door → a well'): /í + to → í-do/\nyu + ha → yuba (湯+葉→湯葉; 'hot water + a leaf → tofu skin'): /jɯ́ + ha → jɯ́-ba/\nno + hi → nobi (野+火→野火; 'a field + a fire → a field fire'): /nó + hí → nó-bi/\nyo + me → yome (夜+目→夜目; 'night + an eye → night vision'): /jó + mé → jó-me/\nhi + hana → hibana (火+花→火花; 'a fire + a flower → a spark'): /hí + haná → hí-bana/\nno + hara → nohara (野+原→野原; 'a field + a plain → a plain'): /nó + háɾa → nó-haɾa/\nyo + tsuyu → yotsuyu (夜+露→夜露; 'night + dew → night dew'): /jó + tsɯ́jɯ → jó-tsɯjɯ/\nte + kubi → tekubi (手+首→手首; 'an arm + a neck → a wrist'): /té + kɯbi → té-kɯbi/\nme + kane → megane (眼+金→眼鏡; 'an eye + metal → eyeglasses'): /mé + kane → mé-ɡane/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Some compounds retain the bimoraic head's accent instead or in addition:"
+    },
+    {
+      "type": "list",
+      "text": "me + tama → medama (目+玉→目玉; 'an eye + a ball → an eyeball'): /mé + tamá → me-damá/"
+    },
+    {
+      "type": "list",
+      "text": "ne + moto → nemoto (根+元→根元; 'a root + a base → the base'): /né + motó ~ moto → ne-motó/"
+    },
+    {
+      "type": "list",
+      "text": "ko + yagi → koyagi (子+山羊→子山羊; 'a child + a goat → a kid'): /ko + jáɡi → ko-jaɡi ~ ko-jáɡi/"
+    },
+    {
+      "type": "list",
+      "text": "ko + neko → koneko (子+猫→子猫; 'a child + a cat → a kitten'): /ko + néko → ko-néko/"
+    },
+    {
+      "type": "list",
+      "text": "hi + kasa → higasa (日+傘→日傘; 'the sun + an umbrella → a parasol'): /hi + kása → hi-ɡása/"
+    },
+    {
+      "type": "list",
+      "text": "na + tane → natane (菜+種→菜種; 'rape + seed → rapeseed'): /ná + táne → na-táne/"
+    },
+    {
+      "type": "list",
+      "text": "hi + tane → hidane (火+種→火種; 'a fire + seed → an incendiary spark'): /hí + táne → hi-dáne/"
+    },
+    {
+      "type": "list",
+      "text": "yu + oke → yuoke (湯+桶→湯桶; 'a bath + a tub → a bathtub'): /jɯ́ + óke → jɯ-óke ~ jɯ-oke/"
+    },
+    {
+      "type": "heading",
+      "level": 6,
+      "text": "Bimoraic modifier + native head"
+    },
+    {
+      "type": "paragraph",
+      "text": "The compound tends to have the same accent type as the modifier, but the compound's nucleus tends to be the modifier's last mora regardless of the modifier's original nucleus:"
+    },
+    {
+      "type": "list",
+      "text": "Originally unaccented modifiers:\nhana + chi → hanaji (鼻+血→鼻血; 'a nose + blood → a nosebleed'): /hana + cɕi → hana-ʑi/\nkuchi + hi → kuchibi (口+火→口火; 'a mouth + a fire → a fuse'): /kɯ̥cɕi + hí → kɯ̥cɕi-bi/\nkubi + wa → kubiwa (首+輪→首輪; 'a neck + a hoop → a necklace'): /kɯbi + wá → kɯbi-wa/\nkoshi + yu → koshiyu (腰+湯→腰湯; 'hips + a bath → a hip bath'): /koɕi + jɯ́ → koɕi-jɯ/\ntori + me → torime (鳥+目→鳥目; 'a bird + an eye → night-blindness'): /toɾi + mé → toɾi-me/\nmigi + te → migite (右+手→右手; 'right + a hand → the right hand'): /miɡi + té → miɡi-te/\nkizu + kuchi → kizuguchi (傷+口→傷口; 'a wound + a mouth → the mouth of a wound'): /kizɯ + kɯ̥cɕi → kizɯ-ɡɯcɕi/\nkiri + hako → kiribako (霧+箱→霧箱; 'fog + a box → a cloud chamber'): /kiɾi + hako → kiɾi-bako/\ntake + kago → takekago (竹+籠→竹籠; 'bamboo + a basket → a bamboo basket'): /take + kaɡo → take-kaɡo/\nniwa + tori → niwatori (庭+鳥→鶏; 'a garden + a bird → a chicken'): /niwa + toɾi → niwa-toɾi/\nhana + mizu → hanamizu (鼻+水→鼻水; 'a nose + water → mucus'): /hana + mizɯ → hana-mizɯ ~ hana-mízɯ/\name + tama → amedama (飴+玉→飴玉; 'candy + a ball → a sugarplum'): /ame + tamá → ame-dama/\nshiro + yama → Shiroyama (城+山→城山; 'a castle + a mountain → Shiroyama'): /ɕiɾo + jamá → ɕiɾo-jama/\nmizu + oto → mizuoto (水+音→水音; 'sound + mizuoto → the sound of water'): /mizɯ + otó → mizɯ-oto/\nhito + naka → hitonaka (人+中→人中; 'people + the middle → the public'): /hi̥to + náka → hi̥to-naka/"
+    },
+    {
+      "type": "list",
+      "text": "Originally accented modifiers:\ntama + ko → tamago (玉+子→卵; 'a ball + a child → an egg'): /tamá + ko → tamá-ɡo ~ tama-ɡo/\nnatsu + hi → natsubi (夏+日→夏日; 'summer + a day → a summer day'): /natsɯ́ + hi → natsɯ́-bi/\niro + me → irome (色+目→色目; 'a color + an eye → a shade'): /iɾó + mé → iɾó-me ~ iɾo-mé/\nsumi + hi → sumibi (炭+火→炭火; 'charcoal + a fire → a charcoal fire'): /sɯmí + hí → sɯmí-bi/\ntsuki + yo → tsukiyo (月+夜→月夜; 'the moon + a night → a moonlit night'): /tsɯ̥kí + jó → tsɯ̥kí-jo/\nhana + me → haname (花+芽→花芽; 'a flower + a bud → a flower bud'): /haná + mé → haná-me/\name + to → amado (雨+戸→雨戸; 'rain + a door → a storm door'): /áme + to → amá-do/\nsoba + yu → sobayu (蕎麦+湯→蕎麦湯; 'soba + hot water → soba water'): /sóba + jɯ́ → sobá-jɯ/\neri + kubi → erikubi (襟+首→襟首; 'the nape + a neck → the nape'): /eɾí + kɯbi → eɾí-kɯbi/\nhana + yome → hanayome (花+嫁→花嫁; 'a flower + a bride → a bride'): /haná + jome → haná-jome/\nyama + tori → yamadori (山+鳥→山鳥; 'a mountain + a bird → a mountain bird'): /jamá + toɾi → jamá-doɾi/\niro + kami → irogami (色+紙→色紙; 'a color + paper → colored paper'): /iɾó + kamí → iɾó-ɡami/\nkona + yuki → konayuki (粉+雪→粉雪; 'powder + snow → powdery snow'): /koná + jɯkí → koná-jɯki/\nmono + koto → monogoto (物+事→物事; 'a thing + a thing → things'): /monó + kotó → monó-ɡoto/\nasa + kao → asagao (朝+顔→朝顔; 'the morning + a face → morning glory'): /ása + kao → asá-ɡao/\nito + kuchi → itoguchi (糸+口→糸口; 'thread + a mouth → the end of a thread'): /íto + kɯ̥cɕi → itó-ɡɯcɕi/\nharu + kaze → harukaze (春+風→春風; 'springtime + wind → spring wind'): /háɾɯ + kaze → haɾɯ́-kaze/\nmatsu + mushi → matsumushi (松+虫→松虫; 'pine + an insect → a pine cricket'): /mátsɯ + mɯɕi → matsɯ́-mɯɕi/\nsora + mame → soramame (空+豆→空豆; 'a void + beans → a broad bean'): /sóɾa + mamé → soɾá-mame/\nhato + mune → hatomune (鳩+胸→鳩胸; 'a pigeon + a breast → a pigeon breast'): /háto + mɯné → ható-mɯne/"
+    },
+    {
+      "type": "paragraph",
+      "text": "If the modifier's last mora is special, it's penultimate mora is accented instead:"
+    },
+    {
+      "type": "list",
+      "text": "hō + ha → hōba (朴+歯→朴歯; 'a magnolia + a tooth → magnolia clog supports'): /hóR + há → hóR-ba ~ hoR-ba/"
+    },
+    {
+      "type": "list",
+      "text": "kami + nushi → kannushi (神+主→神主; 'a god + a household head → a Shinto priest'): /kámi + nɯ́ɕi → káN-nɯɕi/"
+    },
+    {
+      "type": "list",
+      "text": "mai‑ + asa → maiasa (毎+朝→毎朝; 'each + morning → each morning'): /mái ~ mai + ása → mái-asa ~ mai-asa/"
+    },
+    {
+      "type": "list",
+      "text": "shin‑ + mi → shinmi (親+身→親身; 'close + one's body → a relative'): /ɕíN + mi → ɕíN-mi/"
+    },
+    {
+      "type": "list",
+      "text": "ō + te → ōte (王+手→王手; 'a king + a move → a check'): /óR + té → óR-te/"
+    },
+    {
+      "type": "list",
+      "text": "gin + kami → gingami (銀+紙→銀紙; 'silver + paper → silver paper'): /ɡíN + kamí → ɡíN-ɡami/"
+    },
+    {
+      "type": "list",
+      "text": "Tō + nasu → Tōnasu (唐+茄子→唐茄子; 'Tang + an aubergine → a pumpkin'): /tóR + násɯ → tóR-nasɯ/"
+    },
+    {
+      "type": "paragraph",
+      "text": "If the head is bimoraic, the compound may also be unaccented:"
+    },
+    {
+      "type": "list",
+      "text": "ami + tana → amidana (網+棚→網棚; 'a grate + a shelf → a luggage rack'): /amí + tana → ami-dana/"
+    },
+    {
+      "type": "list",
+      "text": "imo + kayu → imogayu (芋+粥→芋粥; 'a potato + congee → potato congee'): /imó + kajɯ → imo-ɡajɯ/"
+    },
+    {
+      "type": "list",
+      "text": "kawa + oto → kawaoto (川+音→川音; 'a river + sound → the sound of a river'): /kawá + otó → kawa-oto/"
+    },
+    {
+      "type": "list",
+      "text": "yama + inu → yamainu (山+犬→山犬; 'a mountain + a dog → a wild dog'): /jamá + inɯ́ → jama-inɯ/"
+    },
+    {
+      "type": "list",
+      "text": "oya + fune → oyabune (親+船→親船; 'a parent + a watercraft → a mother ship'): /ojá + ɸɯ́ne → oja-bɯne/"
+    },
+    {
+      "type": "list",
+      "text": "asa + ito → asaito (麻+糸→麻糸; 'hemp + thread → hemp thread'): /asá + íto → asa-ito/"
+    },
+    {
+      "type": "list",
+      "text": "ki + tama → kodama (木+霊→木霊; 'a tree + a spirit → a dryad'): /kí + táma → ko-dama/"
+    },
+    {
+      "type": "list",
+      "text": "kinu + ito → kinuito (絹+糸→絹糸; 'silk + thread → silk thread'): /kínɯ + íto → kinɯ-ito/"
+    },
+    {
+      "type": "list",
+      "text": "sora + mimi → soramimi (空+耳→空耳; 'a void + an ear → mishearing'): /sóɾa + mimi → soɾa-mimi/"
+    },
+    {
+      "type": "list",
+      "text": "soto + mago → sotomago (外+孫→外孫; 'the outside + a grandchild → one's maternal grandchild'): /sóto + maɡó → soto-maɡo/"
+    },
+    {
+      "type": "list",
+      "text": "ten + mado → tenmado (天+窓→天窓; 'the sky + a window → a skylight'): /téN + mádo → teN-mado/"
+    },
+    {
+      "type": "list",
+      "text": "haru + ame → harusame (春+雨→春雨; 'springtime + rain → spring rain'): /háɾɯ + áme → haɾɯ-same/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Some compounds retain the modifier's initial accent, or delete its final accent:"
+    },
+    {
+      "type": "list",
+      "text": "Originally initial-accented modifiers:\nasa + hi → asahi (朝+日→朝日; 'the morning + the sun → the morning sun'): /ása + hi → ása-hi/\nhana + hi → hanabi (花+火→花火; 'a flower + a fire → fireworks'): /haná + hí → hána-bi/\nmatsu + ha → matsuba (松+葉→松葉; 'pine + a leaf → a pine needle'): /mátsɯ + ha → mátsɯ-ba/\nmayu + ke → mayuge (眉+毛→眉毛; 'an eyebrow + hair → an eyebrow'): /májɯ + ke → májɯ-ɡe/"
+    },
+    {
+      "type": "list",
+      "text": "Originally final-accented modifiers:\nmune + ke → munage (胸+毛→胸毛; 'a chest + hair → chest hair'): /mɯné + ke → mɯna-ɡe/\nyubi + wa → yubiwa (指+輪→指輪; 'a finger + a hoop → a finger ring'): /jɯbí + wá → jɯbi-wa/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Some compounds retain the bimoraic head's initial accent instead or in addition:"
+    },
+    {
+      "type": "list",
+      "text": "mizu + umi → mizuumi (水+海→湖; 'water + a sea → a lake'): /mizɯ + ɯ́mi → mizɯ-ɯ́mi/"
+    },
+    {
+      "type": "list",
+      "text": "tama + negi → tamanegi (玉+葱→玉葱; 'a ball + Welsh onion → common onion'): /tamá + néɡi → tama-néɡi/"
+    },
+    {
+      "type": "list",
+      "text": "hana + muko → hanamuko (花+婿→花婿; 'a flower + a bridegroom → a bridegroom'): /haná + mɯ́ko → hana-mɯ́ko ~ haná-mɯko/"
+    },
+    {
+      "type": "list",
+      "text": "mame + tsubu → mametsubu (豆+粒→豆粒; 'beans + a grain → a bean'): /mamé + tsɯ́bɯ → mame-tsɯ́bɯ/"
+    },
+    {
+      "type": "list",
+      "text": "ame + kasa → amagasa (雨+傘→雨傘; 'rain + an umbrella → an umbrella'): /áme + kása → ama-ɡása/"
+    },
+    {
+      "type": "heading",
+      "level": 5,
+      "text": "Sino-Japanese heads"
+    },
+    {
+      "type": "heading",
+      "level": 6,
+      "text": "Unimoraic modifier + unimoraic Sino-Japanese head"
+    },
+    {
+      "type": "paragraph",
+      "text": "Almost 80% of these compounds are initial-accented: iki (意気; /íki/ 'mettle'), kachi (価値; /kácɕi/ 'value'), kiju (喜寿; /kíʑɯ/ 'one's 77th birthday'), shumi (趣味; /ɕɯ́mi/ 'a hobby'), chiri (地理; /cɕíɾi/ 'geography'), tosho (図書; /tóɕo/ 'books'), basha (馬車; /báɕa/ 'a horse-drawn carriage'), muchi (無知; /mɯ́cɕi/ 'ignorance'), rika (理科; /ɾíka/ 'science'), richi (理知; /ɾícɕi/ 'intellect'), etc."
+    },
+    {
+      "type": "paragraph",
+      "text": "A devoiced nucleus may cause a rightward shift: kika (気化; /kí̥ka → ki̥ká/ 'evaporation'), (基地; /kí̥cɕi → ki̥cɕí/ 'an operational base'), kiso (基礎; /kí̥so → ki̥só/ 'a fundamental foundation'), chika (地下; /cɕí̥ka → cɕi̥ká/ 'the underground'), chiku (地区; /cɕí̥kɯ → cɕi̥kɯ́/ 'a region'), hisho (避暑; /hí̥ɕo → hi̥ɕó/ 'escape from summer heat'), fuka (不可; /ɸɯ̥́ka → ɸɯ̥ká/ 'untenable'), etc."
+    },
+    {
+      "type": "paragraph",
+      "text": "Some older compounds are unaccented or final-accented:"
+    },
+    {
+      "type": "list",
+      "text": "Unaccented: isu (椅子; /isɯ/ 'a chair'), kuge (公家; /kɯɡe/ 'a Japanese courtier'), goma (胡麻; /ɡoma/ 'sesame'), (棕梠; /ɕɯɾo ~ ɕɯ́ɾo/ 'windmill palm'), buji (無事; /bɯʑi/ 'security'), ruri (瑠璃; /ɾɯɾi ~ ɾɯ́ɾi/ 'lapis lazuli'), guchi (愚痴; /ɡɯcɕi/ 'a silly grumble'), geka (外科; /ɡeka/ 'surgery'), jama (邪魔; /ʑama/ 'a hindrance'), isha (医者; /iɕa/ 'a physician'), geri (下痢; /ɡeɾi/ 'diarrhoea'), shiso (紫蘇; /ɕi̥so/), land (土地; /tocɕi/ 'tochi'), (被布; /hiɸɯ ~ hi̥ɸɯ/ 'a hifu'), basho (場所; /baɕo/ 'a place'), etc."
+    },
+    {
+      "type": "list",
+      "text": "Final-accented: iji (意地; /iʑí/ 'one's nature'), giri (義理; /ɡiɾí/ 'moral obligation'), chie (知恵; /cɕié/ 'wisdom'), gaki (餓鬼; /ɡakí ~ ɡáki/ 'a hungry ghost'), kega (怪我; /keɡá/ 'an injury'), koke (虚仮; /koké/ 'an idiot'), etc."
+    },
+    {
+      "type": "heading",
+      "level": 6,
+      "text": "Bimoraic modifier + unimoraic Sino-Japanese head"
+    },
+    {
+      "type": "paragraph",
+      "text": "Most of these compounds are initial-accented or unaccented. Semantically nominal compounds are mostly initial-accented, while semantically verbal compounds are mostly unaccented:"
+    },
+    {
+      "type": "list",
+      "text": "Semantically nominal: aiji (愛児; /áiʑi/ 'one's beloved child'), unga (運河; /ɯ́Nɡa/ 'a canal'), enryo (遠慮; /éNɾjo/ 'foresight'), gansho (願書; /ɡáNɕo/ 'a written request'), kyūka (旧家; /kjɯ́Rka ~ kjɯRka/ 'a long-standing family'), kinjo (近所; /kíNʑo/ 'the neighborhood'), gunbu (軍部; /ɡɯ́Nbɯ/ 'the military brass'), kokka (国家; /kóQka/ 'a nation'), kokudo (国土; /kókɯdo/ 'a territory'), sūchi (数値; /sɯ́Rcɕi/ 'a numerical value'), seishi (世子・誓詞・誓紙・正史・正使; /séiɕi/ 'the heir to lordship; a pledge; a written pledge; an official account of history; a chief envoy'), hakushi (博士; /hákɯ̥ɕi/ 'an academic doctor'), etc."
+    },
+    {
+      "type": "list",
+      "text": "Semantically verbal: akka (悪化; /aQka/ 'deterioration'), anki (暗記; /aNki/ 'rote learning'), itchi (一致; /iQcɕi/ 'agreement'), inshu (飲酒; /iNɕɯ/ 'boozing'), enki (延期; /eNki/ 'postponement'), enryo (遠慮; /eNɾjo/ 'discretion'), kaishi (開始; /kaiɕi/ 'a commencement'), shusse (出世; /ɕɯ̥Qse ~ ɕɯ̥Qse/ 'getting ahead in life'), shokuji (食事; /ɕokɯʑi/ 'a meal'), seishi (製糸・製紙・制止・静止; /seiɕi/ 'filature; papermaking; control; repose'), seishi (正視; /seiɕi ~ séiɕi/ 'confrontation'), nyūkyo (入居; /njɯRkjo/ 'moving in'), etc."
+    },
+    {
+      "type": "paragraph",
+      "text": "Note that some of the unaccented semantically verbal compounds above are not really modifier–head compounds, but rather verb–object compounds as per Chinese syntax (see Chinese grammar §§ Noun phrases​ and Sentence structure). For example, inshu (飲酒) comes from in (\"drinks\") and shu (\"booze\"), hence \"drinking booze.\""
+    },
+    {
+      "type": "paragraph",
+      "text": "A devoiced nucleus may cause a rightward shift: shikiso (色素; /ɕíki̥so → ɕi̥kíso/ 'a pigment'), shukujo (淑女; /ɕɯ̥́kɯʑo → ɕɯ̥kɯ́ʑo/ 'a lady'), shitsui (失意; /ɕí̥tsɯi → ɕi̥tsɯ́i/ 'disappointment'), chitsujo (秩序; /cɕí̥tsɯʑo → cɕi̥tsɯ́ʑo/ 'public order'), Shikibu (式部; /ɕi̥kíbɯ/ 'the Ministry of Ceremonial Affairs'), shukusha (宿舎; /ɕɯ̥kɯ́ɕa/ 'lodging'), etc."
+    },
+    {
+      "type": "paragraph",
+      "text": "Some old trimoraic compounds may be final- or penultimate-accented:"
+    },
+    {
+      "type": "list",
+      "text": "Final-accented: kakke (脚気; /kaQké/ 'beriberi'), gyōja (行者; /ɡjoRʑá ~ ɡjóRʑa/ 'an ascetic'), sekku (節句; /seQkɯ́ ~ seQkɯ/ 'a seasonal festival'), dōgu (道具; /doRɡɯ́/ 'a tool'), dōri (道理; /doRɾí/ 'common sense'), fukusa (袱紗; /ɸɯ̥kɯsá ~ ɸɯ̥kɯsa/ 'a fukusa'), henji (返事; /heNʑí/ 'a reply'), sekisho (関所; /seki̥ɕó/ 'a checkpoint'), etc."
+    },
+    {
+      "type": "list",
+      "text": "Penultimate-accented: kakugo (覚悟; /kakɯ́ɡo ~ kákɯɡo/ 'readiness'), gokui (極意; /ɡokɯ́i ~ ɡókɯi/ 'arcane knowledge'), etc."
+    },
+    {
+      "type": "paragraph",
+      "text": "Some originally accented native modifiers may make its own last mora the nucleus, as they would if the head were also native:"
+    },
+    {
+      "type": "list",
+      "text": "ame + gu → amagu (雨+具→雨具; 'rain + a tool → rain gear'): /áme + ɡɯ́ → amá-ɡɯ/"
+    },
+    {
+      "type": "list",
+      "text": "kage + e → kagee (影+絵→影絵; 'a shadow + an illustration → a shadowgraph'): /káɡe + é → kaɡé-e/"
+    },
+    {
+      "type": "list",
+      "text": "mugi + cha → mugicha (麦+茶→麦茶; 'barley + tea → barley tea'): /mɯ́ɡi + cɕa → mɯɡí-cɕa/"
+    },
+    {
+      "type": "list",
+      "text": "yama + shi → yamashi (山+師→山師; 'a mountain + a master → a speculator'): /jamá + ɕí → jamá-ɕi/"
+    },
+    {
+      "type": "list",
+      "text": "machi + ‑i → machii (町+医→町医; 'a town + a physician → a general practitioner'): /macɕí + í → macɕí-i/"
+    },
+    {
+      "type": "paragraph",
+      "text": "The suffixal head ‑sho/‑jo (所; 'a place') often results in final-accented compounds: yakusho (役所; /jakɯ̥ɕó/ 'a government office'), benjo (便所; /beNʑó/ 'a restroom'), etc."
+    },
+    {
+      "type": "heading",
+      "level": 6,
+      "text": "Unimoraic modifier + bimoraic Sino-Japanese head"
+    },
+    {
+      "type": "paragraph",
+      "text": "Some 74% of these compounds are unaccented. Semantically nominal ones are mostly initial-accented, and while semantically verbal ones mostly unaccented: chiryō (治療; /cɕiɾjoR ~ ʑiɾjoR/ 'therapy'), kibō (希望; /kiboR/ 'hope'), shuzan (珠算; /ɕɯzaN/ 'abacus calculation'), etc."
+    },
+    {
+      "type": "paragraph",
+      "text": "A devoiced nucleus may cause a rightward shift: Kishū (紀州; /kí̥ɕɯR → ki̥ɕɯ́R/ 'Kii Province'), kushin (苦心; /kɯ̥́ɕiN → kɯ̥ɕíN/ 'hard work'), chihō (地方; /cɕíhoR ~ cɕí̥hoR → cɕihóR ~ cɕi̥hóR/ 'a locality'), kikai (機械; /ki̥kái/ 'a machine'), fukin (布巾; /ɸɯ̥kíN/ 'a dish towel'), etc."
+    },
+    {
+      "type": "paragraph",
+      "text": "Some older compounds are final- or penultimate-accented:"
+    },
+    {
+      "type": "list",
+      "text": "Final-accented: kojiki (乞食; /koʑikí/ 'a beggar'), jigoku (地獄; /ʑiɡokɯ́ ~ ʑiɡokɯ/ 'hell'), etc."
+    },
+    {
+      "type": "list",
+      "text": "Penultimate-accented:\nkeshō (化粧; /keɕóR/ 'makeup'), gehin (下品; /ɡehíN/ 'low-class'), koshō (胡椒; /koɕóR/ 'black pepper'), zazen (座禅; /zazéN ~ zazeN/ 'seated meditation'), satō (砂糖; /satóR/ 'sugar'), jiyū (自由; /ʑijɯ́R/ 'freedom'), shotai (所帯; /ɕotái ~ ɕótai/ 'a household'), sekai (世界; /sekái ~ sékai/ 'a world'), zukin (頭巾; /zɯkíN/ 'a hood'), doyō (土用; /dojóR ~ dojoR/ 'the dog days'), bushō (不精; /bɯɕóR/ 'indolence'), etc.\nehon (絵本; /ehóN/ 'a picture book'), tehon (手本; /tehóN/ 'an exemplar'), tesū (手数; /tesɯ́R/ 'trouble'), etc."
+    },
+    {
+      "type": "heading",
+      "level": 6,
+      "text": "Bimoraic modifier + bimoraic Sino-Japanese head"
+    },
+    {
+      "type": "paragraph",
+      "text": "Some 85% of these compounds, which are quadrimoraic, are unaccented. Some used to be initial-accented, but have become unaccented (the † marks obsolete or obsolescent accent)ː"
+    },
+    {
+      "type": "list",
+      "text": "aiken (愛犬; /aikeN/ 'one's pet dog'), aibyō (愛猫; /aibjoR/ 'one's pet cat'), gakushū (学習; /ɡakɯ̥ɕɯR/ 'learning'), suiei (水泳; /sɯiei/ 'swimming'), etc."
+    },
+    {
+      "type": "list",
+      "text": "kanren (関連; /†káNɾeN ~ kaNɾeN/ 'relation'), kyūmei (糾明; /†kjɯ́Rmei ~ kjɯRmei/ 'examination and illumination'), shinrui (親類; /†ɕíNɾɯi ~ ɕiNɾɯi/ 'a relative'), (襲名; /†ɕɯ́Rmei ~ ɕɯRmei/ 'succession to a name'), etc."
+    },
+    {
+      "type": "list",
+      "text": "kinkaku (金閣; /kíNkakɯ ~ kiNkakɯ/ 'a gold pavilion'), ginkaku (銀閣; /ɡíNkakɯ ~ ɡiNkakɯ/ 'a silver pavilion'), kōzui (洪水; /kóRzɯi ~ koRzɯi/ 'a flood'), sōzoku (相続; /sóRzokɯ ~ soRzokɯ/ 'succession to a position'), taiketsu (対決; /táiketsɯ ~ taiketsɯ/ 'confrontation'), tanmei (短命; /táNmei ~ taNmei/ 'a short life'), rōjō (籠城; /ɾóRʑoR ~ ɾoRʑoR/ 'holing up in a castle'), etc."
+    },
+    {
+      "type": "list",
+      "text": "Gokuraku (極楽; /ɡokɯɾakɯ́ ~ ɡokɯɾakɯ/ 'Sukhavati'), dōraku (道楽; /doRɾakɯ́ ~ doRɾákɯ ~ doRɾakɯ/ 'a hobby'),"
+    },
+    {
+      "type": "paragraph",
+      "text": "Some older compounds remain initial-accented: aisatsu (挨拶; /áisatsɯ/ 'greeting'), unmei (運命; /ɯ́Nmei/ 'one's destiny'), ōjō (往生; /óRʑoR/ 'rebirth in Sukhavati'), kaishaku (介錯・解釈; /káiɕakɯ/ 'assistance in committing seppuku; an interpretation'), kaihō (介抱; /káihoR/ 'care'), kannin (堪忍; /káNniN/ 'patience'), kanben (勘弁; /káNbeN/ 'forgiveness'), kōkō (孝行; /kóRkoR/ 'filial piety'), (人類; /ʑíNɾɯi/ 'humankind'), Shinshū (信州; /ɕíNɕɯR/ 'Shinano Province'), Chōshū (長州; /cɕóRɕɯR/ 'Nagato Province'), etc."
+    },
+    {
+      "type": "paragraph",
+      "text": "Some Sino-Japanese and most native modifiers make their own last mora the nucleus:"
+    },
+    {
+      "type": "list",
+      "text": "kokunai (国内; /kokɯ́-nai/ 'inside one's country'), sakujitsu (昨日; /sakɯ́-ʑitsɯ/ 'yesterday'), nikurui (肉類; /nikɯ́-ɾɯi/ 'meat'), etc."
+    },
+    {
+      "type": "list",
+      "text": "anibun (兄分; /aní-bɯN/ 'one's sworn elder brother'), toribun (取り分; /toɾí-bɯN/ 'one's share'), Edojō (江戸城; /edó-ʑoR/ 'Edo Castle'), (組員; /kɯmí-iN/ 'a yakuza member'), suzuran (鈴蘭; /sɯzɯ́-ɾaN/ 'a lily-of-the-valley'), tamazan (珠算; /tamá-zaN/ 'abacus calculation'), tashizan (足し算; /taɕí-zaN/ 'addition'), hikizan (引き算; /hi̥kí-zaN/ 'subtraction'), kakezan (掛け算; /kaké-zaN/ 'multiplication'), warizan (割り算; /waɾí-zaN/ 'division'), yadochin (宿賃; /jadó-cɕiN/ 'hotel charges'), etc."
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Long compounds"
+    },
+    {
+      "type": "paragraph",
+      "text": "Long compounds are more predictable, in that their accent largely correlates with their heads. Long accented compounds are generally penultimate-, antepenultimate- or preantepenultimate-accented (see also the statistics at #Nouns). As specified below, long compound nouns' accent reflects the following tendencies:"
+    },
+    {
+      "type": "list",
+      "text": "If a compound is to be accented, its nucleus should be as close to the boundary of its components as possible, ie either the modifier's last mora or the head's first mora."
+    },
+    {
+      "type": "list",
+      "text": "If a compound is to be accented, its nucleus should be as close to the antepenultimate mora as possible, as per the antepenultimate rule."
+    },
+    {
+      "type": "paragraph",
+      "text": "These two tendencies can cooccur, or override one another and result in variant locations for nuclei."
+    },
+    {
+      "type": "heading",
+      "level": 5,
+      "text": "Short heads"
+    },
+    {
+      "type": "paragraph",
+      "text": "The head can be preaccenting, deaccenting or retain its original accent."
+    },
+    {
+      "type": "list",
+      "text": "Preaccenting short heads:\nmidori + ko → midorigo (緑+子→緑児; 'green + a child → an infant'): /mídoɾi + ko → midoɾí-ɡo/\nnawashiro + ta → nawashiroda (苗代+田→苗代田; 'a rice bed + a paddy → a rice bed'): /nawaɕiɾo + tá → nawaɕiɾó-da/\nnokori + hi → nokoribi (残り+火→残り火; 'remaining + fire → embers'): /nokóɾi + hi → nokoɾí-bi/\nyokka + ichi → Yokkaichi (四日+市→四日市; 'four days; fourth day + a market → Yokkaichi'): /joQka + ícɕi → joQká-icɕi/\nAkita + inu → Akitainu (秋田+犬→秋田犬; 'Akita + a dog → an Akita Inu'): /áki̥ta + inɯ́ → aki̥tá-inɯ ~ aki̥ta-inɯ/\ntaue + uta → taueuta (田植え+歌→田植え歌; 'rice planting + a song → a rice-planting song'): /taɯé + ɯtá → taɯé-ɯta/\nShinano + kawa → Shinanogawa (信濃+川→信濃川; 'Shinano + a river → the Shinano River'): /ɕínano ~ ɕinanó + kawá → ɕinanó-ɡawa/\nRain + kawa → Raingawa (ライン+川→ライン川; 'Rhine + a river → the Rhine'): /ɾáiN + kawá → ɾaíN-ɡawa/\nSupein + kaze → Supeinkaze (スペイン+風邪→スペイン風邪; 'Spain + flu → Spanish flu'): /sɯ̥péiN + kaze → sɯ̥peíN-kaze/\ngeka + ‑i → gekai (外科+医→外科医; 'surgery + a physician → a surgeon'): /ɡeka + í → ɡeká-i/\ndenwa + ‑ki → denwaki (電話+機→電話機; '\"electric speech\" + a machine → a telephone'): /deNwa + kí → deNwá-ki/\nŌsaka + ‑shi → Ōsakashi (大阪+市→大阪市; 'Osaka + a city → Osaka City'): /oRsaka + ɕí → oRsaká-ɕi/\nSaitama + ‑ken → Saitamaken (埼玉+県→埼玉県; 'Saitama + a prefecture → Saitama Prefecture'): /sáitama + kéN → saitamá-keN/\nUeno + ‑eki → Uenoeki (上野+駅→上野駅; 'Ueno + a train station → Ueno Station'): /ɯeno + éki → ɯenó-eki/\ndōbutsu + ‑gaku → dōbutsugaku (動物+学→動物学; 'an animal + an academic discipline → zoology'): /doRbutsɯ + ɡakɯ ~ ɡákɯ → doRbɯtsɯ́-ɡakɯ/\nterebi + ‑kyoku → terebikyoku (テレビ+局→テレビ局; 'TV + a broadcasting station → a TV station'): /téɾebi + kjókɯ → teɾebí-kjokɯ/"
+    },
+    {
+      "type": "list",
+      "text": "Deaccenting short heads:\nundō + ba ~ ‑jō → undōba ~ undōjō (運動+場→運動場; 'exercise + a ground → a playground'): /ɯNdoR + ba ~ ʑóR → ɯNdoR-ba ~ ɯNdoR-ʑoR/\ntamago + kata → tamagogata (卵+形→卵形; 'an egg + a shape → an egg shape'): /tamáɡo ~ tamaɡo + katá → tamaɡo-ɡata/\nSatsuma + imo → Satsumaimo (薩摩+芋→薩摩芋; 'Satsuma + a potato → a sweet potato'): /sátsɯma ~ satsɯmá + imó → satsɯma-imo/\nNihon + kami → Nihongami (日本+髪→日本髪; 'Japan + hair → a Japanese hairstyle'): /nihóN + kamí → nihoN-ɡami/\nshabon + tama → shabondama (シャボン+玉→シャボン玉; 'soap + a ball → a bar of soap'): /ɕaboN + tamá → ɕaboN-dama/\nshōni + ‑ka → shōnika (小児+科→小児科; 'an infant + a medical department → paediatrics'): /ɕóRni + ká → ɕoRni-ka/\nratai + ‑ga → rataiga (裸体+画→裸体画; 'a nude body + an artwork → a nude artwork'): /ɾatai + ɡá → ɾatai-ɡa/\nNihon + ‑go → Nihongo (日本+語→日本語; 'Japan + a language → Japanese'): /nihóN + ɡó → nihoN-ɡo/\nTōkyō + ‑ben → Tōkyōben (東京+弁→東京弁; 'Tokyo + a dialect → the Tokyo dialect'): /toRkjoR + béN → toRkjoR-beN/\nKannon + ‑kyō → Kannonkyō (観音+経→観音経; 'Avalokiteshvara + a sutra → the Avalokiteshvara Sutra'): /kaNnoN + kjoR → kaNnoN-ɡjoR/\nraihai + ‑dō → raihaidō (礼拝+堂→礼拝堂; 'Buddhist service + a hall → a Buddhist chapel'): /ɾaihai + dóR → ɾaihai-doR/\nreihai + ‑dō → reihaidō (礼拝+堂→礼拝堂; 'Christian service + a hall → a Christian chapel'): /ɾeihai + dóR → ɾeihai-doR/\nFuransu + ‑sei → Furansusei (フランス+製→フランス製; 'France + making → made in France'): /ɸɯɾaNsɯ + séi → ɸɯɾaNsɯ-sei/\nerupī + ‑ban → erupīban (LP+盤→LP盤; 'LP + a record → an LP record'): /eɾɯpíR + báN → eɾɯpiR-baN/"
+    },
+    {
+      "type": "list",
+      "text": "Other short heads can be either preaccenting or deaccenting:\ntakara + shima → takarajima (宝+島→宝島; 'a treasure + an island → a treasure island'): /takaɾá + ɕimá → takaɾa-ʑima/\nhachijō + shima → Hachijōjima (八丈+島→八丈島; 'eight zhàng + an island → Hachijō Island'): /hacɕíʑoR ~ hácɕiʑoR + ɕimá → hacɕiʑóR-ʑima/\nukiyo + ‑e → ukiyoe (浮世+絵→浮世絵; 'floating world + a painting → a floating-world painting'): /ɯkíjo ~ ɯ́kijo ~ ɯkijo + é → ɯkijo-e ~ ɯkijó-e/\nkan'i + ‑ka → kan'ika (簡易+化→簡易化; 'simplicity + ‑ification → simplification'): /kaNi ~ káNi + ká → kaNi-ka ~ kaNí-ka/\nkango + ‑nin → kangonin (看護+人→看護人; 'nursing + a worker → a nurse'): /káNɡo + níN → kaNɡo-niN ~ kaNɡó-niN/\nanzen + ‑ben → anzenben (安全+弁→安全弁; 'safety + a valve → a safety valve'): /aNzeN + béN → aNzéN-beN ~ aNzeN-beN/"
+    },
+    {
+      "type": "list",
+      "text": "Some short initial-accented native words retain their accent as heads:\naiai + kasa → aiaigasa (相合い+傘→相合い傘; 'together + an umbrella → a shipping umbrella'): /aiai + kása → aiai-ɡása/\nshuppatsu + mae → shuppatsumae (出発+前→出発前; 'departure + before → before departure'): /ɕɯ̥Qpatsɯ + máe → ɕɯ̥Qpatsɯ-máe/\nmusume + muko → musumemuko (娘+婿→娘婿; 'a daughter + a groom → a son-in-law'): /mɯsɯmé + mɯ́ko → mɯsɯme-mɯ́ko/"
+    },
+    {
+      "type": "heading",
+      "level": 6,
+      "text": "Some exceptional short heads"
+    },
+    {
+      "type": "paragraph",
+      "text": "Mono (物・者; /monó/ 'a thing; a person') tends to be deaccenting or final-accented, but sometimes also initial-accented:"
+    },
+    {
+      "type": "list",
+      "text": "takara + mono → takaramono (宝+物→宝物; 'treasure + a thing → treasure'): /takaɾá + monó → takaɾa-mono ~ takaɾa-monó ~ takaɾa-móno/"
+    },
+    {
+      "type": "list",
+      "text": "yakkai + mono → yakkaimono (厄介+者→厄介者; 'a nuisance + a person → a nuisance person'): /jáQkai + monó → jaQkai-mono ~ jaQkai-monó ~ jaQkai-móno/"
+    },
+    {
+      "type": "paragraph",
+      "text": "The suffixal head ‑kko (っ子; 'a person; a child') can be deaccenting, preaccenting or sometimes final-accented. When it is preaccenting, the accent does not usually shift even if it is on a special mora (see Japanese pitch accent § Accent shifts for more details):"
+    },
+    {
+      "type": "list",
+      "text": "Deaccenting: Edokko (江戸っ子; /edo-Qko/ 'an Edoite'), kagikko (鍵っ子; /kaɡi-Qko/ 'a latchkey kid'), suekko (末っ子; /sɯe-Qko/ 'the youngest child'), tochikko (土地っ子; /tocɕi̥-Qko/ 'a native'), urekko (売れっ子; /ɯɾe-Qko/ 'a person in high demand'), (苛めっ子; /iʑime-Qko/ 'a bully'), etc."
+    },
+    {
+      "type": "list",
+      "text": "Preaccenting and accenting autonomous morae: dadakko (駄々っ子; /dadá-Qko/ 'a spoilt child'), musumekko (娘っ子; /mɯsɯmé-Qko/ 'a slip of a girl'), hitorikko (一人っ子; /hi̥toɾí-Qko/ 'an only child'), hayarikko (流行りっ子; /hajaɾí-Qko/ 'a much sought-after person'), nikumarekko (憎まれっ子; /nikɯmaɾé-Qko/ 'a naughty boy'), etc."
+    },
+    {
+      "type": "list",
+      "text": "Preaccenting and accenting special morae: gendaikko (現代っ子; /ɡeNdai-Qko ~ ɡeNdaí-Qko/ 'one of the kids these days'), Sendaikko (仙台っ子; /seNdaíQko/ 'a Sendaian'), Tōkyōkko (東京っ子; /toRkjoŔQko/ 'a Tokyoite'), Rondonkko (ロンドンっ子; /ɾoNdoŃQko/ 'a Londoner'), etc."
+    },
+    {
+      "type": "list",
+      "text": "Deaccenting or preaccenting:\namakko (尼っ子; /amá-Qko ~ ama-Qko/ 'a wench'), onikko (鬼っ子; /oní-Qko ~ oni-Qko/ 'a child who doesn't resemble their parents'), hizokko (秘蔵っ子; /hizo-Qko ~ hizó-Qko ~ hizoR-Qko/ 'one's pride and joy'), itazurakko (悪戯っ子・悪戯っ児; /itazɯɾá-Qko ~ itazɯɾa-Qko/ 'a little rascal'), (甘えっ子; /amae-Qko ~ amaé-Qko/ 'a clinging child'), moyashikko (萌やしっ子; /mojaɕí̥-Qko ~ mojaɕi̥-Qko/ 'an overprotected child'), etc."
+    },
+    {
+      "type": "list",
+      "text": "Final-accented: nekko (根っ子; /ne-Qkó/ 'a root'), (小僧っ子; /kozo-Qkó/ 'a youngster'), etc."
+    },
+    {
+      "type": "list",
+      "text": "Deaccenting, preaccenting or final-accented: kubinekko (首根っ子; /kɯbiné-Qko ~ kɯbine-Qkó ~ kɯbine-Qko/ 'the scruff of the neck'), etc."
+    },
+    {
+      "type": "paragraph",
+      "text": "The suffixal heads ‑sho/‑jo (所; 'a place') and ‑sho (書; /ɕó/ 'a document') tend to be deaccenting or final-accented:"
+    },
+    {
+      "type": "list",
+      "text": "insatsusho (印刷所; /iNsatsɯ̥-ɕo ~ iNsatsɯ̥-ɕó/ 'a printing office'), kaigisho (会議所; /kaiɡi-ɕo ~ kaiɡi-ɕó/ 'a meeting place'), kumonjo (公文所; /kɯmoN-ʑo ~ kɯmoN-ʑó/ 'a feudal Japanese office for handling official documents'), kōmusho (公務所; /koRmɯ-ɕo ~ koRmɯ-ɕó/ 'a government office'), saibansho (裁判所; /saibaN-ɕo ~ saibaN-ɕó/ 'a courthouse'), shikenjo (試験所; /ɕi̥keN-ʑo ~ ɕi̥keN-ʑó/ 'a laboratory'), hoikusho ~ hoikujo (保育所; /hoikɯ̥-ɕo ~ hoikɯ̥-ɕó ~ hoikɯ-ʑo ~ hoikɯ-ʑó/ 'a daycare center'), torihikijo (取引所; /toɾihi̥ki-ʑo ~ toɾihi̥ki-ʑó/ 'a stock market'), etc."
+    },
+    {
+      "type": "list",
+      "text": "josansho ~ josanjo (助産所; /ʑosaN-ɕo ~ ʑosan-ʑo/ 'a maternity home'), takurōsho (宅老所; /takɯɾoR-ɕo/ 'an nursing home'), taihijo (待避所; /taihi-ʑo/ 'a layby'), datsuijo (脱衣所; /datsɯi-ʑo/ 'a dressing room'), reiansho (冷暗所; /ɾeiaN-ɕo/ 'a cool and dark place'), etc."
+    },
+    {
+      "type": "list",
+      "text": "ryōshūsho (領収書; /ɾjoRɕɯR-ɕo ~ ɾjoRɕɯR-ɕó/ 'a receipt'), mōshikomisho (申込書; /moRɕi̥komi-ɕo ~ moRɕi̥komi-ɕó/ 'a written application'), mitsumorisho (見積もり書; /mitsɯmoɾi-ɕo ~ mitsɯmoɾi-ɕó/ 'a written estimate'), etc."
+    },
+    {
+      "type": "list",
+      "text": "kōteisho (公定書; /koRtei-ɕo/ 'a codex'), senseisho (宣誓書; /seNsei-ɕo/ 'a written oath'), hanketsusho (判決書; /haNketsɯ̥-ɕo/ 'a judgement document'), wakansho (和漢書; /wakaN-ɕo/ 'Japanese and Chinese books'), hijunsho (批准書; /hiʑɯN-ɕo/ 'a ratification instrument'), etc."
+    },
+    {
+      "type": "list",
+      "text": "But:\njimusho (事務所・寺務所; /ʑimɯ́-ɕo/ 'an office; a Buddhist temple's office'), shamusho (社務所; /ɕamɯ́-ɕo ~ ɕamɯ-ɕo/ 'a Shinto shrine's office'), keimusho (刑務所; /keimɯ́-ɕo ~ keimɯ-ɕo ~ keimɯ-ɕó/ 'a prison')\ngenjūsho (現住所; /ɡeNʑɯ́R-ɕo/ 'one's present address'), daibenjo (大便所; /daibéN-ʑo ~ daibeN-ʑo/ 'a defecation restroom')\nkyōkasho (教科書; /kjoRká-ɕo/ 'a textbook'), shuisho (趣意書; /ɕɯí-ɕo ~ ɕɯi-ɕó ~ ɕɯi-ɕo/ 'a prospectus'), todokesho (届け書; /todoke-ɕo ~ todoke-ɕó ~ todoké-ɕo/ 'a notice')\nKadensho (花伝書; /kadeN-ɕo ~ kadéN-ɕo/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "The suffixal head ‑ji (寺; 'a Buddhist temple') may be deaccenting or final-accented, but the modifier, which would be a temple's actual name, may also bear accent:"
+    },
+    {
+      "type": "list",
+      "text": "kokubunji ~ Kokubunji (国分寺; /kokɯbɯN-ʑi ~ kokɯbɯN-ʑí/ 'a provincial temple ~ Kokubunji'), Gokokuji (護国寺; /ɡokokɯ-ʑi ~ ɡokokɯ-ʑí/ 'the Gokoku Temple'), etc."
+    },
+    {
+      "type": "list",
+      "text": "Engakuji (円覚寺; /éNɡakɯ-ʑi/ 'the Engaku Temple'), Kinkakuji (金閣寺; /kíNkakɯ-ʑi/ 'the Kinkaku Temple'), Ginkakuji (銀閣寺; /ɡíNkakɯ-ʑi/ 'the Ginkaku Temple'), Kōfukuji (興福寺; /kóRɸɯ̥kɯ-ʑi/ 'the Kōfuku Temple'), Zenkōji (善光寺; /zéNkoR-ʑi/ 'the Zenkō Temple'), Zentsūji (善通寺; /zéNtsɯR-ʑi/ 'the Zentsū Temple; Zentsūji'), Zōjōji (増上寺; /zóʑoR-ʑi/ 'the Zōjō Temple'), Chūsonji (中尊寺; /cɕɯ́RsoN-ʑi/ 'the Chūson Temple'), Nanzenji (南禅寺; /náNzeN-ʑi/ 'the Nanzen Temple'), Rokuonji (鹿苑寺; /ɾókɯoN-ʑi/ 'the Rokuon Temple'), etc."
+    },
+    {
+      "type": "list",
+      "text": "Tsukiji Honganji (築地本願寺; /tsɯ̥kiʑi-hóNɡaN-ʑi/ 'the Tsukiji Hongan Temple'), Higashihonganji (東本願寺; /hiɡaɕi-hóNɡaN-ʑi/ 'the Eastern Hongan Temple'), Nishihonganji (西本願寺; /niɕi-hóNɡaN-ʑi/ 'the Western Hongan Temple'), etc."
+    },
+    {
+      "type": "list",
+      "text": "Ninnaji (仁和寺; /niNna-ʑi ~ niNná-ʑi/ 'the Ninna Temple'), etc."
+    },
+    {
+      "type": "list",
+      "text": "Shuzenji (修禅寺・修善寺; /ɕɯzeN-ʑi/ 'the Shuzen Temple; Shuzenji'), etc."
+    },
+    {
+      "type": "list",
+      "text": "Tennōji (天王寺; /teNnóR-ʑi/), Tōshōdaiji (唐招提寺; /toRɕoRdái-ʑi/ 'the Tōshōdai Temple'), etc."
+    },
+    {
+      "type": "paragraph",
+      "text": "The suffixal head ‑san/‑zan (山; 'a mountain') is usually preaccenting, but the modifier, which would be a mountain's actual name, may also bear accent:"
+    },
+    {
+      "type": "list",
+      "text": "Akagisan (赤城山; /akaɡí-saN/ 'Mount Akagi'), Kōyasan (高野山; /koRjá-saN/ 'Mount Kōya'), Hieizan (比叡山; /hiéi-zaN/ 'Mount Hiei'), Tennōzan (天王山; /teNnóR-zaN/ 'Mount Tennō'), etc."
+    },
+    {
+      "type": "list",
+      "text": "Fujisan (富士山; /ɸɯ́ʑi-saN/ 'Mount Fuji'), Naritasan (成田山; /náɾita-saN/), etc."
+    },
+    {
+      "type": "paragraph",
+      "text": "The suffixal head ‑jin (人; /ʑíN/ 'a person') is usually preaccenting, but sometimes also initial-accented after /N/:"
+    },
+    {
+      "type": "list",
+      "text": "gaikokujin (外国人; /ɡaikokɯ́-ʑiN/ 'a foreigner'), Kankokujin (韓国人; /kaNkokɯ́-ʑiN/ 'a Korean'), Chūgokujin (中国人; /cɕɯRɡokɯ́-ʑiN/ 'a Chinese person'), Doitsu (ドイツ人; /doitsɯ́-ʑiN/ 'a German'), Amerikajin (アメリカ人; /ameɾiká-ʑiN/ 'an American'), Furansujin (フランス人; /ɸɯɾaNsɯ́-ʑiN/ 'a French person'), etc."
+    },
+    {
+      "type": "list",
+      "text": "shizenjin (自然人; /ɕizéN-ʑiN/ 'a natural person'), daionjin (大恩人; /daióN-ʑiN/ 'a magnanimous benefactor'), minkanjin (民間人; /miNkáN-ʑiN/ 'a civilian'), Shokusanjin (蜀山人; /ɕokɯ̥sáN-ʑiN/), Supeinjin (スペイン人; /sɯ̥peíN-ʑiN/ 'a Spaniard'), Norumanjin (ノルマン人; /noɾɯmáN-ʑiN/ 'a Norman'), Pashutunjin (パシュトゥン人; /paɕɯ̥tɯ́N-ʑiN/ 'a Pashtun'), Kuromanyonjin (クロマニョン人; /kɯɾomanjóN-ʑiN/ 'a Cro-Magnon'), etc."
+    },
+    {
+      "type": "list",
+      "text": "But:\nDēnjin (デーン人; /déRN-ʑiN/ 'a Dane')\nyabanjin (野蛮人; /jabaN-ʑíN/ 'a barbarian'), nanbanjin (南蛮人; /naNbaN-ʑíN ~ naNbáN-ʑiN/ 'one of the Nanman ~ an Iberian during the Nanban trade'), Nihonjin ~ Nipponjin (日本人; /nihoN-ʑíN ~ niQpoN-ʑíN/ 'a Japanese person'), ippanjin (一般人; /iQpáN-ʑiN ~ iQpaN-ʑíN/ 'an everyman'), dōkenji (同県人; /doRkéN-ʑiN ~ doRkeN-ʑíN/ 'a person from the same prefecture')"
+    },
+    {
+      "type": "heading",
+      "level": 5,
+      "text": "Long heads"
+    },
+    {
+      "type": "paragraph",
+      "text": "If the head is originally unaccented, or final- or initial-accented, or medially penultimate-accented with a special final mora, its first syllable tend to be accented in the compound:"
+    },
+    {
+      "type": "list",
+      "text": "Originally unaccented long heads:\ntsubaki + abura → tsubakiabura (椿+油→椿油; 'camellia + oil → camellia oil'): /tsɯ́baki + abɯɾa → tsɯbaki-ábɯɾa/\nshiro + usagi → shirousagi (白+兎→白兎; 'white + a hare → a white hare'): /ɕíɾo + ɯsaɡi → ɕiɾo-ɯ́saɡi/\nrōdō + kumiai → rōdō kumiai (労働+組合→労働組合; 'labor + a union → a labor union'): /ɾoRdoR + kɯmiai → ɾoRdoR kɯ́miai/\notoko + tomodachi → otokotomodachi (男+友達→男友達; 'a male person + a friend → a male friend; a boyfriend'): /otokó + tomodacɕi → otoko-tómodacɕi/\nsenkyo + undō → senkyo undō (選挙+運動→選挙運動; 'an election + a campaign → an election campaign'): /séNkjo + ɯNdoR → seNkjo ɯ́NdoR/\nakusento + jiten → akusento jiten (アクセント+辞典→アクセント辞典; 'accent + a dictionary → a pitch-accent dictionary'): /ákɯ̥seNto + ʑiteN → akɯ̥seNto ʑíteN/"
+    },
+    {
+      "type": "list",
+      "text": "But if the head is unaccented and quinquemoraic or longer, the nucleus may be the (pre)antepenultimate mora instead:\nkuromitsu + tokoroten → kuromitsu tokoroten (黒蜜+心太→黒蜜心太): /kɯɾomitsɯ + tokoɾoteN → kɯɾomitsɯ̥ tokoɾóteN/\nminami + Kariforunia → Minamikariforunia (南+カリフォルニア→南カリフォルニア; 'south + California → Southern California'): /minami + kaɾiɸoɾɯnia → minami-kaɾiɸóɾɯnia/"
+    },
+    {
+      "type": "list",
+      "text": "Originally final-accented long heads:\nishi + atama → ishiatama (石+頭→石頭; 'rock + a head → pig-headedness'): /iɕí + atamá ~ atáma → iɕi-átama/\nnatsu + yasumi → natsuyasumi (夏+休み→夏休み; 'summer + a break → summer break'): /natsɯ́ + jasɯmí → natsɯ-jásɯmi/\nkami + saiku → kamizaiku (紙+細工→紙細工; 'paper + a handicraft → a paper handicraft'): /kamí + saikɯ́ ~ saikɯ → kami-záikɯ/\nkyū + shōgatsu → kyūshōgatsu (旧+正月→旧正月; 'old + the first month of the year → the first lunar month of the year'): /kjɯ́R + ɕoRɡatsɯ́ → kjɯR-ɕóRɡatsɯ/"
+    },
+    {
+      "type": "list",
+      "text": "Originally medially penultimate-accented long heads with a special final mora:\nkuni + sakai → kunizakai (国+境→国境; 'a country + a border → a frontier'): /kɯni + sakái → kɯni-zákai/\neigyō + annai → eigyō annai (営業+案内→営業案内; 'a business + a guide → a business guide'): /eiɡjoR + aNnái → eiɡjoR áNnai/\njisei + zairyō → jisei zairyō (磁性+材料→磁性材料; 'magnetism + material → magnetic material'): /ʑisei + zaiɾjóR → ʑisei záiɾjoR/\nIse + jingū → Ise jingū (伊勢+神宮→伊勢神宮; 'Ise + a shrine → the Ise Shrine'): /íse + ʑiNɡɯ́R → ise ʑíNɡɯR ~ ise ʑiNɡɯ́R/\nkachi + handan → kachi handan (価値+判断→価値判断; 'a value + a judgement → a value judgement'): /kácɕi + háNdaN ~ haNdáN → kacɕi̥ háNdaN/\nnyūsha + shiken → nyūsha shiken (入社+試験→入社試験; 'company entrance + an exam → an employment exam'): /njɯRɕa + ɕi̥kéN → njɯRɕa ɕí̥keN → njɯRɕa ɕi̥kéN/"
+    },
+    {
+      "type": "list",
+      "text": "Originally initial-accented long heads:\ntetsu + kabuto → tetsukabuto (鉄+兜→鉄兜; 'iron + a helmet → a steel helmet'): /tetsɯ + kábɯto → tetsɯ̥-kábɯto/\nie + kōmori → iekōmori (家+蝙蝠→家蝙蝠; 'a house + a bat → a house bat'): /ié + kóRmoɾi → ie-kóRmoɾi/\nYamato + tamashī → Yamatodamashī (大和+魂→大和魂; 'Yamato + a spirit → the Yamato spirit'): /jámato + támaɕiR → jamato-dámaɕiR/\nnama + kashi → namagashi (生+菓子→生菓子; 'fresh + a sweet → a fresh sweet'): /náma + káɕi → nama-ɡáɕi/\njinbun + kagaku → jinbun kagaku (人文+科学→人文科学; 'humanism + science → the humanities'): /ʑiNbɯN + káɡakɯ → ʑiNbɯN káɡakɯ/\nshakai + shugi → shakai shugi (社会+主義→社会主義; 'society + a doctrine → socialism'): /ɕákai + ɕɯ́ɡi → ɕakai ɕɯ́ɡi/\nKantō + chihō → Kantō chihō (関東+地方→関東地方; 'Kantō + a region → the Kantō region'): /káNtoR + cɕíhoR ~ cɕihóR → kaNtoR cɕíhoR → kaNtoR cɕi̥hóR/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Other originally medial-accented long heads tend to retain their accent:"
+    },
+    {
+      "type": "list",
+      "text": "onba + higasa → onba higasa (乳母+日傘→乳母日傘; 'a wet nurse + a parasol → parental overprotectiveness'): /óNba + hiɡása → oNba hiɡása/"
+    },
+    {
+      "type": "list",
+      "text": "yaki + hamaguri → yakihamaguri (焼き+蛤→焼き蛤; 'baking + an Asian hard clam → a baked clam'): /jaki + hamáɡɯɾi → jaki-hamáɡɯɾi ~ jaki̥-hamáɡɯɾi/"
+    },
+    {
+      "type": "list",
+      "text": "Edo + murasaki → Edo murasaki (江戸+紫→江戸紫; 'Edo + purple → Edo purple'): /edo + mɯɾásaki → edo mɯɾásaki/"
+    },
+    {
+      "type": "list",
+      "text": "hidari + uchiwa → hidariuchiwa (左+団扇→左団扇; 'left + an uchiwa → a comfortable life'): /hidaɾi + ɯcɕíwa → hidaɾi-ɯcɕíwa ~ hidaɾi-ɯ́cɕiwa/"
+    },
+    {
+      "type": "list",
+      "text": "hoshi + tsukiyo → hoshizukiyo (星+月夜→星月夜; 'a star + a moonlit night → a starry moonlit night'): /hoɕi + tsɯ̥kíjo → hoɕi-zɯkíjo ~ hoɕi-zɯ́kijo/"
+    },
+    {
+      "type": "list",
+      "text": "kankin + sakumotsu → kankin sakumotsu (換金+作物→換金作物; 'encashment + a crop → a cash crop'): /kaNkiN + sakɯ́motsɯ → kaNkiN sakɯ́motsɯ/"
+    },
+    {
+      "type": "list",
+      "text": "jinsei + tetsugaku → jinsei tetsugaku (人生+哲学→人生哲学; 'human life + philosophy → the philosophy of life'): /ʑíNsei + tetsɯ́ɡakɯ ~ tetsɯɡakɯ → ʑiNsei tetsɯ́ɡakɯ ~ ʑiNsei tétsɯɡakɯ/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Some penultimate-accented long heads retain their accent despite ending in a special mora:"
+    },
+    {
+      "type": "list",
+      "text": "ne + shōben → neshōben (寝+小便→寝小便; 'sleep + urination → bed wetting'): /ne + ɕoRbéN → ne-ɕoRbéN/"
+    },
+    {
+      "type": "list",
+      "text": "kita + Chōsen → Kitachōsen (北+朝鮮→北朝鮮; 'north + Korea → North Korea'): /ki̥ta ~ ki̥tá + ɕoRséN → ki̥ta-cɕoRséN/"
+    },
+    {
+      "type": "list",
+      "text": "nishi + Nihon → Nishinihon (西+日本→西日本; 'west + Japan → Western Japan'): /niɕi + nihóN → niɕi-nihóN/"
+    },
+    {
+      "type": "list",
+      "text": "higashi + Nihon → Higashinihon (東+日本→東日本; 'east + Japan → Eastern Japan'): /hiɡaɕi ~ hiɡaɕí + nihóN → hiɡaɕi-nihóN/"
+    },
+    {
+      "type": "list",
+      "text": "ura + Nihon → Uranihon (裏+日本→裏日本; 'the back side + Japan → Honshu's eastern coast'): /ɯɾá + nihóN → ɯɾa-nihóN/"
+    },
+    {
+      "type": "list",
+      "text": "omote + Nihon → Omotenihon (表+日本→表日本; 'the front side + Japan → Honshu's western coast'): /omoté + nihóN → omote-nihóN/"
+    },
+    {
+      "type": "list",
+      "text": "zen + Nihon ~ Nippon → zen Nihon ~ zen Nippon (全+日本→全日本; 'all + Japan → all Japan'): /zéN + nihóN ~ niQpóN → zeN-nihóN ~ zéN | nihóN ~ zeN-niQpóN ~ zéN | niQpóN/"
+    },
+    {
+      "type": "heading",
+      "level": 6,
+      "text": "Some exceptional long heads"
+    },
+    {
+      "type": "paragraph",
+      "text": "Some heads become, or used to used to become, final-accented in long compounds. They have been regularized by later generations of speakers (the dagger † marks obsolete or obsolescent accent):"
+    },
+    {
+      "type": "list",
+      "text": "kizu + kusuri → kizugusuri (傷+薬→傷薬; 'a wound + a drug → a vulnerary'): /kizɯ + kɯ̥sɯɾi → †kizɯ-ɡɯsɯɾí ~ kizɯ-ɡɯ́sɯɾi/"
+    },
+    {
+      "type": "list",
+      "text": "mizu + kusuri → mizugusuri (水+薬→水薬; 'water + a drug → a liquid drug'): /mizɯ + kɯ̥sɯɾi → †mizɯ-ɡɯsɯɾí ~ mizɯ-ɡɯ́sɯɾi/"
+    },
+    {
+      "type": "list",
+      "text": "mizu + kuruma → mizuguruma (水+車→水車; 'water + a wheel → a waterwheel'): /mizɯ + kɯɾɯma → †mizɯ-ɡɯɾɯmá ~ mizɯ-ɡɯ́ɾɯma/"
+    },
+    {
+      "type": "list",
+      "text": "ishi + tatami → ishidatami (石+畳→石畳; 'stone + a tatami → stone paving'): /iɕí + tatami → †iɕi-datamí ~ iɕi-dátami/"
+    },
+    {
+      "type": "list",
+      "text": "yaki + tōfu → yakidōfu (焼き+豆腐→焼き豆腐; 'broiling + tofu → broiled tofu'): /jaki + toRɸɯ ~ toRɸɯ́ → †jaki-doRɸɯ́ ~ jaki-dóRɸɯ/"
+    },
+    {
+      "type": "list",
+      "text": "yaki + sakana → yakizakana (焼き+魚→焼き魚; 'broiling + fish → broiled fish'): /jaki + sakana → †jaki-zakana ~ jaki-zakana ~ jaki-zákana/"
+    },
+    {
+      "type": "list",
+      "text": "ni + sakana → nizakana (煮+魚→煮魚; 'boiling + fish → fish boiled with soy'): /ni + sakana → †ni-zakana ~ ni-zakana ~ ni-zákana/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Some bimoraic Sino-Japanese heads are deaccenting when combining with short modifiers. When they combine with long modifiers, however, they tend to be preaccenting or regularly initial-accented instead:"
+    },
+    {
+      "type": "paragraph",
+      "text": "Isha (医者; /iɕa/ 'a physician') is preaccenting in several compounds:"
+    },
+    {
+      "type": "list",
+      "text": "haisha (歯医者; /há-iɕa/ 'a dentist'), meisha (目医者; /mé-iɕa/ 'an oculist'), hariisha (鍼医者; /haɾí-iɕa/ 'an acupuncturist'), umaisha (馬医者; /ɯmá-iɕa/ 'an equine veterinarian'), teisha (手医者; /té-iɕa/ 'a retained physician'), taiko isha (太鼓医者; /taikó iɕa/ 'a sycophantic quack'), takenoko isha (筍医者; /takenokó iɕa/ 'a quack')"
+    },
+    {
+      "type": "list",
+      "text": "But: machiisha (町医者; /macɕi-iɕa ~ macɕí-iɕa/ 'a general practitioner'), yabuisha (藪医者; /jabɯ-iɕa/ 'a quack')"
+    },
+    {
+      "type": "heading",
+      "level": 5,
+      "text": "Ambiguous boundaries"
+    },
+    {
+      "type": "paragraph",
+      "text": "In some cases, the boundary between the modifier and head is difficult to parse, or can be parsed in two ways without altering the resulting accentuation:"
+    },
+    {
+      "type": "list",
+      "text": "kankō + ‑ri → kankōri (官公+吏→官公吏; 'the national and local governments + a public official → a public official'): /kaNkoR + ɾí → kaNkóR-ɾi/"
+    },
+    {
+      "type": "list",
+      "text": "kan‑ + kōri → kankōri (官+公吏→官公吏; 'the government + a public official → a public official'): /káN + kóRɾi → kaN-kóRɾi/"
+    },
+    {
+      "type": "list",
+      "text": "bungaku + ‑bu → bungakubu (文学+部→文学部; 'literature + a faculty → the faculty of literature'): /bɯ́Nɡakɯ + bɯ́ ~ bɯ → bɯNɡakɯ́-bɯ/"
+    },
+    {
+      "type": "list",
+      "text": "bun‑ + gakubu → bungakubu (文+学部→文学部; 'literature + a faculty → the faculty of literature'): /bɯ́N + ɡakɯbɯ ~ ɡákɯbɯ → bɯN-ɡákɯbɯ/"
+    },
+    {
+      "type": "list",
+      "text": "genjū + ‑sho → genjūsho (現住+所→現住所; 'one's current residency + a place → one's current address'): /ɡeNʑɯR → ɡeNʑɯ́R-ɕo/"
+    },
+    {
+      "type": "list",
+      "text": "gen‑ + jūsho → genjūsho (現+住所→現住所; 'current + one's address → one's current address'): /ɡéN + ʑɯ́Rɕo → ɡeN-ʑɯ́Rɕo/"
+    },
+    {
+      "type": "list",
+      "text": "hiki + ‑geki → hikigeki (悲喜+劇→悲喜劇; 'joy and sorrow + drama → tragicomedy'): /{hí̥ki → hi̥kí} + ɡéki → hi̥kí-ɡeki/"
+    },
+    {
+      "type": "list",
+      "text": "hi‑ + kigeki → hikigeki (悲+喜劇→悲喜劇; 'sorrow + comedy → tragicomedy'): /kíɡeki → hi̥-kíɡeki/"
+    },
+    {
+      "type": "list",
+      "text": "kokubun + ‑gaku → kokubungaku (国文+学→国文学; 'Japanese literature + study → Japanese literature'): /kokɯbɯN + ɡakɯ ~ ɡákɯ → kokɯbɯ́N-ɡakɯ/"
+    },
+    {
+      "type": "list",
+      "text": "koku‑ + bungaku → kokubungaku (国+文学→国文学; 'the country + literature → Japanese literature'): /bɯ́Nɡakɯ → kokɯ-bɯ́Nɡakɯ/"
+    },
+    {
+      "type": "heading",
+      "level": 5,
+      "text": "Non-compoundified compounds"
+    },
+    {
+      "type": "paragraph",
+      "text": "The above compounds can be termed \"compoundified compound nouns\" (複合化複合名詞, fukugōka fukugō meishi), the \"strongly compound group\" (複合の強いグループ, fukugō no tsuyoi gurūpu), or \"united words\" (結合語, ketsugōgo). Accentually, they are single words and exist in single minor phrases; the original accent of the components does not surface. These are not the only type of compound; there exist compounds whose components are loosely connected as separable minor phrases; these can be termed \"non-compoundified compound nouns\" (非複合化複合名詞, hifukugōka fukugō meishi), the \"weakly compound group\" (複合の弱いグループ, fukugō no yowai gurūpu), or \"linked words\" (接合語, setsugōgo). The following are examples where the same heads result in different types of compound nouns:"
+    },
+    {
+      "type": "paragraph",
+      "text": "A few proverbial examples with compoundified and non-compoundified variants:"
+    },
+    {
+      "type": "list",
+      "text": "hehenonomoheji (へへののもへじ): /hehenóno (|) moheʑi ~ hehenono móheʑi ~ hehenono mohéʑi/"
+    },
+    {
+      "type": "list",
+      "text": "aoki toiki (青息吐息; 'great distress'): /aoíki̥ (|) toiki ~ aoíki̥ | tóiki ~ aóiki̥ (|) toiki ~ aóiki̥ | tóiki ~ aoiki̥ tóiki/"
+    },
+    {
+      "type": "list",
+      "text": "Shirakawa yofune (白河夜船; 'being fast asleep'): /ɕiɾákawa (|) joɸɯne ~ ɕiɾakawa jóɸɯne/"
+    },
+    {
+      "type": "list",
+      "text": "jijō jibaku (自縄自縛; 'being hoist by one's own petard'): /ʑiʑoR (|) ʑibakɯ ~ ʑiʑoR ʑíbakɯ/"
+    },
+    {
+      "type": "list",
+      "text": "jiyū jizai (自由自在; 'complete freedom'): /ʑijɯ́R (|) ʑizai ~ ʑijɯR ʑízai/"
+    },
+    {
+      "type": "list",
+      "text": "anchū mosaku (暗中模索; 'groping in the dark'): /áNcɕɯR (|) mosakɯ ~ aNcɕɯR mósakɯ/"
+    },
+    {
+      "type": "list",
+      "text": "uō saō (右往左往; 'running around like headless chickens'): /ɯ́oR | sáoR ~ ɯóR saoR ~ ɯoR sáoR/"
+    },
+    {
+      "type": "list",
+      "text": "nenbyaku nenjū; nengara nenjū (年百年中・年がら年中; 'from year's end to year's end'): /néNbjakɯ neNʑɯR ~ néNbjakɯ | néNʑɯR ~ neNbjakɯ néNʑɯR; néNɡaɾa neNʑɯR ~ néNɡaɾa | néNʑɯR ~ neNɡaɾa néNʑɯR/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Non-compoundification is more likely if the modifier is the semantic object of the head:"
+    },
+    {
+      "type": "list",
+      "text": "kakusa + zesei → kakusa zesei (格差+是正→格差是正; 'disparity + correction → disparity correction'): /kákɯ̥sa + zeseR → kákɯ̥sa (|) zeseR/"
+    },
+    {
+      "type": "list",
+      "text": "jimusho + heisa → jimusho heisa (事務所+閉鎖→事務所閉鎖; 'an office + closure → office closure'): /ʑimɯ́ɕo + heisa ~ héisa → ʑimɯ́ɕo (|) heisa ~ ʑimɯ́ɕo | héisa/"
+    },
+    {
+      "type": "paragraph",
+      "text": "In some cases, the compoundified accent has a more static meaning, while the non-compoundified accent has a more dynamic meaning:"
+    },
+    {
+      "type": "list",
+      "text": "jikō genshō (人口減少):\n/ʑiNkoR ɡéNɕoR/: 'a state in which the population's declining'\n/ʑiNkoR | ɡeNɕoR/: 'a dynamic decline in population'"
+    },
+    {
+      "type": "list",
+      "text": "kenryoku shūchū (権力集中):\n/ʑiNkoR ɡéNɕoR/: 'a state in which power's being concentrated'\n/ʑiNkoR | ɡeNɕoR/: 'a dynamic concentration of power'"
+    },
+    {
+      "type": "paragraph",
+      "text": "And there are cases in which the compoundified accent is more limited in use. In the following example, the compoundified accent only applies to traffic stops, while the non-compoundified accent can be used more generally:"
+    },
+    {
+      "type": "list",
+      "text": "ichiji teishi (一時停止; 'a temporary halt/stop'): /icɕíʑi | teiɕi ~ icɕiʑi téiɕi/\nshukka ga ichiji teishi shita (出荷が一時停止した; 'the shipment was temporarily halted'): /ɕɯ̥Qka ɡa | icɕíʑi | teiɕi ɕi̥ta/\nkuruma ga ichiji teishi shita (車が一時停止した; 'the car temporarily stopped'): /kɯɾɯma ɡa | icɕíʑi | teiɕi ɕi̥ta ~ kɯɾɯma ɡa | icɕiʑi téiɕi ɕi̥ta/"
+    },
+    {
+      "type": "heading",
+      "level": 5,
+      "text": "Compounds with long-compound-derived heads"
+    },
+    {
+      "type": "paragraph",
+      "text": "A long compound can become a head for an even longer compound which is still compoundified as a single accentual word. The long-compound-derived head simply retains its own original accent:"
+    },
+    {
+      "type": "list",
+      "text": "matsuyoi + kusa → matsuyoigusa → ōmatsuyoigusa (待宵+草→待宵草→大待宵草; 'the fourteenth night of the eighth lunar month + grass → a fragrant evening primrose → a large-flowered evening primrose'): /mátsɯjoi + kɯ̥sá → matsɯjói-ɡɯsa → oR-matsɯjói-ɡɯsa/"
+    },
+    {
+      "type": "list",
+      "text": "gyōsei + {te + tsuzuki → tetsuzuki} → gyōsei tetsuzuki (行政+{手+続き→手続き}→行政手続き; 'administration + {a hand + continuation → procedure} → administrative procedure'): /ɡjoRsei + {té + tsɯzɯki → te-tsɯ́zɯki} → ɡjoRsei te-tsɯ́zɯki/"
+    },
+    {
+      "type": "list",
+      "text": "Genji + {mono + katari → monogatari} → Genji Monogatari (源氏+{物+語り→物語}→源氏物語; 'Genji + {a thing + narration → a tale} → the Tale of Genji'): /ɡeNʑi + {monó ~ mono + kataɾi → mono-ɡátaɾi} → ɡeNʑi mono-ɡátaɾi/"
+    },
+    {
+      "type": "list",
+      "text": "mame + {jidō → jidōsha} → mamejidōsha (豆+{自動→自動車}→豆自動車; 'a bean + {automatism → a car} → a minicar'): /mamé + {ʑidoR → ʑidóR-ɕa ~ ʑidoR-ɕa} → mame-ʑidóR-ɕa/"
+    },
+    {
+      "type": "list",
+      "text": "kyōiku + {iin + ‑kai → iinkai} → kyōiku iinkai (教育+{委員+会→委員会}→教育委員会; 'education + {a committee member + a gathering → a committee} → a board of education'): /kjoRikɯ + iíN-kai → kjoRikɯ iíN-kai/"
+    },
+    {
+      "type": "list",
+      "text": "denki + {kikan → kikansha} → denki kikansha (電気+{機関→機関車}→電気機関車; 'electricity + {a machine → a locomotive} → an electric locomotive'): /déNki + {kí̥kaN → ki̥káN → ki̥káN-ɕa} → deNki ki̥káN-ɕa/"
+    },
+    {
+      "type": "list",
+      "text": "Tōkyō + {{gaikoku + ‑go → gaikokugo} + daigaku → gaikokugo daigaku} → Tōkyō Gaikokugo Daigaku (東京+{{外国+語→外国語}+大学→外国語大学}→東京外国語大学; 'Tokyo + {{a foreign country + a language → a foreign language} + university → a university of foreign languages} → Tokyo University of Foreign Studies'): /toRkjoR + {{ɡaikokɯ + ɡó → ɡaikokɯ-ɡo} + daiɡakɯ → ɡaikokɯɡo dáiɡakɯ} → toRkjoR ɡaikokɯ-ɡo dáiɡakɯ/"
+    },
+    {
+      "type": "list",
+      "text": "sararī + man → sararī-man → yasu-sararī-man (サラリー+マン→サラリーマン→安サラリーマン; 'salary + a man → a salaryman → a humble salaryman'): /sáɾaɾiR + máN → saɾaɾíR-maN → jasɯ-saɾaɾíR-maN/"
+    },
+    {
+      "type": "list",
+      "text": "shin + {Nihon + kami → Nihongami} → shinnihongami (新+{日本+髪→日本髪}→新日本髪; 'new + {Japan + hair → a Japanese hairstyle} → a modernized Japanese hairstyle'): /ɕíN + {nihóN + kamí → nihoN-ɡami} → ɕiN-nihoN-ɡami/"
+    },
+    {
+      "type": "list",
+      "text": "denshi + {kenbi → kenbikyō} → denshi kenbikyō (電子+{顕微→顕微鏡}→電子顕微鏡; 'an electron + {illumining the minutiae → a microscope} → an electron microscope'): /déNɕi + {kéNbi → keNbi-kjoR} → deNɕi̥ keNbi-kjoR/"
+    },
+    {
+      "type": "list",
+      "text": "katei + {saiban → saibansho} → katei saibansho (家庭+{裁判→裁判所}→家庭裁判所; 'a family + {a trial → a courthouse} → a family court'): /katei + {sáibaN → saibaN-ɕo ~ saibaN-ɕó} → katei saibaN-ɕo ~ katei saibaN-ɕó/"
+    },
+    {
+      "type": "list",
+      "text": "eisei + {shiken → shikenjo} → eisei shikenjo (衛生+{試験→試験所}→衛生試験所; 'hygiene + {an experiment → a laboratory} → a hygienic laboratory'): /eisei + {ɕi̥kéN → ɕi̥keN-ʑo ~ ɕi̥keN-ʑó} → eisei ɕi̥keN-ʑo ~ eisei ɕi̥keN-ʑó/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Very long heads likely result in non-compoundified compounds, which need correct placement of minor breaks for the intended meanings:"
+    },
+    {
+      "type": "list",
+      "text": "Ōsaka + {kanku + {kishō + dai → kishōdai} → kanku kishōdai} → Ōsaka Kanku Kishōdai (大阪+{管区+{気象+台→気象台}→管区気象台}→大阪管区気象台; 'Osaka + {a jurisdictional region + {meteorological conditions + a platform → a meteorological observatory} → a regional meteorological observatory} → the Osaka Regional Meteorological Observatory'): /oRsaka + {káNkɯ + {ki̥ɕoR + dái → ki̥ɕoR-dai} → kankɯ ki̥ɕoR-dai} → oRsaka | kankɯ ki̥ɕoR-dai/ (it is \"the regional observatory in Osaka,\" not \"the observatory in the Osaka region\")"
+    },
+    {
+      "type": "list",
+      "text": "{daisan + kanku → Daisan Kanku} + {kaijō + hoan + honbu → kaijō hoan honbu} → Daisan Kanku Kaijō Hoan Honbu ({第三+管区→第三管区}+{海上+保安+本部→海上保安本部}→第三管区海上保安本部; '{the third + a jurisdictional region → the third region} + {at sea + the preservation of public security + a headquarters} → a Coast Guard headquarters} → the Third Regional Coast Guard Headquarters'): /{dáisaN + káNkɯ → daisaN káNkɯ} + {kaiʑoR + hoaN + hóNbɯ → kaiʑoR hoaN hóNbɯ} → daisaN káNkɯ̥ | kaiʑoR hoaN hóNbɯ/ (it is \"the headquarters in the third region,\" not \"the third regional headquarters\" as the English translation suggests)"
+    },
+    {
+      "type": "list",
+      "text": "tanki + {kaigai + ryūgaku → kaigai ryūgaku} → tanki kaigai ryūgaku (短期+{海外+留学→海外留学}→短期海外留学; 'a short term + {overseas + studying abroad → overseas studies} → short-termed overseas studies'): /táNki + {káiɡai + ɾjɯRɡakɯ → kaiɡai ɾjɯ́Rɡakɯ} → táNki̥ | kaiɡai ɾjɯ́Rɡakɯ/"
+    },
+    {
+      "type": "list",
+      "text": "Nihon + {rekishi + gakkai → rekishi gakkai} → Nihon Rekishi Gakkai (日本+{歴史+学会→歴史学会}→日本歴史学会; 'Japan + {history + an academic society → a history society} → the Japan History Society'): /nihóN + {ɾeki̥ɕi + ɡaQkai → ɾeki̥ɕi ɡáQkai} → nihóN | ɾeki̥ɕi ɡáQkai/"
+    },
+    {
+      "type": "list",
+      "text": "Tōkyō + {sukai + tsurī → Sukaitsurī} → Tōkyō Sukaitsurī (東京+{スカイ+ツリー→スカイツリー}→東京スカイツリー; 'Tokyo + {the sky + a tree → Skytree} → Tokyo Skytree'): /toRkjoR + {sɯ̥kái + tsɯɾíR → sɯ̥kai-tsɯɾíR} → toRkjoR (|) sɯ̥kai-tsɯɾíR/"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Verb-derived nouns"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nouns derived from the infinitives (連用形, ren'yōkei) of simplex verbs tend to be either accented or unaccented accordingly to the original verbs' accent; however, while verbal infinitives are minimally penultimate-accented, their derived nouns tend to be final-accented."
+    },
+    {
+      "type": "list",
+      "text": "maki (巻き; 'rolling → a roll'): /maki/"
+    },
+    {
+      "type": "list",
+      "text": "kure (暮れ; 'getting dark → nightfall'): /kɯɾe/"
+    },
+    {
+      "type": "list",
+      "text": "kachi (勝ち; 'winning → a win'): /kácɕi → kacɕí/"
+    },
+    {
+      "type": "list",
+      "text": "oroshi (下ろし・卸し; 'lowering'): /oɾóɕi → oɾoɕí/"
+    },
+    {
+      "type": "list",
+      "text": "ochi (落ち; 'falling → a fall'): /ócɕi → ocɕí/"
+    },
+    {
+      "type": "paragraph",
+      "text": "In some cases, the final mora may be considered special, so the penultimate mora is accented instead, making the nouns sound identical to the infinitives."
+    },
+    {
+      "type": "list",
+      "text": "narai (習い; 'emulating → a custom'): /naɾái → *naɾaí → naɾái/"
+    },
+    {
+      "type": "list",
+      "text": "kangae (考え; 'thinking → a thought'): /kaNɡáe → *kaNɡaé → kaNɡáe/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Some quadrimoraic nouns can alternatively be penultimate-accented or, among younger speakers, unaccented, despite the original infinitives."
+    },
+    {
+      "type": "list",
+      "text": "atsumari (集まり; 'gathering → a gathering'): /atsɯmáɾi → atsɯmaɾí ~ atsɯmáɾi ~ atsɯmaɾi/"
+    },
+    {
+      "type": "list",
+      "text": "araware (現われ; 'expressing → an expression'): /aɾawáɾe → aɾawaɾé ~ aɾawáɾe ~ aɾawaɾe/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Some nouns have strayed semantically from their original verbs and become irregular."
+    },
+    {
+      "type": "list",
+      "text": "maki (巻き; 'rolling → a scroll; a volume'): /maki → máki/"
+    },
+    {
+      "type": "list",
+      "text": "muki (向き; 'facing → a direction'): /mɯki → mɯ́ki/"
+    },
+    {
+      "type": "list",
+      "text": "seki (塞き→関; 'blocking → a checkpoint'): /séki/"
+    },
+    {
+      "type": "list",
+      "text": "suri (掏り→掏摸; 'pickpocketing → a pickpocket'): /sɯ́ɾi/"
+    },
+    {
+      "type": "list",
+      "text": "sawagi (騒ぎ; 'being noisy → a noise'): /sawáɡi → sáwaɡi/"
+    },
+    {
+      "type": "list",
+      "text": "kakari (係り→係; 'handling → a clerk'): /kakáɾi → kákaɾi/"
+    },
+    {
+      "type": "list",
+      "text": "oroshi (下ろし・卸し→颪・卸し; 'lowering; selling wholesale → a wind blowing down from a high place; wholesale'): /oɾóɕi → óɾoɕi/"
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Short verbal-infinitive–verbal-infinitive compounds"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nouns derived from two short verbal infinitives tend to be unaccented, regardless of the original verbs' accent."
+    },
+    {
+      "type": "list",
+      "text": "torikeshi (取り消し; 'canceling → cancellation'): /toɾikeɕi ~ toɾikéɕi → toɾikeɕi/"
+    },
+    {
+      "type": "list",
+      "text": "uridashi (売り出し; 'puts on sale → an opening sale'): /ɯɾidáɕi → ɯɾidaɕi/"
+    },
+    {
+      "type": "list",
+      "text": "mikomi (見込み; 'expecting → expectation'): /mikomi ~ mikómi → mikomi/"
+    },
+    {
+      "type": "list",
+      "text": "uketori (受け取り; 'receiving → a receipt'): /ɯketoɾi ~ ɯketóɾi → ɯketoɾi/"
+    },
+    {
+      "type": "list",
+      "text": "shiai (為合い→試合; 'doing together → a contest'): /ɕiái → ɕiai/"
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Short noun–verbal-infinitive compounds"
+    },
+    {
+      "type": "paragraph",
+      "text": "These compound nouns are formed with a short noun and a short verbal infinitive."
+    },
+    {
+      "type": "paragraph",
+      "text": "If the compound is trimoraic:"
+    },
+    {
+      "type": "list",
+      "text": "If the noun is originally unaccented, the compound tends to be unaccented as well:\nka + yari → kayari (蚊+遣り→蚊遣り; 'a mosquito + killing → a mosquito-repelling fire'): /ka + jaɾi → ka-jaɾi/\nki + mochi → kimochi (気+持ち→気持ち; 'one's feelings + holding → a feeling'): /ki + mócɕi → ki-mocɕi/\nchi + tome → chidome (血+止め→血止め; 'blood + stopping → an antihaemorrhagic'): /cɕi + tome → cɕi-dome/\nne + sage → nesage (値+下げ→値下げ; 'a price + lowering → a price reduction'): /ne + sáɡe → ne-saɡe/\name + ni → ameni (飴+煮→飴煮; 'candy + boiling → boiled candy'): /ame + ni → ame-ni/\naji + mi → ajimi (味+見→味見; 'taste + seeing → tasting'): /aʑi + mí → aʑi-mi ~ aʑi-mí/\nhito + de → hitode (人+出→人出; 'people + coming out → a turnout'): /hi̥to + dé → hi̥to-de/"
+    },
+    {
+      "type": "list",
+      "text": "If the noun is originally accented, the compound tends to be final-accented:\nte + tsuri → tezuri (手+釣り→手釣り; 'a hand + angling → handlining'): /té + tsɯɾi → te-zɯɾi ~ te-zɯɾí/\nu + nomi → unomi (鵜+呑み→鵜呑み; 'a cormorant + swallowing → swallowing whole'): /ɯ́ + nómi → ɯ-nomí ~ ɯ-nomi/\nsu + tsuke → suzuke (酢+漬け→酢漬け; 'vinegar + pickling → vinegar pickling'): /sɯ́ + tsɯ̥ke → sɯ-zɯké ~ sɯ-zɯke/\nya + tate → yatate (矢+立て→矢立て; 'an arrow + erecting → a yatate'): /já + táte → ja-taté/\ndō + ki → dōgi (胴+着→胴着; 'a torso + wearing → a padded undershirt'): /dóR + ki → doR-ɡí ~ doR-ɡi/\ntsuki + mi → tsukimi (月+見→月見; 'the moon + viewing → moon viewing'): /tsɯ̥kí + mí → tsɯ̥ki-mí ~ tsɯ̥ki-mi/"
+    },
+    {
+      "type": "paragraph",
+      "text": "If the compound is quadrimoraic:"
+    },
+    {
+      "type": "list",
+      "text": "If the noun is originally unaccented, the compound tends to be unaccented, or sometimes final- or penultimate-accented:\nkabe + nuri → kabenuri (壁+塗り→壁塗り; 'a wall + plastering → wall pastering'): /kabe + nɯɾi → kabe-nɯɾi/\nyome + tori → yometori (嫁+取り→嫁取り; 'a bride + taking → bride taking'): /jome + tóɾi → jome-toɾi ~ jome-toɾí ~ jome-tóɾi/\nkao + dashi → kaodashi (顔+出し→顔出し; 'a face + letting out → showing up'): /kao + dáɕi → kao-daɕi/\nsake + nomi → sakenomi (酒+飲み→酒飲み; 'liquor + drinking → a drinker'): /sake + nómi → sake-nomí ~ sake-nómi/\nmizu + age → mizuage (水+揚げ→水揚げ; 'water + unloading → unloading from a watercraft'): /mizɯ + aɡe → mizɯ-aɡe ~ mizɯ-aɡé/\nkama + yude → kamayude (釜+茹で→釜茹で; 'an iron kettle + boiling → kettle boiling'): /kama + jɯ́de → kama-jɯde/\nkane + ire → kaneire (金+入れ→金入れ; 'money + putting in → a purse'): /kane + íɾe → kane-iɾé ~ kane-íɾe/"
+    },
+    {
+      "type": "list",
+      "text": "If the noun is originally final-accented, the compound tends to be final- or penultimate-accented:\ntoshi + yori → toshiyori (年+寄り→年寄り; 'age + approaching → an old person'): /toɕí + joɾi → toɕi-joɾí ~ toɕi-jóɾi/\nmono + sashi → monosashi (物+差し→物差し; 'a thing + measuring → a yardstick'): /monó + sáɕi → mono-saɕí ~ mono-sáɕi/"
+    },
+    {
+      "type": "list",
+      "text": "If the noun is originally initial-accented, the compound tends to be antepenultimate- or penultimate-accented:\nhashi + oki → hashioki (箸+置き→箸置き; 'a chopstick + laying → a chopstick rest'): /háɕi + oki → haɕí-oki ~ haɕi-okí ~ haɕi-oki/\nfune + nori → funanori (船+乗り→船乗り; 'a watercraft + boarding → a sailor'): /ɸɯ́ne + noɾi → ɸɯná-noɾi/\ntane + tori → tanetori (種+取り→種取り; 'seed + taking → seed collection'): /táne + tóɾi → tané-toɾi ~ tane-tóɾi/\name + furi → amefuri (雨+降り→雨降り; 'rain + ascending → rainfall'): /áme + ɸɯ́ɾi → amé-ɸɯɾi/\ntako + age → takoage (凧+揚げ→凧揚げ; 'a kite + raising → kite flying'): /táko + aɡe → takó-aɡe ~ tako-áɡe/"
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Long noun–verbal-infinitive compounds"
+    },
+    {
+      "type": "paragraph",
+      "text": "Either the noun or the verbal infinitive can be long in these compounds."
+    },
+    {
+      "type": "paragraph",
+      "text": "If the infinitive is short:"
+    },
+    {
+      "type": "list",
+      "text": "If the noun functions as an adverbial to the infinitive, the compound tends to be unaccented, and rendaku often applies:\nyome + iri → yomeiri (嫁+入り→嫁入り; 'a bride + coming in → coming in as a bride → marrying into a man's family'): /jome + iɾi → jome-iɾi/\nmuko + iri → mukoiri (婿+入り→婿入り; 'a bridegroom + coming in → coming in as a bridegroom → marrying into a woman's family'): /mɯko + iɾi → mɯko-iɾi ~ mɯko-iɾí/\naota + uri → aotauri (青田+売り→青田売り; 'a green paddy + selling → selling rice while the paddy's still green'): /aota + ɯɾi → aota-ɯɾi/\naota + kai → aotagai (青田+買い→青田買い; 'a green paddy + buying → buying rice while the paddy's still green'): /aota + kai → aota-gai/\nNishijin + ori → Nishijin'ori (西陣+織り→西陣織; 'Nishijin + weaving → weaving in Nishijin → Nishijin brocade'): /niɕíʑiN + óɾi → niɕiʑiN-oɾi/\nsannin + kake → sanningake (三人+掛け→三人掛け; 'three people + seating → seating for three people'): /saNníN + káke → saNnin-ɡake/\nshin'yō + kashi → shin'yōgashi (信用+貸し→信用貸し; 'credit + lending → lending on credit → a credit loan'): /ɕiNjoR + kaɕi → ɕiNjoR-ɡaɕi/\nBut: kōri + kashi → kōrikashi ~ kōrigashi (高利+貸し→高利貸し; 'high interest + lending → lending at high interest → usury'): /kóRɾi + kaɕi → koRɾí-kaɕi ~ koRɾí-ɡaɕi/\nmijin + kiri → mijingiri (微塵+切り→微塵切り; 'a tiny piece + cutting → cutting into fine bits'): /miʑiN + kíɾi → miʑiN-ɡiɾi/\nkuro + koge → kurokoge (黒+焦げ→黒焦げ; 'black + burning → burning to a crisp'): /kɯ́ɾo + kóɡe → kɯɾo-koɡe/\nyoyaku + sumi → yoyakuzmi (予約+済み→予約済み; 'a reservation + being settled → being settled with a reservation → being reserved'): /jojakɯ + sɯ́mi → jojakɯ-zɯmi/\nshichibu + tsuki → shichibuzuki (七分+搗き→七分搗き; '70% + hulling → hulling rice to 70%'): /ɕi̥cɕíbɯ + {tsɯ̥́ki → tsɯ̥kí} → ɕi̥cɕibɯ-zɯki/\nsatō + tsuke → satōzuke (砂糖+漬け→砂糖漬け; 'sugar + soaking → soaking in sugar → sugared food'): /satóR + tsɯ̥ke → satoR-zɯke/\nippon + tsuri → ipponzuri (一本+釣り→一本釣り; 'one pole + fishing → fishing with a pole and line'): /íQpoN + tsɯɾi → iQpoN-zɯɾi/\nfukuro + toji → fukurotoji (袋+綴じ→袋綴じ; 'a pouch + binding → binding a book with \"pouchy\" folded sheets'): /ɸɯ̥kɯɾó + tóʑi → ɸɯ̥kɯɾo-toʑi ~ ɸɯ̥kɯɾó-toʑi/\nBut: tamago + toji → tamagotoji (卵+綴じ→卵綴じ; 'an egg + binding → mixing ingredients with an egg'): /tamáɡo ~ tamaɡo + tóʑi → tamaɡó-toʑi/\nnijū + tori → nijūdori (二重+取り→二重取り; 'double + charging → charging twice → a double charge'): /niʑɯR + tóɾi → niʑɯR-doɾi/\nkanro + ni → kanroni (甘露+煮→甘露煮; 'nectar + stewing → stewing in nectar → sweet stewing'): /káNɾo + ni → kaNɾo-ni/\ngobō + nuki → gobōnuki (牛蒡+抜き→牛蒡抜き; 'greater burdock + pulling → pulling like a burdock → yanking'): /ɡoboR + nɯki → ɡoboR-nɯki/\nuguisu + hari → uguisubari (鶯+張り→鶯張り; 'a Japanese bush warbler + spreading → flooring with wood that makes a noise like a bush warbler's cry'): /ɯɡɯ́isɯ + haɾi → ɯɡɯisɯ-baɾi/\nmimizu + hare → mimizubare (蚯蚓+腫れ→蚯蚓腫れ; 'an earthworm + swelling → swelling in the shape of a worm'): /mimizɯ + haɾe → mimizɯ-baɾe/\ndoyō + hoshi → doyōboshi (土用+干し→土用干し; 'the dog days + airing → airing clothes during the dog days'): /dojoR ~ dojóR + hóɕi → dojoR-boɕi ~ dojoR-boɕí/\nchawan + mushi → chawanmushi (茶碗+蒸し→茶碗蒸し; 'a chawan + steaming → steaming in a chawan'): /cɕawaN + mɯ́ɕi → cɕawaN-mɯɕi ~ cɕawáN-mɯɕi/\nokonomi + yaki → okonomiyaki (御好み+焼き→御好み焼き; 'your liking + roasting → roasting to your liking'): /okonomi + jaki → okonomi-jaki/\nyutō + yomi → yutōyomi (湯桶+読み→湯桶読み; 'a hot-water pail + reading → reading in the style of the word yutō'): /jɯtoR + jómi → jɯtoR-jomi/\njūbako + yomi → jūbakoyomi (重箱+読み→重箱読み; 'a jūbako + reading → reading in the style of the word jūbako'): /ʑɯRbako + jómi → ʑɯRbako-jomi/\nBut: dobin + shiki → dobinshiki (土瓶+敷き→土瓶敷き; 'an earthen teapot + laying out → laying out under a teapot → a teapot coaster'): /dobiN + ɕi̥ki → dobíN-ɕi̥ki/"
+    },
+    {
+      "type": "list",
+      "text": "If the noun functions as a direct object to the infinitive, the compound tends to be accented on the noun's last mora, and rendaku does not often apply:\nkusuri + uri → kusuriuri (薬+売り→薬売り; 'a medicine + peddling → peddling medicines → a medicine peddler'): /kɯ̥sɯɾi + ɯɾi → kɯ̥sɯɾí-ɯɾi/\nyasumono + kai → yasumonokai (安物+買い→安物買い; 'a cheap item + buying → buying cheap goods → a bargain hunter'): /jasɯmono + kai → jasɯmonó-kai/\nbōshi + kake → bōshikake (帽子+掛け→帽子掛け; 'a hat + hanging → hanging a hat → a hat stand'): /boRɕi + káke → boRɕí-kake/\nchīzu + kiri → chīzukiri (チーズ+切り→チーズ切り; 'cheese + cutting → cutting cheese → a cheese cutter'): /cɕíRzɯ + kíɾi → cɕiRzɯ́-kiɾi/\nabura + sashi → aburasashi (油+差し→油差し; 'oil + pouring → adding oil → an oilcan'): /abɯɾa + sáɕi → abɯɾá-saɕi ~ abɯɾa-sáɕi/\nBut: ichirin + sashi → ichirinzashi (一輪+挿し→一輪挿し; 'a single flower + inserting → inserting one flower → a single-flower vase'): /icɕíɾiN ~ icɕiɾiN + sáɕi → icɕiɾiN-zaɕi/\nsakana ~ uo + tsuri → sakanatsuri ~ uotsuri (魚+釣り→魚釣り; 'a fish + fishing → fishing fish → fishing'): /sakana ~ ɯo + tsɯɾi → sakaná-tsɯɾi ~ ɯo-tsɯɾí ~ ɯo-tsɯ́ɾi ~ ɯo-tsɯɾi/\nninki + tori → ninkitori (人気+取り→人気取り; 'popularity + taking → seeking popularity'): /niNki + tóɾi → niNkí̥-toɾi/\nkūki + nuki → kūkinuki (空気+抜き→空気抜き; 'air + extracting → extracting air → a ventilator'): /kɯ́Rki + nɯki → kɯRkí-nɯki ~ kɯRki-nɯki/\nshōji + hari → shōjihari (障子+張り→障子張り; 'a shoji + covering → papering a shoji'): /ɕoRʑi + haɾi → ɕoRʑí-haɾi/\nfuton + hoshi → futonhoshi (布団+干し→布団干し; 'a futon + airing → airing a futon → a futon dryer'): /ɸɯ̥toN + hóɕi → ɸɯ̥tóN-hoɕi/\ngohan + mushi → gohanmushi (御飯+蒸し→御飯蒸し; 'cooked rice + steaming → steaming rice → a rice steamer'): /ɡóhaN + mɯ́ɕi → ɡoháN-mɯɕi/\nRongo + yomi → Rongoyomi (論語+読み→論語読み; 'the Analects + reading → reading the Analects → an Analects reader → a Confucian'): /ɾoNɡo ~ ɾóNɡo + jómi → ɾoNɡó-jomi ~ ɾoNɡo-jomí/\nBut: tatami + shiki → tatamijiki (畳+敷き→畳敷き; 'a tatami + laying out → laying out a tatami'): /tatami + ɕi̥ki → tatami-ʑiki/"
+    },
+    {
+      "type": "paragraph",
+      "text": "If the infintive is long, it tends to become initial-accented with rendaku in the compound. This coincides with the rules for modifier–long-head compounds as shown above; as previously mentioned, verbal-infinitive-derived nouns tend to be either unaccented or final-accented, which means that the infinitive/noun in this case tends to become initial-accented. However, not all infinitives have derived nouns; in the following, infinitive-derived nouns are not parenthesized, while mere infinitives are:"
+    },
+    {
+      "type": "list",
+      "text": "uta + (utai) → utautai (歌+(歌い)→歌歌い; 'a song + (singing) → a singer'): /ɯtá + (ɯtai) → ɯta-ɯ́tai/"
+    },
+    {
+      "type": "list",
+      "text": "fune + asobi → funaasobi (船+遊び→船遊び; 'a watercraft + play → boating'): /ɸɯ́ne + asobi → ɸɯna-ásobi/"
+    },
+    {
+      "type": "list",
+      "text": "kodomo + atsukai → kodomoatsukai (子供+扱い→子供扱い; 'a child + treatment → treating like a child'): /kodomo + atsɯ̥kai → kodomo-átsɯ̥kai/"
+    },
+    {
+      "type": "list",
+      "text": "me + (samashi) → mezamashi (目+(覚まし)→目覚まし; 'an eye + (waking up) → something to keep one's eyes open'): /mé + (samáɕi) → me-zámaɕi/"
+    },
+    {
+      "type": "list",
+      "text": "oya + omoi → oyaomoi (親+思い→親思い; 'a parent + thought → filial affection'): /ojá + omói → oja-ómoi/"
+    },
+    {
+      "type": "list",
+      "text": "baka + sawagi → bakasawagi (馬鹿+騒ぎ→馬鹿騒ぎ; 'a fool + noise → reveling commotion'): /báka + sáwaɡi → baka-sáwaɡi/"
+    },
+    {
+      "type": "list",
+      "text": "oya + kakari → oyagakari (親+掛かり→親掛かり; 'a parent + being in charge → dependence on one's parents'): /ojá + kákaɾi → oja-ɡákaɾi/"
+    },
+    {
+      "type": "list",
+      "text": "oya + (nakase) → oyanakase (親+(泣かせ)→親泣かせ; 'a parent + (causing to cry) → the bane of one's parents'): /ojá + (nakase) → oja-nákase/"
+    },
+    {
+      "type": "list",
+      "text": "mono + (wasure) → monowasure (物+(忘れ)→物忘れ; 'a thing + (forgetting) → forgetfulness'): /monó + (wasɯɾe) → mono-wásɯɾe/"
+    },
+    {
+      "type": "list",
+      "text": "hito + tasuke → hitodasuke (人+助け→人助け; 'other people + help → a kind deed'): /hi̥to + tasɯ̥ké → hi̥to-dásɯ̥ke ~ hi̥to-dasɯ̥ke/"
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Simplex-verbal-infinitive–short-noun compounds"
+    },
+    {
+      "type": "paragraph",
+      "text": "These compound nouns are formed with a simplex verbal infinitive and a short noun."
+    },
+    {
+      "type": "paragraph",
+      "text": "If the infinitive is originally unaccented, the compound tends to be unaccented as well:"
+    },
+    {
+      "type": "list",
+      "text": "ī + ne → īne (言い+値→言い値; 'saying + a price → the asking price'): /iR + ne → iR-ne/"
+    },
+    {
+      "type": "list",
+      "text": "tsumi + kusa → tsumikusa (摘み+草→摘み草; 'picking + grass → herb gathering'): /tsɯmi + kɯ̥sa → tsɯmi-kɯ̥sa/"
+    },
+    {
+      "type": "list",
+      "text": "tsugi + me → tsugime (継ぎ+目→継ぎ目; 'following + an eye → a seam'): /tsɯɡi + mé → tsɯɡi-me/"
+    },
+    {
+      "type": "list",
+      "text": "kai + mono → kaimono (買い+物→買い物; 'purchasing + a thing → a purchase'): /kai + monó → kai-mono/"
+    },
+    {
+      "type": "list",
+      "text": "ki + te → kite (着+手→着手; 'wearing + ‑er → a wearer'): /ki + té → ki̥-té ~ ki̥-te/"
+    },
+    {
+      "type": "list",
+      "text": "age + soko → agezoko (上げ+底→上げ底; 'raising + a bottom → a raised bottom'): /aɡe + soko → aɡe-zoko/"
+    },
+    {
+      "type": "list",
+      "text": "wasure + mono → wasuremono (忘れ+物→忘れ物; 'forgetting + a thing → a lost item'): /wasɯɾe + monó → wasɯɾe-mono/"
+    },
+    {
+      "type": "paragraph",
+      "text": "If the infinitive is originally accented, its last mora tends to become the compound's nucleus:"
+    },
+    {
+      "type": "list",
+      "text": "ami + to → amido (編み+戸→編み戸; 'braiding + a door → a braided door'): /ámi + to → amí-do/"
+    },
+    {
+      "type": "list",
+      "text": "nomi + mizu → nomimizu (飲み+水→飲み水; 'drinking + water → drinking water'): /nómi + mizɯ → nomí-mizɯ/"
+    },
+    {
+      "type": "list",
+      "text": "maki + e → makie (撒き+餌→撒き餌; 'scattering + bait → scattered bait'): /máki + é → makí-e/"
+    },
+    {
+      "type": "list",
+      "text": "mochi + nushi → mochinushi (持ち+主→持ち主; 'holding + the owner → the owner'): /mócɕi + nɯ́ɕi → mocɕí-nɯɕi/"
+    },
+    {
+      "type": "list",
+      "text": "kaki + mono → kakimono (書き+物→書き物; 'writing + a thing → a piece of writing'): /káki + monó → kakí-mono ~ kaki-móno/"
+    },
+    {
+      "type": "list",
+      "text": "tsuke + ne → tsukene (付け+値→付け値; 'offering + a price → the offered price'): /{tsɯ̥́ke → tsɯ̥ké} + ne → tsɯ̥ké-ne/"
+    },
+    {
+      "type": "list",
+      "text": "ike + hana → ikebana (生け+花→生け花; 'arranging flower + a flower → flower arrangement'): /íke + haná → iké-bana/"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Adjective-derived nouns"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nouns derived from unaccented adjectival infinitives tend to be final-accented, while those from accented ones keep the original accent:"
+    },
+    {
+      "type": "list",
+      "text": "tōku (遠く; 'being far → a distant place'): /toRkɯ → toRkɯ́/"
+    },
+    {
+      "type": "list",
+      "text": "chikaku (近く; 'being near → a nearby place'): /cɕí̥kakɯ → cɕi̥kákɯ/"
+    },
+    {
+      "type": "list",
+      "text": "furuku (古く; 'being old → days gone by'): /ɸɯ́ɾɯkɯ/"
+    },
+    {
+      "type": "paragraph",
+      "text": "The accent of nouns derived from classical Japanese imperfect conclusives (終止形, shūshikei) correlates to their own mora counts: final-accented if bimoraic, unaccented if trimoraic."
+    },
+    {
+      "type": "list",
+      "text": "sushi (酸し→鮨; 'is sour → sushi'): /sɯ́ɕi → sɯɕí ~ sɯ́ɕi/"
+    },
+    {
+      "type": "list",
+      "text": "omoshi (重し→重石; 'is heavy → a weight'): /omóɕi → omoɕi/"
+    },
+    {
+      "type": "list",
+      "text": "karashi (辛し→芥子; 'is spicy → mustard'): /káɾaɕi → kaɾaɕi/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bimoraic nouns that are also adjectival stems are initial-accented: ao (青; /áo/ 'grue'), aka (赤; /áka/ 'red'), kuro (黒; /kɯ́ɾo/ 'black'), shiro (白; /ɕíɾo/ 'white'), furu (古; /ɸɯ́ɾɯ/ 'a secondhand garment'), waka (若; /wáka/ 'a young master'), waru (悪; /wáɾɯ/ 'a bad person'), etc."
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Short adjectival-stem–adjectival-stem compounds"
+    },
+    {
+      "type": "paragraph",
+      "text": "These compounds, which consist of two short adjectival stems (語幹, gokan), tend to be unaccented: usuao (薄青; /ɯsɯ-ao/ 'faint blue'), usuaka (薄赤; /ɯsɯ-aka/ 'faint red'), tōasa (遠浅; /toR-asa/ 'a gently shelving shallow beach'), etc."
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Noun–adjectival-stem compounds"
+    },
+    {
+      "type": "paragraph",
+      "text": "Compounds with a short noun/verbal infinitive and an adjectival stem tend to be unaccented:"
+    },
+    {
+      "type": "list",
+      "text": "Short adjectival stems: teusu (手薄; /te-ɯsɯ/ 'thinly manned'), hōjiro ~ hohojiro (頬白; /hoR-ʑiɾo ~ hoho-ʑiɾo/ 'a meadow bunting'), medaka (目高; /me-daka/ 'a fish of the genus Oryzias'), kowadaka (声高; /kowa-daka/ 'loud-voiced'), kinaga (気長; /ki-naɡa/ 'unhurried'), omonaga (面長; /omo-naɡa/ 'oval-faced'), hababiro (幅広; /haba-biɾo/ 'broad'), yokufuka (欲深; /jokɯ-ɸɯ̥ka/ 'greed'), etc."
+    },
+    {
+      "type": "list",
+      "text": "Long adjectival stems: kimijika (気短; /ki-miʑika/ 'short-tempered'), temijika (手短; /te-miʑika/ 'brief'), etc."
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Short adjectival-stem–noun compounds"
+    },
+    {
+      "type": "paragraph",
+      "text": "While these compounds consist of a short adjectival stem and a short noun, their accent actually correlates with the imperfect attributive realization of the stem. As noted above, when stems become nouns, they tend to be uniformly accented; their corresponding attributives, however, can be either unaccented or accented."
+    },
+    {
+      "type": "paragraph",
+      "text": "If the attributive is originally unaccented, the compound tends to be unaccented:"
+    },
+    {
+      "type": "list",
+      "text": "akai + ke → akage (赤い+毛→赤毛; 'that is red + hair → red hair'): /akai + ke → aka-ɡe/"
+    },
+    {
+      "type": "list",
+      "text": "akai + tsuchi → akatsuchi (赤い+土→赤土; 'that is red + soil → red soil'): /akai + tsɯ̥cɕí → aka-tsɯ̥cɕi/"
+    },
+    {
+      "type": "list",
+      "text": "amai + sake → amazake (甘い+酒→甘酒; 'that is sweet + sake → sweet sake'): /amai + sake → ama-zake/"
+    },
+    {
+      "type": "list",
+      "text": "amai + su → amazu (甘い+酢→甘酢; 'that is sweet + vinegar → sweetened vinegar'): /amai + sɯ́ → ama-zɯ/"
+    },
+    {
+      "type": "list",
+      "text": "usui + me → usume (薄い+目→薄目; 'that is thin + an eye → half-closed eyes'): /ɯsɯi + mé → ɯsɯ-me/"
+    },
+    {
+      "type": "list",
+      "text": "osoi + shimo → osojimo (遅い+霜→遅霜; 'that is late + frost → late frost'): /osoi + ɕimó → oso-ʑimo/"
+    },
+    {
+      "type": "paragraph",
+      "text": "If the attributive is originally accented, the tri- or quadrimoraic compound tends to be accented on the stem's last mora. The quadrimoraic compound can also be unaccented:"
+    },
+    {
+      "type": "list",
+      "text": "Trimoraic:\ntakai + ne → takane (高い+値→高値; 'that is high + a price → a high price'): /takái + ne → taká-ne/\nkuroi + me → kurome (黒い+目→黒目; 'that is black + an eye → the iris and pupil'): /kɯɾói + mé → kɯɾó-me ~ kɯɾo-me ~ kɯ́ɾo-me/\nshiroi + me → shirome (白い+目→白目; 'that is white + an eye → the sclera'): /ɕiɾói + mé → ɕiɾó me ~ ɕiɾo me ~ ɕíɾo-me/\nwaka + me → wakame (若い+海布→若布; 'that is young + kelp → wakame'): /wakái → waká-me ~ wáka-me/"
+    },
+    {
+      "type": "list",
+      "text": "Quadrimoraic:\ntakai + nami → takanami (高い+波→高波; 'that is high + a wave → a high wave'): /takái + namí → taka-nami/\nkuroi + shio → Kuroshio (黒い+潮→黒潮; 'that is black + a current → Kuroshio'): /kɯɾói + ɕió → kɯɾo-ɕio/\nshiroi + uri → shirouri (白い+瓜→白瓜; 'that is white + a gourd → Oriental pickling melon'): /ɕiɾói + ɯ́ɾi → ɕiɾó-ɯɾi ~ ɕiɾo-ɯɾi/\nshiroi + sagi → shirasagi (白い+鷺→白鷺; 'that is white + a heron → an egret'): /ɕiɾói + saɡi → ɕiɾa-saɡi/\nwakai + kusa → wakakusa (若い+草→若草; 'that is young + grass → young grass'): /wakái + kɯ̥sá → waká-kɯ̥sa/\nwakai + mono → wakamono (若い+者→若者; 'that is young + a person → a young person'): /wakái + monó → waka-mono/"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Short adjectival-stem–verbal-infinitive and long verbal-infinitive−adjectival-stem compounds"
+    },
+    {
+      "type": "paragraph",
+      "text": "These compounds tend to be unaccented:"
+    },
+    {
+      "type": "list",
+      "text": "Short adjectival-stem–verbal-infinitive: usugi (薄着; /ɯsɯɡi/ 'lightly layered clothes'), usugiri (薄切り; /ɯsɯɡiɾi/ 'thin slicing'), kuronuri (黒塗り; /kɯɾonɯɾi/ 'black lacquering'), karuyaki (軽焼き; /kaɾɯjaki/ 'a cracknel'), tōmi (遠見; /toRmi/ 'a distant view'), hayade (早出; /hajade/ 'coming to work early'), (太巻き; /ɸɯ̥tomaki/ 'thick rolling'), etc."
+    },
+    {
+      "type": "list",
+      "text": "Long verbal-infinitive−adjectival-stem: nozomiusu (望み薄; /nozomi-ɯsɯ/ 'wanting of hope'), (気乗り薄; /kinoɾi-ɯsɯ/ 'unenthusiastic'), etc."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Dvandva compound nouns"
+    },
+    {
+      "type": "paragraph",
+      "text": "Unlike modifier–head compounds whose components are connected by attribution, the components of dvandvas are connected by coordination. Dvandvas generally block rendaku."
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Double dvandvas"
+    },
+    {
+      "type": "paragraph",
+      "text": "The accent of a double dvandva tends to correlate with its first component. If the first component is originally unaccented, the compound tends to be (verbal infinitives, as well as verbal and adjectival forms with no derived nouns, are parenthesized):"
+    },
+    {
+      "type": "list",
+      "text": "Unaccented:\nushi + uma → ushiuma (牛+馬→牛馬; 'a bovine + a horse → cattle and horses'): /ɯɕi + ɯmá → ɯɕi-ɯma/\neda + ha → edaha (枝+葉→枝葉; 'a branch + a leaf → branches and leaves'): /eda + ha → eda-ha/\nsake + sakana → sakesakana (酒+肴→酒肴; 'liquor + a side dish → liquor and sides'): /sake + sakana → sake-sakana/\ntori + kemono → torikemono (鳥+獣→鳥獣; 'a bird + a beast → birds and beasts'): /toɾi + kemono → toɾi-kemono/\nnishi + higashi → nishihigashi (西+東→西東; 'west + east → east and west'): /niɕi + hiɡaɕi ~ hiɡaɕí → niɕi-hiɡaɕi/\nmomo + kuri → momokuri (桃+栗→桃栗; 'a peach + a chestnut → peaches and chestnuts'): /momo + kɯɾí → momo-kɯɾi/\nteki + mikata → tekimikata (敵+味方→敵味方; 'a foe + an ally → friends and foes'): /teki + mikata → teki-mikata/\nkesa + koromo → kesakoromo (袈裟+衣→袈裟衣; 'a kasaya + a robe → kasaya and robes'): /kesa ~ kesá + koɾomo → kesa-koɾomo/\nage + oroshi → ageoroshi (上げ+下ろし→上げ下ろし; 'raising + lowering → raising and lowering'): /aɡe + oɾoɕí → aɡe-oɾoɕi/\nuki + shizumi → ukishizumi (浮き+沈み→浮き沈み; 'floating + sinking → floating and sinking → the ups and downs ~ the highs and lows'): /ɯki + ɕizɯmi → ɯki̥-ɕizɯmi ~ ɯki̥-ɕízɯmi/\nBut: uchi + soto → uchisoto (内+外→内外; 'the inside + the outside → the inside and outside'): /ɯcɕi + sóto → ɯcɕi̥-sóto/"
+    },
+    {
+      "type": "list",
+      "text": "Accented on the first component's last mora, especially if both components are originally verbal infinitives:\nushiro + mae → ushiromae (後ろ+前→後ろ前; 'back + front → back to front'): /ɯɕiɾo + máe → ɯɕiɾó-mae/\nue + shita → ueshita (上+下→上下; 'up ~ above ~ top + down ~ below ~ bottom → up and down ~ above and below ~ top and bottom'): /ɯe + ɕi̥ta → ɯé-ɕi̥ta/\nage + sage → agesage (上げ+下げ→上げ下げ; 'raising + lowering → raising and lowering'): /aɡe + saɡé → aɡé-saɡe/\nagari + (ori) → agariori (上がり+(下り)→上がり下り; 'ascending + (descending) → ascending and descending'): /aɡaɾi + (óɾi) → aɡaɾí-oɾi/\nnori + (ori) → noriori (乗り+(降り)→乗り降り; 'boarding + (alighting) → boarding and alighting'): /noɾi + (óɾi) → noɾí-oɾi/\nuri + kai → urikai (売り+買い→売り買い; 'buying + selling → buying and selling'): /ɯɾi + kai → ɯɾí-kai/\nne + (oki) → neoki (寝+(起き)→寝起き; 'sleep + (getting up) → lying down and getting up → living'): /né-oki/ (compare /ne-oki/ 'getting up from sleep')\nake + (tate) → aketate (開け+(閉て)→開け閉て; 'opening + (closing) → opening and closing'): /ake + (táte) → aké-tate/"
+    },
+    {
+      "type": "paragraph",
+      "text": "If the first component is originally accented, it tends to keep that accent:"
+    },
+    {
+      "type": "list",
+      "text": "chichi + haha → chichihaha (父+母→父母; 'a father + a mother → father and mother'): /{cɕí̥cɕi → cɕi̥cɕí} + háha → cɕícɕi̥ haha → cɕi̥cɕí-haha/"
+    },
+    {
+      "type": "list",
+      "text": "jiji ~ jijī + baba ~ babā → jijibaba ~ jijībabā (爺+婆→爺婆; 'a grandpa + a grandma → grandpa and grandma'): /ʑíʑi ~ ʑiʑíR + bába ~ babáR → ʑíʑi baba ~ ʑiʑí baba ~ ʑiʑíR-babaR/"
+    },
+    {
+      "type": "list",
+      "text": "Originally final-accented first component:\niro + koi → irokoi (色+恋→色恋; 'sex + love → love and sex'): /iɾó + kói → iɾó-koi/\nkusa + ki → kusaki (草+木→草木; 'grass + a tree → trees and grass → vegetation'): /kɯ̥sá + kí → kɯ̥sá-ki/\ntsuki + hi → tsukihi (月+日→月日; 'the moon ~ a month + the sun ~ a day → the sun and moon ~ days and months'): /tsɯ̥kí + hí → tsɯ̥kí-hi/\ntoshi + tsuki → toshitsuki (年+月→年月; 'a year + a month → months and years'): /toɕí + tsɯ̥kí → toɕí-tsɯ̥ki/\nnatsu + fuyu → natsufuyu (夏+冬→夏冬; 'summer + winter → summer and winter'): /natsɯ́ + ɸɯjɯ́ → natsɯ̥́-ɸɯjɯ/\nhiru + yoru → hiruyoru (昼+夜→昼夜; 'day + night → day and night'): /hiɾɯ́ + jóɾɯ → hiɾɯ́-joɾɯ/\nhone + kawa → Honekawa (骨+皮→骨皮; 'bone + skin → Skin and Bone'): /honé + kawá → honé-kawa/\nhone + mi → honemi (骨+身→骨身; 'a bone + a body → flesh and bones'): /honé + mi → honé-mi ~ hone-mí ~ hóne-mi ~ hone-mi/\nmago + ko → magoko (孫+子→孫子; 'a grandchild + a child → children and grandchildren'): /maɡó + ko → maɡó-ko/\nyama + kawa → yamakawa (山+川→山川; 'a mountain + a river → mountains and rivers'): /jamá + kawá → jamá-kawa/ (compare /jama-ɡawa/ 'a river through the mountains')\nteri + furi → terifuri (照り+降り→照り降り; 'sunshine + rainfall → rain or shine'): /teɾí + ɸɯɾí → teɾí-ɸɯɾi/\nBut: ura + omote → uraomote (裏+表→裏表; 'the back side + the front side → the front and back → the ins and outs'): /ɯɾá + omoté → ɯɾa-omote/"
+    },
+    {
+      "type": "list",
+      "text": "Originally initial-accented first component:\naka + shiro → akashiro (赤+白→赤白; 'red + white → red and white'): /áka + ɕíɾo → áka-ɕiɾo/\nasa + ban → asaban (朝+晩→朝晩; 'the morning + the evening → mornings and evenings'): /ása + baN → ása-baN/\name + arare → amearare (雨+霰→雨霰; 'rain + hail → rain and hail'): /áme + aɾaɾe → áme (|) aɾaɾe/\name + kaze → amekaze (雨+風→雨風; 'rain and wind'): /áme + kaze → áme kaze/ (compare /amá-kaze/ 'a rainy wind')\nuji + sujō → ujisujō (氏+素性→氏素性; 'birth + breeding → birth and breeding'): /ɯ́ʑi + sɯʑoR → ɯ́ʑi-sɯʑoR/\numi + yama → umiyama (海+山→海山; 'the sea + a mountain → mountains and beaches'): /ɯ́mi + jamá → ɯ́mi-jama/\no + hire → ohire (尾+鰭→尾鰭; 'a tail + a fin → the tail and fins → embellishments'): /ó + hiɾé ~ hiɾe → ó-hiɾe/\nkata + mi → katami (肩+身→肩身; 'a shoulder + a body → the body and shoulders → self-esteem'): /káta + mi → káta-mi/\nkuro + shiro → kuroshiro (黒+白→黒白; 'black + white → black and white'): /kɯ́ɾo + ɕíɾo → kɯ́ɾo-ɕiɾo/\nshiro + kuro → shirokuro (白+黒→白黒; 'white + black → the black and white of the eyes being rolled back and forth in shock ~ right and wrong'): /ɕíɾo + kɯ́ɾo → ɕíɾo-kɯɾo/\nta + hata → tahata (田+畑→田畑; 'a paddy + a field → fields and paddies'): /tá + hatá ~ háta → tá-hata/\nte + ashi → teashi (手+足→手足; 'a hand + a foot → hands and feet'): /té + aɕí → té-aɕi/\ntsuru + kame → tsurukame (鶴+亀→鶴亀; 'a crane + a tortoise → the crane and the tortoise → longevity'): /tsɯ́ɾɯ + káme → tsɯ́ɾɯ-kame/\nharu + aki → haruaki (春+秋→春秋; 'spring + autumn → spring and autumn'): /háɾɯ + áki → háɾɯ-aki/\nme + hana → mehana (目+鼻→目鼻; 'an eye + a nose → the eyes and nose → facial features ~ the correct shape'): /mé + hana → mé-hana/\nmae + ushiro → maeushiro (前+後ろ→前後ろ; 'front + back → back to front'): /máe + ɯɕiɾo → máe-ɯɕiɾo/\nyoru + hiru → yoruhiru (夜+昼→夜昼; 'night + day → night and day'): /jóɾɯ + hiɾɯ́ → jóɾɯ-hiɾɯ/"
+    },
+    {
+      "type": "list",
+      "text": "Long dvandvas are more likely to behave as though they were modifier–head compounds:\nie + yashiki → ieyashiki (家+屋敷→家屋敷; 'a house + a mansion → houses and mansions'): /ié + jaɕi̥kí → ié-jaɕi̥ki ~ ie-jáɕi̥ki/\nyume + utsutsu → yumeutsutsu (夢+現→夢現; 'a dream + wakefulness → half-dreaming and half-awake'): /jɯmé + ɯtsɯ̥tsɯ ~ ɯtsɯ̥tsɯ́ → jɯme-ɯtsɯ̥tsɯ ~ jɯmé-ɯtsɯ̥tsɯ ~ jɯme-ɯ́tsɯ̥tsɯ/\nkage + hinata → kagehinata (陰+日向→陰日向; 'shade + a sunlit place → shade and sunlit places → acting one way or the other whether being watched'): /káɡe + hinata → káɡe-hinata ~ kaɡe-hínata/\nkami + hotoke → kamihotoke (神+仏→神仏; 'a god + a buddha → gods and buddhas'): /kámi + hotoke ~ hotoké → kámi hotoke ~ kami-hótoke/\noyabun + kobun → oyabun kobun (親分+子分→親分子分; 'a boss + a henchman → a boss and their henchmen'): /ójabɯN ~ ojábɯN + kóbɯN → ojabɯN-kóbɯN/\ngiri + ninjō → giri ninjō (義理+人情→義理人情; 'obligation + humanity → humanity and obligation'): /ɡiɾí + níNʑoR → ɡiɾi-níNʑoR/"
+    },
+    {
+      "type": "list",
+      "text": "Dvandvas of two verbs or adjectives, or a verb and an adjective, can also be accented on the first component's last mora:\n(ari) + (nashi) → arinashi ((有り)+(無し)→有り無し; '(exists) + (is nonexistent) → presence and absence'): /(áɾi) + (náɕi̥) → áɾi-naɕi ~ aɾí-naɕi/\nsuki + kirai → sukikirai (好き+嫌い→好き嫌い; 'liking + hating → likes and dislikes'): /{(sɯ̥́ki) → sɯ̥kí} + kiɾai → sɯ̥kí-kiɾai ~ sɯ̥ki-kíɾai ~ sɯ̥ki-kiɾai/\ndashi + (ire) → dashiire (出し+(入れ)→出し入れ; 'taking out + (putting in) → taking out and putting in'): /{(dáɕi) → daɕí} + (iɾe) → dáɕi-iɾe ~ daɕí-iɾe/\nde + iri ~ (hairi) → deiri ~ dehairi (出+入り→出入り; 'getting out + getting in → getting in and out'): /dé ~ de + iɾi ~ (háiɾi) → de-iɾi ~ dé-iɾi ~ de-haiɾi ~ dé-haiɾi ~ de-háiɾi/\nnomi + kui → nomikui (飲み+食い→飲み食い; 'drinking + eating → eating and drinking'): /{(nómi) → nomí} + {(kɯ́i) → kɯí} → nómi-kɯi ~ nomí-kɯi/\n(mi) + (kiki) → mikiki ((見)+(聞き)→見聞き; '(seeing) + (hearing) → seeing and hearing → experience'): /(mí) + (ki̥ki) → mí-ki̥ki/\nyomi + (kaki) → yomikaki (読み+(書き)→読み書き; 'reading + (writing) → reading and writing'): /{(jómi) → jomí} + (káki) → jómi-kaki ~ jomí-kaki/\ntaka + (hikui) → takahiku (高 + (低い) → 高低; 'high + (is low) → high and low → uneven'): /taká ~ táka + (hi̥kɯ́i) → taká-hi̥kɯ ~ táka-hi̥kɯ/\n(yoshi) + (ashi) → yoshiashi ((良し)+(悪し)→良し悪し; '(is good) + (is bad/evil) → good and bad/evil'): /(jóɕi) + (áɕi) → jóɕi-aɕi ~ joɕí-aɕi/\nBut:\n(aru) + (nashi) → arunashi ((有る)+(無し)→有る無し; '(exists) + (is nonexistent) → presence and absence'): /(áɾɯ) + (náɕi) → áɾɯ-naɕi/\nshiro + kuro → shirokuro (白+黒→白黒; 'white + black → black and white in general ~ the black and white of pictures and films'): /ɕíɾo + kɯ́ɾo → ɕiɾo-kɯɾo/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Short Sino-Japanese dvandvas are generally initial-accented. Some of them work like the compounds with originally initial-accented first components listed above, but others only contain bound morphemes with no accent to speak of."
+    },
+    {
+      "type": "list",
+      "text": "With bound morphemes:\nkyōdai (兄弟; /kjóR-dai/ 'elder and younger brothers → brothers → siblings'), keishi (兄姉; /kéi-ɕi/ 'elder brother and elder sister → elder siblings'), shitei (姉弟; /ɕí̥-tei → ɕi̥-téi/ 'elder sister and younger brother'), shimai (姉妹; /ɕí-mai/ 'elder and younger sisters → sisters'), sansui (山水; /sáN-sɯi ~ saN-sɯi ~ séN-sɯi/ 'mountains and waters'), fūu (風雨; /ɸɯ́R-ɯ/ 'wind and rain'), etc.\nBut: enkin (遠近; /eN-kiN/ 'far and near'), keimai (兄妹; /kei-mai/ 'elder brother and younger sister'), teimai (弟妹; /tei-mai/ 'younger brother and younger sister → younger siblings'), fūsetsu (風雪; /ɸɯR-setsɯ/ 'wind and snow'), etc."
+    },
+    {
+      "type": "list",
+      "text": "With free morphemes:\nkin + gin → kingin (金+銀→金銀; 'gold + silver → gold and silver'): /kíN + ɡíN → kíN-ɡiN/\nkō + otsu → kōotsu (甲+乙→甲乙; 'A + B → A and B → difference'): /kóR + ótsɯ → kóR-otsɯ/\nku + raku → kuraku (苦+楽→苦楽; 'pain + joy → pain and joy'): /kɯ́ + ɾakɯ́ → kɯ́-ɾakɯ/\njō + ge → jōge (上+下→上下; 'up ~ above ~ top + down ~ below ~ bottom → up and down ~ above and below ~ top and bottom'): /ʑóR + ɡé → ʑóR-ɡe/\nshin + kyū → shinkyū (新+旧→新旧; 'new + old → old and new'): /ɕíN + kjɯ́R → ɕíN-kjɯR/\nzen + aku → zen'aku (善+悪→善悪; 'good + evil → good and evil'): /zéN + ákɯ → zéN-akɯ ~ zéN-nakɯ ~ zéN-makɯ/\nson + toku → sontoku (損+得→損得; 'loss + gain → loss and gain'): /sóN + tokɯ → sóN-tokɯ/\nten + chi → tenchi (天+地→天地; 'heaven + earth → heaven and earth'): /téN + cɕí → téN-cɕi/\nri + hi → rihi (理+非→理非; 'right + wrong → right and wrong'): /ɾí ~ ɾi + hí → ɾí-hi/\nfu + ken → fuken (府+県→府県; 'fu and ken → Kyoto and Osaka, and other prefectures'): /ɸɯ́ + kéN → ɸɯ̥́-keN → ɸɯ̥-kéN/\nchō + son → chōson (町+村→町村; 'a town + a village → towns and villages'): /cɕóR + sóN → cɕóR-soN ~ cɕoR-soN/\nBut:\nkei + tei → keitei (兄+弟→兄弟; 'an elder brother + a younger brother → elder and younger brothers → brothers'): /kéi + téi → kei-tei/\nshutsu + ketsu → shukketsu (出+欠→出欠; 'presence + absence → presence and absence'): /ɕɯ̥tsɯ́ + kétsɯ → ɕɯ̥Q-ketsɯ/\nshō + hai → shōhai (勝+敗→勝敗; 'a win + a loss → wins and losses'): /ɕóR + hái → ɕoR-hai/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dvandvas of western loanwords behave like modifier–head compounds:"
+    },
+    {
+      "type": "list",
+      "text": "purasu + mainasu → purasu-mainasu (プラス+マイナス→プラスマイナス; 'plus + minus → plus-minus'): /pɯ́ɾasɯ ~ pɯɾasɯ + mainasɯ → pɯɾasɯ-máinasɯ/"
+    },
+    {
+      "type": "list",
+      "text": "gō + sutoppu → gō-sutoppu (ゴー+ストップ→ゴーストップ; 'go + stop → go and stop → a stoplight'): /ɡóR + sɯ̥tóQpɯ → ɡoR-sɯ̥tóQpɯ/"
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Triple or longer dvandvas"
+    },
+    {
+      "type": "paragraph",
+      "text": "Triple or longer dvandvas, especially quinquemoraic or longer ones, tend to be follow the antepenultimate rule:"
+    },
+    {
+      "type": "list",
+      "text": "inoshikachō (猪鹿蝶; /ino-ɕi̥ká-cɕoR/ 'boar-deer-butterfly'), etc."
+    },
+    {
+      "type": "list",
+      "text": "johakyū (序破急; /ʑo-há-kjɯR/ 'introduction-development-conclusion'), setsugetsuka → setsugekka (雪月花; /setsɯ-ɡétsɯ̥-ka → setsɯ-ɡéQ-ka 'snow, the moon and flowers → the scenes of the four seasons'), etc."
+    },
+    {
+      "type": "list",
+      "text": "shichōson (市町村; /ɕi̥-cɕóR-soN/ 'cities, towns and villages → Japan's municipalities'), etc."
+    },
+    {
+      "type": "list",
+      "text": "(to)dōfuken ((都)道府県; /(to-)doR-ɸɯ̥́-keN → (to-)doR-ɸɯ̥-kéN/ '(to,) dō, fu and ken → (Tokyo,) Hokkaido, Kyoto and Osaka, and other prefectures → Japan's prefectures'), etc."
+    },
+    {
+      "type": "paragraph",
+      "text": "Some quadrimoraic or shorter dvandvas are unaccented: teniha (弖爾波; /te-ni-ha/ 'te, ni and wa → Japanese particles'), tenioha (弖爾乎波; /te-ni-o-ha/ 'te, ni, o and wa → Japanese particles'), kosoado (こそあど; /ko-so-a-do/ 'ko, so, a and do → Japanese demonstratives and indefinites'), do re mi (ドレミ; /do ɾe mi/), etc."
+    },
+    {
+      "type": "paragraph",
+      "text": "Some dvandvas are non-compoundified or determined by the first component:"
+    },
+    {
+      "type": "list",
+      "text": "tsuki + yuki + hana → tsuki yuki hana (月+雪+花→月雪花; 'the moon + snow + a flower → the moon, snow and flowers → the scenes of the four seasons'): /tsɯ̥kí + jɯkí + haná → tsɯ̥kí jɯki̥ hana ~ tsɯ̥kí | jɯkí | haná/"
+    },
+    {
+      "type": "list",
+      "text": "inu + saru + kiji → Inu Saru Kiji (犬+猿+雉→犬猿雉; 'a dog + a monkey + a green pheasant → Dog, Monkey and Pheasant'): /inɯ́ + sáɾɯ + kiʑi → inɯ́ saɾɯ kiʑi/"
+    },
+    {
+      "type": "list",
+      "text": "Wa + Kan + Yō → Wa Kan Yō (和+漢+洋→和漢洋; 'Japanese + Chinese + Western → Japanese, Chinese and Western'): /wá + káN + jóR → wa-káN-joR ~ wá kaN joR/"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Recent loanwords"
+    },
+    {
+      "type": "paragraph",
+      "text": "Most recent loanwords (外来語, gairaigo) conform to the antepenultimate rule, and if they are trimoraic or shorter, they tend to be initial-accented:"
+    },
+    {
+      "type": "list",
+      "text": "gasu (ガス; /gásɯ/; 'gas'), kari (カリ; /káɾi/; 'potash'), gamu (ガム; /ɡámɯ/; 'gum'), pai (パイ; /pái/; 'pi(e)'), kamera (カメラ; /kámeɾa/; 'a camera'), karuto (カルト; /káɾɯto/; 'a cult'), kurasu (クラス; /kɯ́ɾasɯ/; 'class'), kēki (ケーキ; /kéRki/; 'cake'), batā (バター; /bátaR/; 'cake'), merī (メリー; /méɾiR/; 'merry'), etc."
+    },
+    {
+      "type": "list",
+      "text": "pike (ピケ; /pí̥ke → pi̥ké/ 'a picket'), supai (スパイ; /sɯ̥́pai → sɯ̥pái/ 'a spy'), etc."
+    },
+    {
+      "type": "list",
+      "text": "orību (オリーブ; /oɾíRbɯ/; 'olive'), natoriumu → natoryūmu (ナトリウム・ナトリューム; /natoɾíɯmɯ → natoɾjɯ́Rmɯ/; 'sodium'), orenji (オレンジ; /oɾéNʑi/; 'orange'), sukāto (スカート; /sɯ̥káRto/; 'a skirt'), torippu (トリップ; /toɾíQpɯ/; 'a trip'), raketto (ラケット; /ɾakéQto/; 'a racket'), asufaruto (アスファルト; /asɯɸáɾɯto/; 'asphalt'), sutoraiki (ストライキ; /sɯ̥toɾáiki/; 'a labor strike'), sutoraiku (ストライク; /sɯ̥toɾáikɯ/; 'a baseball strike'), chokorēto (チョコレート; /cɕokoɾéRto/; 'chocolate'), arufabetto (アルファベット; /aɾɯɸabéQto/; 'an alphabet'), Airurando (アイルランド; /aiɾɯɾáNdo/; 'Ireland'), daiyamondo (ダイヤモンド; /daijamóNdo/; 'diamond'), Orinpikku (オリンピック; /oɾiNpí̥Qkɯ/; 'the Olympics'), etc."
+    },
+    {
+      "type": "list",
+      "text": "kurowassan (クロワッサン; /kɯɾowáQsaN/; 'a croissant'), konpasu (コンパス; /kóNpasɯ/; 'a compass'), enjin (エンジン; /éNʑiN/; 'an engine'), ōdio (オーディオ; /óRdio/; 'audio'), kappuru (カップル; /káQpɯɾɯ/; 'couple'), saidā (サイダー; /sáidaR/; 'lemon/lime-flavored soft drink'), sutōrī (ストーリー; /sɯ̥tóRɾiR/; 'a story'), suponsā (スポンサー; /sɯ̥póNsaR/; 'a sponsor'), doressā (ドレッサー; /doɾéQsaR/; 'a dresser'), purinsesu (プリンセス; /pɯɾíNsesɯ/; 'a princess'), buroirā (ブロイラー; /bɯɾóiɾaR/; 'a broiler'), imitēshon (イミテーション; /imitéRɕoN/; 'imitation'), arubaitā (アルバイター; /aɾɯbáitaR/; 'a part-timer'), etc."
+    },
+    {
+      "type": "list",
+      "text": "man-tsū-man (マンツーマン; /maN-tsɯ́R-maN/ 'man-to-man'), a ra karuto (アラカルト; /a ɾa káɾɯto/ 'à la carte'), pureta-porute (プレタポルテ; /pɯɾeta-póɾɯte/ 'prêt-à-porter'), etc."
+    },
+    {
+      "type": "paragraph",
+      "text": "Some words retain their accent locations in English, especially if they are tri- or quadrimoraic, and/or end in /R/ or /N/, and/or have been freshly borrowed. These words reflect the awareness of English accent among Japanese speakers, but it is not known why only some words but not others behave this way. In some cases where there are more than one acceptable pattern, the one based on the antepenultimate rule tends to be more common among older speakers, while the one based on the original English accent more common among younger speakers."
+    },
+    {
+      "type": "list",
+      "text": "Japan /dʒəˈpan/ → Japan (ジャパン) /ʑapáN/"
+    },
+    {
+      "type": "list",
+      "text": "machine /məˈʃɪjn/ → mashin (マシン) /maɕíN/"
+    },
+    {
+      "type": "list",
+      "text": "onion /ˈɐnɪjən/ → onion (オニオン) /ónioN/"
+    },
+    {
+      "type": "list",
+      "text": "champion /ˈtʃampɪjən/ → chanpion (チャンピオン) /cɕáNpioN/"
+    },
+    {
+      "type": "list",
+      "text": "accordion /əˈkoːdɪjən/ → akōdion (アコーディオン) /akóRdioN ~ akoRdíoN/"
+    },
+    {
+      "type": "list",
+      "text": "production /pɹəˈdɐkʃən/ → purodakushon (プロダクション) /pɯɾodákɯ̥ɕoN ~ pɯɾodakɯ̥ɕoN/"
+    },
+    {
+      "type": "list",
+      "text": "fry /fɹɑj/ / fly /flɑj/ → furai (フライ) /ɸɯɾái/"
+    },
+    {
+      "type": "list",
+      "text": "poster /ˈpəwstə/ → posutā (ポスター) /pósɯ̥taR/"
+    },
+    {
+      "type": "list",
+      "text": "helicopter /ˈhɛlɪkɔptə ~ ˌhɛlɪˈkɔptə/ → herikoputā (ヘリコプター) /heɾikópɯ̥taR/"
+    },
+    {
+      "type": "list",
+      "text": "instructor /ɪnˈstrɐktə/ → insutorakutā (インストラクター) /iNsɯ̥toɾákɯ̥taR/"
+    },
+    {
+      "type": "list",
+      "text": "ski /skɪj/ → sukī (スキー) /sɯ̥kíR/"
+    },
+    {
+      "type": "list",
+      "text": "free /fɹɪj/ → furī (フリー) /ɸɯɾíR/"
+    },
+    {
+      "type": "list",
+      "text": "calorie /ˈkaləɹɪj/ → karorī (カロリー) /káɾoɾiR/"
+    },
+    {
+      "type": "list",
+      "text": "comedy /ˈkɔmədɪj/ → komedī (コメディー) /kómediR/"
+    },
+    {
+      "type": "list",
+      "text": "symphony /ˈsɪmfənɪj/ → shinfonī (シンフォニー) /ɕíNɸoniR/"
+    },
+    {
+      "type": "list",
+      "text": "majority /məˈdʒɔɹətɪj/ → majoritī (マジョリティー) /maʑóɾitiR/"
+    },
+    {
+      "type": "list",
+      "text": "vitality /vɑjˈtalətɪj/ → baitaritī (バイタリティー) /baitáɾitiR/"
+    },
+    {
+      "type": "list",
+      "text": "technology /tɛkˈnɔlədʒɪj/ → tekunorojī (テクノロジー) /tekɯnóɾoʑiR/"
+    },
+    {
+      "type": "list",
+      "text": "taboo /təˈbʉw/ → tabū (タブー) /tabɯ́R/"
+    },
+    {
+      "type": "list",
+      "text": "blue /blʉw/ → burū (ブルー) /bɯɾɯ́R/"
+    },
+    {
+      "type": "list",
+      "text": "review /ɹɪˈvjʉw/ → rebyū (レビュー) /ɾebjɯ́R/"
+    },
+    {
+      "type": "list",
+      "text": "interview /ˈɪntəvjʉw/ → intabyū (インタビュー) /íNtabjɯR ~ iNtábjɯR/"
+    },
+    {
+      "type": "list",
+      "text": "grey /ɡɹɛj/ → gurē (グレー) /ɡɯɾéR/"
+    },
+    {
+      "type": "list",
+      "text": "challenge /ˈtʃalɪndʒ/ → charenji (チャレンジ) /cɕaɾéNʑi ~ cɕáɾeNʑi/"
+    },
+    {
+      "type": "list",
+      "text": "message /ˈmɛsɪdʒ/ → messēji (メッセージ) /méQseRʑi/"
+    },
+    {
+      "type": "list",
+      "text": "Cambridge /ˈkɛjmbɹɪdʒ/ → Kenburijji (ケンブリッジ) /kéNbɯɾiQʑi/"
+    },
+    {
+      "type": "list",
+      "text": "garlic /ˈɡɑːlɪk/ → gārikku (ガーリック) /ɡáRɾiQkɯ/"
+    },
+    {
+      "type": "list",
+      "text": "living /ˈlɪvɪŋ/ → ribingu (リビング) /ɾíbiNɡɯ/"
+    },
+    {
+      "type": "list",
+      "text": "cycling /ˈsɑjklɪŋ/ → saikuringu (サイクリング) /sáikɯɾiNɡɯ/"
+    },
+    {
+      "type": "list",
+      "text": "stocking /ˈstɔkɪŋ/ → sutokkingu (ストッキング) /sɯ̥tóQkiNɡɯ/"
+    },
+    {
+      "type": "list",
+      "text": "dressing /ˈdɹɛsɪŋ/ → doresshingu (ドレッシング) /doɾéQɕiNɡɯ/"
+    },
+    {
+      "type": "list",
+      "text": "pickles /ˈpɪkəlz/ → pikurusu (ピクルス) /pí̥kɯɾɯsɯ/"
+    },
+    {
+      "type": "list",
+      "text": "business /ˈbɪznɪs/ → bijinesu (ビジネス) /bíʑinesɯ/"
+    },
+    {
+      "type": "list",
+      "text": "guidance /ˈɡɑjdəns/ → gaidansu (ガイダンス) /ɡáidaNsɯ/"
+    },
+    {
+      "type": "list",
+      "text": "licence /ˈlɑjsəns/ → raisensu (ライセンス) /ɾáiseNsɯ/"
+    },
+    {
+      "type": "list",
+      "text": "cocktail /ˈkɔktɛjl/ → kakuteru (カクテル) /kákɯ̥teɾɯ/"
+    },
+    {
+      "type": "list",
+      "text": "capsule /ˈkapsjʉwl/ → kapuseru (カプセル) /kápɯ̥seɾɯ/"
+    },
+    {
+      "type": "list",
+      "text": "terminal /ˈtəːmɪnəl/ → tāminaru (ターミナル) /táRminaɾɯ/"
+    },
+    {
+      "type": "list",
+      "text": "tropical /ˈtɹɔpɪkəl/ → toropikaru (トロピカル) /toɾópi̥kaɾɯ/"
+    },
+    {
+      "type": "list",
+      "text": "text /ˈtɛkst/ → tekisuto (テキスト) /tékisɯ̥to ~ tekísɯ̥to/"
+    },
+    {
+      "type": "list",
+      "text": "unit /ˈjʉwnɪt/ → junitto (ユニット) /jɯ́niQto ~ jɯníQto/"
+    },
+    {
+      "type": "list",
+      "text": "accent /ˈaksənt/ → akusento (アクセント) /ákɯ̥seNto/"
+    },
+    {
+      "type": "list",
+      "text": "present /ˈprɛzənt/ → purezento (プレゼント) /pɯɾézeNto/"
+    },
+    {
+      "type": "list",
+      "text": "project /ˈpɹɔdʒɛkt/ → purojekuto (プロジェクト) /pɯɾóʑekɯ̥to ~ pɯɾoʑékɯ̥to/"
+    },
+    {
+      "type": "list",
+      "text": "assessment /əˈsɛsmənt/ → asesumento (アセスメント) /asésɯmeNto/"
+    },
+    {
+      "type": "list",
+      "text": "consultant /kənˈsɐltənt/ → konsarutanto (コンサルタント) /koNsáɾɯtaNto/"
+    },
+    {
+      "type": "list",
+      "text": "England /ˈɪŋɡlənd/ → Ingurando (イングランド) /íNɡɯɾaNdo/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Some old or high-frequency words, especially quadrimoraic ones, are unaccented. The deaccentuation of high-frequency recent loanwords has been dubbed \"specialist accent\" (専門家アクセント, senmonka akusento):"
+    },
+    {
+      "type": "list",
+      "text": "orugan (オルガン; /oɾɯɡaN/; 'an organ'), saboten (サボテン; /saboteN/; 'a cactus'), purachina (プラチナ; /pɯɾacɕina/; 'platinum'), foa gura (フォアグラ; /ɸoa ɡɯɾa/; 'foie gras'), omuretsu (オムレツ; /omɯɾetsɯ/; 'an omelette'), nonburu (ノンブル; /noNbɯɾɯ/; 'pagination'), kiseru (キセル; /ki̥seɾɯ/; 'a smoking pipe'), garasu (ガラス; /ɡaɾasɯ/; 'a glass'), koppu (コップ; /koQpɯ/; 'a cup'), moruhine (モルヒネ; /moɾɯhine/; 'morphine'), arukōru (アルコール; /aɾɯkoRɾɯ/; 'alcohol'), karē (カレー; /kaɾeR/; 'curry'), baketsu (バケツ; /baketsɯ/; 'a bucket'), aian (アイアン; /aiaN/; 'a golf iron'), airon (アイロン; /aiɾoN/; 'a clothes iron'), arubamu (アルバム; /aɾɯbamɯ/; 'an album'), katsuretsu (カツレツ; /katsɯɾetsɯ/; 'a cutlet'), sutajio (スタジオ; /sɯ̥taʑio/; 'a studio'), manikyua (マニキュア; /manikjɯa/; 'manicure'), baiorin (バイオリン; /baioɾiN/; 'a violin'), etc."
+    },
+    {
+      "type": "list",
+      "text": "dēta (データ; /déRta ~ deRta/; 'data'), botan (ボタン; /botaN ~ bótaN/; 'a button'), doramu (ドラム; /dóɾamɯ ~ doɾamɯ/; 'a drum'), mēru (メール; /méRɾɯ ~ meRɾɯ/; 'e-mail'), sākuru (サークル; /sáRkɯɾɯ ~ saRkɯɾɯ/; 'a circle'), tōsuto (トースト; /tóRsɯ̥to ~ toRsɯ̥to/; 'toast'), ripōto (リポート; /ɾipóRto ~ ɾipoRto/; 'a report'), manējā (マネージャー; /manéRʑaR ~ maneRʑaR/; 'a manager'), etc."
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Compounds with recent-loanword heads"
+    },
+    {
+      "type": "paragraph",
+      "text": "Recent loanwords generally behave like long heads in modifier–head compounds:"
+    },
+    {
+      "type": "list",
+      "text": "Originally unaccented heads:\nmechiru + arukōru → mechiru arukōru (メチル+アルコール→メチルアルコール; 'methyl + alcohol → methyl alcohol'): /mécɕiɾɯ + aɾɯkoRɾɯ → mecɕiɾɯ áɾɯkoRɾɯ/\npaipu + orugan → paipu organ (パイプ+オルガン→パイプオルガン; 'a pipe + an organ → a pipe organ'): /paipɯ ~ páipɯ + oɾɯɡaN → paipɯ óɾɯɡaN/\nmēn + tēburu → mēn tēburu (メーン+テーブル→メーンテーブル; 'main + a table → the main table'): /méRN + teRbɯɾɯ → meRN téRbɯɾɯ/\ndenki + airon → denki airon (電気+アイロン→電気アイロン; 'electricity + a clothes iron → an electric iron'): /déNki + aiɾoN → deNki áiɾoN/\nkita + Amerika → Kitaamerika (北+アメリカ→北アメリカ; 'north + America → North America'): /ki̥ta ~ ki̥tá + ameɾika → ki̥ta-ámeɾika/\nmado + garasu → madogarasu (窓+ガラス→窓ガラス; 'a window + glass → window glass'): /mádo + ɡaɾasɯ → mado-ɡáɾasɯ/"
+    },
+    {
+      "type": "list",
+      "text": "Originally initial-accented heads:\nhotto + kēki → hottokēki (ホット+ケーキ→ホットケーキ; 'hot + cake → hotcake'): /hóQto + kéRki → hoQto kéRki/\ntaimu + suitchi → taimu suitchi (タイム+スイッチ→タイムスイッチ; 'time + a switch → a time switch'): /táimɯ + sɯ́iQcɕi ~ sɯíQcɕi → taimɯ sɯ́iQcɕi ~ taimɯ sɯíQcɕi/\nbasu + tāminaru → basu tāminaru (バス+ターミナル→バスターミナル; 'a bus + a terminal → a bus terminal'): /básɯ + táRminaɾɯ → basɯ̥ táRminaɾɯ/\nNihon + terebi → Nihon Terebi (日本+テレビ→日本テレビ; 'Japan + TV → Nippon TV'): /nihóN + téɾebi → nihoN téɾebi/\nbōen + renzu → bōen renzu (望遠+レンズ→望遠レンズ; 'viewing far + a lens → a telephoto lens'): /boReN + ɾéNzɯ → boReN ɾéNzɯ/\ntōnan + Ajia → Tōnan Ajia (東南+アジア→東南アジア; 'southeast + Asia → Southeast Asia'): /toRnaN + áʑia → toRnaN áʑia/\nkita + Arupusu → Kitaarupusu (北+アルプス→北アルプス; 'north + the Alps → the Northern Alps'): /ki̥ta ~ ki̥tá + áɾɯpɯ̥sɯ → ki̥ta-áɾɯpɯ̥sɯ/\ntansan + gasu → tansan gasu (炭酸+ガス→炭酸ガス; 'carbonic acid + gas → carbonic gas'): /taNsaN + ɡásɯ → taNsaN ɡásɯ/\nseisan + kari → seisan kari (青酸+カリ→青酸カリ; 'prussic acid + potash → potassium cyanide'): /seisaN + káɾi → seisaN káɾi/\nnishi + Doitsu → Nishidoitsu (西+ドイツ→西ドイツ; 'west + Germany → West Germany'): /niɕi + dóitsɯ → niɕi-dóitsɯ/\ndenshi + renji → denshi renji (電子+レンジ→電子レンジ; 'an electron + a kitchen range → a microwave oven'): /déNɕi + ɾéNʑi → deNɕi ɾéNʑi/"
+    },
+    {
+      "type": "list",
+      "text": "Originally medial-accented heads:\nnama + kurīmu → namakurīmu (生+クリーム→生クリーム; 'fresh + cream → fresh cream'): /náma + kɯɾíRmɯ → nama-kɯɾíRmɯ/\naisu + kurīmu → aisu kurīmu (アイス+クリーム→アイスクリーム; 'ice + cream → ice cream'): /áisɯ + kɯɾíRmɯ → aisɯ̥ kɯɾíRmɯ/\nhangā + sutoraiki → hangā sutoraiki (ハンガー+ストライキ→ハンガーストライキ; 'hunger + a labor strike → a hunger strike'): /háNɡaR + sɯ̥toɾáiki → haNɡaR sɯ̥toɾáiki/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bimoraic heads with a special final mora may behave like preaccenting short heads instead:"
+    },
+    {
+      "type": "list",
+      "text": "doraibu + in → doraibuin (ドライブ+イン→ドライブイン; 'a drive + in → a drive-in'): /doɾáibɯ + íN → doɾaibɯ́-iN ~ doɾaibɯ-íN/"
+    },
+    {
+      "type": "list",
+      "text": "sandoitchi + man → sandoitchiman (サンドイッチ+マン→サンドイッチマン; 'a sandwich + a man → a sandwichman'): /saNdoíQcɕi + máN → saNdoiQcɕí-maN ~ saNdoíQcɕi-maN/"
+    },
+    {
+      "type": "list",
+      "text": "sērusu + man → sērusuman (セールス+マン→セールスマン; 'sales + a man → a salesman'): /séRɾɯsɯ + máN → seRɾɯsɯ́-maN/"
+    },
+    {
+      "type": "list",
+      "text": "hōmu + ran → hōmuran (ホーム+ラン→ホームラン; 'home + a run → a homerun'): /hóRmɯ + ɾáN → hoRmɯ́-ɾaN/"
+    },
+    {
+      "type": "list",
+      "text": "patorōru + kā → patorōrukā → patokā (パトロール+カー→パトロールカー→パトカー; 'patrol + a car → a patrol car'): /patoɾóRɾɯ + káR → patoɾoRɾɯ́-kaR ~ patoɾoRɾɯ-káR → pató-kaR ~ pato-káR/"
+    },
+    {
+      "type": "list",
+      "text": "hābu + tī → hābutī (ハーブ+ティー→ハーブティー; 'herb + tea → herb tea'): /háRbɯ + tíR → haRbɯ-tíR ~ haRbɯ́-tiR/"
+    },
+    {
+      "type": "list",
+      "text": "remon + tī → remontī (レモン+ティー→レモンティー; 'lemon + tea → lemon tea'): /ɾémoN ~ ɾemoN + tíR → ɾemóN-tiR ~ ɾemoN-tíR/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Old or high-frequency borrowings may be unaccented:"
+    },
+    {
+      "type": "list",
+      "text": "kurīmu + pan → kurīmupan (クリーム+パン→クリームパン; 'cream + bread → a cream bun'): /kɯɾíRmɯ + páN → kɯɾiRmɯ́-paN ~ kɯɾiRmɯ-paN/"
+    },
+    {
+      "type": "list",
+      "text": "furai + pan → furaipan (フライ+パン→フライパン; 'fry + a pan → a frypan'): /ɸɯɾai ~ ɸɯɾá + páN → ɸɯɾai-paN/"
+    },
+    {
+      "type": "list",
+      "text": "raito + ban → raitoban (ライト+バン→ライトバン; 'light + a van → a compact van'): /ɾáito + báN → ɾaito-baN/"
+    },
+    {
+      "type": "list",
+      "text": "bōru + pen → bōrupen (ボール+ペン→ボールペン; 'a ball + a pen → a ballpoint pen'): /boRɾɯ + péN → boRɾɯ-peN/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Quadrimoraic or shorter compounds with non-loanword modifiers may be unaccented:"
+    },
+    {
+      "type": "list",
+      "text": "toshi + gasu → toshigasu (都市+ガス→都市ガス; 'a city + gas → city gas'): /tóɕi + ɡásɯ → toɕi ɡasɯ ~ toɕi-ɡásɯ/"
+    },
+    {
+      "type": "list",
+      "text": "To + basu → Tobasu (都+バス→都バス; 'Tokyo + a bus → a Tokyo-run bus'): /tó + básɯ → to-basɯ/"
+    },
+    {
+      "type": "list",
+      "text": "wa + gomu → wagomu (輪+ゴム→輪ゴム; 'a hoop + rubber → an elastic band'): /wá + ɡómɯ → wa-ɡomɯ/"
+    },
+    {
+      "type": "list",
+      "text": "kashi + pan → kashipan (菓子+パン→菓子パン; 'candy + bread → a sweet bun'): /káɕi + páN → kaɕi̥-paN/"
+    },
+    {
+      "type": "list",
+      "text": "mushi + pin → mushipin (虫+ピン→虫ピン; 'an insect + a pin → an insect pin'): /mɯɕi + píN → mɯɕi̥-piN/"
+    },
+    {
+      "type": "list",
+      "text": "fude + pen → fudepen (筆+ペン→筆ペン; 'a brush + a pen → a brush pen'): /ɸɯde + péN → ɸɯde-peN/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Some compounds retain the original the original English accent, especially by those familiar with English, or if the compound is quadrimoraic or shorter:"
+    },
+    {
+      "type": "list",
+      "text": "necktie /ˈnɛktɑj/ → nekutai (ネクタイ) /nékɯ̥-tai/"
+    },
+    {
+      "type": "list",
+      "text": "one-man /ˈwɐnman/ → wanman (ワンマン) /wáN-maN/"
+    },
+    {
+      "type": "list",
+      "text": "pen pal /ˈpɛn pal/ → penparu (ペンパル) /péN-paɾɯ/"
+    },
+    {
+      "type": "list",
+      "text": "guardsman /ˈɡɑːdzmən/ → gādoman (ガードマン) /ɡáRdo-maN/"
+    },
+    {
+      "type": "list",
+      "text": "salesman /ˈsɛjlzmən/ → sērusuman (セールスマン) /seRɾɯsɯ́-maN ~ séRɾɯsɯ-maN/"
+    },
+    {
+      "type": "list",
+      "text": "hitchhike /ˈhɪtʃhɑjk/ → hitchihaiku (ヒッチハイク) /hi̥Qcɕi-háikɯ ~ hí̥Qcɕi-haikɯ/"
+    },
+    {
+      "type": "list",
+      "text": "earring /ˈɪːɹɪŋ/ → iyaringu (イヤリング) /íja-ɾiNɡɯ/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Initialisms may be:"
+    },
+    {
+      "type": "list",
+      "text": "Unaccented:\nSF /ˌɛsˈɛf/ → /esɯ-eɸɯ/\nLL /ˌɛlˈɛl/ → /eɾɯ-eɾɯ/"
+    },
+    {
+      "type": "list",
+      "text": "Penultimate-accented if the last mora is lengthening or offglide, which happens to be the same location for the primary accent in English:\nOB /ˌəwˈbɪj/ → /oR-bíR/\nCD /ˌsɪjˈdɪj/ → /ɕiR-díR/\ncc /ˌsɪjˈsɪj/ → /ɕiR-ɕíR/\nPTA /ˌpɪjtɪjˈɛj/ → /piR-tiR-éR/\nYMCA /ˌwɑjɛmsɪjˈɛj/ → /wai-emɯ-ɕiR-éR/\nGI /ˌdʒɪjˈɑj/ → /ʑiR-ái/"
+    },
+    {
+      "type": "list",
+      "text": "Also: ppm /ˌpɪjpɪjˈɛm/ → /piR-piR-émɯ/"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Noun + particle"
+    },
+    {
+      "type": "paragraph",
+      "text": "Particles following nouns can be classified into the following groups (asterisked particles belong to more than one group):"
+    },
+    {
+      "type": "list",
+      "text": "Special: no / n"
+    },
+    {
+      "type": "list",
+      "text": "Recessive and preaccenting (RecPre): shika*"
+    },
+    {
+      "type": "list",
+      "text": "Recessive and unaccented (Rec0): ka, ga, sa, de, to / to shite / tte, ni, wa (は), e, mo, ya, yo, o, kara, kiri, shika*, dake*, hodo"
+    },
+    {
+      "type": "list",
+      "text": "Recessive and final-accented (Rec−1): ne, ka na (doubt) / ka ne, yue*"
+    },
+    {
+      "type": "list",
+      "text": "Recessive and initial-accented (Rec+1): ka i / ka na (exclamation) / ka mo, koso, sae, shika*, shimo, sura, da to / da no / da tte, de wa (では) / de mo, to ka / to te / to wa (とは) / to mo, nado / na no de / na no ni / na n ka / na n te, nara(ba), nari, ni wa (には) / ni mo, nē, nomi, e wa (へは) / e mo, made, yara, yue*, yori / yori ka / yori mo, kashira, kurai* / gurai*, dokoro*, bakari*"
+    },
+    {
+      "type": "list",
+      "text": "Dominant and initial-accented (Dom+1): gatera, kurai* / gurai*, dokoro*, bakari*"
+    },
+    {
+      "type": "list",
+      "text": "Dominant and deaccenting (DomDe): dake*"
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "No"
+    },
+    {
+      "type": "paragraph",
+      "text": "As shown above, the particle no, as well as its reduced variant n, can deaccent many final-accented nouns, as well as some medially penultimate-accented nouns whose last mora is special. It is not conclusive how many medially penultimate-accented nouns no can deaccent, although it has been suggested that deaccentable nouns are not as common as undeaccentable ones."
+    },
+    {
+      "type": "paragraph",
+      "text": "The following list includes sample nouns that do not get deaccented:"
+    },
+    {
+      "type": "list",
+      "text": "Nouns that express numerical quantity or order:\ntsugi no hito (次の人; /tsɯɡí no hi̥to/ 'the next person'), hyaku no hito (百の人; /hjakɯ́ no hi̥to/ 'the hundred people'), futatsu no kodomo (二つの子供; /ɸɯ̥tatsɯ́ no kodomo/ 'a two-year-old'), nido no tsutome (二度の勤め; /nidó no tsɯ̥tome/ 'working at the same place after quitting', lit. 'second-time work'), ichinichi no shigoto (一日の仕事; /icɕinicɕí no ɕiɡoto/ 'a one-day job'), etc.\ngonin no ko (五人の子; /ɡoníN no ko/ 'the five children'), hyakuman no mikata (百万の味方; /hjakɯmáN no mikata/ 'invincibility', lit. 'the million allies'), takusan no hana (沢山の花; /takɯ̥sáN no hana/ 'a profusion of flowers'), ōzei no hito (大勢の人; /oRzéi no hi̥to/ 'a flock of people'), etc."
+    },
+    {
+      "type": "list",
+      "text": "Province names: Tosa no kuni (土佐国; /tosá no kɯni/ 'Tosa Province'), Mino no kuni (美濃国; /minó no kɯni/ 'Mino Province'), Sagami no kuni (相模国; /saɡamí no kɯni/ 'Sagami Province'), Shinano no kuni (信濃国; /ɕinanó no kɯni/ 'Shinano Province'), Mikawa no kuni (三河国; /mikawá no kɯni/ 'Mikawa Province'), etc."
+    },
+    {
+      "type": "list",
+      "text": "Art names: Enchō no hanashi (円朝の噺; /eNcɕóR no hanaɕi/ 'Enchō's story'), Baikō no gei (梅幸の芸; /baikóR no | ɡéi/ 'Baikō's craft'), etc."
+    },
+    {
+      "type": "list",
+      "text": "Nouns that become final-accented due to rightward shifts away from devoiced vowels:\nkiki no toki (危機の時; /ki̥kí no toki/ 'an opportune time'), shiki no uta (四季の歌; /ɕi̥kí no ɯta/ 'a song of four seasons'), Chichi no Hi (父の日; /cɕí̥cɕi no hi → cɕi̥cɕí no hi/ 'Father's Day'), hisho no shigoto (秘書の仕事; /hi̥ɕó no ɕiɡoto/ 'secretarial work'), fuki no kyaku (不帰の客; /ɸɯ̥kí no kjakɯ/ 'a dead person', lit. 'an unreturning guest'), etc.\nkisha no naka (汽車の中; /ki̥ɕá no naka ~ ki̥ɕa no náka/ 'on the train'), chichi no heya (父の部屋; /cɕi̥cɕí no heja ~ cɕi̥cɕi no hejá/ 'one's father's room'), etc."
+    },
+    {
+      "type": "list",
+      "text": "Exceptions of medially penultimate-accented nouns with a special final mora:\n/N/: ehon no sashie (絵本の挿絵; /ehóN no saɕie/ 'a picture-book illustration'), Japan no gogen (ジャパンの語源; /ʑapáN no ɡoɡeN/ 'the etymology of Japan'), wantan no kawa (ワンタンの皮; /waNtáN no kawa/ 'a wonton wrapper'), mashin no teishi (マシンの停止; /maɕíN no teiɕi/ 'the shutdown of a machine'), etc.\nNouns that become medially penultimate-accented due to rightward shifts away from devoiced vowels: shikin no fusoku (資金の不足; /ɕi̥kíN no ɸɯ̥sokɯ/ 'lack of funding'), shiken no hi (試験の日; /ɕi̥kéN no hi/ 'an exam day'), fukin no jūmin (付近の住民; /ɸɯ̥kíN no ʑɯRmiN/ 'local residents'), etc.\n/R/: kōjō no haisui (工場の排水; /koRʑóR no haisɯi/ 'factory effluent'), hyōjō no kaizen (表情の改善; /hjoRʑóR no kaizen/ 'improvement in facial expressions'), kōhī no aji (コーヒーの味; /koRhíR no aʑi/ 'coffee taste'), burū no fuku (ブルーの服; /bɯɾɯ́R no ɸɯ̥kɯ/ 'blue clothes'), etc.\n/i/: negai no koto (願いの事; /neɡái no koto ~ neɡai no kotó/ 'one's desire'), nioi no nai (匂いの無い; /niói no | nái ~ nioi no nái/ 'that is free of odor'), etc.\n/ei → eR/: sensei no kōgi (先生の講義; /seNséi no koRɡi → seNséR no koRɡi/ 'a teacher's lecture'), etc."
+    },
+    {
+      "type": "list",
+      "text": "Other exceptions: yoso no kuni (余所の国; /josó no kɯni/ 'a foreign country'), heta no yokozuki (下手の横好き; /hetá no jokozɯki/ 'an unskilled person'), etc."
+    },
+    {
+      "type": "paragraph",
+      "text": "In order for deaccentuation to be realized, the noun phrase before no must be in the same minor phrase as the noun phrase after it. If there is a break between the noun phrases, deaccentuation is blocked:"
+    },
+    {
+      "type": "list",
+      "text": "yama no ue ni wa ie ga atta (山の上には家があった; 'on the mountain, there was a house'): /jama no ɯé ni wa | ié ɡa aQta ~ jamá no | ɯe ní wa | ié ɡa aQta/"
+    },
+    {
+      "type": "list",
+      "text": "otona no tame no piano kyōshitsu (大人の為のピアノ教室; 'a piano course for adults'): /otona no tame no piano kjóRɕi̥tsɯ ~ otona no tamé no | piano kjóRɕi̥tsɯ/"
+    },
+    {
+      "type": "paragraph",
+      "text": "If there is no noun phrase after no as a result of ellipsis, deaccentuation does not obtain:"
+    },
+    {
+      "type": "list",
+      "text": "kore wa inu no kubiwa darō (これは犬の首輪だろう; 'this must be the dog's collar'): /koɾe wa inɯ no kɯbiwa daɾóR/"
+    },
+    {
+      "type": "list",
+      "text": "uma no wara wa kore desu (馬の藁はこれです; 'the horse's straw is this'): /uma no wáɾa wa koɾe desɯ/"
+    },
+    {
+      "type": "paragraph",
+      "text": "But the elliptical phrase can still be deaccented before the particle ne ('right?'):"
+    },
+    {
+      "type": "list",
+      "text": "uma ne (馬ね; 'it’s a horse, isn’t it?'): /ɯmá ne/"
+    },
+    {
+      "type": "list",
+      "text": "uma no ne (馬のね; 'it’s a horse’s, isn’t it?'): /ɯma no ne/"
+    },
+    {
+      "type": "list",
+      "text": "Nihon ne (日本ね; 'it’s Japan, isn’t it?'): /nihóN ne/"
+    },
+    {
+      "type": "list",
+      "text": "Nihon no ne (日本のね; 'it’s Japan’s, isn’t it?'): /nihoN no ne/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Deaccentuation is also blocked by an attributive expression that directly modifies the final-accented noun. If the noun belongs to a larger phrase, however, deaccentuation applies as normal:"
+    },
+    {
+      "type": "list",
+      "text": "kono {uma no iro} (この{馬の色}; 'this {horsey color}'): /kono {ɯma no iɾó}/"
+    },
+    {
+      "type": "list",
+      "text": "{kono uma} no iro ({この馬}の色; '{this horse}'s color'): /{kono ɯmá} no iɾo/"
+    },
+    {
+      "type": "list",
+      "text": "{ane no uma} no kubiwa ({姉の馬}の首輪; '{one's elder sister's horse}'s collar'): /{ane no ɯmá} no kɯbiwa/"
+    },
+    {
+      "type": "list",
+      "text": "{akai uma} no kubiwa ({赤い馬}の首輪; '{the red horse}'s collar'): /{akai ɯmá} no kɯbiwa/"
+    },
+    {
+      "type": "list",
+      "text": "{nete iru uma} no kubiwa ({寝ている馬}の首輪; '{the sleeping horse}'s collar'): /{nete iɾɯ ɯmá} no kɯbiwa/"
+    },
+    {
+      "type": "list",
+      "text": "{aru uma} no kubiwa ({ある馬}の首輪; '{some horse}'s collar'): /{áɾɯ | ɯmá} no kɯbiwa/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Here is a non-exhaustive list of irregularly accented idiomatic and collocational compounds with no, with:"
+    },
+    {
+      "type": "list",
+      "text": "No expected deaccentuation of the pre-no noun:\nhare + basho → hare no basho (晴れ+の+場所→晴れの場所; 'clear weather + a place → a public place'): /haɾé + baɕo → haɾé no baɕo/\nmina + mono → mina no mono (皆+者→皆の者; 'everyone + a person → you lot'): /miná + monó → miná no mono/\nmina + shū → mina no shū (皆+衆→皆の衆; 'everyone + people → all of you'): /miná + ɕɯ́R → miná no ɕɯR/\notoko + ko → otoko no ko (男+子→男の子; 'a male person + a child → a boy'): /otokó + ko → otokó no ko/\nonna + ko → onna no ko (女+子→女の子; 'a female person + a child → a girl'): /oNná + ko → oNná no ko/"
+    },
+    {
+      "type": "list",
+      "text": "Unexpected deaccentuation of the pre-no noun:\nni + tsugi → ni no tsugi (二+次→二の次; 'second + next → secondary in priority'): /ní + tsɯɡí → ni no tsɯɡí/\nhi + yōjin → hi no yōjin (火+用心→火の用心; 'a fire + precautions → precautions against fire'): /hí + jóRʑiN → hi no jóRʑiN/\nme + kataki → me no kataki (目+敵→目の敵; 'an eye + a foe → someone detestable to see'): /mé + katakí → me no katakí/\naka + gohan → aka no gohan (赤+御飯→赤の御飯; 'red + cooked rice → red-colored rice'): /áka + ɡóhaN → aka no ɡóhaN/\naka + manma → aka no manma (赤+飯→赤の飯; 'red + cooked rice → red-colored rice'): /áka + máNma → aka no máNma/\nita + ma → ita no ma (板+間→板の間; 'a plank + a room → a wooden-floored room'): /íta + ma → ita no ma/\ndō + ma → dō no ma (胴+間→胴の間; 'a torso + room → a Japanese boat's hull'): /dóR + ma → doR no ma/\nnaka + ma → naka no ma (中+間→中の間; 'the middle + a room → the room in the middle of the house'): /náka + ma → naka no ma/\nima + uchi → ima no uchi (今+内→今の内; 'now + the inside → right now'): /íma + ɯcɕi → ima no ɯcɕi/\nima + tokoro → ima no tokoro (今+所→今の所; 'no + a place → this stage'): /íma + tokoɾo → ima no tokoɾo/\nkokō + shin → kokō no shin (股肱+臣→股肱の臣; 'the thighs and brachii + a vassal → a trusted vassal'): /kókoR + ɕíN → kokoR no ɕíN/\nsanshu + jingi → Sanshu no Jingi (三種+神器→三種の神器; 'three types + a divine instrument → the Three Sacred Treasures'): /sáNɕɯ + ʑíNɡi → saNɕɯ no ʑíNɡi/\nmakura + sōshi → Makura no Sōshi (枕+草子→枕草子; 'a pillow + a book → the The Pillow Book'): /mákɯɾa + sóRɕi ~ soRɕi → makɯɾa no sóRɕi ~ mákɯɾa no soRɕi/"
+    },
+    {
+      "type": "list",
+      "text": "Unexpected accent patterns for the whole compounds:\nU + toshi → U no toshi (卯+年→卯の年; 'the Hare + a year → the Year of the Hare'): /ɯ ~ ɯ́ + toɕí → ɯ nó toɕi/\ncha + yu → cha no yu (茶+湯→茶の湯; 'tea + hot water → Japanese tea ceremony'): /cɕa + jɯ́ → cɕa no jɯ/\nhi + moto → Hi no Moto (日+本→日の本; 'the sun + a base → Japan'): /hi + motó ~ moto ~ móto → hi no moto ~ hi nó moto/\nhi + moto → hi no moto (火+元→火の元; 'a fire + an origin → a possible cause of fire'): /hí + motó ~ moto ~ móto → hi nó moto/\nmi + take → mi no take (身+丈→身の丈; 'one's body + height → height'): /mi + také → mi nó take/\nuo + me → uo no me (魚+目→魚の目; 'a fish + an eye → a corn'): /ɯo + mé → ɯme no me ~ ɯo no mé/\nume + ki → ume no ki (梅+木→梅の木; 'Chinese plum + a tree → a plum tree'): /ɯme + kí → ɯme nó ki/\nkaki + ki → kaki no ki (柿+木→柿の木; 'Japanese persimmon + a tree → a persimmon tree'): /kaki + kí → kaki nó ki/\nkiri + ki → kiri no ki (桐+木→桐の木; 'princess tree + a tree → a princess tree'): /kiɾi + kí → kiɾi nó ki/\nkuri + ki → kuri no ki (栗+木→栗の木; 'Japanese chestnut + a tree → a chestnu tree'): /kɯɾí + kí → kɯɾi nó ki/\nhachi + ki → hachi no ki (鉢+木→鉢の木; 'a pot + a tree → a potted plant'): /hacɕí + kí → hacɕi nó ki ~ hacɕi no ki/\nkō + tori → kō no tori (鸛+鳥→鸛; 'an Oriental stork + a bird → an Oriental stork'): /kóR + toɾi → koR nó toɾi ~ kóR no toɾi/\nichi + tori → ichi no Tori (一+酉→一の酉; 'the first + the Rooster → the first day of the Rooster Fair'): /icɕí + toɾi → icɕi no toɾi ~ icɕí no toɾi ~ icɕi nó toɾi/\nni + ashi → ni no ashi (二+足→二の足; 'the second + a foot → the second step → second thoughts'): /ní + aɕí → ni no aɕi/\nyo ~ shi + zen → yo no zen ~ shi no zen (四+膳→四の膳; 'the fourth + a small Japanese dining table → the fourth serving'): /jó ~ ɕí + zeN → jo nó zeN ~ ɕi nó zeN/\nhachi + ji → hachi no ji (八・８+字→八の字; 'eight ~ 8 + a character → the character 八 ~ the figure 8'): /hacɕí + ʑí → hacɕi nó ʑi/\nike + bō → Ike no Bō (池+坊→池坊; 'a pond + a Buddhist monk's room → Ike no Bō'): /iké + bóR → ike nó boR/\nkuma + i → kuma no i (熊+胆→熊の胆; 'a bear + a gallbladder → a bear gallbladder'): /kɯmá ~ kɯ́ma + i ~ í → kɯma nó i/\nkami + ke → kami no ke (髪+毛→髪の毛; 'headhair + hair → headhair'): /kamí + ke → kami nó ke/\nkami + ku → kami no ku (上+句→上の句; 'the upper part + a phrase → the upper phrase'): /kámi + kɯ́ → kami nó kɯ ~ kámi no kɯ/\nshimo + ku → shimo no ku (下+句→下の句; 'the lower part + a phrase → the lower phrase'): /ɕimó + kɯ́ → ɕimo nó kɯ ~ ɕimo no kɯ́/\ne + gu → e no gu (絵+具→絵の具; 'a painting + a tool → paint'): /é + ɡɯ́ → e no ɡɯ/\nyo + naka → yo no naka (世+中→世の中; 'the world + the middle → the world'): /jó ~ jo + náka → jo nó naka/\nan + jō → an no jō (案+定→案の定; 'expectation + inevitability → just as expected'): /áN + ʑóR → aN nó ʑoR/\noku + in → oku no in (奥+院→奥の院; 'the deeper part + a temple → a garbhagriha'): /ókɯ + íN → okɯ nó iN/\ngū + ne → gū no ne (ぐう+音→ぐうの音; '\"hrrk\" + a sound → the \"hrrk\" sound → dumbfoundedness'): /ɡɯ́R + ne → ɡɯR no ne ~ ɡɯR no né/\ndeku + bō → deku no bō (木偶+坊→木偶の坊; 'a wooden doll + a sonny → a blockhead'): /dékɯ + bóR → dekɯ nó boR/\nhagi + mochi → hagi no mochi (萩+餅→萩の餅; 'bush clover + a mochi → an ohagi'): /háɡi ~ haɡi ~ haɡí + mocɕi → haɡi nó mocɕi ~ háɡi no mocɕi/\nHigo + kami → Higo no Kami (肥後+守→肥後の守; 'Higo + chief → the Chief of Higo → a Higonokami knife'): /híɡo ~ hiɡó + kámi → hiɡo nó kami/"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Noun + auxiliary"
+    },
+    {
+      "type": "paragraph",
+      "text": "Auxiliaries following nouns can be classified into the following groups:"
+    },
+    {
+      "type": "list",
+      "text": "Recessive and unaccented (Rec0): da"
+    },
+    {
+      "type": "list",
+      "text": "Recessive and initial-accented (Rec+1): na no (da) / na n da, mitai (da)"
+    },
+    {
+      "type": "list",
+      "text": "Recessive and penultimate-accented (Rec−2):\nModern: darō, desu / deshō, rashī (\"seems like\")\nClassical: nari, rashi"
+    },
+    {
+      "type": "list",
+      "text": "Dominant and penultimate-accented (Dom−2): rashī (\"is typical of\")"
+    },
+    {
+      "type": "list",
+      "text": "Recessive or dominant, antepenultimate-accented, classical: gotoshi"
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Rashī"
+    },
+    {
+      "type": "paragraph",
+      "text": "The adjectival suffix rashī has one accent type but two different behavior types depending on meaning:"
+    },
+    {
+      "type": "list",
+      "text": "kare wa dō mo Nihonjin rashī (彼はどうも日本人らしい; 'he seems to be Japanese'): /káɾe wa | dóR mo | nihoNʑíN | ɾaɕíR/"
+    },
+    {
+      "type": "list",
+      "text": "kare wa to te mo Nihonjin rashī (彼はとても日本人らしい; 'he is so typical of a Japanese person'): /káɾe wa to te mo | nihoNʑiN ɾaɕíR/"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Formal nouns"
+    },
+    {
+      "type": "paragraph",
+      "text": "Formal nouns (形式名詞, keishiki meishi), such as koto (事; /kotó/ 'a thing; the fact that'), sei (所為; /séR/ 'as a result of'), tame (為; /tamé/ 'for the sake of'), tsumori (積もり; /tsɯmoɾi/ 'intends to'), tōri (通り; /tóRɾi/ 'just as'), toki (時; /tokí/ 'when'), tokoro (所; /tokoɾó/ 'where'), baai (場合; /baai/ 'if'), hazu (筈; /hazɯ/ 'ought to'), hō (方; /hóR/ 'on one's part'), mama (儘; /mamá/ 'this/that way'), mono (物; /monó/ 'the thing is'), yatsu (奴; /játsɯ/ 'the fact that'), wake (訳; /wáke/ 'the reason to/for') are usually weakened or complete dephrased (Japanese pitch accent § Weakening and major phrasing). Koto (事; /kotó/) and toki (時; /tokí/) can also become first-accented, especially after unaccented phrase:"
+    },
+    {
+      "type": "list",
+      "text": "otona no + tame → otona no tame (大人の+為→大人のため; 'of adults + the sake → for adults'): /otona no + tamé → otona no tamé/"
+    },
+    {
+      "type": "list",
+      "text": "suki na + koto → suki na koto (好きな+事→好きなこと; 'preferred + a thing → what one likes'): /sɯ̥kí na + kotó → sɯ̥kí na | kotó ~ sɯ̥kí na koto/"
+    },
+    {
+      "type": "list",
+      "text": "sonna + koto → sonna koto (そんな+事→そんなこと; 'like that + a thing → that kind of thing'): /soNna + kotó → soNna kóto/"
+    },
+    {
+      "type": "list",
+      "text": "sono + toki → sono toki (その+時→そのとき; 'that + time → that time'): /sono + tokí → sono tóki/"
+    },
+    {
+      "type": "list",
+      "text": "chīsai + toki → chīsai toki (小さい+時→小さいとき; 'is small + time → when one was little'): /cɕiRsái + tokí → cɕiRsái | tóki/"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Hi, ue, shita, uchi, hito and tokoro"
+    },
+    {
+      "type": "paragraph",
+      "text": "The unaccented nouns hi (日; /hi/ 'a day'), ue (上; /ɯe/ 'the top side'), shita (下; /ɕi̥ta/ 'the bottom side'), uchi (内・家; /ɯcɕi/ 'the inside; a house'), hito (人; /hi̥to/ 'a person') and tokoro (所; /tokoɾo/ 'a place') become final-accented when they follow a non-compoundifying attributive modifier and precede a recessive and unaccented particle (wa, ga, ni, de, etc) or a copula (de aru → da, de arimasu → desu). If that modifier is accented, the noun and the particle or copula can break away into their own separate minor phrase."
+    },
+    {
+      "type": "list",
+      "text": "Unaccented modifier:\nakuru + hi → akuru hi wa; akuru hi da (明くる+日→明くる日は・明くる日だ; 'upcoming + a day → as for the upcoming day; is the upcoming day'): /akɯɾɯ + hi → akɯɾɯ hí wa; akɯɾɯ hí da/\nkonna + hi → konna hi wa (こんな+日→こんな日に; 'like this + a day → on a day like this'): /koNna + hi → koNna hí ni/\nshippai shita + hi → shippai shita hi ni wa (失敗した+日→失敗した日には; 'has failed + a day → as for on the day one fails'): /ɕi̥Qpai ɕi̥ta + hi → ɕi̥Qpai ɕi̥ta hí ni wa/\nyasumi + no + hi → yasumi no hi wa (休み+の+日→休みの日は; 'rest + 's + a day → as for the day off'): /jasɯmí + no + hi → jasɯmi no hí wa/\nmizu + no + ue → mizu no ue ni (水+の+上→水の上に; 'water + 's + the top side → over the water'): /mizɯ + no + ɯe → mizɯ no ɯé ni/\nyama + no + ue → yama no ue ni; yama no ue desu (山+の+上→山の上に・山の上です; 'a mountain + 's + the top side → over the mountain; is over the mountain'): /jamá + no + ɯe → jama no ɯé ni; jama no ɯé desu/\nhana + no + shita → hana no shita (鼻+の+下→鼻の下に; 'a nose + 's + the bottom side → under the nose'): /hana + no + ɕi̥ta → hana no ɕi̥tá ni/\nhashi + no + shita → hashi no shita ni wa (橋+の+下→橋の下には; 'a bridge + 's + the bottom side → as for under the bridge'): /haɕí + no + ɕi̥ta → haɕi no ɕi̥tá ni wa/\ntonari + no + uchi → tonari no uchi kara; tonari no uchi da (隣+の+家→隣の家から・隣の家だ; 'one's neighbor + 's + a house → from the neighbor's house; is the neighbor's house'): /tonaɾi + no + ɯcɕi → tonaɾi no ɯcɕí̥ kaɾa; tonaɾi no ɯcɕí da/\nshiranai + hito → shiranai hito ga (知らない+人→知らない人が; 'hasn't gotten to know + a person → the person one doesn't know'): /ɕiɾanai + hi̥to → ɕiɾanai hi̥tó ɡa/\nonna + no + hito → onna no hito ga; onna no hito desu (女+の+人→女の人が・女の人です; 'a female person + a person → the woman; is the woman'): /oNná + no + hi̥to → oNna no hi̥tó ɡa; oNna no hi̥tó desu/\nuchi + no + hito → uchi no hito ga (家+の+人→家の人が; 'my house + 's + a person → my husband'): /ɯcɕi + no + hi̥to → ɯcɕi no hi̥tó ɡa/\nanna + tokoro → anna tokoro ni (あんな+所→あんな所に; 'like that far from you and me + a place → in the place that far from you and me'): /aNna + tokoɾo → aNna tokoɾó ni/\nonaji + tokoro → onaji tokoro e (同じ+所→同じ所へ; 'the same + a place → to the same place'): /onaʑi + tokoɾo → onaʑi tokoɾó e/\ntomodachi + no + tokoro → tomodachi no tokoro ni (友達+の+所→友達の所に; 'a friend + 's + a place → at the friend's place'): /tomodacɕi no + tokoɾo → tomodacɕi no tokoɾó ni/"
+    },
+    {
+      "type": "list",
+      "text": "Accented modifier:\nsaigo + no + hi → saigo no hi wa (最後+の+日→最後の日は; 'final + 's + a day → as for the final day'): /sáiɡo + no + hi → sáiɡo no | hí wa/\niya ga + ue → iya ga ue ni mo (弥が+上→弥が上にも; 'more and more + the top side → all the more'): /ijá ɡa + ɯe → ijá ɡa | ɯé ni mo/\nki + no + ue → ki no ue ni (木+の+上→木の上に; 'a tree + 's + the top side → over the tree'): /kí + no + ɯe → kí no | ɯé ni/\naozora + no + shita → aozora no shita de (青空+の+下→青空の下で; 'the blue sky + 's + the bottom side → under the blue sky'): /aozóɾa + no + ɕi̥ta → aozóɾa no | ɕi̥tá de/\nanata + no + uchi → anata no uchi ni (貴方+の+家→貴方の家に; 'you + 's + a house → at your house'): /anáta + no + ɯcɕi → anáta no | ɯcɕí ni/\nōzei + no + hito → ōzei no hito ga (大勢+の+人→大勢の人が; 'a flock + 's + a person → the flock of people'): /oRzéi + no + hi̥to → oRzéi no | hi̥tó ɡa/\nsensei + no + tokoro → sensei no tokoro de (先生+の+所→先生の所で; 'a teacher + 's + place → the teacher's place'): /seNséi + no + tokoɾo → seNséi no | tokoɾó de/"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Clippings"
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Clipped simplexes"
+    },
+    {
+      "type": "paragraph",
+      "text": "Trimoraic or shorter clippings tend to be initial-accented:"
+    },
+    {
+      "type": "list",
+      "text": "keizai → kei (経済→経; 'an economy'): /kéizai → kéi/"
+    },
+    {
+      "type": "list",
+      "text": "shamisen → shami ~ samisen → sami (三味線→三味): /ɕamiseN → ɕámi ~ samiseN → sámi/"
+    },
+    {
+      "type": "list",
+      "text": "mukuinu → muku (尨犬→尨; 'a shaggy dog'): /mɯkɯinɯ → mɯ́kɯ/"
+    },
+    {
+      "type": "list",
+      "text": "mochiron → mochi (勿論→もち; 'a matter of course'): /mocɕíɾoN → mócɕi/"
+    },
+    {
+      "type": "list",
+      "text": "chokorēto → choko (チョコレート→チョコ; 'chocolate'): /cɕokoɾéRto → cɕóko/"
+    },
+    {
+      "type": "list",
+      "text": "birudingu → biru (ビルディング→ビル; 'a building'): /bíɾɯdiNɡɯ → bíɾɯ/"
+    },
+    {
+      "type": "list",
+      "text": "rokēshon → roke (ロケーション→ロケ; 'a location'): /ɾokéRɕoN → ɾóke/"
+    },
+    {
+      "type": "list",
+      "text": "shōchū → chū (焼酎→酎): /ɕoRcɕɯ́R → cɕɯ́R/"
+    },
+    {
+      "type": "list",
+      "text": "bifuteki → teki (ビフテキ→テキ; 'beefsteak → steak'): /biɸɯ̥teki → téki/"
+    },
+    {
+      "type": "list",
+      "text": "animēshon → anime (アニメーション→アニメ; 'animation'): /animéRɕoN → ánime ~ anime/"
+    },
+    {
+      "type": "list",
+      "text": "pāmanento → pāma (パーマネント→パーマ; 'a permanent → a perm'): /paRmanéNto → páRma/"
+    },
+    {
+      "type": "list",
+      "text": "handikyappu → hande ~ handi (ハンディキャップ→ハンデ(ィ); 'a handicap'): /handikjáQpɯ → háNde ~ háNdi/"
+    },
+    {
+      "type": "list",
+      "text": "maikurohon → maiku (マイクロホン→マイク; 'a microphone → a mic'): /maikɯɾóhoN → máikɯ/"
+    },
+    {
+      "type": "list",
+      "text": "daiyamondo → daiya (ダイヤモンド→ダイヤ; 'diamond'): /daijamóNdo → dáija ~ daija/"
+    },
+    {
+      "type": "list",
+      "text": "buranketto → ketto (ブランケット→ケット; 'a blanket'): /bɯɾáNkeQto → kéQto ~ keQto/"
+    },
+    {
+      "type": "list",
+      "text": "purattohōmu → hōmu (プラットホーム→ホーム; 'a railway platform'): /pɯɾaQtohóRmɯ → hóRmɯ/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Most quadrimoraic clippings are unaccented recent loanwords:"
+    },
+    {
+      "type": "list",
+      "text": "asuparagasu → asupara (アスパラガス→アスパラ; 'asparagus'): /asɯ̥paɾáɡasɯ → asɯ̥paɾa/"
+    },
+    {
+      "type": "list",
+      "text": "anakuronizumu → anakuro (アナクロニズム→アナクロ; 'an anachronism'): /anakɯɾonízɯmɯ → anakɯɾo/"
+    },
+    {
+      "type": "list",
+      "text": "intorodakushon → intoro (イントロダクション→イントロ; 'an introduction → an intro'): /iNtoɾodákɯ̥ɕoN → iNtoɾo/"
+    },
+    {
+      "type": "list",
+      "text": "infurēshon → infure (インフレーション→インフレ; 'inflation'): /iNɸɯɾéRɕoN → iNɸɯɾe/"
+    },
+    {
+      "type": "list",
+      "text": "konbiniensu sutoa → konbini (コンビニエンスストア→コンビニ; 'a convenience store'): /koNbinieNsɯ sɯ̥tóa → koNbini/"
+    },
+    {
+      "type": "list",
+      "text": "bātendā → bāten (バーテンダー→バーテン; 'a bartender'): /baRtéNdaR → baRteN/"
+    },
+    {
+      "type": "list",
+      "text": "rihabiritēshon → rihabiri (リハビリテーション→リハビリ; 'rehabilitation → rehab'): /ɾihabiɾitéRɕoN → ɾihabiɾi/"
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Clipped compounds"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bimoraic clippings, trimoraic Sino-Japanese clippings, and new recent-loanword clippings tend to be initial-accented:"
+    },
+    {
+      "type": "list",
+      "text": "Kojiki + Nihon Shoki → Kiki (古事記+日本書紀→記紀; 'the Records of Ancient Matters and Chronicles of Japan'): /kóʑiki + nihoN ɕóki → kí̥ki → ki̥kí/"
+    },
+    {
+      "type": "list",
+      "text": "bēsu appu → bea (ベースアップ→ベア; 'a basic-pay raise'): /beRsɯ áQpɯ → béa/"
+    },
+    {
+      "type": "list",
+      "text": "modan gāru → moga (モダンガール→モガ; 'a modern girl'): /modaN ɡáRɾɯ → móɡa/"
+    },
+    {
+      "type": "list",
+      "text": "modan bōi → mobo (モダンボーイ→モボ; 'a modern boy'): /modaN bóRi → móbo/"
+    },
+    {
+      "type": "list",
+      "text": "Togikai giin → Togi (都議会議員→都議; 'a member of the Tokyo Metropolitan Assembly'): /toɡikai ɡíiN → tóɡi/"
+    },
+    {
+      "type": "list",
+      "text": "kengikai giin → kengi (県議会議員→県議; 'a member of a prefectural assembly'): /keNɡikai ɡíiN → kéNɡi/"
+    },
+    {
+      "type": "list",
+      "text": "kenkō hoken → kenpo (健康保険→健保; 'health insurance'): /keNkoR hókeN → kéNpo/"
+    },
+    {
+      "type": "list",
+      "text": "rōdō kumiai → rōso (労働組合→労組; 'a labor union'): /ɾoRdoR kɯ́miai → ɾóRso/"
+    },
+    {
+      "type": "list",
+      "text": "seikatsu kyōdō kumiai → seikyō (生活協同組合→生協; 'a consumers' cooperative'): /seikatsɯ̥ kjoRdoR kɯ́miai → seikjoR ~ séikjoR/"
+    },
+    {
+      "type": "list",
+      "text": "tsūshin hanbai → tsūhan (通信販売→通販; 'mail order'): /tsɯRɕiN háNbai → tsɯRhaN ~ tsɯ́RhaN/"
+    },
+    {
+      "type": "list",
+      "text": "tēpu rekōdā → tereko (テープレコーダー→テレコ; 'a tape recorder'): /teRpɯ ɾekóRdaR → téɾeko/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Compound-derived clippings with daigaku → dai (大学→大; /daiɡakɯ → dái/ 'a university') tend to be unaccented:"
+    },
+    {
+      "type": "list",
+      "text": "shiritsu daigaku → shidai (私立大学→私大; 'a private university'): /ɕiɾitsɯ dáiɡakɯ → ɕidai/"
+    },
+    {
+      "type": "list",
+      "text": "Tōkyō daigaku → Tōdai (東京大学→東大; 'the University of Tokyo'): /toRkjoR dáiɡakɯ → toRdai/"
+    },
+    {
+      "type": "list",
+      "text": "Toritsu daigaku → Toritsudai (都立大学→都立大; 'a Tokyo-run university'): /toɾitsɯ dáiɡakɯ → toɾitsɯdai/"
+    },
+    {
+      "type": "list",
+      "text": "joshi daigaku → joshidai (女子大学→女子大; 'a women's university'): /ʑoɕi dáiɡakɯ → ʑoɕidai/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Quadrimoraic clippings tend to be unaccented:"
+    },
+    {
+      "type": "list",
+      "text": "unagidonburi → unadon (鰻丼): /ɯnaɡi dóNbɯɾi → ɯnadoN/"
+    },
+    {
+      "type": "list",
+      "text": "gakusei waribiki → gakuwari (学生割引→学割; 'a student discount'): /ɡakɯ̥sei wáɾibiki → ɡakɯwaɾi/"
+    },
+    {
+      "type": "list",
+      "text": "kōtō gakkō → kōkō (高等学校→高校; 'a senior high school → a senior high'): /koRtoR ɡáQkoR → koRkoR/"
+    },
+    {
+      "type": "list",
+      "text": "Kokusai Rengō → Kokuren (国際連合→国連; 'the United Nations → the UN'): /kokɯ̥sai ɾéNɡoR → kokɯɾeN/"
+    },
+    {
+      "type": "list",
+      "text": "rōdō kumiai → rōkumi (労働組合→労組; 'a labor union → a union'): /ɾoRdoR kɯ́miai → ɾoRkɯmi/"
+    },
+    {
+      "type": "list",
+      "text": "rusuban denwa → rusuden (留守番電話→留守電; 'an answerphone'): /ɾɯsɯbaN déNwa → ɾɯsɯdeN/"
+    },
+    {
+      "type": "list",
+      "text": "arukōru chūdoku (アルコール中毒→アル中; 'alcohol poisoning'): /aɾɯkoRɾɯ cɕɯ́Rdokɯ → aɾɯcɕɯR/"
+    },
+    {
+      "type": "list",
+      "text": "ea kondishoningu, ea kondishonā (エアコンディショニング・エアコンディショナー→エアコン; 'air conditioning, an air conditioner → aircon'): /ea koNdíɕoniNɡɯ, ea koNdíɕonaR → eakoN/"
+    },
+    {
+      "type": "list",
+      "text": "sekondo hando (セコンドハンド→セコハン; 'second hand'): /sekoNdo háNdo → sekohaN/"
+    },
+    {
+      "type": "list",
+      "text": "hangā sutoraiki → hansuto (ハンガーストライキ→ハンスト; 'a hunger strike'): /haNɡaR sɯ̥toɾáiki → haNsɯ̥to/"
+    },
+    {
+      "type": "list",
+      "text": "pantī sutokkingu → pansuto (パンティーストッキング→パンスト; 'pantyhose'): /paNtiR sɯ̥tóQkiNɡɯ → paNsɯ̥to/"
+    },
+    {
+      "type": "list",
+      "text": "famirī resutoran → famiresu (ファミリーレストラン→ファミレス; 'a family restaurant'): /ɸamiɾiR résɯ̥toɾaN → ɸamiɾesɯ/"
+    },
+    {
+      "type": "list",
+      "text": "masu komyunikēshon → masukomi (マスコミュニケーション→マスコミ; 'mass communication'): /masɯ̥ komjɯnikéRɕoN → masɯ̥komi/"
+    },
+    {
+      "type": "list",
+      "text": "{sekusharu ~ sekushuaru} harasumento → sekuhara ({セクシャル・セクシュアル}ハラスメント→セクハラ; 'sexual harassment'): /{sekɯ̥ɕaɾɯ ~ sekɯ̥ɕɯaɾɯ} haɾásɯmeNto → sekɯ̥haɾa/"
+    },
+    {
+      "type": "list",
+      "text": "raito noberu → ra(i)nobe (ライトノベル→ラ(イ)ノベ; 'a light novel'): /ɾaito nóbeɾɯ → ɾa(i)nobe/"
+    },
+    {
+      "type": "list",
+      "text": "rajio kasetto → rajikase (ラジオカセット→ラジカセ; 'a radio-cassette recorder'): /ɾaʑio kaséQto ~ ɾaʑio káseQto → ɾaʑikase/"
+    },
+    {
+      "type": "list",
+      "text": "rimōto kontorōru → rimokon (リモートコントロール→リモコン; 'a remote control → a remote'): /ɾimoRto kontoɾóRɾɯ → ɾimokoN/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Quinquemoraic or longer clippings tend to be antepenultimate-accented:"
+    },
+    {
+      "type": "list",
+      "text": "Nihon Kyōikuin Kumiai → Nikkyōso (日本教職員組合→日教組; 'the Japan Teachers' Union'): /niQkjóRso/"
+    },
+    {
+      "type": "list",
+      "text": "Nippon Keieisha Dantai Renmei → Nikkeiren (日本経営者団体連盟→日経連; 'the Japan Federation of Employers' Associations'): /niQkéiɾeN/"
+    },
+    {
+      "type": "list",
+      "text": "disuinfurēshon → disuinfure (ディスインフレーション→ディスインフレ; 'disinflation'): /disɯiNɸɯɾéRɕoN → disɯíNɸɯɾe/"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Non-common nouns"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Numerals and counters"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Verbs and adjectives"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Affixes"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Notes"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Bibliography"
+    },
+    {
+      "type": "list",
+      "text": "Akinaga, Kazue (20 December 1998) [25 April 1998].  共通語のアクセント. In NHK Broadcasting Culture Research Institute (ed.).  NHK日本語発音アクセント辞典　新版 (in Japanese) (5th ed.). Shibuya, Tokyo: NHK Publishing. pp. 174–221. ISBN 4-14-011112-7."
+    },
+    {
+      "type": "list",
+      "text": "Hayata, Teruhiro (28 February 1986). \"The prosodic unit of Japanese, especially on the bearer of accent\" アクセントの単位―特にその担い手について (PDF). Studies in Literature 文學研究 (in Japanese). 83. Faculty of Literature, Kyushu University: 115–147. doi:10.15017/2332627."
+    },
+    {
+      "type": "list",
+      "text": "Hirayama, Teruo, ed. (15 September 2010) [30 June 1960].  全国アクセント辞典 (in Japanese) (31st ed.). Chiyoda, Tokyo: Tokyodo Shuppan. ISBN 978-4-490-10023-5."
+    },
+    {
+      "type": "list",
+      "text": "Kindaichi, Haruhiko; Akinaga, Kazue, eds. (1 April 2025) [10 April 2014].  新明解日本語アクセント辞典 (in Japanese) (2nd ed.). Chiyoda, Tokyo: Sanseido. ISBN 978-4-385-13468-0."
+    },
+    {
+      "type": "list",
+      "text": "Kawahara, Shigeto (2015). \"11 The phonology of Japanese accent\". In Kubozono, Haruo; Shibatani, Masayoshi; Kageyama, Tarō (eds.). Handbook of Japanese Phonetics and Phonology (PDF). Handbooks of Japanese Language and Linguistics. Vol. 2. Berlin; Munich; Boston: De Gruyter Mouton. pp. 445–492. ISBN 978-1-61451-252-3."
+    },
+    {
+      "type": "list",
+      "text": "Kōri, Shirō (1 September 2024) [1 May 2020]. 日(に)本(ほん)語(ご)のイントネーション――しくみと音(おん)読(どく)・朗(ろう)読(どく)への応(おう)用(よう) (in Japanese) (2nd ed.). Bunkyō, Tokyo: Taishukan. ISBN 978-4-469-21379-9."
+    },
+    {
+      "type": "list",
+      "text": "Kubozono, Haruo (2002) . \"2. Mora and Syllable\". In Tsujimura, Natsuko (ed.). The Handbook of Japanese Linguistics. Malden, Massachusetts; Oxford: Blackwell Publishers. pp. 31–61. ISBN 0-631-23494-2."
+    },
+    {
+      "type": "list",
+      "text": "Kubozono, Haruo (11 January 2018) [5 April 2006]. アクセントの法則. 岩波科学ライブラリー (in Japanese). Vol. 118 (on-demand ed.). Chiyoda, Tokyo: Iwanami Shoten. ISBN 978-4-00-730719-5."
+    },
+    {
+      "type": "list",
+      "text": "Labrune, Laurence (2012). The Phonology of Japanese. Oxford; New York: Oxford University Press. ISBN 978-0-19-9545834."
+    },
+    {
+      "type": "list",
+      "text": "Martin, Samuel Elmo (2004) . A Reference Grammar of Japanese (revised ed.). Honolulu: University of Hawai'i Press. ISBN 0-8248-2818-6."
+    },
+    {
+      "type": "list",
+      "text": "Matsumori, Akiko (1 May 2026) [20 September 2012]. An Introduction to Japanese Accent 日本語アクセント入門 (in Japanese) (3rd ed.). Chiyoda, Tokyo: Sanseido. pp. 46–60, 124–144. ISBN 978-4-385-36531-2."
+    },
+    {
+      "type": "list",
+      "text": "Nakai, Yukihiko (1 May 2026) [20 September 2012].  第10章　複合語のアクセント（１）. An Introduction to Japanese Accent 日本語アクセント入門 (in Japanese) (3rd ed.). Chiyoda, Tokyo: Sanseido. pp. 146–163. ISBN 978-4-385-36531-2."
+    },
+    {
+      "type": "list",
+      "text": "NHK Broadcasting Culture Research Institute, ed. (10 November 1986) [10 June 1985].  NHK編　日本語発音アクセント辞典　改訂新版 (in Japanese) (6th ed.). Shibuya, Tokyo: NHK Publishing. ISBN 4-14-011040-6."
+    },
+    {
+      "type": "list",
+      "text": "NHK Broadcasting Culture Research Institute, ed. (20 June 2025) [25 May 2016].  NHK日本語発音アクセント新辞典 (in Japanese) (15th ed.). Shibuya, Tokyo: NHK Publishing. ISBN 978-4-14-011345-5."
+    },
+    {
+      "type": "list",
+      "text": "Poser, William John (1984). The Phonetics and Phonology of Tone and Intonation in Japanese (doctoral thesis). Cambridge, Massachusetts: Massachusetts Institute of Technology."
+    },
+    {
+      "type": "list",
+      "text": "Tanaka, Ishiki (1 January 2017). \"Evolution to \"NHK's New Dictionary of Japanese Pronunciation and Accentuation\" [Part VII]: Pronunciation and Accentuation of Compound Nouns: The Purpose of the New Dictionary and Accentuation Rules\" NHKアクセント辞典\"新辞典\"への大改訂⑦　複合名詞の発音とアクセント　～『新辞典』のねらいとアクセント規則～ (PDF). The NHK Monthly Report on Broadcast Research 放送研究と調査. 67 (1). NHK Broadcasting Culture Research Institute: 54–63."
+    },
+    {
+      "type": "list",
+      "text": "Vance, Timothy John (1987). An Introduction to Japanese Phonology. Albany, New York: State University of New York Press. ISBN 0-88706-360-8."
+    },
+    {
+      "type": "list",
+      "text": "Vance, Timothy John (October 2008). The Sounds of Japanese with Audio CD. Cambridge; New York: Cambridge University Press. ISBN 978-0-521-61754-3."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Further reading"
+    },
+    {
+      "type": "list",
+      "text": "Kōri, Shirō (30 May 2015). 助詞・助動詞のアクセントについての覚え書き—直前形式との複合形態の観点からの分類— (PDF).  言語文化共同研究プロジェクト (in Japanese). Graduate School of Language and Culture, Osaka University: 63–74. doi:10.18910/53334."
+    },
+    {
+      "type": "list",
+      "text": "Kōri, Shirō (31 July 2020). 日本語の助詞・助動詞類のアクセント—一覧と使い分け，変化の方向性— (PDF).  言語文化共同研究プロジェクト (in Japanese). Graduate School of Language and Culture, Osaka University: 13–24. doi:10.18910/77063."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Online Japanese Accent Dictionary"
+    }
+  ],
+  "wikidataId": "Q142393266",
+  "enTitle": "Japanese pitch accent rules",
+  "entityDescription": "rules of Japanese pitch accent"
+}

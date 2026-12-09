@@ -1,0 +1,52 @@
+{
+  "language": "en",
+  "title": "Baleada",
+  "revisionId": 1383684589,
+  "revisionAt": "2026-11-04T04:13:48Z",
+  "url": "https://en.wikipedia.org/wiki/Baleada",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T12:55:20.303Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "A baleada (Spanish pronunciation: [baleˈaða]) is a traditional Honduran dish, believed to have originated on the northern coast of the country, particularly La Ceiba. It is composed of a flour tortilla, filled with a smear of mashed refried red beans (a variety of bean native to Central and South America), crema (mantequilla blanca), and crumbled queso duro (salty hard cheese). This is usually called baleada sencilla (simple baleada). Other ingredients may include scrambled eggs, avocados, or meat."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "A baleada (Spanish pronunciation: [baleˈaða]) is a traditional Honduran dish, believed to have originated on the northern coast of the country, particularly La Ceiba. It is composed of a flour tortilla, filled with a smear of mashed refried red beans (a variety of bean native to Central and South America), crema (mantequilla blanca), and crumbled queso duro (salty hard cheese). This is usually called baleada sencilla (simple baleada). Other ingredients may include scrambled eggs, avocados, or meat."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Phaseolus vulgaris"
+    },
+    {
+      "type": "list",
+      "text": "Macheteada"
+    },
+    {
+      "type": "list",
+      "text": "Black turtle bean"
+    },
+    {
+      "type": "list",
+      "text": "Honduran cuisine"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q4850672",
+  "enTitle": "Baleada",
+  "entityDescription": "traditional Honduran dish"
+}

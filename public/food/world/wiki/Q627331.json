@@ -1,0 +1,66 @@
+{
+  "language": "zh",
+  "title": "瑞士薯餅",
+  "revisionId": 94881748,
+  "revisionAt": "2026-10-09T12:15:42Z",
+  "url": "https://zh.wikipedia.org/wiki/%E7%91%9E%E5%A3%AB%E8%96%AF%E9%A4%85",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:11:42.942Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "瑞士薯饼（德语：Rösti或röschti）是瑞士的一种用马铃薯制作的食物，原本是伯恩州地区农民的早餐，但现在已经普及至世界各地。对许多瑞士人来说，瑞士薯饼是国民食物。一般瑞士薯饼的直径为约3-12cm、厚为约1-2cm。"
+    },
+    {
+      "type": "paragraph",
+      "text": "瑞士薯饼较常搭配其它菜肴如：菠菜太阳蛋（Spinat und Spiegelei）、思华力肠或肉奶酪（Fleischkäse），反而较少作为早餐食用。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "瑞士薯饼（德语：Rösti或röschti）是瑞士的一种用马铃薯制作的食物，原本是伯恩州地区农民的早餐，但现在已经普及至世界各地。对许多瑞士人来说，瑞士薯饼是国民食物。一般瑞士薯饼的直径为约3-12cm、厚为约1-2cm。"
+    },
+    {
+      "type": "paragraph",
+      "text": "瑞士薯饼较常搭配其它菜肴如：菠菜太阳蛋（Spinat und Spiegelei）、思华力肠或肉奶酪（Fleischkäse），反而较少作为早餐食用。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "烹调"
+    },
+    {
+      "type": "paragraph",
+      "text": "瑞士薯饼用较粗的马铃薯丝制成，生马铃薯丝或熟的都可以使用。马铃薯可以煮半熟或直接削成丝。依据油炸技术，可以选用油、奶油或其它油脂（通常还有盐和胡椒）。不加油直接干煎马铃薯丝也是常见作法。马铃薯丝在锅中塑形呈圆饼状，通常直径在3–12公分，厚度1–2公分。虽然大多数的瑞士薯饼都在锅中煎熟塑形，但也可以用烤的。最基本的瑞士薯饼只含马铃薯，但有时也会加一些其它材料，如：烟肉、洋葱、奶酪、苹果或新鲜香料。添加的其它材料通常有地区性特色。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "文化冲击"
+    },
+    {
+      "type": "paragraph",
+      "text": "瑞士文化中，虽然国内各地都有这道菜肴，瑞士薯饼消费最多的区域，主要还是德语区。瑞士薯饼已经成为德瑞文化中的刻版印象之一。"
+    },
+    {
+      "type": "paragraph",
+      "text": "法语区和德语区之间由于地理上的区隔被称为“Röstigraben”，也就是“马铃薯饼鸿沟”。"
+    },
+    {
+      "type": "paragraph",
+      "text": "部分国家如：澳洲和英国的麦当劳早餐会供应瑞士薯饼。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q627331",
+  "zhTitle": "瑞士薯餅",
+  "enTitle": "Rösti",
+  "entityDescription": "將馬鈴薯刨絲入鍋油煎製成之料理"
+}

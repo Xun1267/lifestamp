@@ -1,0 +1,36 @@
+{
+  "language": "zh",
+  "title": "哈羅米芝士",
+  "revisionId": 95993348,
+  "revisionAt": "2026-12-05T17:06:17Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%93%88%E7%BE%85%E7%B1%B3%E8%8A%9D%E5%A3%AB",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T12:54:55.858Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "哈罗米奶酪（希腊语：χαλλούμι）源自塞浦路斯，在希腊及中东一带亦有生产。哈罗米奶酪被制成块状，传统上由山羊奶和绵羊奶混合制成，浸在乳清盐水中，没有外壳，味道像牛奶。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "哈罗米奶酪（希腊语：χαλλούμι）源自塞浦路斯，在希腊及中东一带亦有生产。哈罗米奶酪被制成块状，传统上由山羊奶和绵羊奶混合制成，浸在乳清盐水中，没有外壳，味道像牛奶。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考文献"
+    },
+    {
+      "type": "list",
+      "text": "Judy Ridgway (1999). The Cheese Companion. London: Quintet Publishing Ltd."
+    }
+  ],
+  "wikidataId": "Q549793",
+  "zhTitle": "哈羅米芝士",
+  "enTitle": "Halloumi",
+  "entityDescription": "產自塞浦路斯的芝士"
+}

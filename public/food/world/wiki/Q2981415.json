@@ -1,0 +1,104 @@
+{
+  "language": "en",
+  "title": "Coddle",
+  "revisionId": 1371525884,
+  "revisionAt": "2026-08-27T00:05:52Z",
+  "url": "https://en.wikipedia.org/wiki/Coddle",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:03:16.266Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Coddle (sometimes Dublin coddle; Irish: cadal) is an Irish dish which is often made to use up leftovers. It most commonly consists of layers of roughly sliced pork sausages and rashers (thinly sliced, somewhat-fatty back bacon) with chunky potatoes, sliced onion, salt, pepper, and herbs. Traditionally, it can also include barley."
+    },
+    {
+      "type": "paragraph",
+      "text": "Coddle is particularly associated with Dublin, the capital of Ireland. It was reputedly a favourite dish of the writers Seán O'Casey and Jonathan Swift, and it appears in several references to Dublin, including the works of James Joyce."
+    },
+    {
+      "type": "paragraph",
+      "text": "The dish is braised in the stock produced by boiling the pieces of bacon and sausages. The dish is cooked in a pot with a well-fitting lid in order to steam the ingredients left uncovered by the broth. Sometimes raw sliced or diced potato is added, but traditionally is eaten with bread. The only seasonings are usually salt, pepper, and occasionally parsley."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Coddle (sometimes Dublin coddle; Irish: cadal) is an Irish dish which is often made to use up leftovers. It most commonly consists of layers of roughly sliced pork sausages and rashers (thinly sliced, somewhat-fatty back bacon) with chunky potatoes, sliced onion, salt, pepper, and herbs. Traditionally, it can also include barley."
+    },
+    {
+      "type": "paragraph",
+      "text": "Coddle is particularly associated with Dublin, the capital of Ireland. It was reputedly a favourite dish of the writers Seán O'Casey and Jonathan Swift, and it appears in several references to Dublin, including the works of James Joyce."
+    },
+    {
+      "type": "paragraph",
+      "text": "The dish is braised in the stock produced by boiling the pieces of bacon and sausages. The dish is cooked in a pot with a well-fitting lid in order to steam the ingredients left uncovered by the broth. Sometimes raw sliced or diced potato is added, but traditionally is eaten with bread. The only seasonings are usually salt, pepper, and occasionally parsley."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Etymology"
+    },
+    {
+      "type": "paragraph",
+      "text": "The name comes from the verb coddle, meaning to cook food in water below boiling (see coddled egg), which in turn derives from caudle, which comes from the French term meaning ‘to boil gently, parboil or stew’."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Significance in Irish popular culture"
+    },
+    {
+      "type": "paragraph",
+      "text": "Because coddle is seen as particular to Dublin, and because of its unappetising appearance to those who have not seen it before, many Dubliners are defensive of the dish. As with other controversial national dishes such as casu martzu, escargot or hákarl, enthusiasts take the revulsion of the uninitiated as a point of pride—in particular, many coddle enthusiasts see browning the sausages as an unacceptable cop-out."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Colcannon"
+    },
+    {
+      "type": "list",
+      "text": "List of Irish dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of potato dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of sausage dishes"
+    },
+    {
+      "type": "list",
+      "text": "List of meat and potato dishes"
+    },
+    {
+      "type": "list",
+      "text": "Food portal"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "The dictionary definition of coddle at Wiktionary"
+    }
+  ],
+  "wikidataId": "Q2981415",
+  "zhTitle": "嫩煮燉鍋",
+  "enTitle": "Coddle",
+  "entityDescription": "stew made from boiled sausages, traditional in Dublin"
+}

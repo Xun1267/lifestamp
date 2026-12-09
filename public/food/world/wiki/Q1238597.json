@@ -1,0 +1,39 @@
+{
+  "language": "en",
+  "title": "Domoda",
+  "revisionId": 1389215904,
+  "revisionAt": "2026-12-02T11:58:39Z",
+  "url": "https://en.wikipedia.org/wiki/Domoda",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:12:35.657Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Domoda (also known as domoda farine or domodah) is a Senegalese dish. The name ragout comes from the French, a smooth, tomato-based sauce prepared with vinegar and vegetables, to which flour (farine) is added to thicken the sauce. Domoda is one of the emblematic recipes of Senegalese gastronomy. Alongside dishes such as thieboudienne and yassa, it is a favorite in Senegal. It is consumed mainly in Senegal, Mauritania, The Gambia, Guinea-Bissau, Guinea, and at St. Antony's College, Oxford."
+    },
+    {
+      "type": "paragraph",
+      "text": "Domoda can be made with meat or fish. It is usually served with white rice. Lemon juice is added to give it its distinctive tangy flavor."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Domoda (also known as domoda farine or domodah) is a Senegalese dish. The name ragout comes from the French, a smooth, tomato-based sauce prepared with vinegar and vegetables, to which flour (farine) is added to thicken the sauce. Domoda is one of the emblematic recipes of Senegalese gastronomy. Alongside dishes such as thieboudienne and yassa, it is a favorite in Senegal. It is consumed mainly in Senegal, Mauritania, The Gambia, Guinea-Bissau, Guinea, and at St. Antony's College, Oxford."
+    },
+    {
+      "type": "paragraph",
+      "text": "Domoda can be made with meat or fish. It is usually served with white rice. Lemon juice is added to give it its distinctive tangy flavor."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q1238597",
+  "enTitle": "Domoda",
+  "entityDescription": "Gambian peanut stew"
+}

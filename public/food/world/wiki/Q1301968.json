@@ -1,0 +1,32 @@
+{
+  "language": "zh",
+  "title": "沃特 (食品)",
+  "revisionId": 89234757,
+  "revisionAt": "2025-09-22T02:32:56Z",
+  "url": "https://zh.wikipedia.org/wiki/%E6%B2%83%E7%89%B9_(%E9%A3%9F%E5%93%81)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:10:39.939Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "沃特（阿姆哈拉语：ወጥ, IPA: [wətʼ]）是埃塞俄比亚和厄立特里亚的炖煮食品，类似浓汤或咖喱。主要材料包括肉（可用鸡肉、牛肉、羊肉）或蔬菜及香料。在提格利尼亚语中称为ጸብሒ，（IPA：[sʼɐbħi]）。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "沃特（阿姆哈拉语：ወጥ, IPA: [wətʼ]）是埃塞俄比亚和厄立特里亚的炖煮食品，类似浓汤或咖喱。主要材料包括肉（可用鸡肉、牛肉、羊肉）或蔬菜及香料。在提格利尼亚语中称为ጸብሒ，（IPA：[sʼɐbħi]）。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q1301968",
+  "zhTitle": "沃特 (食品)",
+  "enTitle": "Wat (food)",
+  "entityDescription": "Ethiopian and Eritrean stew or curry"
+}

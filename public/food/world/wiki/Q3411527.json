@@ -1,0 +1,67 @@
+{
+  "language": "zh",
+  "title": "魁北克中國派",
+  "revisionId": 93862702,
+  "revisionAt": "2026-08-12T08:57:45Z",
+  "url": "https://zh.wikipedia.org/wiki/%E9%AD%81%E5%8C%97%E5%85%8B%E4%B8%AD%E5%9C%8B%E6%B4%BE",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:07:09.143Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "魁北克中国派（法语：Pâté chinois，发音：[pɑte ʃinwa]），是加拿大魁北克省风味的肉派，是英格兰牧羊人派的一个变种，当地将之简称为中国派。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "魁北克中国派（法语：Pâté chinois，发音：[pɑte ʃinwa]），是加拿大魁北克省风味的肉派，是英格兰牧羊人派的一个变种，当地将之简称为中国派。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "历史"
+    },
+    {
+      "type": "paragraph",
+      "text": "魁北克中国派的起源有多个学说。其中一个学说认为魁北克中国派源于19世纪末，当时有大量外劳（主要为亚洲人）帮忙兴建加拿大太平洋铁路。他们以廉价而且容易获得的肉碎、马铃薯和玉米作食材，创作出特有的食谱。后人为纪念这些劳工，将其命名为中国派。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部链接"
+    },
+    {
+      "type": "list",
+      "text": "What's Cooking?, \"Pate Chinois (French Canadian Shepherd's Pie)\" （页面存档备份，存于互联网档案馆） (3 March 2006)"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "伸延阅读"
+    },
+    {
+      "type": "list",
+      "text": "Jean-Marie Francœur, La genèse de la cuisine québécoise, Fides, 2011. (ISBN 9782762130294)"
+    },
+    {
+      "type": "list",
+      "text": "Jean Soulard, 400 ans de gastronomie à Québec, Éditions Communiplex et J. Soulard, 2008."
+    },
+    {
+      "type": "list",
+      "text": "Lemasson Jean-Pierre, Le mystère insondable du pâté chinois, Amérik Média editions, October 2009."
+    }
+  ],
+  "wikidataId": "Q3411527",
+  "zhTitle": "魁北克中國派",
+  "enTitle": "Pâté chinois",
+  "entityDescription": "French Canadian dish"
+}

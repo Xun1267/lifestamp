@@ -1,0 +1,63 @@
+{
+  "language": "zh",
+  "title": "照燒",
+  "revisionId": 93847829,
+  "revisionAt": "2026-08-11T08:08:13Z",
+  "url": "https://zh.wikipedia.org/wiki/%E7%85%A7%E7%87%92",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:05:37.786Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "照烧（日语：照り焼き／てりやき，罗马化：Teriyaki）是日本料理的烹饪方法。于食材上涂抹以酱油为基底，混合糖、味醂、蒜头、姜与清酒等做出的酱料后调理。沾酱中的糖分使料理会反射光芒，故称作照烧。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "照烧（日语：照り焼き／てりやき，罗马化：Teriyaki）是日本料理的烹饪方法。于食材上涂抹以酱油为基底，混合糖、味醂、蒜头、姜与清酒等做出的酱料后调理。沾酱中的糖分使料理会反射光芒，故称作照烧。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "料理"
+    },
+    {
+      "type": "paragraph",
+      "text": "在日本，照烧传统上用于鱼肉（如鳗鱼、金枪鱼、竹荚鱼）；在美国则演变成用于鸡肉，或牛肉或猪肉等，并传回日本。另近年市面上也有贩售已调制好、专门用来照烧的酱汁，一般称为“照烧酱”（照り焼きのタレ）。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "日本以外的发展"
+    },
+    {
+      "type": "paragraph",
+      "text": "据说现在常见的甜味照烧是美国西雅图的韩裔美国人与华裔美国人的发明。相比日本的照烧，美式照烧的酱料更甜，且往往特指一道特定菜肴（烤鸡肉或烤牛肉搭配浇盖照烧酱汁的米饭）。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "相关条目"
+    },
+    {
+      "type": "list",
+      "text": "烧烤"
+    },
+    {
+      "type": "list",
+      "text": "阿萨多"
+    }
+  ],
+  "wikidataId": "Q647175",
+  "zhTitle": "照燒",
+  "enTitle": "Teriyaki",
+  "entityDescription": "Japanese marinade"
+}

@@ -1,0 +1,40 @@
+{
+  "language": "zh",
+  "title": "韓式烤牛肉",
+  "revisionId": 92749399,
+  "revisionAt": "2026-05-22T05:55:19Z",
+  "url": "https://zh.wikipedia.org/wiki/%E9%9F%93%E5%BC%8F%E7%83%A4%E7%89%9B%E8%82%89",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:11:37.667Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "韩式烤牛肉（韩语：불고기，罗马化：bulgogi），又朝鲜烤牛肉、韩国烤牛肉、朝鲜族烤牛肉，是韩国料理的牛肉菜肴之一。"
+    },
+    {
+      "type": "paragraph",
+      "text": "其做法是采用切薄、腌制好的牛肉或猪肉片制成，在烧烤或炉灶上烧烤。在家庭烹饪中，它也常直接于锅炒。西冷肉、肋眼肉或牛腩均可为常用的牛肉切块品种。这道菜起源于北朝鲜，但在韩国是一道非常受欢迎的菜，从高档餐厅到当地小店均有。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "韩式烤牛肉（韩语：불고기，罗马化：bulgogi），又朝鲜烤牛肉、韩国烤牛肉、朝鲜族烤牛肉，是韩国料理的牛肉菜肴之一。"
+    },
+    {
+      "type": "paragraph",
+      "text": "其做法是采用切薄、腌制好的牛肉或猪肉片制成，在烧烤或炉灶上烧烤。在家庭烹饪中，它也常直接于锅炒。西冷肉、肋眼肉或牛腩均可为常用的牛肉切块品种。这道菜起源于北朝鲜，但在韩国是一道非常受欢迎的菜，从高档餐厅到当地小店均有。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考资料"
+    }
+  ],
+  "wikidataId": "Q683682",
+  "zhTitle": "韓式烤牛肉",
+  "enTitle": "Bulgogi",
+  "entityDescription": "marinated, grilled Korean beef dish"
+}

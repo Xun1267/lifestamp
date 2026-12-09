@@ -1,0 +1,78 @@
+{
+  "language": "en",
+  "title": "Shekerbura",
+  "revisionId": 1365185882,
+  "revisionAt": "2026-07-20T20:43:23Z",
+  "url": "https://en.wikipedia.org/wiki/Shekerbura",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:09:26.274Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Shekerbura or shekarbura (Azerbaijani: şəkərbura) is an Azerbaijani sweet pastry, usually eaten as a dessert. It is made in a half-moon shape, filled with ground almonds, hazelnuts, or walnuts, and sugar. Shekerbura, shorgoghal, and pakhlava are the traditional foods of Novruz in Azerbaijan."
+    },
+    {
+      "type": "paragraph",
+      "text": "The making of shekerbura usually involves relatives, friends and neighbors who congregate at someone's home to make it. Like other pastries prepared for Novruz, shekerbura has a symbolic meaning which denotes the half-moon or flame of fire."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Shekerbura or shekarbura (Azerbaijani: şəkərbura) is an Azerbaijani sweet pastry, usually eaten as a dessert. It is made in a half-moon shape, filled with ground almonds, hazelnuts, or walnuts, and sugar. Shekerbura, shorgoghal, and pakhlava are the traditional foods of Novruz in Azerbaijan."
+    },
+    {
+      "type": "paragraph",
+      "text": "The making of shekerbura usually involves relatives, friends and neighbors who congregate at someone's home to make it. Like other pastries prepared for Novruz, shekerbura has a symbolic meaning which denotes the half-moon or flame of fire."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "The dough is made of wheat flour, butter, milk, egg yolks, cream, and yeast. The filling is prepared from peeled almond or fried nuts mixed with sugar powder. It also includes cardamom to flavor the pastry."
+    },
+    {
+      "type": "paragraph",
+      "text": "The dough is rolled and cut into small round shapes, then filled with stuffing and closed up by making a pattern of stitches. The stitching pattern on the dough is produced using traditional tweezers called maggash."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Other versions"
+    },
+    {
+      "type": "paragraph",
+      "text": "In Persian, it is called shekarbureh (Persian: شکربوره). Originally, it was like a halva made from sugar and almonds. Its alternate names in Persian include shekarborak, shekarbora (شکربورا), shekarpareh, shekarbozeh and shekarpirah. Variants of the dessert are also common in Azerbaijan, Iran, and Turkey."
+    },
+    {
+      "type": "paragraph",
+      "text": "In Anatolia, a similar pastry is called şekerpare in Turkish, which is a common dessert in Turkish cuisine. It is mainly prepared by baking soft balls of almond-based pastry dipped in thick lemon-flavored sugar syrup, different from the Azerbaijani shekerbura."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "Azerbaijani cuisine"
+    },
+    {
+      "type": "list",
+      "text": "Revani"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q4522507",
+  "enTitle": "Shekerbura",
+  "entityDescription": "Sweet pastry"
+}

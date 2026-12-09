@@ -1,0 +1,150 @@
+{
+  "language": "en",
+  "title": "Harira",
+  "revisionId": 1387233139,
+  "revisionAt": "2026-11-23T02:50:02Z",
+  "url": "https://en.wikipedia.org/wiki/Harira",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:08:43.661Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Harira (Arabic: الحريرة, romanized: al-ḥarīra) is a traditional North African soup prepared in Morocco and Algeria with many variations, the best-known being Moroccan harira. Harira is popular as a starter, and is also eaten on its own as a light snack. It is mostly served during Ramadan, although it can be made throughout the year."
+    },
+    {
+      "type": "paragraph",
+      "text": "It is also part of a wider Maghrebi cuisine, where lemon juice and egg are added."
+    },
+    {
+      "type": "paragraph",
+      "text": "The origin of harira is disputed. While Jewish food historian Gil Marks attributes its origin to Morocco, this claim is not universally accepted. Harira is also a longstanding part of Algerian cuisine, particularly in western Algeria. Algérie Poste describes harira as an authentic Algerian dish of Andalusian origin and identifies it as one of the best-known dishes of Morocco and western Algeria, where it is traditionally associated with Ramadan."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Harira (Arabic: الحريرة, romanized: al-ḥarīra) is a traditional North African soup prepared in Morocco and Algeria with many variations, the best-known being Moroccan harira. Harira is popular as a starter, and is also eaten on its own as a light snack. It is mostly served during Ramadan, although it can be made throughout the year."
+    },
+    {
+      "type": "paragraph",
+      "text": "It is also part of a wider Maghrebi cuisine, where lemon juice and egg are added."
+    },
+    {
+      "type": "paragraph",
+      "text": "The origin of harira is disputed. While Jewish food historian Gil Marks attributes its origin to Morocco, this claim is not universally accepted. Harira is also a longstanding part of Algerian cuisine, particularly in western Algeria. Algérie Poste describes harira as an authentic Algerian dish of Andalusian origin and identifies it as one of the best-known dishes of Morocco and western Algeria, where it is traditionally associated with Ramadan."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "Moroccan Harira's base recipe is composed of the following ingredients, and may vary depending on regions:"
+    },
+    {
+      "type": "list",
+      "text": "Tadouira – a thickening agent made from flour and water, and sometimes canned tomato paste, which is added at the end of the cooking process."
+    },
+    {
+      "type": "list",
+      "text": "Tomatoes and tomato concentrate."
+    },
+    {
+      "type": "list",
+      "text": "Lentils."
+    },
+    {
+      "type": "list",
+      "text": "Chickpeas."
+    },
+    {
+      "type": "list",
+      "text": "Fava beans."
+    },
+    {
+      "type": "list",
+      "text": "Onions."
+    },
+    {
+      "type": "list",
+      "text": "Rice or broken vermicelli."
+    },
+    {
+      "type": "list",
+      "text": "Small amount of meat (beef, lamb or chicken)."
+    },
+    {
+      "type": "list",
+      "text": "A spoonful or two of olive oil."
+    },
+    {
+      "type": "paragraph",
+      "text": "The stock, usually of lamb, is well-seasoned with cinnamon, ginger, turmeric or another coloring agent like saffron, and fresh herbs such as cilantro and parsley."
+    },
+    {
+      "type": "paragraph",
+      "text": "Lemon juice can also be added upon serving. The soup also tastes best after having been allowed to rest overnight."
+    },
+    {
+      "type": "paragraph",
+      "text": "It is usually served with hardboiled eggs sprinkled with salt and cumin, dates and other favorite dried fruits like figs, traditional honey sweets, and other homemade special breads or crepes."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of African dishes"
+    },
+    {
+      "type": "list",
+      "text": "Moroccan cuisine"
+    },
+    {
+      "type": "list",
+      "text": "Algerian cuisine"
+    },
+    {
+      "type": "list",
+      "text": "Tunisian cuisine"
+    },
+    {
+      "type": "list",
+      "text": "Libyan cuisine"
+    },
+    {
+      "type": "list",
+      "text": "Maghrebi cuisine"
+    },
+    {
+      "type": "list",
+      "text": "List of soups"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "External links"
+    },
+    {
+      "type": "list",
+      "text": "Media related to Harira at Wikimedia Commons"
+    },
+    {
+      "type": "list",
+      "text": "Recipe for harira by Robert Carrier at the BBC's Good Food Guide"
+    }
+  ],
+  "wikidataId": "Q1513612",
+  "enTitle": "Harira",
+  "entityDescription": "Traditional north african soup"
+}

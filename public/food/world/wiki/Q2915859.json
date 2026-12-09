@@ -1,0 +1,49 @@
+{
+  "language": "zh",
+  "title": "奶油白醬寬版麵",
+  "revisionId": 94670210,
+  "revisionAt": "2026-09-30T15:26:44Z",
+  "url": "https://zh.wikipedia.org/wiki/%E5%A5%B6%E6%B2%B9%E7%99%BD%E9%86%AC%E5%AF%AC%E7%89%88%E9%BA%B5",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选正文，移除导航、表格及编辑控件，中文转换为简体。",
+  "fetchedAt": "2026-12-09T13:06:02.514Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "奶油白酱宽版面（意大利语：Fettuccine Alfredo） 是一种意大利面，用意大利扁平细面条和帕马森干酪及奶油制作。奶油白酱宽版面起源于20世纪初的罗马，现在主要流行在其他国家为人所知。"
+    },
+    {
+      "type": "paragraph",
+      "text": "这道菜得名自罗马餐厅老板阿尔弗雷多·迪·莱利奥（Alfredo Di Lelio）。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "奶油白酱宽版面（意大利语：Fettuccine Alfredo） 是一种意大利面，用意大利扁平细面条和帕马森干酪及奶油制作。奶油白酱宽版面起源于20世纪初的罗马，现在主要流行在其他国家为人所知。"
+    },
+    {
+      "type": "paragraph",
+      "text": "这道菜得名自罗马餐厅老板阿尔弗雷多·迪·莱利奥（Alfredo Di Lelio）。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "参考文献"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "外部链接"
+    },
+    {
+      "type": "list",
+      "text": "Our History （页面存档备份，存于互联网档案馆） (via Il Vero Alfredo)"
+    }
+  ],
+  "wikidataId": "Q2915859",
+  "zhTitle": "奶油白醬寬版麵",
+  "enTitle": "Fettuccine Alfredo",
+  "entityDescription": "pasta dish made from fettuccine tossed with Parmesan cheese and butter"
+}

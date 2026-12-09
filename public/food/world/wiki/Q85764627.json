@@ -1,0 +1,58 @@
+{
+  "language": "en",
+  "title": "Griot (food)",
+  "revisionId": 1374399042,
+  "revisionAt": "2026-09-11T20:49:42Z",
+  "url": "https://en.wikipedia.org/wiki/Griot_(food)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modified": "节选英文正文，移除导航、表格及编辑控件。",
+  "fetchedAt": "2026-12-09T13:12:42.142Z",
+  "intro": [
+    {
+      "type": "paragraph",
+      "text": "Griot (; French: griot, Haitian Creole: griyo [gɣijo]) is a dish in Haitian cuisine. It consists of pork shoulder marinated in citrus, which is braised and then fried. It is commonly served at parties. Griot along with diri ak pwa wouj (red beans and rice) is considered by some to be Haiti's \"national dish.\""
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Griot (; French: griot, Haitian Creole: griyo [gɣijo]) is a dish in Haitian cuisine. It consists of pork shoulder marinated in citrus, which is braised and then fried. It is commonly served at parties. Griot along with diri ak pwa wouj (red beans and rice) is considered by some to be Haiti's \"national dish.\""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Etymology"
+    },
+    {
+      "type": "paragraph",
+      "text": "Griot may also be spelled griyo, or grillots."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preparation"
+    },
+    {
+      "type": "paragraph",
+      "text": "Griot is usually made from pork shoulder. The meat is first washed then put in a mixture of citrus juices to add flavor.  After being soaked in the citrus juices, the meat is marinated in epis, which is a mixture of Haitian herbs, vegetables, and spices. Next, the meat is either braised or roasted until tender. The cooking liquid produced is used in the preparation of an accompanying sauce, known as sòs ti-malis. Finally, the meat is deep-fried until golden-brown and crispy. Griot is almost always served with pikliz as well as rice or bannann peze."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "See also"
+    },
+    {
+      "type": "list",
+      "text": "List of pork dishes"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "References"
+    }
+  ],
+  "wikidataId": "Q85764627",
+  "enTitle": "Griot (food)",
+  "entityDescription": "dish in Haitian cuisine"
+}
