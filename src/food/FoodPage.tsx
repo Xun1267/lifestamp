@@ -41,6 +41,7 @@ export default function FoodPage({
   onOpenSearch,
   onCloseSearch,
   onNavigate,
+  onDetailTitleChange,
   recipes = PRIVATE_RECIPES,
   spices = SPICE_ENTRIES,
   articles = SCIENCE_ARTICLES,
@@ -52,6 +53,7 @@ export default function FoodPage({
   onOpenSearch: () => void;
   onCloseSearch: () => void;
   onNavigate: (path: string) => void;
+  onDetailTitleChange?: (detail?: { path: string; title: string }) => void;
   recipes?: PrivateRecipe[];
   spices?: SpiceEntry[];
   articles?: ScienceArticleType[];
@@ -229,6 +231,32 @@ export default function FoodPage({
   const activeRecipe = sub.view === "recipe" ? recipes.find(r => r.id === sub.id) : undefined;
   const activeSpice = sub.view === "spice" ? spices.find(s => s.id === sub.id) : undefined;
   const activeArticle = sub.view === "article" ? articles.find(a => a.id === sub.id) : undefined;
+  const activeCultureArticle = sub.view === "cultureArticle" ? cultureArticles.find(a => a.id === sub.id) : undefined;
+  const activeWorldDish = sub.view === "worldDish" ? corpus?.byId.get(sub.id) : undefined;
+
+  let detailPath: string | undefined;
+  let detailTitle: string | undefined;
+  if (sub.view === "recipe") {
+    detailPath = `food/recipes/${encodeURIComponent(sub.id)}`;
+    detailTitle = activeRecipe?.title;
+  } else if (sub.view === "worldDish") {
+    detailPath = `food/world/dish/${encodeURIComponent(sub.id)}`;
+    detailTitle = activeWorldDish ? (activeWorldDish.nameZh || activeWorldDish.name) : undefined;
+  } else if (sub.view === "spice") {
+    detailPath = `food/spices/${encodeURIComponent(sub.id)}`;
+    detailTitle = activeSpice?.name;
+  } else if (sub.view === "article") {
+    detailPath = `food/science/${encodeURIComponent(sub.id)}`;
+    detailTitle = activeArticle?.title;
+  } else if (sub.view === "cultureArticle") {
+    detailPath = `food/world/culture/${encodeURIComponent(sub.id)}`;
+    detailTitle = activeCultureArticle?.title;
+  }
+
+  useEffect(() => {
+    if (!active) return;
+    onDetailTitleChange?.(detailPath && detailTitle ? { path: detailPath, title: detailTitle } : undefined);
+  }, [active, detailPath, detailTitle, onDetailTitleChange]);
   const emptyByCountry = useMemo(() => new Map<string, WorldDish[]>(), []);
   const emptyById = useMemo(() => new Map<string, WorldDish>(), []);
 

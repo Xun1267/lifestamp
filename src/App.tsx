@@ -489,7 +489,7 @@ function Header({
 
   return (
     <header className="collection-header" data-module={activeModule}>
-      <span className="collection-brand"><Icon name="book" />私人收藏</span>
+      <span className="collection-brand"><Icon name="book" />LifeStamp</span>
       <nav className="collection-switch" aria-label="收藏切换" data-module={activeModule}>
         <button aria-pressed={activeModule === "books"} onClick={() => onSwitchModule("books")}>书籍</button>
         <button aria-pressed={activeModule === "screenings"} onClick={() => onSwitchModule("screenings")}>影视</button>
@@ -1380,6 +1380,7 @@ export default function App() {
   const [manualSeed, setManualSeed] = useState<ManualSeed>();
   const [highlightId, setHighlightId] = useState<string>();
   const [lightbox, setLightbox] = useState<{ src: string; caption?: string }>();
+  const [foodDetailTitle, setFoodDetailTitle] = useState<{ path: string; title: string }>();
 
   const scrollPositions = useRef(new Map<string, number>());
   const currentRoute = useRef(route);
@@ -1390,6 +1391,27 @@ export default function App() {
     window.history.scrollRestoration = "manual";
     return () => { window.history.scrollRestoration = previous; };
   }, []);
+
+  useEffect(() => {
+    if (route.page === "screenings") {
+      document.title = "观影手记 · LifeStamp";
+      return;
+    }
+    if (route.page === "book") {
+      const work = library.works.find((item) => item.id === route.id);
+      document.title = work?.title ? `${work.title} · LifeStamp` : "时间书架 · LifeStamp";
+      return;
+    }
+    if (route.page === "food") {
+      const currentFoodPath = foodSubRouteToPath(route.sub);
+      document.title =
+        foodDetailTitle && foodDetailTitle.path === currentFoodPath && foodDetailTitle.title
+          ? `${foodDetailTitle.title} · LifeStamp`
+          : "A Larder of Sorts · LifeStamp";
+      return;
+    }
+    document.title = "时间书架 · LifeStamp";
+  }, [route, library.works, foodDetailTitle]);
 
   useLayoutEffect(() => {
     currentRoute.current = route;
@@ -1645,6 +1667,7 @@ export default function App() {
                 onOpenSearch={() => setFoodSearchOpen(true)}
                 onCloseSearch={() => setFoodSearchOpen(false)}
                 onNavigate={navigate}
+                onDetailTitleChange={setFoodDetailTitle}
               />
             </Suspense>
           )}

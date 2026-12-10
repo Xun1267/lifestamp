@@ -2,6 +2,36 @@
 command = "npm run build"
 publish = "dist"
 
+[[headers]]
+for = "/favicon.svg"
+  [headers.values]
+  Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+for = "/favicon.ico"
+  [headers.values]
+  Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+for = "/apple-touch-icon.png"
+  [headers.values]
+  Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+for = "/icon-192.png"
+  [headers.values]
+  Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+for = "/icon-512.png"
+  [headers.values]
+  Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+for = "/site.webmanifest"
+  [headers.values]
+  Cache-Control = "public, max-age=0, must-revalidate"
+
 [[redirects]]
 from = "/*"
 to = "/index.html"
