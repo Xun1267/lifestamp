@@ -1,0 +1,5865 @@
+{
+  "salt": {
+    "flavorTags": [
+      "咸味",
+      "提鲜"
+    ],
+    "flavorSummary": "提供基础咸味，能使其他味道更清楚。",
+    "cookingTiming": "腌肉时拌匀；炒菜分次加盐，汤汁收浓后再试味。",
+    "precautions": [
+      "盐的颗粒大小不同，等体积重量不同；已有咸味调料时减盐。"
+    ],
+    "forms": [
+      {
+        "form": "whole",
+        "label": "细盐",
+        "description": "易溶，适合精确调味"
+      },
+      {
+        "form": "whole",
+        "label": "粗盐",
+        "description": "颗粒较大，适合腌制或研磨"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "炒菜"
+      },
+      {
+        "name": "汤"
+      },
+      {
+        "name": "腌肉"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "肉",
+          "鱼",
+          "蔬菜"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "生抽",
+        "spiceId": "soy-sauce"
+      },
+      {
+        "name": "鱼露",
+        "spiceId": "fish-sauce"
+      }
+    ],
+    "storage": {
+      "method": "密封防潮。"
+    }
+  },
+  "sugar": {
+    "flavorTags": [
+      "甜味",
+      "平衡酸味"
+    ],
+    "flavorSummary": "提供甜味，也能平衡醋和辣椒的刺激感；高温下会焦化。",
+    "cookingTiming": "调糖醋汁时先溶解；炒糖色时低温观察颜色，避免过深。",
+    "precautions": [
+      "冰糖与砂糖应按重量比较；不要把糖色炒黑。"
+    ],
+    "forms": [
+      {
+        "form": "whole",
+        "label": "白砂糖",
+        "description": "颗粒易溶"
+      },
+      {
+        "form": "other",
+        "label": "冰糖",
+        "description": "适合长时间炖煮"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "糖醋排骨"
+      },
+      {
+        "name": "红烧肉"
+      },
+      {
+        "name": "甜点"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "猪肉",
+          "番茄",
+          "水果"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "醋",
+        "spiceId": "vinegar"
+      },
+      {
+        "name": "桂皮",
+        "spiceId": "cassia"
+      }
+    ],
+    "storage": {
+      "method": "密封干燥，远离水汽。"
+    }
+  },
+  "soy-sauce": {
+    "flavorTags": [
+      "咸鲜",
+      "发酵香"
+    ],
+    "flavorSummary": "用于提鲜、调咸和上色。生抽通常用于调味，老抽通常用于上色，产品差异很大。",
+    "cookingTiming": "腌制或调汁时加入；红烧时少量老抽调色；清蒸可在出锅后淋入。",
+    "precautions": [
+      "生抽与老抽并非等量互换；注意钠含量和大豆、小麦过敏。"
+    ],
+    "forms": [
+      {
+        "form": "liquid",
+        "label": "生抽",
+        "description": "适合炒菜、蘸汁"
+      },
+      {
+        "form": "liquid",
+        "label": "老抽",
+        "description": "少量上色"
+      },
+      {
+        "form": "liquid",
+        "label": "日式酱油",
+        "description": "适合日式汤汁"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "红烧肉"
+      },
+      {
+        "name": "清蒸鱼"
+      },
+      {
+        "name": "宫保虾球"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "肉",
+          "豆腐",
+          "蔬菜"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "糖",
+        "spiceId": "sugar"
+      },
+      {
+        "name": "姜",
+        "spiceId": "ginger"
+      },
+      {
+        "name": "醋",
+        "spiceId": "vinegar"
+      }
+    ],
+    "storage": {
+      "method": "按瓶身说明保存，开封后密闭，需冷藏的冷藏。"
+    }
+  },
+  "vinegar": {
+    "flavorTags": [
+      "酸味",
+      "解腻"
+    ],
+    "flavorSummary": "为凉拌和糖醋菜提供酸味，不同醋有不同的香气与颜色。",
+    "cookingTiming": "凉拌时直接调汁；糖醋汁与糖混合；需要保留醋香时临出锅补少量。",
+    "precautions": [
+      "醋的酸度不同，替换时从少量试起；不要把白醋和清洁用醋混淆。"
+    ],
+    "forms": [
+      {
+        "form": "liquid",
+        "label": "陈醋或香醋",
+        "description": "颜色深、谷物香浓"
+      },
+      {
+        "form": "liquid",
+        "label": "米醋或白醋",
+        "description": "颜色浅，适合浅色菜"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "糖醋菜"
+      },
+      {
+        "name": "凉拌菜"
+      },
+      {
+        "name": "酸辣汤"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "虾",
+          "黄瓜",
+          "白菜"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "糖",
+        "spiceId": "sugar"
+      },
+      {
+        "name": "生抽",
+        "spiceId": "soy-sauce"
+      },
+      {
+        "name": "辣椒"
+      }
+    ],
+    "storage": {
+      "method": "密封避光，遵照标签。"
+    }
+  },
+  "ginger": {
+    "flavorTags": [
+      "辛香",
+      "清新",
+      "微辣"
+    ],
+    "flavorSummary": "鲜姜有明亮辛香，适合肉类和海鲜；干姜味更集中，不能直接等量替换。",
+    "cookingTiming": "鱼肉腌制时加姜；炒菜先炒香姜末；炖汤用姜片。",
+    "precautions": [
+      "鲜姜发霉或腐烂应丢弃；姜粉不能完全代替鲜姜的香气。"
+    ],
+    "forms": [
+      {
+        "form": "fresh",
+        "label": "鲜姜",
+        "description": "切片炖煮或切末炒菜"
+      },
+      {
+        "form": "ground",
+        "label": "姜粉",
+        "description": "用于烘焙、腌料"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "清蒸鱼"
+      },
+      {
+        "name": "姜葱炒蟹"
+      },
+      {
+        "name": "红烧肉"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "鸡",
+          "鱼",
+          "猪肉"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "葱"
+      },
+      {
+        "name": "蒜"
+      },
+      {
+        "name": "白胡椒",
+        "spiceId": "white-pepper"
+      }
+    ],
+    "storage": {
+      "method": "鲜姜冷藏防潮，姜粉密封避光。"
+    }
+  },
+  "black-pepper": {
+    "flavorTags": [
+      "辛辣",
+      "木质香",
+      "温暖"
+    ],
+    "flavorSummary": "有鲜明的胡椒辛香，适合煎肉、烤肉和深色酱汁。",
+    "cookingTiming": "煎牛排前粗磨；酱汁收尾加粉；腌料直接拌入。",
+    "precautions": [
+      "粉末久放香气减弱；高温久煎易焦。"
+    ],
+    "forms": [
+      {
+        "form": "whole",
+        "label": "黑胡椒粒",
+        "description": "可现磨或压碎"
+      },
+      {
+        "form": "ground",
+        "label": "黑胡椒粉",
+        "description": "方便拌入腌料"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "黑椒牛柳"
+      },
+      {
+        "name": "煎牛排"
+      },
+      {
+        "name": "秘鲁烤鸡"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "牛肉",
+          "鸡肉",
+          "蘑菇"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "孜然",
+        "spiceId": "cumin"
+      },
+      {
+        "name": "蒜"
+      },
+      {
+        "name": "迷迭香",
+        "spiceId": "rosemary"
+      }
+    ],
+    "storage": {
+      "method": "整粒密封避光，粉末少量购买。"
+    },
+    "substitutes": [
+      {
+        "name": "白胡椒",
+        "spiceId": "white-pepper",
+        "note": "可补辛辣感，但香气和颜色不同。"
+      }
+    ]
+  },
+  "white-pepper": {
+    "flavorTags": [
+      "辛辣",
+      "发酵气息",
+      "温热"
+    ],
+    "flavorSummary": "去除外果皮后加工，味道与黑胡椒有差异，适合汤、馅料和浅色菜。",
+    "cookingTiming": "腌虾或肉馅时加入；汤出锅前少量撒入。",
+    "precautions": [
+      "不同品牌辛辣程度差异大，少量试味。"
+    ],
+    "forms": [
+      {
+        "form": "whole",
+        "label": "白胡椒粒",
+        "description": "现磨使用"
+      },
+      {
+        "form": "ground",
+        "label": "白胡椒粉",
+        "description": "易融入汤汁和腌料"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "酸辣汤"
+      },
+      {
+        "name": "宫保虾球"
+      },
+      {
+        "name": "馄饨馅"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "虾",
+          "猪肉",
+          "豆腐"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "姜",
+        "spiceId": "ginger"
+      },
+      {
+        "name": "葱"
+      },
+      {
+        "name": "香油",
+        "spiceId": "sesame-oil"
+      }
+    ],
+    "storage": {
+      "method": "密封干燥，避免灶台水汽。"
+    },
+    "substitutes": [
+      {
+        "name": "黑胡椒",
+        "spiceId": "black-pepper",
+        "note": "深色菜可试用；浅色汤汁外观会改变。"
+      }
+    ]
+  },
+  "sichuan-pepper": {
+    "flavorTags": [
+      "麻感",
+      "柑橘香",
+      "辛香"
+    ],
+    "flavorSummary": "主要特点是麻感和清香；红花椒与青花椒风味不同。",
+    "cookingTiming": "底油温热时短暂炒香；花椒粉可与盐混合调味。",
+    "precautions": [
+      "青红花椒不可完全等同，山椒也不是普通花椒的别名；炒黑会苦。"
+    ],
+    "forms": [
+      {
+        "form": "whole",
+        "label": "干花椒粒",
+        "description": "炝锅或熬油"
+      },
+      {
+        "form": "ground",
+        "label": "花椒粉",
+        "description": "出锅前撒入"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "水煮肉片"
+      },
+      {
+        "name": "宫保虾球"
+      },
+      {
+        "name": "口水鸡"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "牛肉",
+          "猪肉",
+          "豆腐"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "干辣椒"
+      },
+      {
+        "name": "八角",
+        "spiceId": "star-anise"
+      },
+      {
+        "name": "姜",
+        "spiceId": "ginger"
+      }
+    ],
+    "storage": {
+      "method": "密封避光，尽快用完已磨粉。"
+    },
+    "substitutes": [
+      {
+        "name": "无直接替代",
+        "note": "其他辛辣香料不能复现典型麻感。"
+      }
+    ],
+    "recommendedDosage": "麻度随产地、鲜度和品种而变，按具体菜谱调整。"
+  },
+  "chili-powder": {
+    "flavorTags": [
+      "辣味",
+      "椒香"
+    ],
+    "flavorSummary": "用于提供辣度、颜色和香气，具体效果取决于辣椒品种及是否复配。",
+    "cookingTiming": "腌制时直接拌入；做辣椒油时控制油温，分次浇油。",
+    "precautions": [
+      "美式 chili powder 常含其他香料，不能与纯辣椒粉混用；避免热油溅到皮肤。"
+    ],
+    "forms": [
+      {
+        "form": "ground",
+        "label": "细辣椒粉",
+        "description": "适合腌制和调汁"
+      },
+      {
+        "form": "flake",
+        "label": "粗辣椒面",
+        "description": "适合油泼或撒料"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "辣椒油"
+      },
+      {
+        "name": "烧烤"
+      },
+      {
+        "name": "凉拌菜"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "肉",
+          "面条",
+          "豆腐"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "花椒",
+        "spiceId": "sichuan-pepper"
+      },
+      {
+        "name": "孜然",
+        "spiceId": "cumin"
+      },
+      {
+        "name": "芝麻",
+        "spiceId": "sesame"
+      }
+    ],
+    "storage": {
+      "method": "密封干燥避光。"
+    }
+  },
+  "sesame-oil": {
+    "flavorTags": [
+      "坚果香",
+      "烘烤香"
+    ],
+    "flavorSummary": "烘焙芝麻制成的香油香气强，常用于收尾调味。",
+    "cookingTiming": "凉拌或汤出锅前滴入；馅料可提前拌匀。",
+    "precautions": [
+      "香油不宜长时间高温炸制；芝麻过敏者避免使用。"
+    ],
+    "forms": [
+      {
+        "form": "liquid",
+        "label": "烘焙芝麻油",
+        "description": "凉拌、蘸汁"
+      },
+      {
+        "form": "liquid",
+        "label": "浅色芝麻油",
+        "description": "香气较轻，按产品用途使用"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "凉拌黄瓜"
+      },
+      {
+        "name": "馄饨"
+      },
+      {
+        "name": "口水鸡"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "鸡肉",
+          "面条",
+          "豆腐"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "生抽",
+        "spiceId": "soy-sauce"
+      },
+      {
+        "name": "醋",
+        "spiceId": "vinegar"
+      },
+      {
+        "name": "蒜"
+      }
+    ],
+    "storage": {
+      "method": "密闭避光，按标签储存。"
+    },
+    "substitutes": [
+      {
+        "name": "少量烘焙芝麻",
+        "spiceId": "sesame",
+        "note": "可补部分烘烤香，不能替代油脂质地。"
+      }
+    ]
+  },
+  "cumin": {
+    "flavorTags": [
+      "暖香",
+      "土质香",
+      "微苦"
+    ],
+    "flavorSummary": "烤肉、豆类和咖喱中常用，具有浓郁的暖香。",
+    "cookingTiming": "整粒用温热油或干锅短时炒香；粉末用于腌制或烤制后期。",
+    "precautions": [
+      "与小茴香、葛缕子、黑种草籽不同；粉末不要长时间干炒。"
+    ],
+    "forms": [
+      {
+        "form": "whole",
+        "label": "孜然粒",
+        "description": "短时烘香或用于烧烤"
+      },
+      {
+        "form": "ground",
+        "label": "孜然粉",
+        "description": "腌料和复合调味"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "孜然羊肉"
+      },
+      {
+        "name": "秘鲁烤鸡"
+      },
+      {
+        "name": "咖喱"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "羊肉",
+          "牛肉",
+          "鸡肉",
+          "鹰嘴豆"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "黑胡椒",
+        "spiceId": "black-pepper"
+      },
+      {
+        "name": "芫荽籽",
+        "spiceId": "coriander"
+      },
+      {
+        "name": "辣椒"
+      }
+    ],
+    "storage": {
+      "method": "密封干燥避光，整粒较耐存。"
+    },
+    "substitutes": [
+      {
+        "name": "含孜然的复合香料",
+        "note": "只能部分补充孜然香气，需调整其中的盐及其他香料。"
+      }
+    ],
+    "recommendedDosage": "500克肉类腌料可从半小勺孜然粉开始，孜然风味为主的菜可按食谱增加。"
+  },
+  "star-anise": {
+    "flavorTags": [
+      "甜香",
+      "茴香气息"
+    ],
+    "flavorSummary": "卤水、炖肉中常用，甜香明显，少量即可影响整锅味道。",
+    "cookingTiming": "炖肉或卤水起锅时放入；用量少，煮好取出。",
+    "precautions": [
+      "只使用正规食用八角，勿采食外观相似的有毒八角属植物。"
+    ],
+    "forms": [
+      {
+        "form": "whole",
+        "label": "干八角",
+        "description": "炖煮后取出"
+      },
+      {
+        "form": "ground",
+        "label": "八角粉",
+        "description": "适合五香类配方"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "红烧肉"
+      },
+      {
+        "name": "卤鸡"
+      },
+      {
+        "name": "茶叶蛋"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "猪肉",
+          "牛肉",
+          "鸡肉"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "桂皮",
+        "spiceId": "cassia"
+      },
+      {
+        "name": "花椒",
+        "spiceId": "sichuan-pepper"
+      },
+      {
+        "name": "丁香",
+        "spiceId": "clove"
+      }
+    ],
+    "storage": {
+      "method": "密封干燥，避免受潮。"
+    },
+    "recommendedDosage": "普通家庭一锅炖肉可先放1颗干八角，根据锅量和其他香料调整。"
+  },
+  "cassia": {
+    "flavorTags": [
+      "甜辛",
+      "木质香"
+    ],
+    "flavorSummary": "中式卤制常用的厚皮肉桂，香味强，适合长时间炖煮。",
+    "cookingTiming": "炖煮开始时加入，香味足后取出。",
+    "precautions": [
+      "与锡兰肉桂有区别；不宜长期大量食用，尤其浓缩粉末。"
+    ],
+    "forms": [
+      {
+        "form": "dried",
+        "label": "干桂皮",
+        "description": "掰小块用于卤水"
+      },
+      {
+        "form": "ground",
+        "label": "桂皮粉",
+        "description": "复合香料"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "卤肉"
+      },
+      {
+        "name": "红烧肉"
+      },
+      {
+        "name": "五香牛肉"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "牛羊肉",
+          "猪肉"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "八角",
+        "spiceId": "star-anise"
+      },
+      {
+        "name": "丁香",
+        "spiceId": "clove"
+      },
+      {
+        "name": "草果"
+      }
+    ],
+    "storage": {
+      "method": "密封干燥避光。"
+    },
+    "substitutes": [
+      {
+        "name": "锡兰肉桂",
+        "spiceId": "cinnamon",
+        "note": "用于甜香背景，香气较柔和。"
+      }
+    ]
+  },
+  "bay-leaf": {
+    "flavorTags": [
+      "草本",
+      "木质香",
+      "微苦"
+    ],
+    "flavorSummary": "为炖汤、卤水和西式酱汁提供背景香气。",
+    "cookingTiming": "炖煮初期放入，煮好取出。",
+    "precautions": [
+      "不要把所有叫月桂的植物当作食用香叶；整叶较硬，不建议吞食。"
+    ],
+    "forms": [
+      {
+        "form": "dried",
+        "label": "干香叶",
+        "description": "长时间炖煮"
+      },
+      {
+        "form": "fresh",
+        "label": "鲜月桂叶",
+        "description": "香气较鲜明"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "卤肉"
+      },
+      {
+        "name": "番茄肉酱"
+      },
+      {
+        "name": "炖牛肉"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "牛肉",
+          "鸡肉",
+          "番茄"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "桂皮",
+        "spiceId": "cassia"
+      },
+      {
+        "name": "黑胡椒",
+        "spiceId": "black-pepper"
+      },
+      {
+        "name": "百里香",
+        "spiceId": "thyme"
+      }
+    ],
+    "storage": {
+      "method": "干叶密封避光，鲜叶冷藏。"
+    },
+    "substitutes": [
+      {
+        "name": "百里香",
+        "spiceId": "thyme",
+        "note": "可以补草本香，但不具备相同月桂香。"
+      }
+    ],
+    "recommendedDosage": "家庭一锅汤或炖菜可先放1–2片干香叶。"
+  },
+  "coriander": {
+    "flavorTags": [
+      "清新",
+      "柑橘香",
+      "籽香"
+    ],
+    "flavorSummary": "鲜叶用于清爽提香，干籽则带暖甜的柑橘香，二者用法区别明显。",
+    "cookingTiming": "鲜叶凉拌或出锅加入；籽短炒后研磨或放卤汁。",
+    "precautions": [
+      "不要把鲜香菜和芫荽籽等量互换。"
+    ],
+    "forms": [
+      {
+        "form": "fresh",
+        "label": "鲜香菜",
+        "description": "出锅撒入"
+      },
+      {
+        "form": "whole",
+        "label": "芫荽籽",
+        "description": "炒香或炖煮"
+      },
+      {
+        "form": "ground",
+        "label": "芫荽籽粉",
+        "description": "咖喱和腌料"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "口水鸡"
+      },
+      {
+        "name": "绿酱"
+      },
+      {
+        "name": "咖喱"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "鸡肉",
+          "羊肉",
+          "豆类"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "孜然",
+        "spiceId": "cumin"
+      },
+      {
+        "name": "辣椒"
+      },
+      {
+        "name": "姜",
+        "spiceId": "ginger"
+      }
+    ],
+    "storage": {
+      "method": "鲜叶冷藏防失水；干籽密封。"
+    }
+  },
+  "doubanjiang": {
+    "flavorTags": [
+      "咸鲜",
+      "发酵香",
+      "辣味"
+    ],
+    "flavorSummary": "辣豆瓣为川菜提供红油和发酵豆香，普通豆瓣酱不一定辣。",
+    "cookingTiming": "切碎后用中小火底油炒出香味，再加入汤汁或主料。",
+    "precautions": [
+      "本身含盐，后续盐和生抽应酌减；炒糊会苦。"
+    ],
+    "forms": [
+      {
+        "form": "paste",
+        "label": "辣豆瓣酱",
+        "description": "川菜底料"
+      },
+      {
+        "form": "paste",
+        "label": "普通豆瓣酱",
+        "description": "咸鲜调味"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "麻婆豆腐"
+      },
+      {
+        "name": "水煮肉片"
+      },
+      {
+        "name": "回锅肉"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "豆腐",
+          "猪肉",
+          "牛肉"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "花椒",
+        "spiceId": "sichuan-pepper"
+      },
+      {
+        "name": "姜",
+        "spiceId": "ginger"
+      },
+      {
+        "name": "蒜"
+      }
+    ],
+    "storage": {
+      "method": "按包装冷藏或阴凉保存，取用工具保持干净。"
+    },
+    "substitutes": [
+      {
+        "name": "普通豆瓣酱加辣椒",
+        "note": "仅为近似调味，发酵香和咸度不同。"
+      }
+    ]
+  },
+  "sesame": {
+    "flavorTags": [
+      "坚果香",
+      "烘烤香"
+    ],
+    "flavorSummary": "炒熟后的芝麻有浓郁坚果香，可撒料、研磨或制作酱汁。",
+    "cookingTiming": "小火干炒至香，出锅撒入；可研磨后拌汁。",
+    "precautions": [
+      "小火翻动避免炒焦；芝麻属于常见过敏原。"
+    ],
+    "forms": [
+      {
+        "form": "whole",
+        "label": "白芝麻",
+        "description": "常用于撒料"
+      },
+      {
+        "form": "whole",
+        "label": "黑芝麻",
+        "description": "常用于甜品和馅料"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "凉拌菜"
+      },
+      {
+        "name": "芝麻烧饼"
+      },
+      {
+        "name": "黑芝麻糊"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "面食",
+          "鸡肉",
+          "甜点"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "辣椒"
+      },
+      {
+        "name": "香油",
+        "spiceId": "sesame-oil"
+      },
+      {
+        "name": "糖",
+        "spiceId": "sugar"
+      }
+    ],
+    "storage": {
+      "method": "密封避光，长期存放可冷藏。"
+    }
+  },
+  "five-spice": {
+    "flavorTags": [
+      "甜辛",
+      "暖香",
+      "复合香"
+    ],
+    "flavorSummary": "以八角、桂皮等香料复配，配方因品牌而异，适合肉类腌制。",
+    "cookingTiming": "腌肉少量拌入；调馅或烧烤撒料时用。",
+    "precautions": [
+      "不是所有产品都严格含五种；避免重复添加大量八角桂皮。"
+    ],
+    "forms": [
+      {
+        "form": "blend",
+        "label": "五香粉",
+        "description": "直接拌入"
+      },
+      {
+        "form": "whole",
+        "label": "五香整料",
+        "description": "卤制时便于取出"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "五香卤肉"
+      },
+      {
+        "name": "炸鸡"
+      },
+      {
+        "name": "烧肉"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "猪肉",
+          "鸡肉",
+          "牛肉"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "生抽",
+        "spiceId": "soy-sauce"
+      },
+      {
+        "name": "姜",
+        "spiceId": "ginger"
+      },
+      {
+        "name": "蒜"
+      }
+    ],
+    "storage": {
+      "method": "密封避光，少量购买。"
+    }
+  },
+  "douchi": {
+    "flavorTags": [
+      "咸鲜",
+      "发酵香",
+      "豆香"
+    ],
+    "flavorSummary": "发酵豆类调味品，适合蒸菜、快炒和辣味酱汁。",
+    "cookingTiming": "剁碎后与蒜同炒；蒸鱼或排骨时直接铺入。",
+    "precautions": [
+      "不同品种咸度差异大；不要把豆豉与黑豆酱完全等同。"
+    ],
+    "forms": [
+      {
+        "form": "whole",
+        "label": "整粒豆豉",
+        "description": "蒸菜"
+      },
+      {
+        "form": "paste",
+        "label": "剁碎豆豉",
+        "description": "炒香调汁"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "豆豉蒸排骨"
+      },
+      {
+        "name": "豆豉鲮鱼油麦菜"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "排骨",
+          "鱼",
+          "青菜"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "蒜"
+      },
+      {
+        "name": "辣椒"
+      },
+      {
+        "name": "生抽",
+        "spiceId": "soy-sauce"
+      }
+    ],
+    "storage": {
+      "method": "开封密闭，按包装冷藏或保存。"
+    }
+  },
+  "honey": {
+    "flavorTags": [
+      "甜味",
+      "花香"
+    ],
+    "flavorSummary": "可作腌料、刷汁和冷调饮品，香气随蜜源变化。",
+    "cookingTiming": "烤肉后期刷少量；冷调酱汁直接混合。",
+    "precautions": [
+      "高温易焦；未满一岁婴儿不应食用蜂蜜。"
+    ],
+    "forms": [
+      {
+        "form": "liquid",
+        "label": "液态蜂蜜",
+        "description": "易调入酱汁"
+      },
+      {
+        "form": "other",
+        "label": "结晶蜂蜜",
+        "description": "可隔温水缓慢软化"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "蜜汁鸡翅"
+      },
+      {
+        "name": "烤肉"
+      },
+      {
+        "name": "蜂蜜柠檬饮"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "鸡肉",
+          "酸奶",
+          "水果"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "柠檬"
+      },
+      {
+        "name": "芥末"
+      },
+      {
+        "name": "桂皮",
+        "spiceId": "cassia"
+      }
+    ],
+    "storage": {
+      "method": "密闭干燥常温，结晶不等于变质。"
+    }
+  },
+  "olive-oil": {
+    "flavorTags": [
+      "果香",
+      "草本",
+      "油润"
+    ],
+    "flavorSummary": "不同等级香气及适合的烹饪方式不同，特级初榨常用于凉拌和温和加热。",
+    "cookingTiming": "沙拉出锅淋入；按产品说明用于煎炒。",
+    "precautions": [
+      "油温过高冒烟应停止加热；不要根据颜色判断等级。"
+    ],
+    "forms": [
+      {
+        "form": "liquid",
+        "label": "特级初榨",
+        "description": "保留果香"
+      },
+      {
+        "form": "liquid",
+        "label": "精炼橄榄油",
+        "description": "味道较淡"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "意面"
+      },
+      {
+        "name": "沙拉"
+      },
+      {
+        "name": "烤蔬菜"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "番茄",
+          "鱼",
+          "面包"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "罗勒",
+        "spiceId": "basil"
+      },
+      {
+        "name": "蒜"
+      },
+      {
+        "name": "黑胡椒",
+        "spiceId": "black-pepper"
+      }
+    ],
+    "storage": {
+      "method": "避光密闭，远离炉灶。"
+    }
+  },
+  "ketchup": {
+    "flavorTags": [
+      "酸甜",
+      "番茄香"
+    ],
+    "flavorSummary": "含糖、醋等的调味番茄酱，适合蘸食和快速调汁。",
+    "cookingTiming": "与醋糖混合后短时加热；蘸薯条直接使用。",
+    "precautions": [
+      "与无调味浓缩番茄膏不同，糖盐含量需考虑。"
+    ],
+    "forms": [
+      {
+        "form": "paste",
+        "label": "番茄沙司",
+        "description": "直接蘸食或调糖醋汁"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "薯条"
+      },
+      {
+        "name": "糖醋肉"
+      },
+      {
+        "name": "汉堡"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "土豆",
+          "虾",
+          "鸡肉"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "醋",
+        "spiceId": "vinegar"
+      },
+      {
+        "name": "糖",
+        "spiceId": "sugar"
+      },
+      {
+        "name": "黑胡椒",
+        "spiceId": "black-pepper"
+      }
+    ],
+    "storage": {
+      "method": "开封后按标签冷藏。"
+    }
+  },
+  "mayonnaise": {
+    "flavorTags": [
+      "油润",
+      "酸香",
+      "蛋香"
+    ],
+    "flavorSummary": "油与水相形成的乳化酱，适合冷食、蘸酱及调和酸辣酱。",
+    "cookingTiming": "与酸奶、香草或芥末混合；一般在冷菜或出锅后使用。",
+    "precautions": [
+      "沙拉酱配方不一定相同；注意蛋类过敏及冷藏要求。"
+    ],
+    "forms": [
+      {
+        "form": "paste",
+        "label": "蛋黄酱",
+        "description": "调蘸酱或涂面包"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "秘鲁绿酱"
+      },
+      {
+        "name": "三明治"
+      },
+      {
+        "name": "土豆沙拉"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "鸡肉",
+          "土豆",
+          "鸡蛋"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "芥末"
+      },
+      {
+        "name": "柠檬"
+      },
+      {
+        "name": "黑胡椒",
+        "spiceId": "black-pepper"
+      }
+    ],
+    "storage": {
+      "method": "开封后按标签冷藏，避免室温久放。"
+    }
+  },
+  "yellow-mustard": {
+    "flavorTags": [
+      "辛香",
+      "酸味",
+      "微辣"
+    ],
+    "flavorSummary": "芥菜籽制成的调味酱，产品酸度和辣度不同，可用于腌肉和沙拉汁。",
+    "cookingTiming": "腌肉直接拌入；与油醋调成沙拉汁。",
+    "precautions": [
+      "不等同于山葵或中式芥末粉；芥末是过敏原。"
+    ],
+    "forms": [
+      {
+        "form": "paste",
+        "label": "美式黄芥末",
+        "description": "通常较温和"
+      },
+      {
+        "form": "paste",
+        "label": "第戎芥末",
+        "description": "辛香较明显"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "秘鲁烤鸡"
+      },
+      {
+        "name": "三明治"
+      },
+      {
+        "name": "油醋汁"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "鸡肉",
+          "牛肉",
+          "土豆"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "蜂蜜",
+        "spiceId": "honey"
+      },
+      {
+        "name": "醋",
+        "spiceId": "vinegar"
+      },
+      {
+        "name": "橄榄油",
+        "spiceId": "olive-oil"
+      }
+    ],
+    "storage": {
+      "method": "开封后按标签保存。"
+    }
+  },
+  "clove": {
+    "flavorTags": [
+      "甜辛",
+      "暖香",
+      "浓烈"
+    ],
+    "flavorSummary": "香气很强的干花蕾，少量即可为卤水或甜点增香。",
+    "cookingTiming": "卤制开始时少量加入；烘焙时和其他香料混合。",
+    "precautions": [
+      "过量会有明显药味和苦味；不使用丁香精油代替。"
+    ],
+    "forms": [
+      {
+        "form": "whole",
+        "label": "干丁香",
+        "description": "炖煮后取出"
+      },
+      {
+        "form": "ground",
+        "label": "丁香粉",
+        "description": "烘焙调香"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "卤肉"
+      },
+      {
+        "name": "热红酒"
+      },
+      {
+        "name": "姜饼"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "猪肉",
+          "苹果",
+          "梨"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "桂皮",
+        "spiceId": "cassia"
+      },
+      {
+        "name": "八角",
+        "spiceId": "star-anise"
+      },
+      {
+        "name": "肉豆蔻",
+        "spiceId": "nutmeg"
+      }
+    ],
+    "storage": {
+      "method": "整粒密封避光。"
+    },
+    "recommendedDosage": "家庭一锅卤汁可从1颗干丁香开始，避免盖过其他香料。"
+  },
+  "fennel": {
+    "flavorTags": [
+      "甜香",
+      "茴香气息"
+    ],
+    "flavorSummary": "干果适合卤肉和香肠，鲜叶及球茎适合作蔬菜，风味相近但用法不同。",
+    "cookingTiming": "籽在卤水初期加入；鲜叶拌馅，球茎切片烤。",
+    "precautions": [
+      "不要与孜然或茴芹混淆。"
+    ],
+    "forms": [
+      {
+        "form": "whole",
+        "label": "小茴香籽",
+        "description": "炒香或卤制"
+      },
+      {
+        "form": "fresh",
+        "label": "鲜茴香或球茎",
+        "description": "拌馅或烤制"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "卤牛肉"
+      },
+      {
+        "name": "茴香馅饺子"
+      },
+      {
+        "name": "意式香肠"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "猪肉",
+          "鱼",
+          "土豆"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "八角",
+        "spiceId": "star-anise"
+      },
+      {
+        "name": "桂皮",
+        "spiceId": "cassia"
+      },
+      {
+        "name": "辣椒"
+      }
+    ],
+    "storage": {
+      "method": "干籽密封；鲜品冷藏。"
+    }
+  },
+  "cinnamon": {
+    "flavorTags": [
+      "甜暖",
+      "细腻木香"
+    ],
+    "flavorSummary": "锡兰肉桂通常较细薄，香气柔和，常见于甜点及热饮。",
+    "cookingTiming": "甜点和面粉混合；煮苹果或热饮时用整卷。",
+    "precautions": [
+      "肉桂商品可能为不同物种；长期大量食用桂皮类不宜。"
+    ],
+    "forms": [
+      {
+        "form": "whole",
+        "label": "肉桂卷",
+        "description": "煮饮品或炖果"
+      },
+      {
+        "form": "ground",
+        "label": "肉桂粉",
+        "description": "拌入面糊或撒料"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "苹果派"
+      },
+      {
+        "name": "肉桂卷"
+      },
+      {
+        "name": "热饮"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "苹果",
+          "燕麦",
+          "牛奶"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "丁香",
+        "spiceId": "clove"
+      },
+      {
+        "name": "肉豆蔻",
+        "spiceId": "nutmeg"
+      },
+      {
+        "name": "香草"
+      }
+    ],
+    "storage": {
+      "method": "密封避光，粉末少量购入。"
+    },
+    "substitutes": [
+      {
+        "name": "桂皮",
+        "spiceId": "cassia",
+        "note": "可近似替代，桂皮味较浓，先少放。"
+      }
+    ]
+  },
+  "thyme": {
+    "flavorTags": [
+      "草本",
+      "木质香",
+      "微辛"
+    ],
+    "flavorSummary": "香气经适度加热仍能保留，适合肉类、汤汁和烤蔬菜。",
+    "cookingTiming": "炖煮时加入一小枝，出锅取出硬梗；干叶提前加入。",
+    "precautions": [
+      "干叶味道更集中，少量开始；木质梗不必食用。"
+    ],
+    "forms": [
+      {
+        "form": "fresh",
+        "label": "鲜百里香",
+        "description": "枝条入锅"
+      },
+      {
+        "form": "dried",
+        "label": "干百里香碎",
+        "description": "腌料和炖菜"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "秘鲁烤鸡"
+      },
+      {
+        "name": "烤土豆"
+      },
+      {
+        "name": "炖牛肉"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "鸡肉",
+          "蘑菇",
+          "土豆"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "迷迭香",
+        "spiceId": "rosemary"
+      },
+      {
+        "name": "黑胡椒",
+        "spiceId": "black-pepper"
+      },
+      {
+        "name": "蒜"
+      }
+    ],
+    "storage": {
+      "method": "鲜品冷藏；干叶密封避光。"
+    },
+    "recommendedDosage": "家庭一盘烤鸡可先用1小枝鲜百里香或少量干叶。"
+  },
+  "rosemary": {
+    "flavorTags": [
+      "松木香",
+      "草本",
+      "微苦"
+    ],
+    "flavorSummary": "针状叶有浓烈松木香，常用于烤肉、煎牛排和土豆。",
+    "cookingTiming": "烤制前与油混合；煎肉时后段加枝条与油脂一起淋浇。",
+    "precautions": [
+      "干叶硬且味浓，宜少量切碎；避免烧焦。"
+    ],
+    "forms": [
+      {
+        "form": "fresh",
+        "label": "鲜迷迭香枝",
+        "description": "烤盘或煎锅增香"
+      },
+      {
+        "form": "dried",
+        "label": "干迷迭香",
+        "description": "捏碎拌腌料"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "烤羊排"
+      },
+      {
+        "name": "煎牛排"
+      },
+      {
+        "name": "烤土豆"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "羊肉",
+          "牛肉",
+          "土豆"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "百里香",
+        "spiceId": "thyme"
+      },
+      {
+        "name": "蒜"
+      },
+      {
+        "name": "黑胡椒",
+        "spiceId": "black-pepper"
+      }
+    ],
+    "storage": {
+      "method": "鲜枝冷藏，干叶密封。"
+    },
+    "recommendedDosage": "两人份煎肉可先用1小枝鲜迷迭香，避免香味过重。"
+  },
+  "oregano": {
+    "flavorTags": [
+      "草本",
+      "辛香",
+      "微苦"
+    ],
+    "flavorSummary": "是地中海番茄酱和披萨调味的重要香草，干叶也有浓烈香气。",
+    "cookingTiming": "番茄酱炖煮时加入干叶；鲜叶后段加入。",
+    "precautions": [
+      "墨角兰较温和，可部分替换但不完全相同。"
+    ],
+    "forms": [
+      {
+        "form": "dried",
+        "label": "干牛至碎",
+        "description": "番茄酱及腌肉"
+      },
+      {
+        "form": "fresh",
+        "label": "鲜牛至",
+        "description": "沙拉或出锅调香"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "披萨"
+      },
+      {
+        "name": "意面"
+      },
+      {
+        "name": "希腊烤肉"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "番茄",
+          "羊肉",
+          "鸡肉"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "罗勒",
+        "spiceId": "basil"
+      },
+      {
+        "name": "蒜"
+      },
+      {
+        "name": "百里香",
+        "spiceId": "thyme"
+      }
+    ],
+    "storage": {
+      "method": "干叶避光密封，鲜叶冷藏。"
+    },
+    "substitutes": [
+      {
+        "name": "墨角兰",
+        "spiceId": "marjoram",
+        "note": "部分替代，香气更温和。"
+      }
+    ]
+  },
+  "basil": {
+    "flavorTags": [
+      "清甜",
+      "草本",
+      "微辛"
+    ],
+    "flavorSummary": "新鲜罗勒有鲜明甜香，各品种香气不同，适合冷酱和出锅提香。",
+    "cookingTiming": "鲜甜罗勒通常最后加入；泰式罗勒可在快炒末段拌入。",
+    "precautions": [
+      "甜罗勒与泰式罗勒不能完全等量替换；久煮会损失鲜香。"
+    ],
+    "forms": [
+      {
+        "form": "fresh",
+        "label": "甜罗勒",
+        "description": "青酱、番茄沙拉"
+      },
+      {
+        "form": "fresh",
+        "label": "泰式罗勒",
+        "description": "炒菜"
+      },
+      {
+        "form": "dried",
+        "label": "干罗勒",
+        "description": "炖酱"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "罗勒青酱"
+      },
+      {
+        "name": "三杯鸡"
+      },
+      {
+        "name": "番茄沙拉"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "番茄",
+          "鸡肉",
+          "奶酪"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "蒜"
+      },
+      {
+        "name": "橄榄油",
+        "spiceId": "olive-oil"
+      },
+      {
+        "name": "牛至",
+        "spiceId": "oregano"
+      }
+    ],
+    "storage": {
+      "method": "鲜甜罗勒避免低温冻伤，短期保鲜；干叶密封。"
+    }
+  },
+  "parsley": {
+    "flavorTags": [
+      "清新",
+      "草本",
+      "微苦"
+    ],
+    "flavorSummary": "用于西餐提香和配色，平叶欧芹适合切碎拌酱。",
+    "cookingTiming": "出锅前或凉拌时加入；汤汁可使用梗短时煮香。",
+    "precautions": [
+      "与香菜风味不同；装饰用叶也应洗净。"
+    ],
+    "forms": [
+      {
+        "form": "fresh",
+        "label": "平叶欧芹",
+        "description": "拌酱或撒料"
+      },
+      {
+        "form": "fresh",
+        "label": "卷叶欧芹",
+        "description": "装饰或切碎调味"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "蒜香意面"
+      },
+      {
+        "name": "欧芹酱"
+      },
+      {
+        "name": "塔布勒沙拉"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "鱼",
+          "土豆",
+          "番茄"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "蒜"
+      },
+      {
+        "name": "柠檬"
+      },
+      {
+        "name": "橄榄油",
+        "spiceId": "olive-oil"
+      }
+    ],
+    "storage": {
+      "method": "冷藏，保持叶片干爽。"
+    }
+  },
+  "mint": {
+    "flavorTags": [
+      "清凉",
+      "草本"
+    ],
+    "flavorSummary": "多种食用薄荷的统称，适合凉拌、饮品和羊肉酱汁。",
+    "cookingTiming": "叶片轻拍或切碎后加入；热饮短时浸泡。",
+    "precautions": [
+      "胡椒薄荷和留兰香风味强度不同；勿使用不明精油。"
+    ],
+    "forms": [
+      {
+        "form": "fresh",
+        "label": "鲜薄荷叶",
+        "description": "冷食或出锅加入"
+      },
+      {
+        "form": "dried",
+        "label": "干薄荷",
+        "description": "酸奶酱、茶饮"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "薄荷酸奶酱"
+      },
+      {
+        "name": "沙拉"
+      },
+      {
+        "name": "薄荷茶"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "羊肉",
+          "黄瓜",
+          "酸奶"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "柠檬"
+      },
+      {
+        "name": "孜然",
+        "spiceId": "cumin"
+      },
+      {
+        "name": "香菜",
+        "spiceId": "coriander"
+      }
+    ],
+    "storage": {
+      "method": "鲜叶冷藏保湿，干叶密封。"
+    }
+  },
+  "paprika": {
+    "flavorTags": [
+      "椒香",
+      "微甜",
+      "可有烟熏香"
+    ],
+    "flavorSummary": "用于上色和提供椒香，有甜味、辣味和烟熏等商品类型。",
+    "cookingTiming": "腌肉直接拌入；炒洋葱后短时混合再加液体。",
+    "precautions": [
+      "不能默认所有 paprika 都不辣；避免高温久炒。"
+    ],
+    "forms": [
+      {
+        "form": "ground",
+        "label": "甜椒粉",
+        "description": "温和上色"
+      },
+      {
+        "form": "ground",
+        "label": "烟熏红椒粉",
+        "description": "烟熏风味"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "匈牙利炖牛肉"
+      },
+      {
+        "name": "西班牙炖菜"
+      },
+      {
+        "name": "烤鸡"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "牛肉",
+          "鸡肉",
+          "土豆"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "黑胡椒",
+        "spiceId": "black-pepper"
+      },
+      {
+        "name": "孜然",
+        "spiceId": "cumin"
+      },
+      {
+        "name": "蒜"
+      }
+    ],
+    "storage": {
+      "method": "密封避光，防潮。"
+    }
+  },
+  "curry-powder": {
+    "flavorTags": [
+      "暖香",
+      "辛香",
+      "复合香"
+    ],
+    "flavorSummary": "复合香料粉，常含姜黄、芫荽籽、孜然等，适合快速制作咖喱风味菜。",
+    "cookingTiming": "洋葱炒香后加入粉末短炒，再加汤汁或椰奶。",
+    "precautions": [
+      "配方和辣度不固定；咖喱块含油脂或淀粉，不能直接等量互换。"
+    ],
+    "forms": [
+      {
+        "form": "blend",
+        "label": "咖喱粉",
+        "description": "拌腌料或炒底料"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "咖喱鸡"
+      },
+      {
+        "name": "咖喱土豆"
+      },
+      {
+        "name": "咖喱炒饭"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "鸡肉",
+          "土豆",
+          "豆类"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "姜",
+        "spiceId": "ginger"
+      },
+      {
+        "name": "蒜"
+      },
+      {
+        "name": "椰奶"
+      }
+    ],
+    "storage": {
+      "method": "密封避光。"
+    }
+  },
+  "turmeric": {
+    "flavorTags": [
+      "土质香",
+      "微苦",
+      "暖香"
+    ],
+    "flavorSummary": "为咖喱和米饭提供黄色及温暖的香气，适量即可。",
+    "cookingTiming": "炒底料时短时拌入并加液体；腌肉可与油混合。",
+    "precautions": [
+      "与生姜不同；用量过大会苦且容易染色。"
+    ],
+    "forms": [
+      {
+        "form": "ground",
+        "label": "姜黄粉",
+        "description": "调色及咖喱底料"
+      },
+      {
+        "form": "fresh",
+        "label": "鲜姜黄",
+        "description": "切碎入腌料"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "咖喱鸡"
+      },
+      {
+        "name": "黄姜饭"
+      },
+      {
+        "name": "达尔豆汤"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "米饭",
+          "鸡肉",
+          "豆类"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "孜然",
+        "spiceId": "cumin"
+      },
+      {
+        "name": "芫荽籽",
+        "spiceId": "coriander"
+      },
+      {
+        "name": "黑胡椒",
+        "spiceId": "black-pepper"
+      }
+    ],
+    "storage": {
+      "method": "粉末密封避光，鲜品冷藏。"
+    }
+  },
+  "fish-sauce": {
+    "flavorTags": [
+      "咸鲜",
+      "发酵香"
+    ],
+    "flavorSummary": "发酵鱼类调味液，少量可为汤汁和凉拌菜增鲜。",
+    "cookingTiming": "凉拌时与柠檬和糖混合；汤或炒菜分次加入。",
+    "precautions": [
+      "味咸且鱼类过敏者需避免；与蚝油质地不同。"
+    ],
+    "forms": [
+      {
+        "form": "liquid",
+        "label": "鱼露",
+        "description": "调汁或炒菜"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "泰式凉拌"
+      },
+      {
+        "name": "越南蘸汁"
+      },
+      {
+        "name": "冬阴功"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "海鲜",
+          "鸡肉",
+          "蔬菜"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "辣椒"
+      },
+      {
+        "name": "糖",
+        "spiceId": "sugar"
+      },
+      {
+        "name": "柠檬"
+      }
+    ],
+    "storage": {
+      "method": "按标签保存，开封后密闭。"
+    },
+    "substitutes": [
+      {
+        "name": "生抽",
+        "spiceId": "soy-sauce",
+        "note": "可补咸鲜，但缺少鱼露的发酵鱼香。"
+      }
+    ]
+  },
+  "miso": {
+    "flavorTags": [
+      "咸鲜",
+      "豆香",
+      "发酵香"
+    ],
+    "flavorSummary": "日本发酵豆酱，白味噌常较柔甜，赤味噌常较浓，但以产品为准。",
+    "cookingTiming": "汤熄火或小火时溶入；腌鱼可提前涂抹，烤前擦去多余酱料。",
+    "precautions": [
+      "咸度不同，不能按颜色推定用量；部分产品含大豆和谷物。"
+    ],
+    "forms": [
+      {
+        "form": "paste",
+        "label": "白味噌",
+        "description": "汤和酱汁"
+      },
+      {
+        "form": "paste",
+        "label": "赤味噌",
+        "description": "浓味炖菜"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "味噌汤"
+      },
+      {
+        "name": "味噌烤鱼"
+      },
+      {
+        "name": "味噌拉面"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "豆腐",
+          "鱼",
+          "海带"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "姜",
+        "spiceId": "ginger"
+      },
+      {
+        "name": "芝麻",
+        "spiceId": "sesame"
+      },
+      {
+        "name": "清酒"
+      }
+    ],
+    "storage": {
+      "method": "开封后按标签冷藏。"
+    }
+  },
+  "gochujang": {
+    "flavorTags": [
+      "甜辣",
+      "咸鲜",
+      "发酵香"
+    ],
+    "flavorSummary": "黏稠甜辣的发酵调味酱，适合拌饭、炖煮与肉类腌制。",
+    "cookingTiming": "与水或高汤调开后炖煮；炒菜时用少量油炒香。",
+    "precautions": [
+      "与中式辣豆瓣酱不同；含糖，烤制易焦。"
+    ],
+    "forms": [
+      {
+        "form": "paste",
+        "label": "韩式辣椒酱",
+        "description": "调汁及炖煮"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "韩式拌饭"
+      },
+      {
+        "name": "辣炒年糕"
+      },
+      {
+        "name": "韩式烤肉"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "猪肉",
+          "年糕",
+          "豆腐"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "蒜"
+      },
+      {
+        "name": "香油",
+        "spiceId": "sesame-oil"
+      },
+      {
+        "name": "生抽",
+        "spiceId": "soy-sauce"
+      }
+    ],
+    "storage": {
+      "method": "开封后按标签冷藏。"
+    }
+  },
+  "doenjang": {
+    "flavorTags": [
+      "咸鲜",
+      "浓豆香",
+      "发酵香"
+    ],
+    "flavorSummary": "发酵大豆酱，豆香浓厚，适合大酱汤及包饭蘸酱。",
+    "cookingTiming": "炖汤时溶入；与辣椒酱和蒜混合调蘸酱。",
+    "precautions": [
+      "与味噌或中国黄豆酱风味不同；已有大酱时减少盐。"
+    ],
+    "forms": [
+      {
+        "form": "paste",
+        "label": "韩式大酱",
+        "description": "汤底或调蘸酱"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "大酱汤"
+      },
+      {
+        "name": "包饭酱"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "豆腐",
+          "西葫芦",
+          "牛肉"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "蒜"
+      },
+      {
+        "name": "辣椒"
+      },
+      {
+        "name": "香油",
+        "spiceId": "sesame-oil"
+      }
+    ],
+    "storage": {
+      "method": "开封后按标签冷藏。"
+    }
+  },
+  "tahini": {
+    "flavorTags": [
+      "坚果香",
+      "微苦",
+      "油润"
+    ],
+    "flavorSummary": "研磨芝麻制成，通常较浅色，适合鹰嘴豆泥和柠檬芝麻酱汁。",
+    "cookingTiming": "先搅匀瓶内油脂，再与柠檬汁和水分次混合。",
+    "precautions": [
+      "与中式烘焙芝麻酱风味不同；芝麻过敏者避免使用。"
+    ],
+    "forms": [
+      {
+        "form": "paste",
+        "label": "中东芝麻酱",
+        "description": "冷调酱汁"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "鹰嘴豆泥"
+      },
+      {
+        "name": "芝麻沙拉汁"
+      },
+      {
+        "name": "烤茄子酱"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "鹰嘴豆",
+          "茄子",
+          "面包"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "柠檬"
+      },
+      {
+        "name": "蒜"
+      },
+      {
+        "name": "孜然",
+        "spiceId": "cumin"
+      }
+    ],
+    "storage": {
+      "method": "按包装储存，油脂分层可搅匀。"
+    }
+  },
+  "shiso": {
+    "flavorTags": [
+      "草本",
+      "清新",
+      "微辛"
+    ],
+    "flavorSummary": "不同颜色和品种香气有差异，常用于鱼类、凉拌和腌渍。",
+    "cookingTiming": "鲜叶切丝后出锅加入；做鱼菜可在烹饪后期加入。",
+    "precautions": [
+      "与罗勒不同，不能只凭颜色确定品种。"
+    ],
+    "forms": [
+      {
+        "form": "fresh",
+        "label": "鲜紫苏叶",
+        "description": "包裹、凉拌或快炒"
+      },
+      {
+        "form": "dried",
+        "label": "干紫苏",
+        "description": "炖煮调味"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "紫苏煎鱼"
+      },
+      {
+        "name": "日式刺身配菜"
+      },
+      {
+        "name": "紫苏梅"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "鱼",
+          "虾",
+          "黄瓜"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "姜",
+        "spiceId": "ginger"
+      },
+      {
+        "name": "葱"
+      },
+      {
+        "name": "辣椒"
+      }
+    ],
+    "storage": {
+      "method": "鲜叶冷藏保湿，干叶密封。"
+    }
+  },
+  "chives": {
+    "flavorTags": [
+      "清新",
+      "葱香",
+      "微辛"
+    ],
+    "flavorSummary": "细管状叶片提供柔和葱香，适合西式蛋类、土豆和冷酱。",
+    "cookingTiming": "出锅前撒入或直接拌冷酱；不宜长时间炒制。",
+    "precautions": [
+      "不完全等同中式小葱，也不是韭菜。"
+    ],
+    "forms": [
+      {
+        "form": "fresh",
+        "label": "鲜细香葱",
+        "description": "切碎撒料"
+      },
+      {
+        "form": "dried",
+        "label": "干细香葱",
+        "description": "调酱"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "炒蛋"
+      },
+      {
+        "name": "烤土豆"
+      },
+      {
+        "name": "酸奶油蘸酱"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "鸡蛋",
+          "土豆",
+          "奶酪"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "欧芹",
+        "spiceId": "parsley"
+      },
+      {
+        "name": "黑胡椒",
+        "spiceId": "black-pepper"
+      },
+      {
+        "name": "黄油"
+      }
+    ],
+    "storage": {
+      "method": "鲜品冷藏，切碎后尽快使用。"
+    }
+  },
+  "garlic-chives": {
+    "flavorTags": [
+      "蒜香",
+      "鲜辛"
+    ],
+    "flavorSummary": "扁平叶片具有蒜样香气，可作为蔬菜及调味食材。",
+    "cookingTiming": "炒蛋和肉类时后段放入；包馅前洗净沥干。",
+    "precautions": [
+      "韭菜出水较多，拌馅避免过早加盐。"
+    ],
+    "forms": [
+      {
+        "form": "fresh",
+        "label": "鲜韭菜",
+        "description": "切段炒制或切末拌馅"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "韭菜炒蛋"
+      },
+      {
+        "name": "韭菜饺子"
+      },
+      {
+        "name": "韭菜盒子"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "鸡蛋",
+          "虾",
+          "猪肉"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "姜",
+        "spiceId": "ginger"
+      },
+      {
+        "name": "香油",
+        "spiceId": "sesame-oil"
+      },
+      {
+        "name": "白胡椒",
+        "spiceId": "white-pepper"
+      }
+    ],
+    "storage": {
+      "method": "冷藏防失水，尽早食用。"
+    }
+  },
+  "shrimp-paste": {
+    "flavorTags": [
+      "咸鲜",
+      "浓发酵香"
+    ],
+    "flavorSummary": "发酵虾制品，形态和气味随产地而异，常用于东南亚及沿海菜。",
+    "cookingTiming": "少量与蒜或辣椒炒香；湿酱可拌蛋蒸熟。",
+    "precautions": [
+      "甲壳类过敏者避免；生熟食用要求以包装为准。"
+    ],
+    "forms": [
+      {
+        "form": "paste",
+        "label": "湿虾酱",
+        "description": "蒸炒"
+      },
+      {
+        "form": "whole",
+        "label": "虾酱砖",
+        "description": "掰碎炒香"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "虾酱蒸蛋"
+      },
+      {
+        "name": "虾酱空心菜"
+      },
+      {
+        "name": "叁巴酱"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "蔬菜",
+          "鸡蛋",
+          "海鲜"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "蒜"
+      },
+      {
+        "name": "辣椒"
+      },
+      {
+        "name": "青柠"
+      }
+    ],
+    "storage": {
+      "method": "密闭，按标签冷藏。"
+    }
+  },
+  "vanilla": {
+    "flavorTags": [
+      "甜香",
+      "奶油感",
+      "花香"
+    ],
+    "flavorSummary": "香荚兰加工制品常用于甜点；香草精与香草荚的浓度不同。",
+    "cookingTiming": "香草荚与牛奶加热浸泡；香草精按食谱在混合阶段加入。",
+    "precautions": [
+      "区分天然香草精与香兰素制品；精油不能当香草精。"
+    ],
+    "forms": [
+      {
+        "form": "dried",
+        "label": "香草荚",
+        "description": "剖开刮籽"
+      },
+      {
+        "form": "liquid",
+        "label": "香草精",
+        "description": "按配方加入"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "卡仕达"
+      },
+      {
+        "name": "冰淇淋"
+      },
+      {
+        "name": "蛋糕"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "牛奶",
+          "鸡蛋",
+          "巧克力"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "桂皮",
+        "spiceId": "cassia"
+      },
+      {
+        "name": "糖",
+        "spiceId": "sugar"
+      },
+      {
+        "name": "肉豆蔻",
+        "spiceId": "nutmeg"
+      }
+    ],
+    "storage": {
+      "method": "密闭避光，按包装保存。"
+    },
+    "substitutes": [
+      {
+        "name": "食用香草精",
+        "note": "按产品浓度与配方用量换算。"
+      }
+    ]
+  },
+  "pesto": {
+    "flavorTags": [
+      "草本",
+      "坚果香",
+      "咸鲜"
+    ],
+    "flavorSummary": "罗勒、油、坚果及奶酪等制成的酱，适合给意面和面包调味。",
+    "cookingTiming": "意面离火后拌入，可用少量煮面水调匀。",
+    "precautions": [
+      "坚果、乳制品过敏需查配料；自制含蒜油酱不要室温久放。"
+    ],
+    "forms": [
+      {
+        "form": "paste",
+        "label": "罗勒青酱",
+        "description": "拌意面或涂抹"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "青酱意面"
+      },
+      {
+        "name": "三明治"
+      },
+      {
+        "name": "烤蔬菜"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "面条",
+          "面包",
+          "鸡肉"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "蒜"
+      },
+      {
+        "name": "橄榄油",
+        "spiceId": "olive-oil"
+      },
+      {
+        "name": "黑胡椒",
+        "spiceId": "black-pepper"
+      }
+    ],
+    "storage": {
+      "method": "开封或自制后冷藏，遵照标签和食品安全要求。"
+    }
+  },
+  "balsamic": {
+    "flavorTags": [
+      "酸甜",
+      "果香",
+      "浓郁"
+    ],
+    "flavorSummary": "葡萄原料制成的酸甜醋类，陈年程度和产品类型影响黏度。",
+    "cookingTiming": "与油调成沙拉汁；浓缩款少量淋在菜品上。",
+    "precautions": [
+      "香醋浓缩酱常额外加糖，不能当普通醋等量使用。"
+    ],
+    "forms": [
+      {
+        "form": "liquid",
+        "label": "香醋",
+        "description": "沙拉调汁"
+      },
+      {
+        "form": "paste",
+        "label": "香醋浓缩酱",
+        "description": "装盘点缀"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "番茄沙拉"
+      },
+      {
+        "name": "烤蔬菜"
+      },
+      {
+        "name": "草莓甜点"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "番茄",
+          "奶酪",
+          "牛肉"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "橄榄油",
+        "spiceId": "olive-oil"
+      },
+      {
+        "name": "黑胡椒",
+        "spiceId": "black-pepper"
+      },
+      {
+        "name": "罗勒",
+        "spiceId": "basil"
+      }
+    ],
+    "storage": {
+      "method": "密闭避光，按标签保存。"
+    }
+  },
+  "worcestershire": {
+    "flavorTags": [
+      "酸鲜",
+      "发酵香",
+      "微辛"
+    ],
+    "flavorSummary": "酸甜咸鲜复合调味汁，少量适合肉类酱汁和番茄底料。",
+    "cookingTiming": "肉馅、炖肉或蘸汁中少量加入，最后试味。",
+    "precautions": [
+      "常含鳀鱼，素食或鱼类过敏者须看配料；与中式酱油不同。"
+    ],
+    "forms": [
+      {
+        "form": "liquid",
+        "label": "伍斯特酱",
+        "description": "调肉汁和冷酱"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "牧羊人派"
+      },
+      {
+        "name": "牛排汁"
+      },
+      {
+        "name": "凯撒沙拉汁"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "牛肉",
+          "番茄",
+          "蘑菇"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "黑胡椒",
+        "spiceId": "black-pepper"
+      },
+      {
+        "name": "芥末"
+      },
+      {
+        "name": "醋",
+        "spiceId": "vinegar"
+      }
+    ],
+    "storage": {
+      "method": "按瓶身说明密闭保存。"
+    }
+  },
+  "lemongrass": {
+    "flavorTags": [
+      "柑橘香",
+      "清新",
+      "草本"
+    ],
+    "flavorSummary": "东南亚汤菜及咖喱中的常用香草，通常使用茎基部。",
+    "cookingTiming": "去硬外叶，茎基部拍裂煮香，汤完成后捞出；嫩心可切末做腌料。",
+    "precautions": [
+      "香茅外层纤维粗，整段不宜直接嚼食；不用精油替代。"
+    ],
+    "forms": [
+      {
+        "form": "fresh",
+        "label": "鲜香茅茎",
+        "description": "拍裂煮汤"
+      },
+      {
+        "form": "dried",
+        "label": "干香茅段",
+        "description": "浸煮"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "冬阴功"
+      },
+      {
+        "name": "越南香茅烤鸡"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "虾",
+          "鸡肉",
+          "鱼"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "南姜",
+        "spiceId": "galangal"
+      },
+      {
+        "name": "辣椒"
+      },
+      {
+        "name": "泰国柠檬叶",
+        "spiceId": "makrut-lime"
+      }
+    ],
+    "storage": {
+      "method": "鲜茎冷藏或冷冻，干段密封。"
+    },
+    "substitutes": [
+      {
+        "name": "少量柠檬皮屑",
+        "note": "仅补柑橘气息，不能完整替代。"
+      }
+    ]
+  },
+  "nutmeg": {
+    "flavorTags": [
+      "暖香",
+      "甜辛",
+      "木香"
+    ],
+    "flavorSummary": "适合奶油酱、烘焙和部分肉馅，现磨香气明显。",
+    "cookingTiming": "白酱或土豆泥出锅前磨少量；烘焙与面粉混合。",
+    "precautions": [
+      "只作少量调味，过量摄入可中毒。"
+    ],
+    "forms": [
+      {
+        "form": "whole",
+        "label": "整颗肉豆蔻",
+        "description": "临用磨少量"
+      },
+      {
+        "form": "ground",
+        "label": "肉豆蔻粉",
+        "description": "直接拌入"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "奶油白酱"
+      },
+      {
+        "name": "土豆泥"
+      },
+      {
+        "name": "香料蛋糕"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "奶油",
+          "土豆",
+          "鸡蛋"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "桂皮",
+        "spiceId": "cassia"
+      },
+      {
+        "name": "丁香",
+        "spiceId": "clove"
+      },
+      {
+        "name": "黑胡椒",
+        "spiceId": "black-pepper"
+      }
+    ],
+    "storage": {
+      "method": "整颗密封干燥，粉末避光。"
+    },
+    "recommendedDosage": "奶油酱或土豆泥中仅需少量现磨粉末，先轻刮几下再试味。"
+  },
+  "cardamom": {
+    "flavorTags": [
+      "柑橘香",
+      "清凉",
+      "甜辛"
+    ],
+    "flavorSummary": "绿荚内籽粒香气强，适合香料饭、奶茶和甜点。",
+    "cookingTiming": "煮饭或奶茶前拍裂荚；粉末拌入面糊。",
+    "precautions": [
+      "与中式白豆蔻、黑豆蔻不同；不应按相同重量直接替换。"
+    ],
+    "forms": [
+      {
+        "form": "whole",
+        "label": "绿豆蔻荚",
+        "description": "轻拍裂后炖煮"
+      },
+      {
+        "form": "ground",
+        "label": "豆蔻籽粉",
+        "description": "烘焙和奶茶"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "印度香饭"
+      },
+      {
+        "name": "马萨拉奶茶"
+      },
+      {
+        "name": "豆蔻面包"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "米饭",
+          "牛奶",
+          "鸡肉"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "桂皮",
+        "spiceId": "cassia"
+      },
+      {
+        "name": "丁香",
+        "spiceId": "clove"
+      },
+      {
+        "name": "姜",
+        "spiceId": "ginger"
+      }
+    ],
+    "storage": {
+      "method": "荚密封避光，临用去荚磨籽。"
+    }
+  },
+  "black-cardamom": {
+    "flavorTags": [
+      "烟熏香",
+      "木质香",
+      "辛香"
+    ],
+    "flavorSummary": "南亚黑豆蔻常有烟熏风味，适合浓味炖菜与香饭。",
+    "cookingTiming": "炖肉或煮米饭初期加入，完成后取出荚壳。",
+    "precautions": [
+      "南亚黑豆蔻与中国草果虽近缘且用途相近，但并非严格同一种香料；购买时核对标签。"
+    ],
+    "forms": [
+      {
+        "form": "whole",
+        "label": "黑豆蔻干荚",
+        "description": "拍裂后煮"
+      },
+      {
+        "form": "ground",
+        "label": "黑豆蔻粉",
+        "description": "少量入复合香料"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "印度香饭"
+      },
+      {
+        "name": "咖喱炖肉"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "羊肉",
+          "牛肉",
+          "豆类"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "孜然",
+        "spiceId": "cumin"
+      },
+      {
+        "name": "桂皮",
+        "spiceId": "cassia"
+      },
+      {
+        "name": "丁香",
+        "spiceId": "clove"
+      }
+    ],
+    "storage": {
+      "method": "密封避光干燥。"
+    },
+    "substitutes": [
+      {
+        "name": "绿豆蔻",
+        "spiceId": "cardamom",
+        "note": "可提供部分暖香，但缺乏烟熏香；不建议等量替换。"
+      }
+    ]
+  },
+  "galangal": {
+    "flavorTags": [
+      "辛香",
+      "松木香",
+      "柑橘气息"
+    ],
+    "flavorSummary": "东南亚常用鲜南姜，根茎香气和生姜不同；高良姜类存在多个物种。",
+    "cookingTiming": "冬阴功汤用鲜片煮香；泰式咖喱将鲜根茎捣入酱。",
+    "precautions": [
+      "干高良姜与泰式鲜南姜不能简单互换；纤维粗的片可取出。"
+    ],
+    "forms": [
+      {
+        "form": "fresh",
+        "label": "鲜南姜",
+        "description": "切片煮汤或捣酱"
+      },
+      {
+        "form": "dried",
+        "label": "干良姜",
+        "description": "卤制用"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "冬阴功"
+      },
+      {
+        "name": "泰式咖喱"
+      },
+      {
+        "name": "卤肉"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "鸡肉",
+          "虾",
+          "鱼"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "香茅",
+        "spiceId": "lemongrass"
+      },
+      {
+        "name": "泰国柠檬叶",
+        "spiceId": "makrut-lime"
+      },
+      {
+        "name": "辣椒"
+      }
+    ],
+    "storage": {
+      "method": "鲜品冷藏或冷冻，干片密封。"
+    }
+  },
+  "saffron": {
+    "flavorTags": [
+      "花香",
+      "干草香",
+      "微苦"
+    ],
+    "flavorSummary": "少量即可为米饭或汤汁提供金黄色和独特香气。",
+    "cookingTiming": "先用少量温水浸泡，连同浸液加入米饭或汤汁。",
+    "precautions": [
+      "姜黄可部分替代颜色，不能替代香味；不购买来路不明的染色花丝。"
+    ],
+    "forms": [
+      {
+        "form": "dried",
+        "label": "藏红花花丝",
+        "description": "温水浸泡释放颜色"
+      },
+      {
+        "form": "ground",
+        "label": "藏红花粉",
+        "description": "按食谱调入"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "西班牙海鲜饭"
+      },
+      {
+        "name": "意式烩饭"
+      },
+      {
+        "name": "波斯香饭"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "米饭",
+          "海鲜",
+          "鸡肉"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "豆蔻"
+      },
+      {
+        "name": "柠檬"
+      },
+      {
+        "name": "黑胡椒",
+        "spiceId": "black-pepper"
+      }
+    ],
+    "storage": {
+      "method": "密闭避光防潮。"
+    },
+    "substitutes": [
+      {
+        "name": "姜黄",
+        "spiceId": "turmeric",
+        "note": "仅能补黄色，不能复现藏红花香味。"
+      }
+    ]
+  },
+  "sumac": {
+    "flavorTags": [
+      "酸香",
+      "果香",
+      "微涩"
+    ],
+    "flavorSummary": "食用漆树果实磨成的酸味调料，常用于中东沙拉及烤肉。",
+    "cookingTiming": "烤肉出锅后撒；洋葱沙拉中与油、盐拌匀。",
+    "precautions": [
+      "只选正规食用香料；不要自行采集野生漆树。"
+    ],
+    "forms": [
+      {
+        "form": "ground",
+        "label": "苏玛克粉",
+        "description": "撒料或调酱"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "法图什沙拉"
+      },
+      {
+        "name": "中东烤肉"
+      },
+      {
+        "name": "扎塔尔"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "洋葱",
+          "鸡肉",
+          "番茄"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "芝麻",
+        "spiceId": "sesame"
+      },
+      {
+        "name": "百里香",
+        "spiceId": "thyme"
+      },
+      {
+        "name": "橄榄油",
+        "spiceId": "olive-oil"
+      }
+    ],
+    "storage": {
+      "method": "密封干燥避光。"
+    }
+  },
+  "allspice": {
+    "flavorTags": [
+      "丁香样香",
+      "桂皮样香",
+      "暖香"
+    ],
+    "flavorSummary": "一种干果，香气同时令人联想到多种暖香料，适合炖肉和甜点。",
+    "cookingTiming": "整粒入炖汤后捞出；粉末直接拌肉馅。",
+    "precautions": [
+      "不是五香粉；可用少量桂皮、丁香、肉豆蔻混合模拟。"
+    ],
+    "forms": [
+      {
+        "form": "whole",
+        "label": "多香果粒",
+        "description": "卤制或腌渍"
+      },
+      {
+        "form": "ground",
+        "label": "多香果粉",
+        "description": "肉馅及烘焙"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "牙买加烤鸡"
+      },
+      {
+        "name": "香料蛋糕"
+      },
+      {
+        "name": "腌渍蔬菜"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "鸡肉",
+          "猪肉",
+          "苹果"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "丁香",
+        "spiceId": "clove"
+      },
+      {
+        "name": "桂皮",
+        "spiceId": "cassia"
+      },
+      {
+        "name": "黑胡椒",
+        "spiceId": "black-pepper"
+      }
+    ],
+    "storage": {
+      "method": "整粒密封避光。"
+    },
+    "substitutes": [
+      {
+        "name": "桂皮、丁香和肉豆蔻混合",
+        "note": "近似模拟暖香，无法完全复制单一多香果。"
+      }
+    ]
+  },
+  "fenugreek": {
+    "flavorTags": [
+      "微苦",
+      "暖香",
+      "焦糖样香"
+    ],
+    "flavorSummary": "籽常用于咖喱底料，干叶常用于收尾，二者风味不同。",
+    "cookingTiming": "籽在底油短炒；干叶在咖喱后段揉碎加入。",
+    "precautions": [
+      "籽过量或炒焦会显著发苦；不要用籽等量代替干叶。"
+    ],
+    "forms": [
+      {
+        "form": "whole",
+        "label": "葫芦巴籽",
+        "description": "短时炒香"
+      },
+      {
+        "form": "dried",
+        "label": "干葫芦巴叶",
+        "description": "揉碎撒入"
+      },
+      {
+        "form": "fresh",
+        "label": "鲜叶",
+        "description": "炒菜"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "印度咖喱"
+      },
+      {
+        "name": "黄油鸡"
+      },
+      {
+        "name": "达尔豆汤"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "鸡肉",
+          "豆类",
+          "土豆"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "孜然",
+        "spiceId": "cumin"
+      },
+      {
+        "name": "姜黄",
+        "spiceId": "turmeric"
+      },
+      {
+        "name": "芫荽籽",
+        "spiceId": "coriander"
+      }
+    ],
+    "storage": {
+      "method": "干品密封，鲜叶冷藏。"
+    }
+  },
+  "sage": {
+    "flavorTags": [
+      "草本",
+      "樟木香",
+      "微苦"
+    ],
+    "flavorSummary": "适合肥肉和黄油酱，干叶较浓。",
+    "cookingTiming": "黄油中短时煎叶；烤肉前少量混入腌料。",
+    "precautions": [
+      "只用食用鼠尾草，勿用观赏品种或精油；过多易苦。"
+    ],
+    "forms": [
+      {
+        "form": "fresh",
+        "label": "鲜鼠尾草叶",
+        "description": "煎黄油或烤肉"
+      },
+      {
+        "form": "dried",
+        "label": "干叶",
+        "description": "拌馅"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "鼠尾草黄油意面"
+      },
+      {
+        "name": "香肠"
+      },
+      {
+        "name": "烤鸡"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "猪肉",
+          "鸡肉",
+          "南瓜"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "百里香",
+        "spiceId": "thyme"
+      },
+      {
+        "name": "黑胡椒",
+        "spiceId": "black-pepper"
+      }
+    ],
+    "storage": {
+      "method": "鲜叶冷藏，干叶密封。"
+    }
+  },
+  "dill": {
+    "flavorTags": [
+      "清新",
+      "茴香样香"
+    ],
+    "flavorSummary": "细羽状叶常配鱼和酸奶，籽更适合腌渍。",
+    "cookingTiming": "鲜叶在冷酱或出锅时加入；籽可随腌汁煮香。",
+    "precautions": [
+      "莳萝籽与鲜叶不是同一风味，别混同小茴香。"
+    ],
+    "forms": [
+      {
+        "form": "fresh",
+        "label": "鲜莳萝叶",
+        "description": "出锅撒"
+      },
+      {
+        "form": "whole",
+        "label": "莳萝籽",
+        "description": "腌渍"
+      },
+      {
+        "form": "dried",
+        "label": "干莳萝",
+        "description": "冷酱"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "烤三文鱼"
+      },
+      {
+        "name": "酸黄瓜"
+      },
+      {
+        "name": "酸奶酱"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "鱼",
+          "黄瓜",
+          "土豆"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "柠檬"
+      },
+      {
+        "name": "黑胡椒",
+        "spiceId": "black-pepper"
+      }
+    ],
+    "storage": {
+      "method": "鲜叶冷藏，干籽密封。"
+    }
+  },
+  "peppermint": {
+    "flavorTags": [
+      "强清凉",
+      "薄荷香"
+    ],
+    "flavorSummary": "清凉感通常比留兰香强，适合茶饮和甜点。",
+    "cookingTiming": "热水短时浸泡；甜点冷却后加入叶片。",
+    "precautions": [
+      "精油不能等量代替鲜叶；烹饪中用量宜少。"
+    ],
+    "forms": [
+      {
+        "form": "fresh",
+        "label": "鲜胡椒薄荷",
+        "description": "短泡或冷调"
+      },
+      {
+        "form": "dried",
+        "label": "干叶",
+        "description": "泡茶"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "薄荷茶"
+      },
+      {
+        "name": "巧克力甜点"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "巧克力",
+          "柠檬",
+          "酸奶"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "可可"
+      },
+      {
+        "name": "柠檬"
+      }
+    ],
+    "storage": {
+      "method": "鲜品冷藏，干品密封。"
+    }
+  },
+  "spearmint": {
+    "flavorTags": [
+      "清甜",
+      "薄荷香",
+      "柔和"
+    ],
+    "flavorSummary": "常用食用薄荷，适合地中海沙拉、羊肉蘸汁和清凉饮品。",
+    "cookingTiming": "切碎拌沙拉或酸奶；热菜最后加入。",
+    "precautions": [
+      "与胡椒薄荷香气不同；不要同香薄荷属 Satureja 混为一谈。"
+    ],
+    "forms": [
+      {
+        "form": "fresh",
+        "label": "鲜留兰香",
+        "description": "凉拌或装饰"
+      },
+      {
+        "form": "dried",
+        "label": "干叶",
+        "description": "酸奶酱"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "塔布勒沙拉"
+      },
+      {
+        "name": "薄荷酸奶酱"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "黄瓜",
+          "羊肉",
+          "酸奶"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "柠檬"
+      },
+      {
+        "name": "欧芹",
+        "spiceId": "parsley"
+      }
+    ],
+    "storage": {
+      "method": "鲜叶冷藏，干叶密封。"
+    }
+  },
+  "makrut-lime": {
+    "flavorTags": [
+      "浓柑橘香",
+      "清新"
+    ],
+    "flavorSummary": "东南亚菜常用双叶形叶片，果皮亦可用于特定咖喱酱。",
+    "cookingTiming": "叶片撕裂后入汤，完成后捞出；细切嫩叶可在炒菜后段加入。",
+    "precautions": [
+      "与普通青柠不是同一物种；青柠皮仅能近似补充柑橘香。"
+    ],
+    "forms": [
+      {
+        "form": "fresh",
+        "label": "鲜泰国柠檬叶",
+        "description": "撕裂煮汤"
+      },
+      {
+        "form": "dried",
+        "label": "干叶",
+        "description": "炖煮"
+      },
+      {
+        "form": "other",
+        "label": "果皮",
+        "description": "少量磨屑"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "冬阴功"
+      },
+      {
+        "name": "泰式绿咖喱"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "虾",
+          "鸡肉",
+          "鱼"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "香茅",
+        "spiceId": "lemongrass"
+      },
+      {
+        "name": "南姜",
+        "spiceId": "galangal"
+      },
+      {
+        "name": "辣椒"
+      }
+    ],
+    "storage": {
+      "method": "鲜叶冷冻较方便，干叶密封。"
+    },
+    "substitutes": [
+      {
+        "name": "普通青柠皮屑",
+        "note": "仅补充柑橘香，不能完整替代。"
+      }
+    ]
+  },
+  "curry-leaf": {
+    "flavorTags": [
+      "草本",
+      "柑橘香",
+      "坚果样香"
+    ],
+    "flavorSummary": "南印度料理常用鲜叶炝油，风味与咖喱粉不同。",
+    "cookingTiming": "擦干水分后小心放入温油，与芥菜籽等短时炒香。",
+    "precautions": [
+      "鲜叶含水，遇油可能飞溅；咖喱粉不能替代。"
+    ],
+    "forms": [
+      {
+        "form": "fresh",
+        "label": "鲜咖喱叶",
+        "description": "温油炝香"
+      },
+      {
+        "form": "dried",
+        "label": "干咖喱叶",
+        "description": "炖菜"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "南印度豆汤"
+      },
+      {
+        "name": "椰香咖喱"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "豆类",
+          "鸡肉",
+          "椰奶"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "芥菜籽"
+      },
+      {
+        "name": "辣椒"
+      },
+      {
+        "name": "孜然",
+        "spiceId": "cumin"
+      }
+    ],
+    "storage": {
+      "method": "鲜叶冷藏或冷冻，干叶密封。"
+    },
+    "substitutes": [
+      {
+        "name": "省略",
+        "note": "没有简单等味替代；咖喱粉不能替代咖喱叶。"
+      }
+    ]
+  },
+  "cayenne": {
+    "flavorTags": [
+      "明显辣味",
+      "椒香"
+    ],
+    "flavorSummary": "细粉辣度通常较高，适合给酱汁和腌料补充辣味，不用于大量上色。",
+    "cookingTiming": "调腌料或炖汁时少量分次加入。",
+    "precautions": [
+      "不同产品辣度差异大；触碰眼睛前洗手。"
+    ],
+    "forms": [
+      {
+        "form": "ground",
+        "label": "卡宴椒粉",
+        "description": "少量调辣"
+      },
+      {
+        "form": "fresh",
+        "label": "鲜卡宴椒",
+        "description": "按需切碎"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "辣味鸡翅"
+      },
+      {
+        "name": "辣味炖豆"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "鸡肉",
+          "牛肉",
+          "豆类"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "甜椒粉",
+        "spiceId": "paprika"
+      },
+      {
+        "name": "孜然",
+        "spiceId": "cumin"
+      }
+    ],
+    "storage": {
+      "method": "密封避光干燥。"
+    },
+    "recommendedDosage": "从一小撮开始，根据产品辣度和个人耐受调整。"
+  },
+  "jalapeno": {
+    "flavorTags": [
+      "清新椒香",
+      "辣味"
+    ],
+    "flavorSummary": "常见于墨西哥沙拉和腌渍辣椒，鲜椒具有青椒样清香。",
+    "cookingTiming": "鲜椒切碎加入莎莎酱；腌渍椒在汉堡和玉米片中直接使用。",
+    "precautions": [
+      "辣度不固定；去除内部胎座可降低部分辣感。"
+    ],
+    "forms": [
+      {
+        "form": "fresh",
+        "label": "鲜墨西哥青辣椒",
+        "description": "切丁拌汁"
+      },
+      {
+        "form": "other",
+        "label": "腌渍青辣椒",
+        "description": "直接配餐"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "莎莎酱"
+      },
+      {
+        "name": "墨西哥卷饼"
+      },
+      {
+        "name": "玉米片"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "番茄",
+          "牛肉",
+          "奶酪"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "香菜",
+        "spiceId": "coriander"
+      },
+      {
+        "name": "青柠"
+      },
+      {
+        "name": "孜然",
+        "spiceId": "cumin"
+      }
+    ],
+    "storage": {
+      "method": "鲜椒冷藏，腌渍品按标签保存。"
+    }
+  },
+  "chipotle": {
+    "flavorTags": [
+      "烟熏香",
+      "辣味",
+      "微甜"
+    ],
+    "flavorSummary": "烟熏干制的成熟墨西哥青辣椒，适合增添烟熏味和辣度。",
+    "cookingTiming": "干椒泡软后加入炖汁；罐装酱椒少量剁碎拌入。",
+    "precautions": [
+      "烟熏红椒粉能模拟部分香气，但辣度不同；罐装品含盐酸糖。"
+    ],
+    "forms": [
+      {
+        "form": "dried",
+        "label": "干烟熏辣椒",
+        "description": "泡软打酱"
+      },
+      {
+        "form": "paste",
+        "label": "阿多波酱烟熏椒",
+        "description": "直接调汁"
+      },
+      {
+        "form": "ground",
+        "label": "烟熏椒粉",
+        "description": "腌料"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "墨西哥炖肉"
+      },
+      {
+        "name": "烤鸡"
+      },
+      {
+        "name": "辣味蛋黄酱"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "猪肉",
+          "鸡肉",
+          "番茄"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "孜然",
+        "spiceId": "cumin"
+      },
+      {
+        "name": "蒜"
+      },
+      {
+        "name": "牛至",
+        "spiceId": "oregano"
+      }
+    ],
+    "storage": {
+      "method": "干品密封，罐装开封后冷藏。"
+    },
+    "substitutes": [
+      {
+        "name": "烟熏红椒粉",
+        "spiceId": "paprika",
+        "note": "补充烟熏香，辣度需另行调整。"
+      }
+    ]
+  },
+  "garam-masala": {
+    "flavorTags": [
+      "暖香",
+      "甜辛",
+      "复合香"
+    ],
+    "flavorSummary": "印度复合香料之一，常含孜然、豆蔻、桂皮等，配方不固定。",
+    "cookingTiming": "咖喱接近完成时少量加入，也可拌腌肉。",
+    "precautions": [
+      "与咖喱粉不同，通常不以姜黄上色为主要目的；先尝味。"
+    ],
+    "forms": [
+      {
+        "form": "blend",
+        "label": "马萨拉香料粉",
+        "description": "炖菜末段调香"
+      },
+      {
+        "form": "whole",
+        "label": "整料组合",
+        "description": "研磨或炖煮"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "黄油鸡"
+      },
+      {
+        "name": "咖喱羊肉"
+      },
+      {
+        "name": "达尔豆汤"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "鸡肉",
+          "羊肉",
+          "豆类"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "姜",
+        "spiceId": "ginger"
+      },
+      {
+        "name": "蒜"
+      },
+      {
+        "name": "辣椒"
+      }
+    ],
+    "storage": {
+      "method": "密封干燥避光。"
+    }
+  },
+  "herbes-provence": {
+    "flavorTags": [
+      "草本",
+      "木质香",
+      "暖香"
+    ],
+    "flavorSummary": "法式干香草混合料，常用于烤肉、蔬菜和番茄类菜。",
+    "cookingTiming": "与油、盐混合涂烤蔬菜；炖菜可提前加入。",
+    "precautions": [
+      "不是所有配方含薰衣草；与意大利混合香草近似但配方不同。"
+    ],
+    "forms": [
+      {
+        "form": "blend",
+        "label": "干混合香草",
+        "description": "拌油腌料或炖煮"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "普罗旺斯炖菜"
+      },
+      {
+        "name": "烤鸡"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "鸡肉",
+          "茄子",
+          "番茄"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "蒜"
+      },
+      {
+        "name": "黑胡椒",
+        "spiceId": "black-pepper"
+      },
+      {
+        "name": "橄榄油",
+        "spiceId": "olive-oil"
+      }
+    ],
+    "storage": {
+      "method": "密封避光。"
+    },
+    "substitutes": [
+      {
+        "name": "百里香、迷迭香与牛至混合",
+        "note": "可根据实际菜式近似调配。"
+      }
+    ]
+  },
+  "shichimi": {
+    "flavorTags": [
+      "辛辣",
+      "柑橘香",
+      "复合香"
+    ],
+    "flavorSummary": "日式撒料，常含辣椒、芝麻和柑橘皮等，配方随品牌而异。",
+    "cookingTiming": "面汤或烤串完成后按口味撒入。",
+    "precautions": [
+      "可能含芝麻或其他过敏原；不等同中式五香粉。"
+    ],
+    "forms": [
+      {
+        "form": "blend",
+        "label": "七味粉",
+        "description": "出锅撒料"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "乌冬面"
+      },
+      {
+        "name": "荞麦面"
+      },
+      {
+        "name": "日式烤鸡串"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "面条",
+          "鸡肉",
+          "豆腐"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "山椒"
+      },
+      {
+        "name": "芝麻",
+        "spiceId": "sesame"
+      }
+    ],
+    "storage": {
+      "method": "密封避光，开封后尽快使用。"
+    }
+  },
+  "harissa": {
+    "flavorTags": [
+      "辣味",
+      "蒜香",
+      "暖香"
+    ],
+    "flavorSummary": "北非常见辣椒酱，常含油、蒜及香料，可作腌料或汤菜底味。",
+    "cookingTiming": "与油混合涂肉；炖菜中随底料加入。",
+    "precautions": [
+      "辣度和盐量不固定；带油的开封产品遵照冷藏要求。"
+    ],
+    "forms": [
+      {
+        "form": "paste",
+        "label": "哈里萨辣椒酱",
+        "description": "调酱或炖煮"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "北非炖菜"
+      },
+      {
+        "name": "库斯库斯"
+      },
+      {
+        "name": "烤鸡"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "羊肉",
+          "鸡肉",
+          "胡萝卜"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "孜然",
+        "spiceId": "cumin"
+      },
+      {
+        "name": "芫荽籽",
+        "spiceId": "coriander"
+      },
+      {
+        "name": "蒜"
+      }
+    ],
+    "storage": {
+      "method": "开封后按标签冷藏。"
+    }
+  },
+  "sambal": {
+    "flavorTags": [
+      "辣味",
+      "鲜香",
+      "酸咸"
+    ],
+    "flavorSummary": "东南亚多种辣椒酱的统称，有些含虾酱，有些以鲜辣椒和酸味为主。",
+    "cookingTiming": "熟制型可炒底料；即食型依包装说明直接配餐。",
+    "precautions": [
+      "区分生鲜与熟制品；检查甲壳类过敏原。"
+    ],
+    "forms": [
+      {
+        "form": "paste",
+        "label": "叁巴辣椒酱",
+        "description": "炒菜或蘸食"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "印尼炒饭"
+      },
+      {
+        "name": "叁巴虾"
+      },
+      {
+        "name": "椰浆饭"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "海鲜",
+          "米饭",
+          "鸡肉"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "虾酱",
+        "spiceId": "shrimp-paste"
+      },
+      {
+        "name": "蒜"
+      },
+      {
+        "name": "青柠"
+      }
+    ],
+    "storage": {
+      "method": "开封后按标签冷藏。"
+    }
+  },
+  "sriracha": {
+    "flavorTags": [
+      "甜辣",
+      "酸味",
+      "蒜香"
+    ],
+    "flavorSummary": "以辣椒为主的酸甜蒜味调味酱，适合蘸食和快速调冷酱。",
+    "cookingTiming": "出锅后淋入；与蛋黄酱混合做辣味蘸酱。",
+    "precautions": [
+      "不同品牌甜度、辣度不一；不能替代所有泰式辣酱。"
+    ],
+    "forms": [
+      {
+        "form": "paste",
+        "label": "是拉差辣椒酱",
+        "description": "直接蘸食或拌酱"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "越南河粉配酱"
+      },
+      {
+        "name": "炸鸡蘸酱"
+      },
+      {
+        "name": "汉堡"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "鸡肉",
+          "面条",
+          "鸡蛋"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "蛋黄酱",
+        "spiceId": "mayonnaise"
+      },
+      {
+        "name": "醋",
+        "spiceId": "vinegar"
+      },
+      {
+        "name": "蒜"
+      }
+    ],
+    "storage": {
+      "method": "开封后按标签保存。"
+    }
+  },
+  "mace": {
+    "flavorTags": [
+      "甜辛",
+      "花香",
+      "暖香"
+    ],
+    "flavorSummary": "肉豆蔻种子外的假种皮，味道接近肉豆蔻但有不同香气。",
+    "cookingTiming": "汤汁初期少量加入，粉末在调馅时用。",
+    "precautions": [
+      "只少量调味；肉豆蔻粉可以近似替代，但风味不完全相同。"
+    ],
+    "forms": [
+      {
+        "form": "dried",
+        "label": "干肉豆蔻衣",
+        "description": "炖汤后取出"
+      },
+      {
+        "form": "ground",
+        "label": "肉豆蔻衣粉",
+        "description": "拌肉馅"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "香肠"
+      },
+      {
+        "name": "奶油汤"
+      },
+      {
+        "name": "香料饭"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "鱼",
+          "奶油",
+          "猪肉"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "肉豆蔻",
+        "spiceId": "nutmeg"
+      },
+      {
+        "name": "丁香",
+        "spiceId": "clove"
+      },
+      {
+        "name": "桂皮",
+        "spiceId": "cassia"
+      }
+    ],
+    "storage": {
+      "method": "密封干燥。"
+    }
+  },
+  "anise": {
+    "flavorTags": [
+      "甜香",
+      "甘草样香气"
+    ],
+    "flavorSummary": "带明显甘甜茴香气味，多见于地中海甜点、面包和饮品。",
+    "cookingTiming": "烘焙前混入面团；热饮可短时浸泡后过滤。",
+    "precautions": [
+      "不是八角，也不是小茴香；替代时按香气调整。"
+    ],
+    "forms": [
+      {
+        "form": "whole",
+        "label": "茴芹籽",
+        "description": "整粒混入面团"
+      },
+      {
+        "form": "ground",
+        "label": "茴芹籽粉",
+        "description": "烘焙调味"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "茴香饼干"
+      },
+      {
+        "name": "香料面包"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "面粉",
+          "水果",
+          "糖"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "桂皮",
+        "spiceId": "cassia"
+      },
+      {
+        "name": "橙皮"
+      }
+    ],
+    "storage": {
+      "method": "整粒密封避光。"
+    }
+  },
+  "caraway": {
+    "flavorTags": [
+      "暖香",
+      "微辛",
+      "草本"
+    ],
+    "flavorSummary": "常见于中欧黑麦面包、卷心菜及猪肉菜肴，香味与孜然不同。",
+    "cookingTiming": "面团揉制时混入；炖卷心菜时提前加入。",
+    "precautions": [
+      "勿误购孜然；茴香籽只能提供部分相似风味。"
+    ],
+    "forms": [
+      {
+        "form": "whole",
+        "label": "葛缕子籽",
+        "description": "入面团或炖菜"
+      },
+      {
+        "form": "ground",
+        "label": "葛缕子粉",
+        "description": "调馅"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "黑麦面包"
+      },
+      {
+        "name": "酸菜炖肉"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "卷心菜",
+          "猪肉",
+          "土豆"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "芥末"
+      },
+      {
+        "name": "黑胡椒",
+        "spiceId": "black-pepper"
+      }
+    ],
+    "storage": {
+      "method": "密封干燥避光。"
+    }
+  },
+  "juniper": {
+    "flavorTags": [
+      "松脂香",
+      "木质香",
+      "微苦"
+    ],
+    "flavorSummary": "常用于欧洲野味、酸菜和腌制肉类，香味独特。",
+    "cookingTiming": "炖肉开始时轻压后加入，完成后取出。",
+    "precautions": [
+      "使用明确标注食用的普通杜松果；不可随意采集观赏针叶植物。"
+    ],
+    "forms": [
+      {
+        "form": "whole",
+        "label": "干食用杜松子",
+        "description": "轻压破后炖煮"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "酸菜炖猪肉"
+      },
+      {
+        "name": "野味炖菜"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "猪肉",
+          "鹿肉",
+          "卷心菜"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "月桂叶",
+        "spiceId": "bay-leaf"
+      },
+      {
+        "name": "黑胡椒",
+        "spiceId": "black-pepper"
+      }
+    ],
+    "storage": {
+      "method": "密封避光干燥。"
+    }
+  },
+  "nigella": {
+    "flavorTags": [
+      "微苦",
+      "草本辛香",
+      "坚果香"
+    ],
+    "flavorSummary": "黑色小籽常撒在南亚和中东面包上，也可用于香料油。",
+    "cookingTiming": "烤面包前撒表面；温油中短炒后加入蔬菜。",
+    "precautions": [
+      "Black cumin 的俗名可能指不同物种；与黑芝麻、孜然不同。"
+    ],
+    "forms": [
+      {
+        "form": "whole",
+        "label": "黑种草籽",
+        "description": "撒面团或短时油炒"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "印度烤饼"
+      },
+      {
+        "name": "中东面包"
+      },
+      {
+        "name": "孟加拉炒菜"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "面粉",
+          "土豆",
+          "豆类"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "小茴香",
+        "spiceId": "fennel"
+      },
+      {
+        "name": "芥菜籽"
+      }
+    ],
+    "storage": {
+      "method": "密封避光干燥。"
+    }
+  },
+  "grains-paradise": {
+    "flavorTags": [
+      "胡椒样辛香",
+      "柑橘香"
+    ],
+    "flavorSummary": "西非香料，香气带辛辣及清新暖香，可见于肉类和复合香料。",
+    "cookingTiming": "正规食用产品可粗磨后拌腌料或在烤制后期撒入。",
+    "precautions": [
+      "不是普通胡椒或辣椒；确认食用来源。"
+    ],
+    "forms": [
+      {
+        "form": "whole",
+        "label": "天堂椒籽",
+        "description": "临用粗磨"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "西非炖菜"
+      },
+      {
+        "name": "香料烤肉"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "牛肉",
+          "鸡肉",
+          "豆类"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "黑胡椒",
+        "spiceId": "black-pepper"
+      },
+      {
+        "name": "豆蔻"
+      }
+    ],
+    "storage": {
+      "method": "密封避光干燥。"
+    }
+  },
+  "long-pepper": {
+    "flavorTags": [
+      "辛香",
+      "暖香",
+      "微甜"
+    ],
+    "flavorSummary": "长穗状胡椒科香料，较常用于部分南亚香料配方。",
+    "cookingTiming": "正规食用产品可少量研磨入肉类腌料。",
+    "precautions": [
+      "仅使用符合当地食品要求的香辛料，不使用药材或浓缩提取物代替。"
+    ],
+    "forms": [
+      {
+        "form": "whole",
+        "label": "干荜茇",
+        "description": "掰碎炖煮"
+      },
+      {
+        "form": "ground",
+        "label": "荜茇粉",
+        "description": "少量调味"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "南亚炖肉"
+      },
+      {
+        "name": "复合香料"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "羊肉",
+          "牛肉"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "黑胡椒",
+        "spiceId": "black-pepper"
+      },
+      {
+        "name": "姜",
+        "spiceId": "ginger"
+      }
+    ],
+    "storage": {
+      "method": "密封干燥避光。"
+    }
+  },
+  "cubeb": {
+    "flavorTags": [
+      "木质香",
+      "清凉",
+      "辛香"
+    ],
+    "flavorSummary": "果粒常带小柄，香气与黑胡椒不同，可见于部分东南亚及北非香料配方。",
+    "cookingTiming": "使用正规食用产品，临用研磨后拌入复合香料。",
+    "precautions": [
+      "不同来源的荜澄茄可能不是同一植物；不要用中药材或精油替代食用香料。"
+    ],
+    "forms": [
+      {
+        "form": "whole",
+        "label": "带柄干果",
+        "description": "研磨后少量调味"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "北非香料炖菜"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "羊肉",
+          "牛肉"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "黑胡椒",
+        "spiceId": "black-pepper"
+      },
+      {
+        "name": "桂皮",
+        "spiceId": "cassia"
+      }
+    ],
+    "storage": {
+      "method": "整粒密封干燥。"
+    }
+  },
+  "annatto": {
+    "flavorTags": [
+      "土质香",
+      "微甜",
+      "温和"
+    ],
+    "flavorSummary": "拉美及菲律宾料理中常用于红橙色调色，也有轻微香气。",
+    "cookingTiming": "正规食用籽可温油浸色后过滤；粉末拌入炖菜或腌料。",
+    "precautions": [
+      "仅用标注食品用途的产品，勿用化妆品染料。"
+    ],
+    "forms": [
+      {
+        "form": "whole",
+        "label": "干胭脂树籽",
+        "description": "浸油后过滤"
+      },
+      {
+        "form": "ground",
+        "label": "胭脂树籽粉",
+        "description": "拌腌料"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "墨西哥烤猪肉"
+      },
+      {
+        "name": "菲律宾炖菜"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "猪肉",
+          "米饭",
+          "鸡肉"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "孜然",
+        "spiceId": "cumin"
+      },
+      {
+        "name": "蒜"
+      },
+      {
+        "name": "柑橘汁"
+      }
+    ],
+    "storage": {
+      "method": "密封避光。"
+    }
+  },
+  "asafoetida": {
+    "flavorTags": [
+      "硫香",
+      "葱蒜样香"
+    ],
+    "flavorSummary": "南亚菜中的强气味香料，经短时油炒后香气柔和，常见于豆类菜。",
+    "cookingTiming": "使用标注食用的复配粉，在温油中极少量短炒后加豆类。",
+    "precautions": [
+      "未加热气味强烈；部分复配粉含小麦，不能默认无麸质。"
+    ],
+    "forms": [
+      {
+        "form": "ground",
+        "label": "食用复配阿魏粉",
+        "description": "少量炝油"
+      },
+      {
+        "form": "other",
+        "label": "食用树脂制品",
+        "description": "按标签使用"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "印度达尔豆汤"
+      },
+      {
+        "name": "土豆咖喱"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "豆类",
+          "土豆"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "孜然",
+        "spiceId": "cumin"
+      },
+      {
+        "name": "姜黄",
+        "spiceId": "turmeric"
+      }
+    ],
+    "storage": {
+      "method": "密封并与其他香料隔开。"
+    }
+  },
+  "liquorice": {
+    "flavorTags": [
+      "甘甜",
+      "根茎香"
+    ],
+    "flavorSummary": "用于部分传统卤水或糖果文化，甜味明显，香气持久。",
+    "cookingTiming": "仅在确认适宜食品用途的情况下少量调味；不作为日常糖替代。",
+    "precautions": [
+      "含甘草酸，长期大量摄入可能影响血压和钾水平；不推荐浓缩物或大量食用。"
+    ],
+    "forms": [
+      {
+        "form": "dried",
+        "label": "食用甘草片",
+        "description": "按合法配方炖煮"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "传统卤水"
+      },
+      {
+        "name": "甘草糖（文化）"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "肉类"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "八角",
+        "spiceId": "star-anise"
+      },
+      {
+        "name": "桂皮",
+        "spiceId": "cassia"
+      }
+    ],
+    "storage": {
+      "method": "密封干燥，防潮。"
+    }
+  },
+  "tarragon": {
+    "flavorTags": [
+      "甘草香",
+      "草本",
+      "微辛"
+    ],
+    "flavorSummary": "法式香草，适合鸡肉、鱼和带酸味的乳化酱。",
+    "cookingTiming": "鲜叶切碎加入蛋黄酱或奶油汁；干叶在炖煮后段加入。",
+    "precautions": [
+      "不同龙蒿品种香气差异明显；干叶不能等量替鲜。"
+    ],
+    "forms": [
+      {
+        "form": "fresh",
+        "label": "鲜龙蒿叶",
+        "description": "冷酱及末段"
+      },
+      {
+        "form": "dried",
+        "label": "干龙蒿",
+        "description": "炖煮"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "贝亚恩酱"
+      },
+      {
+        "name": "龙蒿鸡肉"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "鸡肉",
+          "鱼",
+          "鸡蛋"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "欧芹",
+        "spiceId": "parsley"
+      },
+      {
+        "name": "细香葱",
+        "spiceId": "chives"
+      },
+      {
+        "name": "芥末"
+      }
+    ],
+    "storage": {
+      "method": "鲜叶冷藏，干叶密封。"
+    }
+  },
+  "chervil": {
+    "flavorTags": [
+      "清新",
+      "微甜",
+      "茴香样香"
+    ],
+    "flavorSummary": "法式细香草之一，风味柔和，适合蛋料理和浅味汤汁。",
+    "cookingTiming": "出锅前加入或拌入沙拉，不宜久煮。",
+    "precautions": [
+      "用欧芹可替部分清香，但没有相同甘甜香气。"
+    ],
+    "forms": [
+      {
+        "form": "fresh",
+        "label": "鲜细叶芹",
+        "description": "切碎撒入"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "法式煎蛋"
+      },
+      {
+        "name": "清汤"
+      },
+      {
+        "name": "香草酱"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "鸡蛋",
+          "鱼",
+          "土豆"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "欧芹",
+        "spiceId": "parsley"
+      },
+      {
+        "name": "细香葱",
+        "spiceId": "chives"
+      },
+      {
+        "name": "龙蒿",
+        "spiceId": "tarragon"
+      }
+    ],
+    "storage": {
+      "method": "冷藏并尽快使用。"
+    }
+  },
+  "marjoram": {
+    "flavorTags": [
+      "甜草本",
+      "柔和",
+      "微辛"
+    ],
+    "flavorSummary": "与牛至近缘，香味较柔甜，适合欧洲肉类及汤菜。",
+    "cookingTiming": "干叶随肉馅或汤汁加入；鲜叶在后段加入。",
+    "precautions": [
+      "牛至更强烈，替换时少放。"
+    ],
+    "forms": [
+      {
+        "form": "dried",
+        "label": "干墨角兰",
+        "description": "拌肉馅"
+      },
+      {
+        "form": "fresh",
+        "label": "鲜叶",
+        "description": "出锅调味"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "香肠"
+      },
+      {
+        "name": "土豆汤"
+      },
+      {
+        "name": "烤鸡"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "猪肉",
+          "土豆",
+          "蘑菇"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "百里香",
+        "spiceId": "thyme"
+      },
+      {
+        "name": "欧芹",
+        "spiceId": "parsley"
+      }
+    ],
+    "storage": {
+      "method": "干叶密封避光，鲜叶冷藏。"
+    },
+    "substitutes": [
+      {
+        "name": "牛至",
+        "spiceId": "oregano",
+        "note": "香气较强，少量开始。"
+      }
+    ]
+  },
+  "lovage": {
+    "flavorTags": [
+      "芹菜香",
+      "浓草本"
+    ],
+    "flavorSummary": "欧洲食用香草，叶片香气较浓，常用于汤和炖菜。",
+    "cookingTiming": "汤汁后段少量加入；可用芹菜叶近似替代。",
+    "precautions": [
+      "与中药独活不同，须确认食用种类。"
+    ],
+    "forms": [
+      {
+        "form": "fresh",
+        "label": "鲜独活草叶",
+        "description": "少量切碎"
+      },
+      {
+        "form": "dried",
+        "label": "干叶",
+        "description": "煮汤"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "蔬菜汤"
+      },
+      {
+        "name": "炖肉"
+      },
+      {
+        "name": "土豆汤"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "土豆",
+          "胡萝卜",
+          "牛肉"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "欧芹",
+        "spiceId": "parsley"
+      },
+      {
+        "name": "黑胡椒",
+        "spiceId": "black-pepper"
+      }
+    ],
+    "storage": {
+      "method": "鲜叶冷藏，干叶密封。"
+    },
+    "substitutes": [
+      {
+        "name": "芹菜叶",
+        "note": "可近似替代芹菜样香气。"
+      }
+    ]
+  },
+  "savory": {
+    "flavorTags": [
+      "辛香",
+      "草本",
+      "微苦"
+    ],
+    "flavorSummary": "常用于欧洲豆类菜及肉馅，带胡椒样草本气息。",
+    "cookingTiming": "干叶煮豆时加入，鲜嫩叶可后放。",
+    "precautions": [
+      "不是薄荷属植物；夏、冬类型香气不同。"
+    ],
+    "forms": [
+      {
+        "form": "dried",
+        "label": "干香薄荷",
+        "description": "煮豆或调馅"
+      },
+      {
+        "form": "fresh",
+        "label": "鲜香薄荷",
+        "description": "出锅增香"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "豆汤"
+      },
+      {
+        "name": "炖菜"
+      },
+      {
+        "name": "香肠"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "豆类",
+          "猪肉",
+          "蘑菇"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "百里香",
+        "spiceId": "thyme"
+      },
+      {
+        "name": "墨角兰",
+        "spiceId": "marjoram"
+      }
+    ],
+    "storage": {
+      "method": "干叶密封避光，鲜叶冷藏。"
+    }
+  },
+  "lemon-balm": {
+    "flavorTags": [
+      "柠檬香",
+      "柔和草本"
+    ],
+    "flavorSummary": "鲜叶带柔和柠檬气息，适合茶饮及清淡冷菜。",
+    "cookingTiming": "冷饮中轻拍叶片；热饮短时浸泡。",
+    "precautions": [
+      "不使用香蜂草精油作为普通厨房调味料；久煮香气减弱。"
+    ],
+    "forms": [
+      {
+        "form": "fresh",
+        "label": "鲜香蜂草叶",
+        "description": "短泡或冷调"
+      },
+      {
+        "form": "dried",
+        "label": "干叶",
+        "description": "泡茶"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "香草茶"
+      },
+      {
+        "name": "水果沙拉"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "水果",
+          "黄瓜",
+          "酸奶"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "薄荷",
+        "spiceId": "mint"
+      },
+      {
+        "name": "柠檬"
+      }
+    ],
+    "storage": {
+      "method": "鲜叶冷藏，干叶密封。"
+    }
+  },
+  "habanero": {
+    "flavorTags": [
+      "强烈辣味",
+      "果香"
+    ],
+    "flavorSummary": "小型高辣度辣椒，常用于加勒比辣酱，带水果般香气。",
+    "cookingTiming": "做酱时少量加入并试味，操作时戴手套。",
+    "precautions": [
+      "辣度很强；避免接触眼睛或皮肤敏感部位，不用普通青椒等量替换。"
+    ],
+    "forms": [
+      {
+        "form": "fresh",
+        "label": "鲜哈瓦那椒",
+        "description": "少量切碎"
+      },
+      {
+        "form": "paste",
+        "label": "辣酱",
+        "description": "按口味调入"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "加勒比辣酱"
+      },
+      {
+        "name": "尤卡坦莎莎酱"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "芒果",
+          "鸡肉",
+          "番茄"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "柑橘"
+      },
+      {
+        "name": "蒜"
+      },
+      {
+        "name": "多香果",
+        "spiceId": "allspice"
+      }
+    ],
+    "storage": {
+      "method": "鲜椒冷藏或冷冻。"
+    },
+    "recommendedDosage": "辣度差异很大，不给统一颗数；极少量分次试味。"
+  },
+  "poblano": {
+    "flavorTags": [
+      "温和椒香",
+      "烘烤香"
+    ],
+    "flavorSummary": "鲜椒体型较大，常烤后去皮做填馅菜；成熟干制后称 ancho。",
+    "cookingTiming": "鲜椒烤软去皮；干椒去蒂后温水泡软再打酱。",
+    "precautions": [
+      "鲜椒与干椒不应直接等量互换。"
+    ],
+    "forms": [
+      {
+        "form": "fresh",
+        "label": "鲜波布拉诺椒",
+        "description": "烤制或填馅"
+      },
+      {
+        "form": "dried",
+        "label": "安乔干辣椒",
+        "description": "浸泡后制酱"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "墨西哥填馅辣椒"
+      },
+      {
+        "name": "莫莱酱"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "奶酪",
+          "鸡肉",
+          "玉米"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "孜然",
+        "spiceId": "cumin"
+      },
+      {
+        "name": "蒜"
+      },
+      {
+        "name": "牛至",
+        "spiceId": "oregano"
+      }
+    ],
+    "storage": {
+      "method": "鲜椒冷藏，干椒密封。"
+    }
+  },
+  "aleppo-pepper": {
+    "flavorTags": [
+      "果香",
+      "温和至中辣",
+      "微酸"
+    ],
+    "flavorSummary": "中东辣椒碎，适合出锅撒料或调油，香味相对柔和。",
+    "cookingTiming": "烤肉或鸡蛋出锅时撒；与油拌匀淋在鹰嘴豆泥上。",
+    "precautions": [
+      "不同商品可能加盐或油；普通辣椒碎替代时注意辣度。"
+    ],
+    "forms": [
+      {
+        "form": "flake",
+        "label": "阿勒颇辣椒碎",
+        "description": "撒料、拌油"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "中东烤肉"
+      },
+      {
+        "name": "鹰嘴豆泥"
+      },
+      {
+        "name": "煎蛋"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "鸡肉",
+          "酸奶",
+          "豆类"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "孜然",
+        "spiceId": "cumin"
+      },
+      {
+        "name": "苏玛克"
+      },
+      {
+        "name": "芝麻",
+        "spiceId": "sesame"
+      }
+    ],
+    "storage": {
+      "method": "密封避光干燥。"
+    }
+  },
+  "ras-el-hanout": {
+    "flavorTags": [
+      "暖香",
+      "甜辛",
+      "复合香"
+    ],
+    "flavorSummary": "北非复合香料，不同商家的配方差异很大，适合炖肉和谷物。",
+    "cookingTiming": "与油拌匀涂抹肉类；炖菜底料阶段短炒后加汤。",
+    "precautions": [
+      "购买时核对食品级配料及辣度；不必另加大量同类暖香料。"
+    ],
+    "forms": [
+      {
+        "form": "blend",
+        "label": "摩洛哥香料粉",
+        "description": "腌制或炖煮"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "塔吉锅"
+      },
+      {
+        "name": "库斯库斯"
+      },
+      {
+        "name": "烤羊肉"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "羊肉",
+          "鸡肉",
+          "胡萝卜"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "孜然",
+        "spiceId": "cumin"
+      },
+      {
+        "name": "桂皮",
+        "spiceId": "cassia"
+      },
+      {
+        "name": "姜",
+        "spiceId": "ginger"
+      }
+    ],
+    "storage": {
+      "method": "密封避光。"
+    }
+  },
+  "baharat": {
+    "flavorTags": [
+      "暖香",
+      "胡椒辛香",
+      "甜香"
+    ],
+    "flavorSummary": "中东地区多种复合香料的称呼，适合肉馅、米饭及炖菜。",
+    "cookingTiming": "与肉馅和盐混合；炖肉时和洋葱底料一同短炒。",
+    "precautions": [
+      "配方因地区不同；不能把所有 Baharat 当作同一种固定配方。"
+    ],
+    "forms": [
+      {
+        "form": "blend",
+        "label": "巴哈拉特粉",
+        "description": "拌肉馅或炖菜"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "中东烤肉串"
+      },
+      {
+        "name": "香料饭"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "羊肉",
+          "牛肉",
+          "米饭"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "孜然",
+        "spiceId": "cumin"
+      },
+      {
+        "name": "黑胡椒",
+        "spiceId": "black-pepper"
+      },
+      {
+        "name": "桂皮",
+        "spiceId": "cassia"
+      }
+    ],
+    "storage": {
+      "method": "密封干燥避光。"
+    }
+  },
+  "zaatar": {
+    "flavorTags": [
+      "草本",
+      "坚果香",
+      "酸香"
+    ],
+    "flavorSummary": "常见混合料含香草、苏玛克和芝麻，也有地区差异。",
+    "cookingTiming": "与橄榄油混合涂饼；沙拉或烤蔬菜出锅后撒入。",
+    "precautions": [
+      "含芝麻的产品不适合芝麻过敏者；混合料可能已经加盐。"
+    ],
+    "forms": [
+      {
+        "form": "blend",
+        "label": "扎塔尔混合料",
+        "description": "拌橄榄油或撒料"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "中东香料饼"
+      },
+      {
+        "name": "烤蔬菜"
+      },
+      {
+        "name": "酸奶酱"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "面包",
+          "鸡肉",
+          "酸奶"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "橄榄油",
+        "spiceId": "olive-oil"
+      },
+      {
+        "name": "芝麻",
+        "spiceId": "sesame"
+      },
+      {
+        "name": "苏玛克"
+      }
+    ],
+    "storage": {
+      "method": "密封避光，避免油脂氧化。"
+    }
+  },
+  "dukkah": {
+    "flavorTags": [
+      "坚果香",
+      "烘烤香",
+      "辛香"
+    ],
+    "flavorSummary": "粗碎坚果与种子香料的混合调味，特色在颗粒口感。",
+    "cookingTiming": "面包蘸油后蘸料；烤蔬菜或鱼出锅后撒。",
+    "precautions": [
+      "常含坚果和芝麻，过敏需检查；久煮会失去脆感。"
+    ],
+    "forms": [
+      {
+        "form": "blend",
+        "label": "杜卡粗粒混合料",
+        "description": "蘸食或撒料"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "埃及蘸面包"
+      },
+      {
+        "name": "烤蔬菜"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "面包",
+          "鱼",
+          "鸡蛋"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "孜然",
+        "spiceId": "cumin"
+      },
+      {
+        "name": "芫荽籽",
+        "spiceId": "coriander"
+      },
+      {
+        "name": "芝麻",
+        "spiceId": "sesame"
+      }
+    ],
+    "storage": {
+      "method": "密闭避光，按含油坚果产品要求保存。"
+    }
+  },
+  "berbere": {
+    "flavorTags": [
+      "辣味",
+      "暖香",
+      "复合香"
+    ],
+    "flavorSummary": "埃塞俄比亚和厄立特里亚常见复合香料，辣椒与多种暖香料共同调味。",
+    "cookingTiming": "洋葱炒软后加入粉末短时混合，再添汤汁。",
+    "precautions": [
+      "辣度及配方差异大；先少量加入，避免粉末焦糊。"
+    ],
+    "forms": [
+      {
+        "form": "blend",
+        "label": "Berbere 香料粉",
+        "description": "炖煮底料"
+      }
+    ],
+    "suitableDishes": [
+      {
+        "name": "埃塞俄比亚辣鸡炖菜"
+      },
+      {
+        "name": "扁豆炖菜"
+      }
+    ],
+    "ingredientPairings": [
+      {
+        "group": "常见搭配食材",
+        "items": [
+          "鸡肉",
+          "扁豆",
+          "牛肉"
+        ]
+      }
+    ],
+    "spicePairings": [
+      {
+        "name": "姜",
+        "spiceId": "ginger"
+      },
+      {
+        "name": "蒜"
+      },
+      {
+        "name": "孜然",
+        "spiceId": "cumin"
+      }
+    ],
+    "storage": {
+      "method": "密封干燥避光。"
+    }
+  },
+  "poppy-seed": {
+    "flavorTags": [
+      "坚果样香"
+    ],
+    "flavorSummary": "部分国家的烘焙食品会使用依法处理的罂粟籽。本条仅作饮食文化识别。",
+    "cookingTiming": "中国家庭不推荐购入或用于烹饪。",
+    "precautions": [
+      "各地食品法规不同；我国对罂粟籽及相关制品的食品用途有严格限制。普通撒料可改用食用芝麻。"
+    ]
+  },
+  "tonka": {
+    "flavorTags": [
+      "香草样香",
+      "暖甜香"
+    ],
+    "flavorSummary": "含香豆素的香豆，曾见于部分地区的甜品文化；不作为本手册的家庭烹饪推荐。",
+    "cookingTiming": "不提供食用配方，甜点可选合法食用香草。",
+    "precautions": [
+      "香豆素存在安全及食品法规限制，美国禁止将其作为食品添加用途；不要自行用零陵香豆调味。"
+    ]
+  }
+}

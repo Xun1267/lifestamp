@@ -2701,14 +2701,16 @@ dialog.al-overlay::backdrop {
   vector-effect: non-scaling-stroke;
 }
 
-.larder-root .al-wiki-section { margin-top: 38px; max-width: 850px; margin-inline: auto; }
+.larder-root .al-wiki-section { margin-top: 28px; }
 .larder-root .al-wiki-credit { margin-top: 20px; font-size: 13px; color: var(--al-ink-muted); overflow-wrap: anywhere; }
-.larder-root .al-wiki-toggle { margin-top: 16px; scroll-margin-top: 20px; }
+.larder-root .al-wiki-toggle { scroll-margin-top: 20px; }
 .larder-root .al-wiki-expanded { display: grid; grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows 250ms ease, opacity 220ms ease; }
 .larder-root .al-wiki-expanded[data-expanded="true"] { grid-template-rows: 1fr; opacity: 1; }
 .larder-root .al-wiki-expanded > div { min-height: 0; overflow: hidden; }
 .larder-root .al-spice-excerpt { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; font-size: 14px; color: var(--al-ink-muted); }
-.larder-root .al-spice-photo img { object-fit: contain; }
+.larder-root .al-spice-photo img { object-fit: cover; }
+.larder-root .al-spice-photo--contain { background: var(--al-bg-elev); }
+.larder-root .al-spice-photo--contain img { object-fit: contain; padding: 8px; }
 @media (prefers-reduced-motion: reduce) { .larder-root .al-wiki-expanded { transition: none; } }
 
 /* World Dish Detail Grid, Original Text Toggle & Attributions Page */
@@ -3780,5 +3782,289 @@ dialog.al-overlay::backdrop {
     padding: 10px 16px;
     font-size: 13.5px;
     text-align: center;
+  }
+}
+
+/* Kitchen Spice Handbook Extensions (uniform thin borders, no single-side accent bars) */
+.larder-root .al-spice-card-tags,
+.larder-root .al-flavor-tag-row,
+.larder-root .al-spice-chip-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.larder-root .al-flavor-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--al-sand-deep);
+  background: var(--al-sand);
+  color: var(--al-ink);
+  font-size: 13.5px;
+  font-weight: 500;
+}
+
+.larder-root .al-spice-hero-media {
+  display: flex;
+  flex-direction: column;
+  background: var(--al-bg-elev);
+  min-width: 0;
+}
+
+.larder-root .al-spice-form-switcher {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 12px 16px;
+  background: var(--al-sand);
+  border-top: 1px solid var(--al-line);
+}
+
+.larder-root .al-spice-forms-grid,
+.larder-root .al-spice-pairing-grid,
+.larder-root .al-spice-link-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.larder-root .al-spice-form-card,
+.larder-root .al-spice-ref-card {
+  background: var(--al-bg-elev);
+  border: 1px solid var(--al-line);
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.larder-root .al-spice-form-thumb {
+  aspect-ratio: 4 / 3;
+  background: var(--al-sand);
+  overflow: hidden;
+}
+
+.larder-root .al-spice-form-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.larder-root .al-spice-form-body,
+.larder-root .al-spice-ref-card {
+  padding: 20px 22px;
+  gap: 8px;
+  display: flex;
+  flex-direction: column;
+}
+
+.larder-root .al-spice-form-body h3,
+.larder-root .al-spice-ref-head h3 {
+  font-size: 20px;
+}
+
+.larder-root .al-spice-form-body p,
+.larder-root .al-spice-ref-card p {
+  font-size: 15.5px;
+  color: var(--al-ink-soft);
+  line-height: 1.65;
+}
+
+.larder-root .al-spice-form-note,
+.larder-root .al-spice-pairing-note {
+  margin-top: 6px;
+  font-size: 14.5px;
+  color: var(--al-ink-muted);
+}
+
+.larder-root .al-spice-ref-head,
+.larder-root .al-spice-dish-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.larder-root .al-spice-list {
+  margin: 0;
+  padding-left: 20px;
+  display: grid;
+  gap: 8px;
+  color: var(--al-ink-soft);
+  font-size: 16px;
+}
+
+.larder-root .al-spice-table-wrap {
+  background: var(--al-bg-elev);
+  border: 1px solid var(--al-line);
+  border-radius: 10px;
+  padding: 6px 14px;
+}
+
+.larder-root .al-spice-supp-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 18px;
+}
+
+.larder-root .al-spice-supp-card {
+  margin: 0;
+  background: var(--al-bg-elev);
+  border: 1px solid var(--al-line);
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.larder-root .al-spice-supp-photo {
+  aspect-ratio: 4 / 3;
+  background: var(--al-sand);
+  overflow: hidden;
+}
+
+.larder-root .al-spice-supp-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.larder-root .al-spice-supp-photo.al-spice-photo--contain img {
+  object-fit: contain;
+  padding: 8px;
+}
+
+.larder-root .al-spice-supp-card figcaption {
+  padding: 10px 14px;
+  font-size: 14px;
+  color: var(--al-ink-soft);
+  border-top: 1px solid var(--al-line);
+}
+
+.larder-root .al-spice-pending-note,
+.larder-root .al-spice-reference-notice {
+  margin-top: 28px;
+  padding: 18px 22px;
+  background: var(--al-bg-elev);
+  border: 1px solid var(--al-line);
+  border-radius: 10px;
+}
+
+.larder-root .al-spice-reference-notice {
+  margin-top: 0;
+  background: var(--al-sand);
+}
+
+.larder-root .al-spice-reference-notice h2 {
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+.larder-root .al-spice-reference-notice p {
+  font-size: 15.5px;
+  color: var(--al-ink-soft);
+}
+
+.larder-root .al-spice-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.larder-root .al-spice-toolbar .al-inline-search {
+  flex: 1 1 300px;
+  margin-bottom: 0;
+}
+
+.larder-root .al-spice-sort {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.larder-root .al-spice-sort-label {
+  font-size: 14.5px;
+  color: var(--al-ink-muted);
+}
+
+.larder-root .al-spice-card-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.larder-root .al-spice-aliases {
+  font-size: 14px;
+  color: var(--al-ink-muted);
+  margin-top: 4px;
+}
+
+.larder-root .al-collapsible-panel {
+  background: var(--al-bg-elev);
+  border: 1px solid var(--al-line);
+  border-radius: 12px;
+  padding: 20px 24px;
+}
+
+.larder-root .al-collapsible-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.larder-root .al-collapsible-head h2 {
+  font-size: 22px;
+  margin-bottom: 4px;
+}
+
+.larder-root .al-collapsible-body {
+  padding-top: 20px;
+  margin-top: 18px;
+  border-top: 1px solid var(--al-line);
+  display: grid;
+  gap: 16px;
+}
+
+.larder-root .al-spice-auth-block h3 {
+  font-size: 17px;
+  margin-bottom: 8px;
+  color: var(--al-terra-dark);
+}
+
+.larder-root .al-spice-auth-block p {
+  font-size: 15px;
+  color: var(--al-ink-soft);
+}
+
+.larder-root .al-spice-auth-list {
+  margin: 0;
+  padding-left: 20px;
+  display: grid;
+  gap: 6px;
+  font-size: 14.5px;
+  color: var(--al-ink-soft);
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 720px) {
+  .larder-root .al-collapsible-panel {
+    padding: 16px;
+  }
+
+  .larder-root .al-collapsible-head {
+    flex-direction: column;
+    align-items: flex-start;
   }
 }

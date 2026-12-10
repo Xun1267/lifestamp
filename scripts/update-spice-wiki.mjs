@@ -35,10 +35,14 @@ for (const seed of seeds) {
     if (!qid || page.pageprops.disambiguation !== undefined) throw new Error("Ambiguous or missing English article");
     const entity = entities[qid];
     if (entity.sitelinks?.enwiki?.title !== page.title) throw new Error("Sitelink mismatch");
+    const zhSitelink = entity.sitelinks?.zhwiki;
+    const zhIsRedirect = zhSitelink?.badges?.includes("Q70893996");
     const entry = {
       ...seed, nameEn: seed.nameEn, enTitle: page.title,
-      scopeNote: seed.nameEn !== page.title ? `本条目的资料来自《${page.title}》，其中涵盖 ${seed.nameEn}。` : undefined,
-      zhTitle: entity.sitelinks?.zhwiki?.title || null,
+      scopeNote: zhIsRedirect
+        ? `中文维基条目《${zhSitelink.title}》目前重定向至不同 Wikidata 实体的植物条目，本页百科资料取自英文维基《${page.title}》（${qid}）。`
+        : (seed.nameEn !== page.title ? `本条目的资料来自《${page.title}》，其中涵盖 ${seed.nameEn}。` : undefined),
+      zhTitle: zhIsRedirect ? null : (zhSitelink?.title || null),
       wikidataId: qid,
       entityDescription: entity.descriptions?.zh?.value || entity.descriptions?.en?.value || "",
       scientificName: seed.botanical ? entity.claims?.P225?.[0]?.mainsnak?.datavalue?.value : undefined,

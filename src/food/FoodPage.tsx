@@ -13,6 +13,7 @@ import { loadWorldCorpus, loadWorldMapPolygons, type WorldCorpus } from "./foodC
 import { FoodFavourites } from "./FoodFavourites";
 import { FoodHome } from "./FoodHome";
 import { loadFoodFavourites, makeFavouriteKey, saveFoodFavourites } from "./foodStorage";
+import { getSpiceDisplayName } from "./utils/spiceSearch";
 import type {
   FoodFavouriteEntry,
   FoodFavouriteKind,
@@ -191,7 +192,7 @@ export default function FoodPage({
         kind: "spice",
         source: "owner",
         id: spice.id,
-        title: spice.name,
+        title: getSpiceDisplayName(spice),
         subtitle: [spice.category, spice.nameEn].filter(Boolean).join(" · "),
         image: spice.image,
       });
@@ -244,7 +245,7 @@ export default function FoodPage({
     detailTitle = activeWorldDish ? (activeWorldDish.nameZh || activeWorldDish.name) : undefined;
   } else if (sub.view === "spice") {
     detailPath = `food/spices/${encodeURIComponent(sub.id)}`;
-    detailTitle = activeSpice?.name;
+    detailTitle = activeSpice ? getSpiceDisplayName(activeSpice) : undefined;
   } else if (sub.view === "article") {
     detailPath = `food/science/${encodeURIComponent(sub.id)}`;
     detailTitle = activeArticle?.title;
@@ -372,6 +373,7 @@ export default function FoodPage({
             key={sub.id}
             active={active}
             spice={activeSpice}
+            spices={spices}
             recipes={recipes}
             saved={activeSpice ? isSaved("spice", "owner", activeSpice.id) : false}
             isRecipeSaved={r => isSaved("recipe", "owner", r.id)}
@@ -416,6 +418,7 @@ export default function FoodPage({
             focusedDishId={sub.dishId}
             dishes={corpus?.dishes ?? []}
             byId={corpus?.byId ?? emptyById}
+            spices={spices}
             loadingCorpus={!corpus && !worldError}
             corpusError={worldError}
             onRetryCorpus={retryCorpus}

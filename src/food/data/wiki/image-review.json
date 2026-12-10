@@ -1,0 +1,1372 @@
+[
+  {
+    "id": "salt",
+    "displayName": "食盐",
+    "currentPrimary": "/food/images/wiki/salt-other.jpg",
+    "desiredPrimary": "家庭食盐颗粒或盐罐",
+    "commonsSearch": "table salt white crystals",
+    "note": "确认图片在16:9或4:3裁切下仍清晰。",
+    "action": "review_or_supplement",
+    "culinaryCandidates": [
+      "/food/images/wiki/salt-other.jpg",
+      "/food/images/wiki/salt-whole.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "sugar",
+    "displayName": "白糖",
+    "currentPrimary": "/food/images/wiki/sugar-other.jpg",
+    "desiredPrimary": "白砂糖",
+    "commonsSearch": "Sugar culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/sugar-other.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "soy-sauce",
+    "displayName": "酱油",
+    "currentPrimary": "/food/images/wiki/soy-sauce-liquid.jpg",
+    "desiredPrimary": "生抽、老抽各自的小碟对比",
+    "commonsSearch": "light dark Chinese soy sauce",
+    "note": "现有通用酱油图可保留，补充常用商品形态。",
+    "action": "review_or_supplement",
+    "culinaryCandidates": [
+      "/food/images/wiki/soy-sauce-liquid.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "vinegar",
+    "displayName": "醋",
+    "currentPrimary": "/food/images/wiki/vinegar-liquid.jpg",
+    "desiredPrimary": "小碟中的中式香醋或米醋",
+    "commonsSearch": "Chinese black vinegar rice vinegar bowl",
+    "note": "现有雪莉酒醋仅代表一种醋；建议补中式常用形态。",
+    "action": "review_or_supplement",
+    "culinaryCandidates": [
+      "/food/images/wiki/vinegar-liquid.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "ginger",
+    "displayName": "生姜",
+    "currentPrimary": "/food/images/wiki/ginger-fresh.jpg",
+    "desiredPrimary": "切开或整块新鲜姜",
+    "commonsSearch": "ginger rhizome fresh sliced",
+    "note": "鲜姜与干姜对比图标题需实际核对。",
+    "action": "review_or_supplement",
+    "culinaryCandidates": [
+      "/food/images/wiki/ginger-fresh.jpg",
+      "/food/images/wiki/ginger-dried.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "black-pepper",
+    "displayName": "黑胡椒",
+    "currentPrimary": "/food/images/wiki/black-pepper-whole.jpg",
+    "desiredPrimary": "黑胡椒粒",
+    "commonsSearch": "Black pepper culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/black-pepper-whole.jpg",
+      "/food/images/wiki/black-pepper-ground.jpg"
+    ],
+    "duplicateSourcePaths": [
+      "/food/images/wiki/black-pepper.jpg"
+    ]
+  },
+  {
+    "id": "white-pepper",
+    "displayName": "白胡椒",
+    "currentPrimary": "/food/images/wiki/white-pepper-whole.jpg",
+    "desiredPrimary": "白胡椒粒及白胡椒粉",
+    "commonsSearch": "white peppercorns ground white pepper",
+    "note": "整粒图文件名泛称胡椒，粉末图为历史商品包装，需确认。",
+    "action": "review_or_supplement",
+    "culinaryCandidates": [
+      "/food/images/wiki/white-pepper-whole.jpg",
+      "/food/images/wiki/white-pepper-ground.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "sichuan-pepper",
+    "displayName": "花椒",
+    "currentPrimary": "/food/images/wiki/sichuan-pepper.jpg",
+    "desiredPrimary": "红花椒粒、青花椒粒与中国花椒粉",
+    "commonsSearch": "Sichuan peppercorns red green ground",
+    "note": "山椒粉不能标成普通中国花椒粉。",
+    "action": "review_or_supplement",
+    "culinaryCandidates": [
+      "/food/images/wiki/sichuan-pepper.jpg",
+      "/food/images/wiki/sichuan-pepper-ground.jpg"
+    ],
+    "duplicateSourcePaths": [],
+    "excludeFromCulinaryForms": [
+      "/food/images/wiki/sichuan-pepper-ground.jpg"
+    ]
+  },
+  {
+    "id": "chili-powder",
+    "displayName": "辣椒粉",
+    "currentPrimary": "/food/images/wiki/chili-powder.jpg",
+    "desiredPrimary": "细辣椒粉",
+    "commonsSearch": "Chili powder culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/chili-powder.jpg",
+      "/food/images/wiki/chili-powder-flake.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "sesame-oil",
+    "displayName": "香油",
+    "currentPrimary": "/food/images/wiki/sesame-oil.png",
+    "desiredPrimary": "烘焙芝麻油",
+    "commonsSearch": "Sesame oil culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/sesame-oil.png"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "cumin",
+    "displayName": "孜然",
+    "currentPrimary": "/food/images/wiki/cumin-whole.jpg",
+    "desiredPrimary": "孜然粒",
+    "commonsSearch": "Cumin culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/cumin-whole.jpg",
+      "/food/images/wiki/cumin-ground.jpg"
+    ],
+    "duplicateSourcePaths": [
+      "/food/images/wiki/cumin.jpg"
+    ]
+  },
+  {
+    "id": "star-anise",
+    "displayName": "八角",
+    "currentPrimary": "/food/images/wiki/star-anise-whole.jpg",
+    "desiredPrimary": "干八角",
+    "commonsSearch": "Star anise culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/star-anise-whole.jpg",
+      "/food/images/wiki/star-anise-dried.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "cassia",
+    "displayName": "桂皮",
+    "currentPrimary": "/food/images/wiki/cassia-whole.jpg",
+    "desiredPrimary": "桂皮：干燥卷皮或中式卤料桂皮成品",
+    "commonsSearch": "Cassia dried bark spice sticks",
+    "note": "疑似剥取树皮过程照片，不宜作为商品形态主图。",
+    "action": "review_or_supplement",
+    "culinaryCandidates": [
+      "/food/images/wiki/cassia-whole.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "bay-leaf",
+    "displayName": "香叶",
+    "currentPrimary": "/food/images/wiki/bay-leaf-dried.jpg",
+    "desiredPrimary": "干香叶",
+    "commonsSearch": "Bay leaf culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/bay-leaf-dried.jpg",
+      "/food/images/wiki/bay-leaf-fresh.png"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "coriander",
+    "displayName": "香菜与芫荽籽",
+    "currentPrimary": "/food/images/wiki/coriander-fresh.jpg",
+    "desiredPrimary": "香菜叶与芫荽籽并列",
+    "commonsSearch": "fresh coriander leaves coriander seeds",
+    "note": "两个商品形态区别明显，主图可采用已有鲜叶及干籽并列展示。",
+    "action": "review_or_supplement",
+    "culinaryCandidates": [
+      "/food/images/wiki/coriander-fresh.jpg",
+      "/food/images/wiki/coriander-whole.jpg",
+      "/food/images/wiki/coriander-ground.jpg"
+    ],
+    "duplicateSourcePaths": [
+      "/food/images/wiki/coriander.jpg"
+    ]
+  },
+  {
+    "id": "doubanjiang",
+    "displayName": "豆瓣酱",
+    "currentPrimary": "/food/images/wiki/doubanjiang-paste.jpg",
+    "desiredPrimary": "辣豆瓣酱",
+    "commonsSearch": "Doubanjiang culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/doubanjiang-paste.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "sesame",
+    "displayName": "芝麻",
+    "currentPrimary": "/food/images/wiki/sesame-whole.jpg",
+    "desiredPrimary": "白芝麻",
+    "commonsSearch": "Sesame culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/sesame-whole.jpg",
+      "/food/images/wiki/sesame-other.jpg"
+    ],
+    "duplicateSourcePaths": [
+      "/food/images/wiki/sesame.jpg"
+    ]
+  },
+  {
+    "id": "five-spice",
+    "displayName": "五香粉",
+    "currentPrimary": "/food/images/wiki/five-spice.jpg",
+    "desiredPrimary": "五香粉",
+    "commonsSearch": "Five-spice powder culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/five-spice.jpg",
+      "/food/images/wiki/five-spice-whole.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "douchi",
+    "displayName": "豆豉",
+    "currentPrimary": "/food/images/wiki/douchi-whole.jpg",
+    "desiredPrimary": "整粒豆豉",
+    "commonsSearch": "Douchi culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/douchi-whole.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "honey",
+    "displayName": "蜂蜜",
+    "currentPrimary": "/food/images/wiki/honey-liquid.jpg",
+    "desiredPrimary": "液态蜂蜜",
+    "commonsSearch": "Honey culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/honey-liquid.jpg",
+      "/food/images/wiki/honey-other.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "olive-oil",
+    "displayName": "橄榄油",
+    "currentPrimary": "/food/images/wiki/olive-oil-liquid.jpg",
+    "desiredPrimary": "玻璃碗或瓶中的橄榄油",
+    "commonsSearch": "olive oil in glass bowl",
+    "note": "现有文件名指橄榄，需确认是否为油。",
+    "action": "review_or_supplement",
+    "culinaryCandidates": [
+      "/food/images/wiki/olive-oil-liquid.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "ketchup",
+    "displayName": "番茄沙司",
+    "currentPrimary": "/food/images/wiki/ketchup-paste.jpg",
+    "desiredPrimary": "小碟番茄沙司",
+    "commonsSearch": "tomato ketchup in bowl",
+    "note": "不得用浓缩番茄膏图片替代。",
+    "action": "review_or_supplement",
+    "culinaryCandidates": [
+      "/food/images/wiki/ketchup-paste.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "mayonnaise",
+    "displayName": "蛋黄酱",
+    "currentPrimary": "/food/images/wiki/mayonnaise-paste.jpg",
+    "desiredPrimary": "蛋黄酱",
+    "commonsSearch": "Mayonnaise culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/mayonnaise-paste.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "yellow-mustard",
+    "displayName": "芥末酱",
+    "currentPrimary": "/food/images/wiki/yellow-mustard-paste.jpg",
+    "desiredPrimary": "美式黄芥末酱与第戎芥末酱",
+    "commonsSearch": "Dijon mustard in bowl yellow mustard",
+    "note": "目前仅一张芥末酱图，建议补第戎形态。",
+    "action": "review_or_supplement",
+    "culinaryCandidates": [
+      "/food/images/wiki/yellow-mustard-paste.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "clove",
+    "displayName": "丁香",
+    "currentPrimary": "/food/images/wiki/clove-whole.jpg",
+    "desiredPrimary": "干丁香",
+    "commonsSearch": "Clove culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/clove-whole.jpg"
+    ],
+    "duplicateSourcePaths": [
+      "/food/images/wiki/clove.jpg"
+    ]
+  },
+  {
+    "id": "fennel",
+    "displayName": "小茴香",
+    "currentPrimary": "/food/images/wiki/fennel-whole.jpg",
+    "desiredPrimary": "小茴香籽",
+    "commonsSearch": "Fennel culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/fennel-whole.jpg",
+      "/food/images/wiki/fennel-fresh.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "cinnamon",
+    "displayName": "锡兰肉桂",
+    "currentPrimary": "/food/images/wiki/cinnamon-whole.jpg",
+    "desiredPrimary": "锡兰肉桂薄卷与切面",
+    "commonsSearch": "Cinnamomum verum dried cinnamon sticks",
+    "note": "注意与中式桂皮区分，不用泛称桂皮的图替代。",
+    "action": "review_or_supplement",
+    "culinaryCandidates": [
+      "/food/images/wiki/cinnamon-whole.jpg",
+      "/food/images/wiki/cinnamon-ground.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "thyme",
+    "displayName": "百里香",
+    "currentPrimary": "/food/images/wiki/thyme.jpg",
+    "desiredPrimary": "鲜百里香",
+    "commonsSearch": "Thyme culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/thyme.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "rosemary",
+    "displayName": "迷迭香",
+    "currentPrimary": "/food/images/wiki/rosemary-fresh.jpg",
+    "desiredPrimary": "采摘的新鲜迷迭香枝",
+    "commonsSearch": "fresh rosemary sprigs culinary",
+    "note": "植株图与厨房图署名文件重复，需检查。",
+    "action": "review_or_supplement",
+    "culinaryCandidates": [
+      "/food/images/wiki/rosemary-fresh.jpg"
+    ],
+    "duplicateSourcePaths": [
+      "/food/images/wiki/rosemary.jpg"
+    ]
+  },
+  {
+    "id": "oregano",
+    "displayName": "牛至",
+    "currentPrimary": "/food/images/wiki/oregano-dried.jpg",
+    "desiredPrimary": "干牛至碎",
+    "commonsSearch": "Oregano culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/oregano-dried.jpg",
+      "/food/images/wiki/oregano-fresh.png"
+    ],
+    "duplicateSourcePaths": [
+      "/food/images/wiki/oregano.jpg"
+    ]
+  },
+  {
+    "id": "basil",
+    "displayName": "罗勒",
+    "currentPrimary": "/food/images/wiki/basil-fresh.jpg",
+    "desiredPrimary": "采摘的新鲜罗勒叶",
+    "commonsSearch": "fresh basil leaves culinary",
+    "note": "植株图与厨房图署名文件重复，需检查。",
+    "action": "review_or_supplement",
+    "culinaryCandidates": [
+      "/food/images/wiki/basil-fresh.jpg"
+    ],
+    "duplicateSourcePaths": [
+      "/food/images/wiki/basil.jpg"
+    ]
+  },
+  {
+    "id": "parsley",
+    "displayName": "欧芹",
+    "currentPrimary": "/food/images/wiki/parsley-fresh.jpg",
+    "desiredPrimary": "平叶欧芹",
+    "commonsSearch": "Parsley culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/parsley-fresh.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "mint",
+    "displayName": "薄荷",
+    "currentPrimary": "/food/images/wiki/mint-fresh.jpg",
+    "desiredPrimary": "鲜薄荷叶",
+    "commonsSearch": "Mentha culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/mint-fresh.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "paprika",
+    "displayName": "甜椒粉",
+    "currentPrimary": "/food/images/wiki/paprika.jpg",
+    "desiredPrimary": "散装红椒粉或木勺内粉末",
+    "commonsSearch": "paprika ground red pepper powder",
+    "note": "注意不将甜椒粉都当作无辣味产品。",
+    "action": "review_or_supplement",
+    "culinaryCandidates": [
+      "/food/images/wiki/paprika.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "curry-powder",
+    "displayName": "咖喱粉",
+    "currentPrimary": "/food/images/wiki/curry-powder-blend.jpg",
+    "desiredPrimary": "咖喱粉",
+    "commonsSearch": "Curry powder culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/curry-powder-blend.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "turmeric",
+    "displayName": "姜黄",
+    "currentPrimary": "/food/images/wiki/turmeric-fresh.jpg",
+    "desiredPrimary": "姜黄粉",
+    "commonsSearch": "Turmeric culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/turmeric-fresh.jpg",
+      "/food/images/wiki/turmeric-ground.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "fish-sauce",
+    "displayName": "鱼露",
+    "currentPrimary": "/food/images/wiki/fish-sauce-liquid.jpg",
+    "desiredPrimary": "鱼露",
+    "commonsSearch": "Fish sauce culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/fish-sauce-liquid.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "miso",
+    "displayName": "味噌",
+    "currentPrimary": "/food/images/wiki/miso-paste.jpg",
+    "desiredPrimary": "白味噌",
+    "commonsSearch": "Miso culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/miso-paste.jpg",
+      "/food/images/wiki/miso-other.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "gochujang",
+    "displayName": "韩式辣椒酱",
+    "currentPrimary": "/food/images/wiki/gochujang-paste.jpg",
+    "desiredPrimary": "韩式辣椒酱",
+    "commonsSearch": "Gochujang culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/gochujang-paste.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "doenjang",
+    "displayName": "韩式大酱",
+    "currentPrimary": "/food/images/wiki/doenjang-paste.jpg",
+    "desiredPrimary": "韩式大酱",
+    "commonsSearch": "Doenjang culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/doenjang-paste.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "tahini",
+    "displayName": "中东芝麻酱",
+    "currentPrimary": "/food/images/wiki/tahini-paste.jpg",
+    "desiredPrimary": "中东芝麻酱",
+    "commonsSearch": "Tahini culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/tahini-paste.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "shiso",
+    "displayName": "紫苏",
+    "currentPrimary": "/food/images/wiki/shiso-fresh.jpg",
+    "desiredPrimary": "鲜紫苏叶",
+    "commonsSearch": "Perilla frutescens culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/shiso-fresh.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "chives",
+    "displayName": "细香葱",
+    "currentPrimary": "/food/images/wiki/chives-fresh.jpg",
+    "desiredPrimary": "鲜细香葱",
+    "commonsSearch": "Chives culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/chives-fresh.jpg",
+      "/food/images/wiki/chives-whole.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "garlic-chives",
+    "displayName": "韭菜",
+    "currentPrimary": "/food/images/wiki/garlic-chives-fresh.jpg",
+    "desiredPrimary": "鲜韭菜",
+    "commonsSearch": "Allium tuberosum culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/garlic-chives-fresh.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "shrimp-paste",
+    "displayName": "虾酱",
+    "currentPrimary": "/food/images/wiki/shrimp-paste-paste.jpg",
+    "desiredPrimary": "湿虾酱",
+    "commonsSearch": "Shrimp paste culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/shrimp-paste-paste.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "vanilla",
+    "displayName": "香草荚",
+    "currentPrimary": "/food/images/wiki/vanilla-whole.jpg",
+    "desiredPrimary": "香草荚",
+    "commonsSearch": "Vanilla culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/vanilla-whole.jpg",
+      "/food/images/wiki/vanilla-liquid.png"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "pesto",
+    "displayName": "罗勒青酱",
+    "currentPrimary": "/food/images/wiki/pesto-paste.jpg",
+    "desiredPrimary": "罗勒青酱",
+    "commonsSearch": "Pesto culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/pesto-paste.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "balsamic",
+    "displayName": "意大利香醋",
+    "currentPrimary": "/food/images/wiki/balsamic-liquid.jpg",
+    "desiredPrimary": "香醋",
+    "commonsSearch": "Balsamic vinegar culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/balsamic-liquid.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "worcestershire",
+    "displayName": "伍斯特酱",
+    "currentPrimary": "/food/images/wiki/worcestershire-liquid.jpg",
+    "desiredPrimary": "伍斯特酱",
+    "commonsSearch": "Worcestershire sauce culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/worcestershire-liquid.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "lemongrass",
+    "displayName": "香茅",
+    "currentPrimary": "/food/images/wiki/lemongrass-dried.jpg",
+    "desiredPrimary": "市场销售的鲜香茅茎段",
+    "commonsSearch": "fresh lemongrass stalks culinary",
+    "note": "目前只有干段主图及植株图，补充鲜茎并优先展示。",
+    "action": "review_or_supplement",
+    "culinaryCandidates": [
+      "/food/images/wiki/lemongrass-dried.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "nutmeg",
+    "displayName": "肉豆蔻",
+    "currentPrimary": "/food/images/wiki/nutmeg-whole.jpg",
+    "desiredPrimary": "整颗肉豆蔻",
+    "commonsSearch": "Nutmeg culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/nutmeg-whole.jpg",
+      "/food/images/wiki/nutmeg-ground.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "cardamom",
+    "displayName": "绿豆蔻",
+    "currentPrimary": "/food/images/wiki/cardamom-whole.jpg",
+    "desiredPrimary": "绿豆蔻荚",
+    "commonsSearch": "Cardamom culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/cardamom-whole.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "black-cardamom",
+    "displayName": "黑豆蔻",
+    "currentPrimary": "/food/images/wiki/black-cardamom-whole.jpg",
+    "desiredPrimary": "南亚黑豆蔻干荚",
+    "commonsSearch": "Amomum subulatum dried black cardamom pods",
+    "note": "不要使用草果作为同一物种标签。",
+    "action": "review_or_supplement",
+    "culinaryCandidates": [
+      "/food/images/wiki/black-cardamom-whole.jpg",
+      "/food/images/wiki/black-cardamom-dried.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "galangal",
+    "displayName": "南姜（高良姜类）",
+    "currentPrimary": "/food/images/wiki/galangal-fresh.png",
+    "desiredPrimary": "鲜南姜切面及干良姜",
+    "commonsSearch": "fresh galangal rhizome sliced dried lesser galangal",
+    "note": "不同南姜类物种须区分，不能用单一图代表全部。",
+    "action": "review_or_supplement",
+    "culinaryCandidates": [
+      "/food/images/wiki/galangal-fresh.png"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "saffron",
+    "displayName": "藏红花",
+    "currentPrimary": "/food/images/wiki/saffron-dried.jpg",
+    "desiredPrimary": "藏红花花丝",
+    "commonsSearch": "Saffron culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/saffron-dried.jpg",
+      "/food/images/wiki/saffron-other.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "sumac",
+    "displayName": "苏玛克香料",
+    "currentPrimary": "/food/images/wiki/sumac-ground.jpg",
+    "desiredPrimary": "苏玛克粉",
+    "commonsSearch": "Sumac culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/sumac-ground.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "allspice",
+    "displayName": "多香果",
+    "currentPrimary": "/food/images/wiki/allspice-whole.jpg",
+    "desiredPrimary": "多香果粒",
+    "commonsSearch": "Allspice culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/allspice-whole.jpg"
+    ],
+    "duplicateSourcePaths": [
+      "/food/images/wiki/allspice.jpg"
+    ]
+  },
+  {
+    "id": "fenugreek",
+    "displayName": "葫芦巴",
+    "currentPrimary": "/food/images/wiki/fenugreek-whole.jpg",
+    "desiredPrimary": "葫芦巴籽和干葫芦巴叶",
+    "commonsSearch": "fenugreek seeds kasuri methi",
+    "note": "现有图片覆盖三形态，列表可优先展示干籽。",
+    "action": "review_or_supplement",
+    "culinaryCandidates": [
+      "/food/images/wiki/fenugreek-whole.jpg",
+      "/food/images/wiki/fenugreek-dried.jpg",
+      "/food/images/wiki/fenugreek-fresh.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "sage",
+    "displayName": "鼠尾草",
+    "currentPrimary": "/food/images/wiki/sage-fresh.jpg",
+    "desiredPrimary": "鲜鼠尾草叶",
+    "commonsSearch": "Salvia officinalis culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/sage-fresh.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "dill",
+    "displayName": "莳萝",
+    "currentPrimary": "/food/images/wiki/dill-fresh.jpg",
+    "desiredPrimary": "采摘鲜莳萝叶或干莳萝碎",
+    "commonsSearch": "fresh dill herb bunch",
+    "note": "主图可能为植株；已有莳萝籽候选可作为形态补图。",
+    "action": "review_or_supplement",
+    "culinaryCandidates": [
+      "/food/images/wiki/dill-fresh.jpg",
+      "/food/images/wiki/dill-whole.jpg"
+    ],
+    "duplicateSourcePaths": [
+      "/food/images/wiki/dill.jpg"
+    ]
+  },
+  {
+    "id": "peppermint",
+    "displayName": "胡椒薄荷",
+    "currentPrimary": "/food/images/wiki/peppermint-fresh.jpg",
+    "desiredPrimary": "鲜胡椒薄荷",
+    "commonsSearch": "Peppermint culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/peppermint-fresh.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "spearmint",
+    "displayName": "留兰香",
+    "currentPrimary": "/food/images/wiki/spearmint-fresh.jpg",
+    "desiredPrimary": "鲜留兰香",
+    "commonsSearch": "Spearmint culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/spearmint-fresh.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "makrut-lime",
+    "displayName": "泰国柠檬叶",
+    "currentPrimary": "/food/images/wiki/makrut-lime-fresh.jpg",
+    "desiredPrimary": "双叶形泰国柠檬叶",
+    "commonsSearch": "makrut lime leaves culinary fresh",
+    "note": "主图为果实，应优先使用食用叶片。",
+    "action": "review_or_supplement",
+    "culinaryCandidates": [
+      "/food/images/wiki/makrut-lime-fresh.jpg",
+      "/food/images/wiki/makrut-lime-other.jpg"
+    ],
+    "duplicateSourcePaths": [],
+    "preferredExistingCandidate": "/food/images/wiki/makrut-lime-other.jpg"
+  },
+  {
+    "id": "curry-leaf",
+    "displayName": "咖喱叶",
+    "currentPrimary": "/food/images/wiki/curry-leaf-dried.jpg",
+    "desiredPrimary": "采摘后的新鲜咖喱叶",
+    "commonsSearch": "fresh curry leaves harvested cooking",
+    "note": "干叶候选文件名为农场，鲜叶候选文件名为整株，需更换。",
+    "action": "review_or_supplement",
+    "culinaryCandidates": [
+      "/food/images/wiki/curry-leaf-dried.jpg",
+      "/food/images/wiki/curry-leaf-fresh.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "cayenne",
+    "displayName": "卡宴辣椒粉",
+    "currentPrimary": "/food/images/wiki/cayenne-whole.jpg",
+    "desiredPrimary": "卡宴辣椒粉",
+    "commonsSearch": "ground cayenne pepper powder",
+    "note": "现有首图为鲜椒，改优先粉末。",
+    "action": "review_or_supplement",
+    "culinaryCandidates": [
+      "/food/images/wiki/cayenne-whole.jpg",
+      "/food/images/wiki/cayenne-ground.jpg"
+    ],
+    "duplicateSourcePaths": [],
+    "preferredExistingCandidate": "/food/images/wiki/cayenne-ground.jpg"
+  },
+  {
+    "id": "jalapeno",
+    "displayName": "墨西哥青辣椒",
+    "currentPrimary": "/food/images/wiki/jalapeno-fresh.jpg",
+    "desiredPrimary": "鲜墨西哥青辣椒",
+    "commonsSearch": "Jalapeño culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/jalapeno-fresh.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "chipotle",
+    "displayName": "墨西哥烟熏辣椒",
+    "currentPrimary": "/food/images/wiki/chipotle-dried.jpg",
+    "desiredPrimary": "干烟熏辣椒",
+    "commonsSearch": "Chipotle culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/chipotle-dried.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "garam-masala",
+    "displayName": "印度综合香料粉",
+    "currentPrimary": "/food/images/wiki/garam-masala-blend.jpg",
+    "desiredPrimary": "马萨拉香料粉",
+    "commonsSearch": "Garam masala culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/garam-masala-blend.jpg",
+      "/food/images/wiki/garam-masala-whole.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "herbes-provence",
+    "displayName": "普罗旺斯混合香草",
+    "currentPrimary": "/food/images/wiki/herbes-provence-dried.jpg",
+    "desiredPrimary": "干混合香草",
+    "commonsSearch": "Herbes de Provence culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/herbes-provence-dried.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "shichimi",
+    "displayName": "七味唐辛子",
+    "currentPrimary": "/food/images/wiki/shichimi.jpg",
+    "desiredPrimary": "七味粉",
+    "commonsSearch": "Shichimi culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/shichimi.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "harissa",
+    "displayName": "哈里萨辣椒酱",
+    "currentPrimary": "/food/images/wiki/harissa-paste.jpg",
+    "desiredPrimary": "哈里萨辣椒酱",
+    "commonsSearch": "Harissa culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/harissa-paste.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "sambal",
+    "displayName": "叁巴辣椒酱",
+    "currentPrimary": "/food/images/wiki/sambal-paste.jpg",
+    "desiredPrimary": "叁巴辣椒酱",
+    "commonsSearch": "Sambal culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/sambal-paste.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "sriracha",
+    "displayName": "是拉差辣椒酱",
+    "currentPrimary": "/food/images/wiki/sriracha-liquid.jpg",
+    "desiredPrimary": "是拉差辣椒酱",
+    "commonsSearch": "Sriracha culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/sriracha-liquid.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "mace",
+    "displayName": "肉豆蔻衣",
+    "currentPrimary": "/food/images/wiki/mace-dried.jpg",
+    "desiredPrimary": "干肉豆蔻衣",
+    "commonsSearch": "Mace (spice) culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/mace-dried.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "anise",
+    "displayName": "茴芹籽",
+    "currentPrimary": "/food/images/wiki/anise-whole.jpg",
+    "desiredPrimary": "茴芹籽",
+    "commonsSearch": "Anise culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/anise-whole.jpg"
+    ],
+    "duplicateSourcePaths": [
+      "/food/images/wiki/anise.jpg"
+    ]
+  },
+  {
+    "id": "caraway",
+    "displayName": "葛缕子",
+    "currentPrimary": "/food/images/wiki/caraway-whole.jpg",
+    "desiredPrimary": "葛缕子籽",
+    "commonsSearch": "Caraway culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/caraway-whole.jpg"
+    ],
+    "duplicateSourcePaths": [
+      "/food/images/wiki/caraway.jpg"
+    ]
+  },
+  {
+    "id": "juniper",
+    "displayName": "杜松子",
+    "currentPrimary": "/food/images/wiki/juniper-dried.jpg",
+    "desiredPrimary": "散装干燥食用杜松子",
+    "commonsSearch": "dried juniper berries spice",
+    "note": "主图文件名指植物球果，确认是否干燥食用品。",
+    "action": "review_or_supplement",
+    "culinaryCandidates": [
+      "/food/images/wiki/juniper-dried.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "nigella",
+    "displayName": "黑种草籽",
+    "currentPrimary": "/food/images/wiki/nigella-whole.jpg",
+    "desiredPrimary": "黑种草籽",
+    "commonsSearch": "Nigella sativa culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/nigella-whole.jpg",
+      "/food/images/wiki/nigella-ground.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "grains-paradise",
+    "displayName": "天堂椒",
+    "currentPrimary": "/food/images/wiki/grains-paradise-whole.jpg",
+    "desiredPrimary": "天堂椒籽",
+    "commonsSearch": "Aframomum melegueta culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/grains-paradise-whole.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "long-pepper",
+    "displayName": "荜茇",
+    "currentPrimary": "/food/images/wiki/long-pepper-whole.jpg",
+    "desiredPrimary": "干荜茇",
+    "commonsSearch": "Long pepper culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/long-pepper-whole.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "cubeb",
+    "displayName": "爪哇胡椒",
+    "currentPrimary": "/food/images/wiki/cubeb-whole.jpg",
+    "desiredPrimary": "带柄干果",
+    "commonsSearch": "Cubeb culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/cubeb-whole.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "annatto",
+    "displayName": "胭脂树籽",
+    "currentPrimary": "/food/images/wiki/annatto-whole.jpg",
+    "desiredPrimary": "干燥胭脂树籽或研磨粉末",
+    "commonsSearch": "annatto seeds spice achiote",
+    "note": "现有市场图可能不是整粒籽，需目视确认。",
+    "action": "review_or_supplement",
+    "culinaryCandidates": [
+      "/food/images/wiki/annatto-whole.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "asafoetida",
+    "displayName": "阿魏",
+    "currentPrimary": "/food/images/wiki/asafoetida-other.jpg",
+    "desiredPrimary": "食用复配阿魏粉",
+    "commonsSearch": "Asafoetida culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/asafoetida-other.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "liquorice",
+    "displayName": "甘草",
+    "currentPrimary": "/food/images/wiki/liquorice-dried.jpg",
+    "desiredPrimary": "食用甘草片",
+    "commonsSearch": "Liquorice culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/liquorice-dried.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "tarragon",
+    "displayName": "龙蒿",
+    "currentPrimary": "/food/images/wiki/tarragon-dried.jpg",
+    "desiredPrimary": "鲜龙蒿叶",
+    "commonsSearch": "Tarragon culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/tarragon-dried.jpg",
+      "/food/images/wiki/tarragon-fresh.jpg"
+    ],
+    "duplicateSourcePaths": [
+      "/food/images/wiki/tarragon.jpg"
+    ]
+  },
+  {
+    "id": "chervil",
+    "displayName": "细叶芹",
+    "currentPrimary": "/food/images/wiki/chervil-fresh.jpg",
+    "desiredPrimary": "鲜细叶芹",
+    "commonsSearch": "Chervil culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/chervil-fresh.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "marjoram",
+    "displayName": "墨角兰",
+    "currentPrimary": "/food/images/wiki/marjoram-dried.jpg",
+    "desiredPrimary": "干墨角兰",
+    "commonsSearch": "Marjoram culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/marjoram-dried.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "lovage",
+    "displayName": "独活草",
+    "currentPrimary": "/food/images/wiki/lovage-fresh.jpg",
+    "desiredPrimary": "鲜独活草叶",
+    "commonsSearch": "Lovage culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/lovage-fresh.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "savory",
+    "displayName": "香薄荷",
+    "currentPrimary": "/food/images/wiki/savory-dried.jpg",
+    "desiredPrimary": "干香薄荷",
+    "commonsSearch": "Satureja culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/savory-dried.jpg"
+    ],
+    "duplicateSourcePaths": [
+      "/food/images/wiki/savory.jpg"
+    ]
+  },
+  {
+    "id": "lemon-balm",
+    "displayName": "香蜂草",
+    "currentPrimary": "/food/images/wiki/lemon-balm-fresh.jpg",
+    "desiredPrimary": "采摘后的香蜂草叶",
+    "commonsSearch": "lemon balm harvested fresh leaves",
+    "note": "主图可能为植株；精油不应作为常规食用商品形态。",
+    "action": "review_or_supplement",
+    "culinaryCandidates": [
+      "/food/images/wiki/lemon-balm-fresh.jpg",
+      "/food/images/wiki/lemon-balm-liquid.png"
+    ],
+    "duplicateSourcePaths": [],
+    "excludeFromCulinaryForms": [
+      "/food/images/wiki/lemon-balm-liquid.png"
+    ]
+  },
+  {
+    "id": "habanero",
+    "displayName": "哈瓦那辣椒",
+    "currentPrimary": "/food/images/wiki/habanero-fresh.jpg",
+    "desiredPrimary": "鲜哈瓦那椒",
+    "commonsSearch": "Habanero culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/habanero-fresh.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "poblano",
+    "displayName": "波布拉诺辣椒",
+    "currentPrimary": "/food/images/wiki/poblano.jpg",
+    "desiredPrimary": "鲜波布拉诺椒",
+    "commonsSearch": "Poblano culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/poblano.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "aleppo-pepper",
+    "displayName": "阿勒颇辣椒碎",
+    "currentPrimary": "/food/images/wiki/aleppo-pepper.jpg",
+    "desiredPrimary": "阿勒颇辣椒碎",
+    "commonsSearch": "Aleppo pepper culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/aleppo-pepper.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "ras-el-hanout",
+    "displayName": "摩洛哥综合香料",
+    "currentPrimary": "/food/images/wiki/ras-el-hanout-blend.jpg",
+    "desiredPrimary": "摩洛哥香料粉",
+    "commonsSearch": "Ras el hanout culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/ras-el-hanout-blend.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "baharat",
+    "displayName": "中东综合香料",
+    "currentPrimary": "/food/images/wiki/baharat.png",
+    "desiredPrimary": "巴哈拉特粉",
+    "commonsSearch": "Baharat culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/baharat.png"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "zaatar",
+    "displayName": "扎塔尔香料",
+    "currentPrimary": "/food/images/wiki/zaatar-blend.jpg",
+    "desiredPrimary": "扎塔尔混合料",
+    "commonsSearch": "Za'atar culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/zaatar-blend.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "dukkah",
+    "displayName": "埃及坚果香料",
+    "currentPrimary": "/food/images/wiki/dukkah-blend.jpg",
+    "desiredPrimary": "杜卡粗粒混合料",
+    "commonsSearch": "Dukkah culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/dukkah-blend.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "berbere",
+    "displayName": "埃塞俄比亚辣味香料",
+    "currentPrimary": "/food/images/wiki/berbere-blend.jpg",
+    "desiredPrimary": "Berbere 香料粉",
+    "commonsSearch": "Berbere culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/berbere-blend.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "poppy-seed",
+    "displayName": "罂粟籽",
+    "currentPrimary": "/food/images/wiki/poppy-seed-whole.jpg",
+    "desiredPrimary": "罂粟籽",
+    "commonsSearch": "Poppy seed culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/poppy-seed-whole.jpg"
+    ],
+    "duplicateSourcePaths": []
+  },
+  {
+    "id": "tonka",
+    "displayName": "零陵香豆",
+    "currentPrimary": "/food/images/wiki/tonka-whole.jpg",
+    "desiredPrimary": "零陵香豆",
+    "commonsSearch": "Dipteryx odorata culinary spice ingredient product",
+    "note": "按现有映射优先厨房商品图，目视确认实际内容及裁切。",
+    "action": "verify_existing",
+    "culinaryCandidates": [
+      "/food/images/wiki/tonka-whole.jpg"
+    ],
+    "duplicateSourcePaths": []
+  }
+]

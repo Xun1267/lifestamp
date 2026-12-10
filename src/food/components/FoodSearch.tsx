@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import { FoodDialog } from "./FoodDialog";
 import { getCountryNameEn, getCountryNameZh } from "../data/world/countries";
 import type { PrivateRecipe, ScienceArticle, SpiceEntry, WorldDish } from "../foodTypes";
+import { getSpiceDisplayName, rankSpices } from "../utils/spiceSearch";
 
 export function FoodSearch({
   recipes,
@@ -40,13 +41,7 @@ export function FoodSearch({
 
   const matchedSpices = useMemo(() => {
     if (!needle) return spices.slice(0, 6);
-    return spices
-      .filter(s =>
-        [s.name, s.nameEn, s.scientificName, s.category, s.origin, s.flavorProfile, ...(s.pairings ?? [])]
-          .filter(Boolean)
-          .some(v => String(v).normalize("NFKC").toLowerCase().includes(needle)),
-      )
-      .slice(0, 12);
+    return rankSpices(spices, needle).slice(0, 12);
   }, [spices, needle]);
 
   const articleGroups = useMemo(() => [
@@ -225,8 +220,14 @@ export function FoodSearch({
                     }}
                   >
                     <div className="al-search-item-text">
-                      <strong>{item.name}</strong>
-                      <span>{[item.category, item.nameEn, item.origin].filter(Boolean).join(" · ")}</span>
+                      <strong>{getSpiceDisplayName(item)}</strong>
+                      <span>
+                        {[
+                          item.category,
+                          item.nameEn,
+                          item.displayMeta?.aliases?.slice(0, 2).join(" / "),
+                        ].filter(Boolean).join(" · ")}
+                      </span>
                     </div>
                   </button>
                 ))}

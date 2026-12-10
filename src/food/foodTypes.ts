@@ -118,10 +118,107 @@ export type PrivateRecipe = {
 export type SpiceCategory =
   | "植物香料"
   | "新鲜香草"
+  | "辣椒"
   | "复合香料"
   | "酱料"
   | "发酵调味品"
   | "其他调味料";
+
+export type SpiceImageRole = "culinary" | "botanical" | "illustration";
+
+export type SpiceFormKey =
+  | "whole"
+  | "ground"
+  | "fresh"
+  | "dried"
+  | "paste"
+  | "liquid"
+  | "flake"
+  | "blend"
+  | "other";
+
+export type SpiceImageAttribution = {
+  filename: string;
+  author: string;
+  license: string;
+  licenseUrl: string;
+  sourceUrl: string;
+  modifications: string;
+};
+
+export type SpiceImageAsset = {
+  src: string;
+  role: SpiceImageRole;
+  form?: SpiceFormKey;
+  label?: string;
+  attribution: SpiceImageAttribution;
+};
+
+export type SpiceFormGuide = {
+  form: SpiceFormKey;
+  label: string;
+  description?: string;
+  buyingTips?: string;
+  usageNote?: string;
+};
+
+export type SpiceDishUsage = {
+  name: string;
+  cuisine?: string;
+  note?: string;
+};
+
+export type SpiceIngredientPairing = {
+  group: string;
+  items: string[];
+  note?: string;
+};
+
+export type SpicePairingRef = {
+  name: string;
+  spiceId?: string;
+  note?: string;
+};
+
+export type SpiceUsageRow = {
+  stage: string;
+  form?: string;
+  dosage?: string;
+  method: string;
+};
+
+export type SpiceSubstitute = {
+  name: string;
+  spiceId?: string;
+  ratio?: string;
+  note?: string;
+};
+
+export type SpiceStorageGuide = {
+  method: string;
+  shelfLife?: string;
+  tips?: string;
+};
+
+export type SpiceCulinaryKnowledge = {
+  flavorTags?: string[];
+  flavorSummary?: string;
+  flavorNotes?: string;
+  aroma?: string;
+  taste?: string;
+  heatLevel?: string;
+  forms?: SpiceFormGuide[];
+  suitableDishes?: SpiceDishUsage[];
+  ingredientPairings?: SpiceIngredientPairing[];
+  spicePairings?: SpicePairingRef[];
+  cookingTiming?: string | string[];
+  recommendedDosage?: string;
+  usageGuide?: SpiceUsageRow[];
+  substitutes?: SpiceSubstitute[];
+  precautions?: string[];
+  storage?: SpiceStorageGuide;
+  relatedRecipeIds?: string[];
+};
 
 export type ReferenceLink = {
   label: string;
@@ -143,6 +240,15 @@ export type WikiArticle = {
   blocks: WikiBlock[];
 };
 
+export type SpiceDisplayMeta = {
+  displayName: string;
+  aliases: string[];
+  searchTerms: string[];
+  usageTier: number;
+  sortOrder: number;
+  referenceOnly?: boolean;
+};
+
 export type SpiceEntry = {
   id: string;
   name: string;
@@ -160,14 +266,10 @@ export type SpiceEntry = {
   parentTaxon?: string;
   taxonRank?: string;
   originalArticle?: { title: string; body: string };
-  imageAttribution?: {
-    filename: string;
-    author: string;
-    license: string;
-    licenseUrl: string;
-    sourceUrl: string;
-    modifications: string;
-  };
+  imageAttribution?: SpiceImageAttribution;
+  images?: SpiceImageAsset[];
+  culinary?: SpiceCulinaryKnowledge;
+  displayMeta?: SpiceDisplayMeta;
   category: SpiceCategory | (string & {});
   origin?: string;
   botanicalSource?: string;

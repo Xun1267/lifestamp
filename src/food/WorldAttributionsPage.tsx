@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useState } from "react";
 import { getCountryNameZh } from "./data/world/countries";
 import { loadWorldAttributions } from "./foodCatalogApi";
-import type { WorldAttributionRecord, WorldAttributionsPayload, WorldDish } from "./foodTypes";
+import type { SpiceEntry, WorldAttributionRecord, WorldAttributionsPayload, WorldDish } from "./foodTypes";
+import { getSpiceDisplayName } from "./utils/spiceSearch";
 
 type FilterMode = "all" | "image" | "wiki";
 
@@ -117,6 +118,7 @@ export function WorldAttributionsPage({
   focusedDishId,
   dishes,
   byId,
+  spices = [],
   loadingCorpus,
   corpusError,
   onRetryCorpus,
@@ -126,6 +128,7 @@ export function WorldAttributionsPage({
   focusedDishId?: string;
   dishes: WorldDish[];
   byId: Map<string, WorldDish>;
+  spices?: SpiceEntry[];
   loadingCorpus: boolean;
   corpusError: string;
   onRetryCorpus: () => void;
@@ -136,6 +139,8 @@ export function WorldAttributionsPage({
   const [query, setQuery] = useState("");
   const [filterMode, setFilterMode] = useState<FilterMode>("all");
   const [visibleCount, setVisibleCount] = useState(30);
+  const [spiceVisibleCount, setSpiceVisibleCount] = useState(20);
+  const [spiceQuery, setSpiceQuery] = useState("");
 
   useEffect(() => {
     if (!active || payload) return;
@@ -188,6 +193,33 @@ export function WorldAttributionsPage({
   const visibleDishes = filteredDishes.slice(0, visibleCount);
   const copperSource = payload?.sources.copper;
   const forkueSource = payload?.sources.forkue;
+
+  const spiceNeedle = spiceQuery.trim().normalize("NFKC").toLowerCase();
+  const filteredSpices = useMemo(() => {
+    return spices.filter(spice => {
+      if (!spiceNeedle) return true;
+      const imageMeta = [
+        ...(spice.images ?? []).flatMap(img => [img.attribution.filename, img.attribution.author, img.attribution.license]),
+        spice.imageAttribution?.filename,
+        spice.imageAttribution?.author,
+        spice.imageAttribution?.license,
+      ];
+      return [
+        spice.id,
+        getSpiceDisplayName(spice),
+        spice.name,
+        spice.nameEn,
+        ...(spice.displayMeta?.aliases ?? []),
+        spice.wikidataId,
+        spice.enTitle,
+        spice.zhTitle,
+        ...imageMeta,
+      ]
+        .filter(Boolean)
+        .some(v => String(v).normalize("NFKC").toLowerCase().includes(spiceNeedle));
+    });
+  }, [spices, spiceNeedle]);
+  const visibleSpices = filteredSpices.slice(0, spiceVisibleCount);
 
   return (
     <div className="al-page al-attr-page">
@@ -363,6 +395,107 @@ export function WorldAttributionsPage({
           </>
         )}
       </section>
+
+      {spices.length > 0 && (
+        <section className="al-section-block" aria-label="香料图鉴图片与百科授权名录">
+          <div className="al-section-bar">
+            <h2 className="al-section-title">香料图鉴授权与图片署名（{filteredSpices.length}）</h2>
+            <input
+              type="search"
+              className="al-inline-search"
+              placeholder="按香料名、ID、图片作者或许可证检索…"
+              aria-label="检索香料图鉴授权与署名"
+              value={spiceQuery}
+              onChange={e => {
+                setSpiceQuery(e.target.value);
+                setSpiceVisibleCount(20);
+              }}
+            />
+          </div>
+
+          <div className="al-attr-list">
+            {visibleSpices.map(spice => {
+              const assets = spice.images && spice.images.length > 0
+                ? spice.images
+                : (spice.image && spice.imageAttribution
+                    ? [{ src: spice.image, role: "culinary" as const, attribution: spice.imageAttribution }]
+                    : []);
+              return (
+                <article key={spice.id} className="al-attr-item">
+                  <div className="al-attr-item-head">
+                    <div>
+                      <h3>
+                        <button
+                          type="button"
+                          className="al-inline-title-btn"
+                          onClick={() => onNavigate(`food/spices/${encodeURIComponent(spice.id)}`)}
+                        >
+                          {getSpiceDisplayName(spice)}
+                        </button>
+                      </h3>
+                      <p className="al-attr-item-sub">
+                        {[spice.nameEn, spice.category, spice.wikidataId].filter(Boolean).join(" · ")}
+                      </p>
+                    </div>
+                    <span className="al-tag-neutral">{assets.length} 张本地图</span>
+                  </div>
+                  <dl className="al-attr-dl">
+                    {spice.wikidataId && (
+                      <div>
+                        <dt>Wikidata / 维基</dt>
+                        <dd>
+                          <a href={`https://www.wikidata.org/wiki/${spice.wikidataId}`} target="_blank" rel="noreferrer">
+                            {spice.wikidataId} ↗
+                          </a>
+                          {spice.wiki?.url && (
+                            <>
+                              {" · "}
+                              <a href={spice.wiki.url} target="_blank" rel="noreferrer">
+                                {spice.wiki.title}（{spice.wiki.license}）↗
+                              </a>
+                            </>
+                          )}
+                        </dd>
+                      </div>
+                    )}
+                    {assets.length > 0 && (
+                      <div>
+                        <dt>图片署名与许可</dt>
+                        <dd className="al-attr-ref-links">
+                          {assets.map(asset => (
+                            <span key={asset.src}>
+                              {asset.label || asset.role} · {asset.attribution.filename} · 作者：{asset.attribution.author} · 许可：
+                              <a href={asset.attribution.licenseUrl} target="_blank" rel="noreferrer">
+                                {asset.attribution.license}
+                              </a>
+                              {" · "}
+                              <a href={asset.attribution.sourceUrl} target="_blank" rel="noreferrer">
+                                Commons ↗
+                              </a>
+                            </span>
+                          ))}
+                        </dd>
+                      </div>
+                    )}
+                  </dl>
+                </article>
+              );
+            })}
+          </div>
+
+          {visibleSpices.length < filteredSpices.length && (
+            <div className="al-attr-more">
+              <button
+                type="button"
+                className="al-btn-secondary"
+                onClick={() => setSpiceVisibleCount(c => c + 30)}
+              >
+                继续加载香料记录（剩余 {filteredSpices.length - visibleSpices.length} 条）
+              </button>
+            </div>
+          )}
+        </section>
+      )}
     </div>
   );
 }

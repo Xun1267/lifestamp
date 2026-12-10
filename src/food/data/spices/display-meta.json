@@ -1,0 +1,1448 @@
+{
+  "salt": {
+    "displayName": "食盐",
+    "aliases": [
+      "盐",
+      "精盐",
+      "餐桌盐"
+    ],
+    "searchTerms": [
+      "粗盐",
+      "细盐",
+      "食盐",
+      "Salt"
+    ],
+    "usageTier": 1,
+    "sortOrder": 1
+  },
+  "sugar": {
+    "displayName": "白糖",
+    "aliases": [
+      "白砂糖",
+      "砂糖",
+      "食糖"
+    ],
+    "searchTerms": [
+      "糖",
+      "Sugar"
+    ],
+    "usageTier": 1,
+    "sortOrder": 2
+  },
+  "soy-sauce": {
+    "displayName": "酱油",
+    "aliases": [
+      "生抽",
+      "老抽",
+      "豉油",
+      "日式酱油"
+    ],
+    "searchTerms": [
+      "酱油",
+      "Soy sauce"
+    ],
+    "usageTier": 1,
+    "sortOrder": 3
+  },
+  "vinegar": {
+    "displayName": "醋",
+    "aliases": [
+      "食醋",
+      "陈醋",
+      "香醋",
+      "米醋",
+      "白醋"
+    ],
+    "searchTerms": [
+      "醋",
+      "Vinegar"
+    ],
+    "usageTier": 1,
+    "sortOrder": 4
+  },
+  "ginger": {
+    "displayName": "生姜",
+    "aliases": [
+      "姜",
+      "鲜姜",
+      "姜片",
+      "姜末",
+      "干姜"
+    ],
+    "searchTerms": [
+      "姜",
+      "Ginger"
+    ],
+    "usageTier": 1,
+    "sortOrder": 5
+  },
+  "black-pepper": {
+    "displayName": "黑胡椒",
+    "aliases": [
+      "黑胡椒粒",
+      "黑胡椒粉"
+    ],
+    "searchTerms": [
+      "黑胡椒",
+      "Black pepper"
+    ],
+    "usageTier": 1,
+    "sortOrder": 6
+  },
+  "white-pepper": {
+    "displayName": "白胡椒",
+    "aliases": [
+      "白胡椒粉",
+      "白胡椒粒"
+    ],
+    "searchTerms": [
+      "白胡椒",
+      "White pepper"
+    ],
+    "usageTier": 1,
+    "sortOrder": 7
+  },
+  "sichuan-pepper": {
+    "displayName": "花椒",
+    "aliases": [
+      "红花椒",
+      "青花椒",
+      "麻椒",
+      "花椒粉"
+    ],
+    "searchTerms": [
+      "山椒",
+      "花椒",
+      "Sichuan pepper"
+    ],
+    "usageTier": 1,
+    "sortOrder": 8
+  },
+  "chili-powder": {
+    "displayName": "辣椒粉",
+    "aliases": [
+      "辣椒面",
+      "辣椒末",
+      "干辣椒粉"
+    ],
+    "searchTerms": [
+      "辣椒粉",
+      "Chili powder"
+    ],
+    "usageTier": 1,
+    "sortOrder": 9
+  },
+  "sesame-oil": {
+    "displayName": "香油",
+    "aliases": [
+      "芝麻油",
+      "麻油",
+      "小磨香油"
+    ],
+    "searchTerms": [
+      "芝麻油",
+      "Sesame oil"
+    ],
+    "usageTier": 1,
+    "sortOrder": 10
+  },
+  "cumin": {
+    "displayName": "孜然",
+    "aliases": [
+      "孜然粒",
+      "孜然粉",
+      "枯茗",
+      "安息茴香"
+    ],
+    "searchTerms": [
+      "孜然",
+      "Cumin"
+    ],
+    "usageTier": 1,
+    "sortOrder": 11
+  },
+  "star-anise": {
+    "displayName": "八角",
+    "aliases": [
+      "大料",
+      "大茴香",
+      "八角茴香"
+    ],
+    "searchTerms": [
+      "八角",
+      "Star anise"
+    ],
+    "usageTier": 1,
+    "sortOrder": 12
+  },
+  "cassia": {
+    "displayName": "桂皮",
+    "aliases": [
+      "中国肉桂",
+      "肉桂皮",
+      "桂皮条"
+    ],
+    "searchTerms": [
+      "肉桂",
+      "中国肉桂",
+      "Cinnamomum cassia"
+    ],
+    "usageTier": 1,
+    "sortOrder": 13
+  },
+  "bay-leaf": {
+    "displayName": "香叶",
+    "aliases": [
+      "月桂叶",
+      "干香叶",
+      "月桂树叶"
+    ],
+    "searchTerms": [
+      "月桂叶",
+      "Bay leaf"
+    ],
+    "usageTier": 1,
+    "sortOrder": 14
+  },
+  "coriander": {
+    "displayName": "香菜与芫荽籽",
+    "aliases": [
+      "香菜",
+      "芫荽",
+      "胡荽",
+      "香菜籽",
+      "芫荽籽",
+      "芫荽粉"
+    ],
+    "searchTerms": [
+      "香菜粉",
+      "Cilantro",
+      "芫荽",
+      "Coriander"
+    ],
+    "usageTier": 1,
+    "sortOrder": 15
+  },
+  "doubanjiang": {
+    "displayName": "豆瓣酱",
+    "aliases": [
+      "郫县豆瓣",
+      "辣豆瓣酱",
+      "红油豆瓣"
+    ],
+    "searchTerms": [
+      "豆瓣酱",
+      "Doubanjiang"
+    ],
+    "usageTier": 1,
+    "sortOrder": 16
+  },
+  "sesame": {
+    "displayName": "芝麻",
+    "aliases": [
+      "白芝麻",
+      "黑芝麻",
+      "芝麻籽"
+    ],
+    "searchTerms": [
+      "胡麻",
+      "芝麻",
+      "Sesame"
+    ],
+    "usageTier": 1,
+    "sortOrder": 17
+  },
+  "five-spice": {
+    "displayName": "五香粉",
+    "aliases": [
+      "五香香料粉",
+      "中式五香粉"
+    ],
+    "searchTerms": [
+      "五香粉",
+      "Five-spice powder"
+    ],
+    "usageTier": 1,
+    "sortOrder": 18
+  },
+  "douchi": {
+    "displayName": "豆豉",
+    "aliases": [
+      "发酵豆豉",
+      "黑豆豉",
+      "阳江豆豉"
+    ],
+    "searchTerms": [
+      "豆豉",
+      "Douchi"
+    ],
+    "usageTier": 1,
+    "sortOrder": 19
+  },
+  "honey": {
+    "displayName": "蜂蜜",
+    "aliases": [
+      "蜜糖"
+    ],
+    "searchTerms": [
+      "蜂蜜",
+      "Honey"
+    ],
+    "usageTier": 1,
+    "sortOrder": 20
+  },
+  "olive-oil": {
+    "displayName": "橄榄油",
+    "aliases": [
+      "特级初榨橄榄油",
+      "初榨橄榄油",
+      "精炼橄榄油"
+    ],
+    "searchTerms": [
+      "橄榄油",
+      "Olive oil"
+    ],
+    "usageTier": 1,
+    "sortOrder": 21
+  },
+  "ketchup": {
+    "displayName": "番茄沙司",
+    "aliases": [
+      "番茄酱",
+      "番茄蘸酱",
+      "番茄调味酱"
+    ],
+    "searchTerms": [
+      "番茄膏",
+      "番茄酱",
+      "Ketchup"
+    ],
+    "usageTier": 1,
+    "sortOrder": 22
+  },
+  "mayonnaise": {
+    "displayName": "蛋黄酱",
+    "aliases": [
+      "美乃滋",
+      "Mayonnaise"
+    ],
+    "searchTerms": [
+      "沙拉酱",
+      "美乃滋",
+      "Mayonnaise"
+    ],
+    "usageTier": 1,
+    "sortOrder": 23
+  },
+  "yellow-mustard": {
+    "displayName": "芥末酱",
+    "aliases": [
+      "黄芥末酱",
+      "第戎芥末酱",
+      "美式黄芥末酱",
+      "Dijon"
+    ],
+    "searchTerms": [
+      "芥末",
+      "第戎芥末",
+      "黄芥末",
+      "黄芥末酱",
+      "Mustard (condiment)"
+    ],
+    "usageTier": 1,
+    "sortOrder": 24
+  },
+  "clove": {
+    "displayName": "丁香",
+    "aliases": [
+      "公丁香",
+      "干丁香",
+      "丁香粒"
+    ],
+    "searchTerms": [
+      "丁香",
+      "Clove"
+    ],
+    "usageTier": 2,
+    "sortOrder": 25
+  },
+  "fennel": {
+    "displayName": "小茴香",
+    "aliases": [
+      "茴香籽",
+      "小茴香籽",
+      "茴香",
+      "球茎茴香"
+    ],
+    "searchTerms": [
+      "小茴香",
+      "Fennel"
+    ],
+    "usageTier": 2,
+    "sortOrder": 26
+  },
+  "cinnamon": {
+    "displayName": "锡兰肉桂",
+    "aliases": [
+      "真肉桂",
+      "锡兰桂皮",
+      "肉桂粉"
+    ],
+    "searchTerms": [
+      "肉桂",
+      "桂皮",
+      "Cinnamon"
+    ],
+    "usageTier": 2,
+    "sortOrder": 27
+  },
+  "thyme": {
+    "displayName": "百里香",
+    "aliases": [
+      "麝香草",
+      "百里香碎",
+      "Thyme"
+    ],
+    "searchTerms": [
+      "百里香",
+      "Thyme"
+    ],
+    "usageTier": 2,
+    "sortOrder": 28
+  },
+  "rosemary": {
+    "displayName": "迷迭香",
+    "aliases": [
+      "迷迭香叶",
+      "迷迭香碎",
+      "Rosemary"
+    ],
+    "searchTerms": [
+      "迷迭香",
+      "Rosemary"
+    ],
+    "usageTier": 2,
+    "sortOrder": 29
+  },
+  "oregano": {
+    "displayName": "牛至",
+    "aliases": [
+      "奥勒冈",
+      "披萨草",
+      "牛至叶",
+      "Oregano"
+    ],
+    "searchTerms": [
+      "牛至",
+      "Oregano"
+    ],
+    "usageTier": 2,
+    "sortOrder": 30
+  },
+  "basil": {
+    "displayName": "罗勒",
+    "aliases": [
+      "甜罗勒",
+      "泰式罗勒",
+      "九层塔",
+      "金不换"
+    ],
+    "searchTerms": [
+      "金不换",
+      "罗勒",
+      "Basil"
+    ],
+    "usageTier": 2,
+    "sortOrder": 31
+  },
+  "parsley": {
+    "displayName": "欧芹",
+    "aliases": [
+      "洋香菜",
+      "洋芫荽",
+      "法香（常指卷叶品种）",
+      "Parsley"
+    ],
+    "searchTerms": [
+      "欧芹",
+      "Parsley"
+    ],
+    "usageTier": 2,
+    "sortOrder": 32
+  },
+  "mint": {
+    "displayName": "薄荷",
+    "aliases": [
+      "薄荷叶",
+      "鲜薄荷",
+      "Mint"
+    ],
+    "searchTerms": [
+      "薄荷属",
+      "Mentha"
+    ],
+    "usageTier": 2,
+    "sortOrder": 33
+  },
+  "paprika": {
+    "displayName": "甜椒粉",
+    "aliases": [
+      "红椒粉",
+      "帕普里卡粉",
+      "红甜椒粉",
+      "烟熏红椒粉"
+    ],
+    "searchTerms": [
+      "红椒粉",
+      "Paprika"
+    ],
+    "usageTier": 2,
+    "sortOrder": 34
+  },
+  "curry-powder": {
+    "displayName": "咖喱粉",
+    "aliases": [
+      "咖喱香料粉",
+      "印度风味咖喱粉"
+    ],
+    "searchTerms": [
+      "咖喱粉",
+      "Curry powder"
+    ],
+    "usageTier": 2,
+    "sortOrder": 35
+  },
+  "turmeric": {
+    "displayName": "姜黄",
+    "aliases": [
+      "姜黄粉",
+      "黄姜（部分地区俗称）",
+      "鲜姜黄"
+    ],
+    "searchTerms": [
+      "黄姜",
+      "姜黄",
+      "Turmeric"
+    ],
+    "usageTier": 2,
+    "sortOrder": 36
+  },
+  "fish-sauce": {
+    "displayName": "鱼露",
+    "aliases": [
+      "鱼酱油",
+      "鱼汁",
+      "Nam pla"
+    ],
+    "searchTerms": [
+      "鱼露",
+      "Fish sauce"
+    ],
+    "usageTier": 2,
+    "sortOrder": 37
+  },
+  "miso": {
+    "displayName": "味噌",
+    "aliases": [
+      "日式味噌",
+      "白味噌",
+      "赤味噌",
+      "味增"
+    ],
+    "searchTerms": [
+      "味噌",
+      "Miso"
+    ],
+    "usageTier": 2,
+    "sortOrder": 38
+  },
+  "gochujang": {
+    "displayName": "韩式辣椒酱",
+    "aliases": [
+      "韩国辣酱",
+      "韩式红辣酱",
+      "Gochujang"
+    ],
+    "searchTerms": [
+      "韩式辣椒酱",
+      "Gochujang"
+    ],
+    "usageTier": 2,
+    "sortOrder": 39
+  },
+  "doenjang": {
+    "displayName": "韩式大酱",
+    "aliases": [
+      "韩国大酱",
+      "韩式豆酱",
+      "Doenjang"
+    ],
+    "searchTerms": [
+      "韩式大酱",
+      "Doenjang"
+    ],
+    "usageTier": 2,
+    "sortOrder": 40
+  },
+  "tahini": {
+    "displayName": "中东芝麻酱",
+    "aliases": [
+      "塔希尼",
+      "Tahini",
+      "中东白芝麻酱"
+    ],
+    "searchTerms": [
+      "芝麻酱",
+      "芝麻酱（Tahini）",
+      "Tahini"
+    ],
+    "usageTier": 2,
+    "sortOrder": 41
+  },
+  "shiso": {
+    "displayName": "紫苏",
+    "aliases": [
+      "紫苏叶",
+      "苏叶",
+      "青紫苏",
+      "Shiso"
+    ],
+    "searchTerms": [
+      "紫苏",
+      "Perilla frutescens"
+    ],
+    "usageTier": 2,
+    "sortOrder": 42
+  },
+  "chives": {
+    "displayName": "细香葱",
+    "aliases": [
+      "虾夷葱",
+      "细叶香葱",
+      "Chives"
+    ],
+    "searchTerms": [
+      "细香葱",
+      "Chives"
+    ],
+    "usageTier": 2,
+    "sortOrder": 43
+  },
+  "garlic-chives": {
+    "displayName": "韭菜",
+    "aliases": [
+      "韭菜叶",
+      "扁叶韭",
+      "Chinese chives"
+    ],
+    "searchTerms": [
+      "韭菜",
+      "Allium tuberosum"
+    ],
+    "usageTier": 2,
+    "sortOrder": 44
+  },
+  "shrimp-paste": {
+    "displayName": "虾酱",
+    "aliases": [
+      "发酵虾酱",
+      "虾膏",
+      "Belacan（特定类型）"
+    ],
+    "searchTerms": [
+      "虾酱",
+      "Shrimp paste"
+    ],
+    "usageTier": 2,
+    "sortOrder": 45
+  },
+  "vanilla": {
+    "displayName": "香草荚",
+    "aliases": [
+      "香荚兰",
+      "香草豆荚",
+      "香草精",
+      "香草籽"
+    ],
+    "searchTerms": [
+      "香草荚",
+      "Vanilla"
+    ],
+    "usageTier": 2,
+    "sortOrder": 46
+  },
+  "pesto": {
+    "displayName": "罗勒青酱",
+    "aliases": [
+      "青酱",
+      "意大利青酱",
+      "Pesto alla genovese"
+    ],
+    "searchTerms": [
+      "青酱",
+      "Pesto"
+    ],
+    "usageTier": 2,
+    "sortOrder": 47
+  },
+  "balsamic": {
+    "displayName": "意大利香醋",
+    "aliases": [
+      "巴萨米克醋",
+      "意大利黑醋",
+      "Balsamic vinegar"
+    ],
+    "searchTerms": [
+      "巴萨米克醋",
+      "Balsamic vinegar"
+    ],
+    "usageTier": 2,
+    "sortOrder": 48
+  },
+  "worcestershire": {
+    "displayName": "伍斯特酱",
+    "aliases": [
+      "伍斯特沙司",
+      "辣酱油",
+      "英国辣酱油",
+      "Worcester sauce"
+    ],
+    "searchTerms": [
+      "伍斯特酱",
+      "Worcestershire sauce"
+    ],
+    "usageTier": 2,
+    "sortOrder": 49
+  },
+  "lemongrass": {
+    "displayName": "香茅",
+    "aliases": [
+      "柠檬草",
+      "柠檬香茅",
+      "香茅草",
+      "Lemongrass"
+    ],
+    "searchTerms": [
+      "香茅草",
+      "柠檬草属",
+      "Cymbopogon"
+    ],
+    "usageTier": 2,
+    "sortOrder": 50
+  },
+  "nutmeg": {
+    "displayName": "肉豆蔻",
+    "aliases": [
+      "肉蔻",
+      "玉果",
+      "肉豆蔻粉",
+      "Nutmeg"
+    ],
+    "searchTerms": [
+      "肉豆蔻",
+      "Nutmeg"
+    ],
+    "usageTier": 3,
+    "sortOrder": 51
+  },
+  "cardamom": {
+    "displayName": "绿豆蔻",
+    "aliases": [
+      "小豆蔻",
+      "绿小豆蔻",
+      "绿豆蔻荚",
+      "Cardamom"
+    ],
+    "searchTerms": [
+      "豆蔻",
+      "小豆蔻",
+      "Cardamom"
+    ],
+    "usageTier": 3,
+    "sortOrder": 52
+  },
+  "black-cardamom": {
+    "displayName": "黑豆蔻",
+    "aliases": [
+      "黑豆蔻荚",
+      "Black cardamom"
+    ],
+    "searchTerms": [
+      "草果",
+      "大豆蔻",
+      "黑豆蔻",
+      "Black cardamom"
+    ],
+    "usageTier": 3,
+    "sortOrder": 53
+  },
+  "galangal": {
+    "displayName": "南姜（高良姜类）",
+    "aliases": [
+      "南姜",
+      "良姜",
+      "高良姜",
+      "Galangal"
+    ],
+    "searchTerms": [
+      "高良姜类",
+      "Galangal"
+    ],
+    "usageTier": 3,
+    "sortOrder": 54
+  },
+  "saffron": {
+    "displayName": "藏红花",
+    "aliases": [
+      "西红花",
+      "番红花",
+      "Saffron"
+    ],
+    "searchTerms": [
+      "藏红花",
+      "Saffron"
+    ],
+    "usageTier": 3,
+    "sortOrder": 55
+  },
+  "sumac": {
+    "displayName": "苏玛克香料",
+    "aliases": [
+      "苏麦克",
+      "漆树香料",
+      "Sumac"
+    ],
+    "searchTerms": [
+      "漆树香料",
+      "Sumac"
+    ],
+    "usageTier": 3,
+    "sortOrder": 56
+  },
+  "allspice": {
+    "displayName": "多香果",
+    "aliases": [
+      "众香子",
+      "牙买加胡椒",
+      "全香果",
+      "Allspice"
+    ],
+    "searchTerms": [
+      "多香果",
+      "Allspice"
+    ],
+    "usageTier": 3,
+    "sortOrder": 57
+  },
+  "fenugreek": {
+    "displayName": "葫芦巴",
+    "aliases": [
+      "胡芦巴",
+      "葫芦巴籽",
+      "干葫芦巴叶",
+      "Kasuri methi"
+    ],
+    "searchTerms": [
+      "葫芦巴",
+      "Fenugreek"
+    ],
+    "usageTier": 3,
+    "sortOrder": 58
+  },
+  "sage": {
+    "displayName": "鼠尾草",
+    "aliases": [
+      "食用鼠尾草",
+      "普通鼠尾草",
+      "Sage"
+    ],
+    "searchTerms": [
+      "鼠尾草",
+      "Salvia officinalis"
+    ],
+    "usageTier": 3,
+    "sortOrder": 59
+  },
+  "dill": {
+    "displayName": "莳萝",
+    "aliases": [
+      "莳萝叶",
+      "莳萝籽",
+      "Dill"
+    ],
+    "searchTerms": [
+      "洋茴香",
+      "莳萝",
+      "Dill"
+    ],
+    "usageTier": 3,
+    "sortOrder": 60
+  },
+  "peppermint": {
+    "displayName": "胡椒薄荷",
+    "aliases": [
+      "辣薄荷",
+      "椒样薄荷",
+      "Peppermint"
+    ],
+    "searchTerms": [
+      "胡椒薄荷",
+      "Peppermint"
+    ],
+    "usageTier": 3,
+    "sortOrder": 61
+  },
+  "spearmint": {
+    "displayName": "留兰香",
+    "aliases": [
+      "绿薄荷",
+      "Spearmint"
+    ],
+    "searchTerms": [
+      "留兰香",
+      "Spearmint"
+    ],
+    "usageTier": 3,
+    "sortOrder": 62
+  },
+  "makrut-lime": {
+    "displayName": "泰国柠檬叶",
+    "aliases": [
+      "卡菲尔青柠叶",
+      "箭叶橙叶",
+      "泰国青柠叶",
+      "Makrut lime leaf"
+    ],
+    "searchTerms": [
+      "箭叶橙",
+      "Citrus hystrix"
+    ],
+    "usageTier": 3,
+    "sortOrder": 63
+  },
+  "curry-leaf": {
+    "displayName": "咖喱叶",
+    "aliases": [
+      "咖喱树叶",
+      "Curry leaves"
+    ],
+    "searchTerms": [
+      "九里香叶",
+      "咖喱叶",
+      "Curry tree"
+    ],
+    "usageTier": 3,
+    "sortOrder": 64
+  },
+  "cayenne": {
+    "displayName": "卡宴辣椒粉",
+    "aliases": [
+      "卡宴椒",
+      "卡宴辣椒",
+      "Cayenne pepper"
+    ],
+    "searchTerms": [
+      "卡宴辣椒",
+      "Cayenne pepper"
+    ],
+    "usageTier": 3,
+    "sortOrder": 65
+  },
+  "jalapeno": {
+    "displayName": "墨西哥青辣椒",
+    "aliases": [
+      "哈拉佩尼奥辣椒",
+      "哈拉佩纽辣椒",
+      "Jalapeño"
+    ],
+    "searchTerms": [
+      "墨西哥辣椒",
+      "Jalapeño"
+    ],
+    "usageTier": 3,
+    "sortOrder": 66
+  },
+  "chipotle": {
+    "displayName": "墨西哥烟熏辣椒",
+    "aliases": [
+      "奇波特雷辣椒",
+      "烟熏墨西哥辣椒",
+      "Chipotle"
+    ],
+    "searchTerms": [
+      "烟熏椒",
+      "烟熏辣椒",
+      "Chipotle"
+    ],
+    "usageTier": 3,
+    "sortOrder": 67
+  },
+  "garam-masala": {
+    "displayName": "印度综合香料粉",
+    "aliases": [
+      "印度马萨拉",
+      "葛拉姆马萨拉",
+      "Garam masala"
+    ],
+    "searchTerms": [
+      "葛拉姆马萨拉",
+      "Garam masala"
+    ],
+    "usageTier": 3,
+    "sortOrder": 68
+  },
+  "herbes-provence": {
+    "displayName": "普罗旺斯混合香草",
+    "aliases": [
+      "普罗旺斯香草",
+      "法式混合香草",
+      "Herbes de Provence"
+    ],
+    "searchTerms": [
+      "混合香草",
+      "普罗旺斯香草",
+      "Herbes de Provence"
+    ],
+    "usageTier": 3,
+    "sortOrder": 69
+  },
+  "shichimi": {
+    "displayName": "七味唐辛子",
+    "aliases": [
+      "七味粉",
+      "日式七味辣椒粉",
+      "Shichimi togarashi"
+    ],
+    "searchTerms": [
+      "七味唐辛子",
+      "Shichimi"
+    ],
+    "usageTier": 3,
+    "sortOrder": 70
+  },
+  "harissa": {
+    "displayName": "哈里萨辣椒酱",
+    "aliases": [
+      "哈里萨酱",
+      "北非辣椒酱",
+      "Harissa"
+    ],
+    "searchTerms": [
+      "哈里萨辣椒酱",
+      "Harissa"
+    ],
+    "usageTier": 3,
+    "sortOrder": 71
+  },
+  "sambal": {
+    "displayName": "叁巴辣椒酱",
+    "aliases": [
+      "叁巴酱",
+      "参巴酱",
+      "Sambal"
+    ],
+    "searchTerms": [
+      "叁巴酱",
+      "Sambal"
+    ],
+    "usageTier": 3,
+    "sortOrder": 72
+  },
+  "sriracha": {
+    "displayName": "是拉差辣椒酱",
+    "aliases": [
+      "斯里拉查辣椒酱",
+      "泰式蒜蓉辣椒酱",
+      "Sriracha"
+    ],
+    "searchTerms": [
+      "是拉差辣椒酱",
+      "Sriracha"
+    ],
+    "usageTier": 3,
+    "sortOrder": 73
+  },
+  "mace": {
+    "displayName": "肉豆蔻衣",
+    "aliases": [
+      "肉蔻衣",
+      "肉豆蔻假种皮",
+      "Mace"
+    ],
+    "searchTerms": [
+      "肉豆蔻衣",
+      "Mace (spice)"
+    ],
+    "usageTier": 4,
+    "sortOrder": 74
+  },
+  "anise": {
+    "displayName": "茴芹籽",
+    "aliases": [
+      "洋茴香",
+      "茴芹",
+      "Anise seed",
+      "Aniseed"
+    ],
+    "searchTerms": [
+      "洋茴香",
+      "茴芹",
+      "Anise"
+    ],
+    "usageTier": 4,
+    "sortOrder": 75
+  },
+  "caraway": {
+    "displayName": "葛缕子",
+    "aliases": [
+      "葛缕子籽",
+      "Caraway seed"
+    ],
+    "searchTerms": [
+      "葛缕子",
+      "Caraway"
+    ],
+    "usageTier": 4,
+    "sortOrder": 76
+  },
+  "juniper": {
+    "displayName": "杜松子",
+    "aliases": [
+      "刺柏果",
+      "杜松果",
+      "Juniper berry"
+    ],
+    "searchTerms": [
+      "杜松子",
+      "Juniper berry"
+    ],
+    "usageTier": 4,
+    "sortOrder": 77
+  },
+  "nigella": {
+    "displayName": "黑种草籽",
+    "aliases": [
+      "黑种草",
+      "Nigella seeds",
+      "Kalonji",
+      "Black seed"
+    ],
+    "searchTerms": [
+      "黑孜然",
+      "Black cumin",
+      "黑种草",
+      "Nigella sativa"
+    ],
+    "usageTier": 4,
+    "sortOrder": 78
+  },
+  "grains-paradise": {
+    "displayName": "天堂椒",
+    "aliases": [
+      "天堂籽",
+      "几内亚椒",
+      "Grains of paradise"
+    ],
+    "searchTerms": [
+      "天堂椒",
+      "Aframomum melegueta"
+    ],
+    "usageTier": 4,
+    "sortOrder": 79
+  },
+  "long-pepper": {
+    "displayName": "荜茇",
+    "aliases": [
+      "长胡椒",
+      "毕拨",
+      "Long pepper"
+    ],
+    "searchTerms": [
+      "荜茇",
+      "Long pepper"
+    ],
+    "usageTier": 4,
+    "sortOrder": 80
+  },
+  "cubeb": {
+    "displayName": "爪哇胡椒",
+    "aliases": [
+      "带尾胡椒",
+      "Cubeb"
+    ],
+    "searchTerms": [
+      "荜澄茄",
+      "爪哇胡椒",
+      "Cubeb"
+    ],
+    "usageTier": 4,
+    "sortOrder": 81
+  },
+  "annatto": {
+    "displayName": "胭脂树籽",
+    "aliases": [
+      "胭脂树种子",
+      "安纳托",
+      "Achiote",
+      "Annatto"
+    ],
+    "searchTerms": [
+      "胭脂树籽",
+      "Annatto"
+    ],
+    "usageTier": 4,
+    "sortOrder": 82
+  },
+  "asafoetida": {
+    "displayName": "阿魏",
+    "aliases": [
+      "食用阿魏粉",
+      "Hing",
+      "Asafoetida"
+    ],
+    "searchTerms": [
+      "阿魏",
+      "Asafoetida"
+    ],
+    "usageTier": 4,
+    "sortOrder": 83
+  },
+  "liquorice": {
+    "displayName": "甘草",
+    "aliases": [
+      "甘草根",
+      "甘草片",
+      "Licorice",
+      "Liquorice"
+    ],
+    "searchTerms": [
+      "甘草",
+      "Liquorice"
+    ],
+    "usageTier": 4,
+    "sortOrder": 84
+  },
+  "tarragon": {
+    "displayName": "龙蒿",
+    "aliases": [
+      "法国龙蒿",
+      "塔拉贡",
+      "Tarragon"
+    ],
+    "searchTerms": [
+      "龙蒿",
+      "Tarragon"
+    ],
+    "usageTier": 4,
+    "sortOrder": 85
+  },
+  "chervil": {
+    "displayName": "细叶芹",
+    "aliases": [
+      "法国香芹",
+      "Chervil"
+    ],
+    "searchTerms": [
+      "细叶芹",
+      "Chervil"
+    ],
+    "usageTier": 4,
+    "sortOrder": 86
+  },
+  "marjoram": {
+    "displayName": "墨角兰",
+    "aliases": [
+      "甜牛至",
+      "马郁兰",
+      "马乔莲",
+      "Marjoram"
+    ],
+    "searchTerms": [
+      "墨角兰",
+      "Marjoram"
+    ],
+    "usageTier": 4,
+    "sortOrder": 87
+  },
+  "lovage": {
+    "displayName": "独活草",
+    "aliases": [
+      "欧当归",
+      "Lovage"
+    ],
+    "searchTerms": [
+      "独活草",
+      "Lovage"
+    ],
+    "usageTier": 4,
+    "sortOrder": 88
+  },
+  "savory": {
+    "displayName": "香薄荷",
+    "aliases": [
+      "夏香薄荷",
+      "冬香薄荷",
+      "Savory"
+    ],
+    "searchTerms": [
+      "香薄荷属",
+      "Satureja"
+    ],
+    "usageTier": 4,
+    "sortOrder": 89
+  },
+  "lemon-balm": {
+    "displayName": "香蜂草",
+    "aliases": [
+      "柠檬香蜂草",
+      "蜜蜂花",
+      "Lemon balm"
+    ],
+    "searchTerms": [
+      "香蜂草",
+      "Melissa officinalis"
+    ],
+    "usageTier": 4,
+    "sortOrder": 90
+  },
+  "habanero": {
+    "displayName": "哈瓦那辣椒",
+    "aliases": [
+      "哈巴内罗辣椒",
+      "Habanero"
+    ],
+    "searchTerms": [
+      "哈瓦那辣椒",
+      "Habanero"
+    ],
+    "usageTier": 4,
+    "sortOrder": 91
+  },
+  "poblano": {
+    "displayName": "波布拉诺辣椒",
+    "aliases": [
+      "普埃布拉辣椒",
+      "Poblano",
+      "Ancho（成熟干制品）"
+    ],
+    "searchTerms": [
+      "安乔辣椒",
+      "Ancho",
+      "波布拉诺辣椒",
+      "Poblano"
+    ],
+    "usageTier": 4,
+    "sortOrder": 92
+  },
+  "aleppo-pepper": {
+    "displayName": "阿勒颇辣椒碎",
+    "aliases": [
+      "阿勒颇椒",
+      "Halaby pepper",
+      "Pul biber（近似商品）"
+    ],
+    "searchTerms": [
+      "阿勒颇辣椒",
+      "Aleppo pepper"
+    ],
+    "usageTier": 4,
+    "sortOrder": 93
+  },
+  "ras-el-hanout": {
+    "displayName": "摩洛哥综合香料",
+    "aliases": [
+      "拉斯哈努特",
+      "Ras el hanout"
+    ],
+    "searchTerms": [
+      "拉斯哈努特",
+      "Ras el hanout"
+    ],
+    "usageTier": 4,
+    "sortOrder": 94
+  },
+  "baharat": {
+    "displayName": "中东综合香料",
+    "aliases": [
+      "巴哈拉特",
+      "Baharat"
+    ],
+    "searchTerms": [
+      "巴哈拉特",
+      "Baharat"
+    ],
+    "usageTier": 4,
+    "sortOrder": 95
+  },
+  "zaatar": {
+    "displayName": "扎塔尔香料",
+    "aliases": [
+      "扎阿塔尔",
+      "Za'atar",
+      "中东香草芝麻混合料"
+    ],
+    "searchTerms": [
+      "扎塔尔香料",
+      "Za'atar"
+    ],
+    "usageTier": 4,
+    "sortOrder": 96
+  },
+  "dukkah": {
+    "displayName": "埃及坚果香料",
+    "aliases": [
+      "杜卡香料",
+      "Dukkah",
+      "Duqqa"
+    ],
+    "searchTerms": [
+      "杜卡香料",
+      "Dukkah"
+    ],
+    "usageTier": 4,
+    "sortOrder": 97
+  },
+  "berbere": {
+    "displayName": "埃塞俄比亚辣味香料",
+    "aliases": [
+      "柏柏尔香料",
+      "贝尔贝雷",
+      "Berbere"
+    ],
+    "searchTerms": [
+      "柏柏尔香料",
+      "Berbere"
+    ],
+    "usageTier": 4,
+    "sortOrder": 98
+  },
+  "poppy-seed": {
+    "displayName": "罂粟籽",
+    "aliases": [
+      "罂粟种子",
+      "Poppy seed"
+    ],
+    "searchTerms": [
+      "罂粟籽",
+      "Poppy seed"
+    ],
+    "usageTier": 5,
+    "sortOrder": 99,
+    "referenceOnly": true
+  },
+  "tonka": {
+    "displayName": "零陵香豆",
+    "aliases": [
+      "顿加豆",
+      "Tonka bean",
+      "香豆"
+    ],
+    "searchTerms": [
+      "零陵香豆",
+      "Dipteryx odorata"
+    ],
+    "usageTier": 5,
+    "sortOrder": 100,
+    "referenceOnly": true
+  }
+}

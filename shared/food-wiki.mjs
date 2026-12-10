@@ -90,21 +90,37 @@ export async function fetchWikiArticle(entry) {
   };
 }
 
+function isAllowedFreeLicense(license) {
+  if (!license) return false;
+  if (/(?:NC|ND|NonCommercial|NoDerivs|Fair\s*use|Copyrighted)/i.test(license)) return false;
+  return /^(Public domain|PD[- ].*|CC0|CC[- ]BY(?:-SA)?[- ](?:[1-4]\.0|2\.5|2\.0)(?:\s+[a-z]{2})?)$/i.test(license);
+}
+
 export async function commonsImage(filename) {
+  const clean = String(filename || "").replace(/^File:/i, "").trim();
+  if (!clean) return;
   const data = await wikiApi("commons", {
-    action: "query", titles: "File:" + filename, prop: "imageinfo",
-    iiprop: "url|extmetadata", iiurlwidth: "600",
+    action: "query", titles: "File:" + clean, prop: "imageinfo",
+    iiprop: "url|extmetadata", iiurlwidth: "640",
   });
   const info = data.query?.pages?.[0]?.imageinfo?.[0];
   if (!info) return;
   const meta = info.extmetadata || {};
   const license = plainText(meta.LicenseShortName?.value);
-  if (!/^(Public domain|CC0|CC BY(?:-SA)? [1-4]\.0)$/i.test(license)) return;
-  const author = plainText(meta.Artist?.value);
+  if (!isAllowedFreeLicense(license)) return;
+  let author = plainText(meta.Artist?.value);
+  if (!author && /^(Public domain|PD[- ].*|CC0)$/i.test(license)) {
+    author = plainText(meta.Credit?.value) || "Public domain";
+  }
   const url = info.thumburl || info.url;
   if (!author || !url || !/^https:\/\/(?:upload|thumb)\.wikimedia\.org\//.test(url)) return;
   return {
-    filename, author, license, licenseUrl: /^https?:\/\//.test(meta.LicenseUrl?.value || "") ? meta.LicenseUrl.value : "https://commons.wikimedia.org/wiki/Commons:Licensing",
-    sourceUrl: info.descriptionurl, downloadUrl: url, modifications: "按页面宽度缩放显示。",
+    filename: clean,
+    author,
+    license,
+    licenseUrl: /^https?:\/\//.test(meta.LicenseUrl?.value || "") ? meta.LicenseUrl.value : "https://commons.wikimedia.org/wiki/Commons:Licensing",
+    sourceUrl: info.descriptionurl,
+    downloadUrl: url,
+    modifications: "按页面宽度缩放显示。",
   };
 }

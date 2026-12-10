@@ -13,14 +13,13 @@
     "taxonRankId": "Q7432",
     "parentTaxonId": "Q2511981",
     "verifiedAt": "2026-12-09T11:35:03.608Z",
-    "image": "/food/images/wiki/cumin.jpg",
+    "image": "/food/images/wiki/cumin-whole.jpg",
     "imageAttribution": {
-      "filename": "Cuminum_cyminum_-_Köhler–s_Medizinal-Pflanzen-198.jpg",
-      "author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+      "filename": "Cumin_seed_whole.JPG",
+      "author": "Miansari66",
       "license": "Public domain",
       "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cuminum_cyminum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-198.jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Cuminum_cyminum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-198.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cumin_seed_whole.JPG",
       "modifications": "按页面宽度缩放显示。"
     },
     "wikiSummary": "孜然芹（学名：Cuminum cyminum），又名香旱芹，其果实作为香料时简称孜然（英语：cumin），又称阿拉伯茴香、安息茴香、枯茗，伞形科孜然芹属一年生草本植物。原产自中东至南亚一带。\n\n孜然历史悠久。它主要用于调味、提取香精油等，是料理食品常用的上等佐料，口感风味独特且富有油性，气味芳香而浓烈，也是配制咖喱的主要原料之一。",
@@ -56,7 +55,51 @@
       ]
     },
     "taxonRank": "种",
-    "parentTaxon": "孜然芹属"
+    "parentTaxon": "孜然芹属",
+    "images": [
+      {
+        "src": "/food/images/wiki/cumin-whole.jpg",
+        "role": "culinary",
+        "form": "whole",
+        "label": "孜然粒（整粒）",
+        "attribution": {
+          "filename": "Cumin_seed_whole.JPG",
+          "author": "Miansari66",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cumin_seed_whole.JPG",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/cumin-ground.jpg",
+        "role": "culinary",
+        "form": "ground",
+        "label": "孜然粉（研磨）",
+        "attribution": {
+          "filename": "Cumin_powder_(35).jpg",
+          "author": "François Nguyen",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cumin_powder_(35).jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/cumin.jpg",
+        "role": "illustration",
+        "label": "植物学插画",
+        "attribution": {
+          "filename": "Cuminum_cyminum_-_Köhler–s_Medizinal-Pflanzen-198.jpg",
+          "author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cuminum_cyminum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-198.jpg",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Cuminum_cyminum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-198.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ]
   },
   {
     "id": "black-pepper",
@@ -72,14 +115,13 @@
     "taxonRankId": "Q7432",
     "parentTaxonId": "Q159536",
     "verifiedAt": "2026-12-09T11:35:12.974Z",
-    "image": "/food/images/wiki/black-pepper.jpg",
+    "image": "/food/images/wiki/black-pepper-whole.jpg",
     "imageAttribution": {
-      "filename": "Piper_nigrum_-_Köhler–s_Medizinal-Pflanzen-107.jpg",
-      "author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
-      "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piper_nigrum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-107.jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Piper_nigrum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-107.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "filename": "Black_Pepper.jpg",
+      "author": "Prosthetic Head",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_Pepper.jpg",
       "modifications": "按页面宽度缩放显示。"
     },
     "wikiSummary": "胡椒（学名：Piper nigrum），又名黑川，是胡椒属的开花藤本植物，果实在晒干后通常可作为香料和调味料使用，称为黑胡椒。同样的果实还是白胡椒（果实去皮）、红胡椒与绿胡椒（未成熟果实）的制作原料。胡椒原产于南印度，在当地和其他热带地区都有着广泛的种植。胡椒的果实在熟透时会呈现黑红色，并包含一粒种子；果实在晒干后会成为直径5毫米的胡椒子核果。\n\n干燥的“胡椒粉”是欧洲菜的常用香料，自古以来，胡椒就因其在调味与医学上的双重价值而备受珍视。胡椒的香馥来自其含有的胡椒碱。常简称作胡椒的“黑胡椒粉”，是全世界使用最广泛的香料之一，在世界各地的餐桌上都可见到，通常会与精制食盐放在一起。",
@@ -115,7 +157,51 @@
       ]
     },
     "taxonRank": "种",
-    "parentTaxon": "胡椒属"
+    "parentTaxon": "胡椒属",
+    "images": [
+      {
+        "src": "/food/images/wiki/black-pepper-whole.jpg",
+        "role": "culinary",
+        "form": "whole",
+        "label": "黑胡椒粒（整粒）",
+        "attribution": {
+          "filename": "Black_Pepper.jpg",
+          "author": "Prosthetic Head",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_Pepper.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/black-pepper-ground.jpg",
+        "role": "culinary",
+        "form": "ground",
+        "label": "黑胡椒粉（研磨）",
+        "attribution": {
+          "filename": "Ground_black_pepper.jpg",
+          "author": "Eliška Jindříšková",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ground_black_pepper.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/black-pepper.jpg",
+        "role": "illustration",
+        "label": "植物学插画",
+        "attribution": {
+          "filename": "Piper_nigrum_-_Köhler–s_Medizinal-Pflanzen-107.jpg",
+          "author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piper_nigrum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-107.jpg",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Piper_nigrum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-107.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ]
   },
   {
     "id": "white-pepper",
@@ -160,7 +246,46 @@
         }
       ]
     },
-    "scopeNote": "白胡椒是胡椒果实的加工形态，本页百科资料来自涵盖黑、白胡椒的《胡椒》。"
+    "scopeNote": "白胡椒是胡椒果实的加工形态，本页百科资料来自涵盖黑、白胡椒的《胡椒》。",
+    "images": [
+      {
+        "src": "/food/images/wiki/white-pepper-whole.jpg",
+        "role": "culinary",
+        "form": "whole",
+        "label": "白胡椒粒（整粒）",
+        "attribution": {
+          "filename": "White_Peppercorns.jpg",
+          "author": "Misterneedlemouse",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:White_Peppercorns.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/white-pepper-ground.jpg",
+        "role": "culinary",
+        "form": "ground",
+        "label": "白胡椒粉（研磨）",
+        "attribution": {
+          "filename": "202408_附著調味罐頂部的白胡椒粉.jpg",
+          "author": "Junyu-K",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:202408_%E9%99%84%E8%91%97%E8%AA%BF%E5%91%B3%E7%BD%90%E9%A0%82%E9%83%A8%E7%9A%84%E7%99%BD%E8%83%A1%E6%A4%92%E7%B2%89.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/white-pepper-whole.jpg",
+    "imageAttribution": {
+      "filename": "White_Peppercorns.jpg",
+      "author": "Misterneedlemouse",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:White_Peppercorns.jpg",
+      "modifications": "按页面宽度缩放显示。"
+    }
   },
   {
     "id": "cinnamon",
@@ -196,6 +321,58 @@
           "text": "桂皮又称肉桂、月桂、官桂或香桂，为樟科植物天竺桂、阴香、细叶香桂、肉桂或川桂等树皮的通称。本品为常用中药，又为食品香料或烹饪调料。商品桂皮的原植物比较复杂，约有十余种，均为樟科樟属植物。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/cinnamon-whole.jpg",
+        "role": "culinary",
+        "form": "whole",
+        "label": "肉桂卷（桂皮）",
+        "attribution": {
+          "filename": "Baton_de_cannelle.jpg",
+          "author": "Thiry",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baton_de_cannelle.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/cinnamon-ground.jpg",
+        "role": "culinary",
+        "form": "ground",
+        "label": "肉桂条与肉桂粉",
+        "attribution": {
+          "filename": "Cinnamomum_verum_spices.jpg",
+          "author": "Simon A. Eugster",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cinnamomum_verum_spices.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/cinnamon-illustration.jpg",
+        "role": "illustration",
+        "label": "植物学插画",
+        "attribution": {
+          "filename": "Cinnamomum_verum_-_Köhler–s_Medizinal-Pflanzen-182.jpg",
+          "author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cinnamomum_verum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-182.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/cinnamon-whole.jpg",
+    "imageAttribution": {
+      "filename": "Baton_de_cannelle.jpg",
+      "author": "Thiry",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baton_de_cannelle.jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -212,14 +389,13 @@
     "taxonRankId": "Q7432",
     "parentTaxonId": "Q27282",
     "verifiedAt": "2026-12-09T11:35:36.373Z",
-    "image": "/food/images/wiki/cassia.jpg",
+    "image": "/food/images/wiki/cassia-whole.jpg",
     "imageAttribution": {
-      "filename": "Cinnamomum_aromaticum_-_Köhler–s_Medizinal-Pflanzen-039_cropped.jpg",
-      "author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
-      "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cinnamomum_aromaticum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-039_cropped.jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Cinnamomum_aromaticum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-039_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "filename": "Cassia_sticks.jpg",
+      "author": "NanaYawBotar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cassia_sticks.jpg",
       "modifications": "按页面宽度缩放显示。"
     },
     "wikiSummary": "肉桂（学名：Cinnamomum aromaticum Nees，常误记为C. cassia；英语：Chinese cinnamon），又称筒桂、玉桂、牡桂、紫桂、大桂，为樟科常绿乔木。\n\n肉桂的干燥树皮常作为香料使用，中国等地烹饪中常用的“桂皮”大多来自本种。“桂皮”一词也可宽泛指其他近缘肉桂属植物的芳香树皮，例如西餐及墨西哥饮食中尤多用于甜食调味的另一物种 —— 锡兰肉桂（C. verum），一般为英文中“cinnamon”或“true cinnamon（真肉桂）”一词所指，原产于斯里兰卡。在中国传统医学等语境下，干燥的嫩枝常称“桂枝”，去掉外层粗皮以及内侧部分后留下的中心部分称“桂心”；品质上佳、古时贡朝廷使用者称为“官桂”。\n\n肉桂含有较高的香豆素，过度摄入可能引发肝损伤等副作用。",
@@ -263,7 +439,64 @@
       ]
     },
     "taxonRank": "种",
-    "parentTaxon": "肉桂属"
+    "parentTaxon": "肉桂属",
+    "images": [
+      {
+        "src": "/food/images/wiki/cassia-whole.jpg",
+        "role": "culinary",
+        "form": "whole",
+        "label": "干燥桂皮（中式桂皮）",
+        "attribution": {
+          "filename": "Cassia_sticks.jpg",
+          "author": "NanaYawBotar",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cassia_sticks.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/cassia-dried.jpg",
+        "role": "culinary",
+        "form": "dried",
+        "label": "桂皮干块",
+        "attribution": {
+          "filename": "Cassia_bark,_Nepal_1.jpg",
+          "author": "Gaurav Dhwaj Khadka",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cassia_bark,_Nepal_1.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/cassia-botanical.jpg",
+        "role": "botanical",
+        "label": "桂皮树干采剥",
+        "attribution": {
+          "filename": "Cassia_bark_stripped_away_-_spice_plantation,_outside_Stone_Town,_Zanzibar,_Tanzania_(8868687649).jpg",
+          "author": "Adam Jones from Kelowna, BC, Canada",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cassia_bark_stripped_away_-_spice_plantation,_outside_Stone_Town,_Zanzibar,_Tanzania_(8868687649).jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/cassia.jpg",
+        "role": "illustration",
+        "label": "植物学插画",
+        "attribution": {
+          "filename": "Cinnamomum_aromaticum_-_Köhler–s_Medizinal-Pflanzen-039_cropped.jpg",
+          "author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cinnamomum_aromaticum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-039_cropped.jpg",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Cinnamomum_aromaticum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-039_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ]
   },
   {
     "id": "clove",
@@ -279,14 +512,13 @@
     "taxonRankId": "Q7432",
     "parentTaxonId": "Q133290",
     "verifiedAt": "2026-12-09T11:35:43.997Z",
-    "image": "/food/images/wiki/clove.jpg",
+    "image": "/food/images/wiki/clove-whole.jpg",
     "imageAttribution": {
-      "filename": "Syzygium_aromaticum_-_Köhler–s_Medizinal-Pflanzen-030.jpg",
-      "author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
-      "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Syzygium_aromaticum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-030.jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Syzygium_aromaticum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-030.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "filename": "Cengkih.jpg",
+      "author": "Bayu Nugroho",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cengkih.jpg",
       "modifications": "按页面宽度缩放显示。"
     },
     "wikiSummary": "丁子香或丁香（学名：Syzygium aromaticum）是桃金娘科蒲桃属的一个种，也叫鸡舌香、鸡舌。Clove来自拉丁文“CLAVUS”，代表“钉子”的意思，因外型像小钉。原产于印度尼西亚的摩鹿加群岛（MOLUCCAS），摩鹿加又被称为香料岛(SPICE ISLAND)。当地传统习俗在婴儿诞生时，栽种一棵丁香树苗，母亲们由丁香树成长荣枯，最为其子女命运的前兆。是一种香料也是印度咖喱和中国五香的配料之一，干燥后广泛用于烹饪中，做为一种食物香料，现在已经被引种到世界各地的热带地区，目前出产丁香的地区主要有印度尼西亚、非洲东岸的坦桑尼亚、马来西亚、桑给巴尔和马达加斯加岛，印度、巴基斯坦和斯里兰卡等地生产栽种最多，2005年，印度尼西亚生产了全世界80%的丁香。今日市面上的丁香品种是Zanzibar、Siputih和Sikotok，其中Siputih的树型最高大、气味最刺激。\n\n丁香是一种常绿乔木，高达10至20米，叶椭圆形，单叶大，对生，革质；花为红色，聚伞花序，花蕾初起白色，后转为绿色，当长到1.5至2厘米长时转为红色，这时就可以收获，萼托长，花萼和花瓣4；果实为长椭圆形，名为“母丁香”。公、母丁香差别在于香气与功效，公丁香的香气突出浓郁，而母丁香则较为温和。于药效上母丁香略逊公丁香。故日常所见入药、烹调、调香多为公丁香。\n\n丁香的花托跟花蕊会分泌高含量易挥发的丁香油，丁香油富含丰",
@@ -346,7 +578,50 @@
       ]
     },
     "taxonRank": "种",
-    "parentTaxon": "蒲桃属"
+    "parentTaxon": "蒲桃属",
+    "images": [
+      {
+        "src": "/food/images/wiki/clove-whole.jpg",
+        "role": "culinary",
+        "form": "whole",
+        "label": "干丁香花蕾（整粒）",
+        "attribution": {
+          "filename": "Cengkih.jpg",
+          "author": "Bayu Nugroho",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cengkih.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/clove-botanical.jpg",
+        "role": "botanical",
+        "label": "植株与花蕾",
+        "attribution": {
+          "filename": "Bali,_plantas_1998_02.jpg",
+          "author": "LBM1948",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bali,_plantas_1998_02.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/clove.jpg",
+        "role": "illustration",
+        "label": "植物学插画",
+        "attribution": {
+          "filename": "Syzygium_aromaticum_-_Köhler–s_Medizinal-Pflanzen-030.jpg",
+          "author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Syzygium_aromaticum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-030.jpg",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Syzygium_aromaticum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-030.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ]
   },
   {
     "id": "nutmeg",
@@ -382,6 +657,58 @@
           "text": "肉豆蔻（学名：Myristica fragrans），又名肉蔻、肉果、玉果、麻醉果，是一种重要的香料、药用植物。其种加词fragrans意为“芳香的”。肉豆蔻生长于热带地区的常绿植物，常见于东南亚、澳洲及加勒比海地区，尤以印度尼西亚和格林纳达产量最大。肉豆蔻的果实是肉豆蔻（英语：nutmeg；肉豆蔻的种子）和肉豆蔻皮/肉豆蔻衣/肉豆蔻花（英语：mace；肉豆蔻的假种皮）的来源，二者都是常见的香料，用于食品、菜肴的调味，前者可制作香精油。肉豆蔻含有肉豆蔻醚（myristicin），能够产生兴奋及致幻作用。如服用过量，可产生幻觉甚至昏迷现象。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/nutmeg-whole.jpg",
+        "role": "culinary",
+        "form": "whole",
+        "label": "肉豆蔻果仁（整颗）",
+        "attribution": {
+          "filename": "Nutmeg_p1160003.jpg",
+          "author": "David Monniaux",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nutmeg_p1160003.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/nutmeg-ground.jpg",
+        "role": "culinary",
+        "form": "ground",
+        "label": "肉豆蔻粉（研磨）",
+        "attribution": {
+          "filename": "Biji_Pala_Bubuk.jpg",
+          "author": "Herusutimbul",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Biji_Pala_Bubuk.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/nutmeg-illustration.jpg",
+        "role": "illustration",
+        "label": "植物学插画",
+        "attribution": {
+          "filename": "Myristica_fragrans_-_Köhler–s_Medizinal-Pflanzen-097.jpg",
+          "author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Myristica_fragrans_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-097.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/nutmeg-whole.jpg",
+    "imageAttribution": {
+      "filename": "Nutmeg_p1160003.jpg",
+      "author": "David Monniaux",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nutmeg_p1160003.jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -419,7 +746,45 @@
         }
       ]
     },
-    "scopeNote": "肉豆蔻衣是肉豆蔻种子外的假种皮，本页百科资料来自《肉豆蔻》。"
+    "scopeNote": "肉豆蔻衣是肉豆蔻种子外的假种皮，本页百科资料来自《肉豆蔻》。",
+    "images": [
+      {
+        "src": "/food/images/wiki/mace-dried.jpg",
+        "role": "culinary",
+        "form": "dried",
+        "label": "肉豆蔻衣（干假种皮）",
+        "attribution": {
+          "filename": "Mace_(জয়িত্রি).JPG",
+          "author": "Atudu",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mace_(%E0%A6%9C%E0%A6%AF%E0%A6%BC%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BF).JPG",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/mace-botanical.jpg",
+        "role": "botanical",
+        "label": "鲜果与红色假种皮",
+        "attribution": {
+          "filename": "Nutmeg_fruit_seed_and_aril.jpg",
+          "author": "Slashme",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nutmeg_fruit_seed_and_aril.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/mace-dried.jpg",
+    "imageAttribution": {
+      "filename": "Mace_(জয়িত্রি).JPG",
+      "author": "Atudu",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mace_(%E0%A6%9C%E0%A6%AF%E0%A6%BC%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BF).JPG",
+      "modifications": "按页面宽度缩放显示。"
+    }
   },
   {
     "id": "star-anise",
@@ -460,7 +825,59 @@
       ]
     },
     "taxonRank": "种",
-    "parentTaxon": "八角属"
+    "parentTaxon": "八角属",
+    "images": [
+      {
+        "src": "/food/images/wiki/star-anise-whole.jpg",
+        "role": "culinary",
+        "form": "whole",
+        "label": "干八角（整颗）",
+        "attribution": {
+          "filename": "Guangxi_red_star_anise.jpg",
+          "author": "Fumikas Sagisavas",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guangxi_red_star_anise.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/star-anise-dried.jpg",
+        "role": "culinary",
+        "form": "dried",
+        "label": "八角果荚与种子",
+        "attribution": {
+          "filename": "Dried_Star_Anise_Fruit_Seeds.jpg",
+          "author": "Sanjay Acharya",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dried_Star_Anise_Fruit_Seeds.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/star-anise-botanical.jpg",
+        "role": "botanical",
+        "label": "新鲜八角果实",
+        "attribution": {
+          "filename": "Illicium_verum_1zz.jpg",
+          "author": "Photo by David J. Stang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Illicium_verum_1zz.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/star-anise-whole.jpg",
+    "imageAttribution": {
+      "filename": "Guangxi_red_star_anise.jpg",
+      "author": "Fumikas Sagisavas",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guangxi_red_star_anise.jpg",
+      "modifications": "按页面宽度缩放显示。"
+    }
   },
   {
     "id": "anise",
@@ -476,14 +893,13 @@
     "taxonRankId": "Q7432",
     "parentTaxonId": "Q588740",
     "verifiedAt": "2026-12-09T11:36:11.339Z",
-    "image": "/food/images/wiki/anise.jpg",
+    "image": "/food/images/wiki/anise-whole.jpg",
     "imageAttribution": {
-      "filename": "Koehler1887-PimpinellaAnisum.jpg",
-      "author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
-      "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Koehler1887-PimpinellaAnisum.jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Koehler1887-PimpinellaAnisum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "filename": "Adas_Manis.jpg",
+      "author": "Cendy00",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adas_Manis.jpg",
       "modifications": "按页面宽度缩放显示。"
     },
     "wikiSummary": "茴芹（学名：Pimpinella anisum，英语：Anise，Aniseed），又称作西洋茴香、洋茴香、欧洲大茴香，是原产于埃及和地中海东部的一种伞形科植物，有着带甜味的果实和类似甘草和茴香的香味，故常用于用于提炼精油、制造糖果和酿酒，也有一定的药用价值，自古便受到珍视。",
@@ -511,7 +927,37 @@
       ]
     },
     "taxonRank": "种",
-    "parentTaxon": "茴芹属"
+    "parentTaxon": "茴芹属",
+    "images": [
+      {
+        "src": "/food/images/wiki/anise-whole.jpg",
+        "role": "culinary",
+        "form": "whole",
+        "label": "茴芹籽（整粒）",
+        "attribution": {
+          "filename": "Adas_Manis.jpg",
+          "author": "Cendy00",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adas_Manis.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/anise.jpg",
+        "role": "illustration",
+        "label": "植物学插画",
+        "attribution": {
+          "filename": "Koehler1887-PimpinellaAnisum.jpg",
+          "author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Koehler1887-PimpinellaAnisum.jpg",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Koehler1887-PimpinellaAnisum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ]
   },
   {
     "id": "fennel",
@@ -552,7 +998,46 @@
       ]
     },
     "taxonRank": "种",
-    "parentTaxon": "茴香属"
+    "parentTaxon": "茴香属",
+    "images": [
+      {
+        "src": "/food/images/wiki/fennel-whole.jpg",
+        "role": "culinary",
+        "form": "whole",
+        "label": "小茴香籽（整粒）",
+        "attribution": {
+          "filename": "Fennel_seed.jpg",
+          "author": "Holly Cheng",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fennel_seed.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/fennel-fresh.jpg",
+        "role": "culinary",
+        "form": "fresh",
+        "label": "新鲜茴香球茎",
+        "attribution": {
+          "filename": "Fennel_bulb.jpg",
+          "author": "Tiia Monto",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fennel_bulb.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/fennel-whole.jpg",
+    "imageAttribution": {
+      "filename": "Fennel_seed.jpg",
+      "author": "Holly Cheng",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fennel_seed.jpg",
+      "modifications": "按页面宽度缩放显示。"
+    }
   },
   {
     "id": "coriander",
@@ -568,14 +1053,13 @@
     "taxonRankId": "Q7432",
     "parentTaxonId": "Q1752862",
     "verifiedAt": "2026-12-09T11:36:29.821Z",
-    "image": "/food/images/wiki/coriander.jpg",
+    "image": "/food/images/wiki/coriander-fresh.jpg",
     "imageAttribution": {
-      "filename": "Coriandrum_sativum_-_Köhler–s_Medizinal-Pflanzen-193.jpg",
-      "author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
-      "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coriandrum_sativum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-193.jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/Coriandrum_sativum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-193.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "filename": "A_scene_of_Coriander_leaves.JPG",
+      "author": "Thamizhpparithi Maari",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_scene_of_Coriander_leaves.JPG",
       "modifications": "按页面宽度缩放显示。"
     },
     "wikiSummary": "芫（yán）荽（suī）（学名：Coriandrum sativum），又名胡荽、香菜、盐须、香茜、臭菜，广东等地为避衰讳也称芫（）茜（）。芫荽属一年生草本植物。在中东、地中海、印度、拉丁美洲、中国和东南亚的烹调中经常出现，亦可作药用。",
@@ -603,7 +1087,65 @@
       ]
     },
     "taxonRank": "种",
-    "parentTaxon": "芫荽属"
+    "parentTaxon": "芫荽属",
+    "images": [
+      {
+        "src": "/food/images/wiki/coriander-fresh.jpg",
+        "role": "culinary",
+        "form": "fresh",
+        "label": "新鲜香菜叶",
+        "attribution": {
+          "filename": "A_scene_of_Coriander_leaves.JPG",
+          "author": "Thamizhpparithi Maari",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_scene_of_Coriander_leaves.JPG",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/coriander-whole.jpg",
+        "role": "culinary",
+        "form": "whole",
+        "label": "干芫荽籽（整粒）",
+        "attribution": {
+          "filename": "Coriander_Seeds.jpg",
+          "author": "Sanjay Acharya",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coriander_Seeds.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/coriander-ground.jpg",
+        "role": "culinary",
+        "form": "ground",
+        "label": "芫荽籽与芫荽粉",
+        "attribution": {
+          "filename": "Echter_Koriander_(ganz_und_gemahlen).jpg",
+          "author": "Bangin",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Echter_Koriander_(ganz_und_gemahlen).jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/coriander.jpg",
+        "role": "illustration",
+        "label": "植物学插画",
+        "attribution": {
+          "filename": "Coriandrum_sativum_-_Köhler–s_Medizinal-Pflanzen-193.jpg",
+          "author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coriandrum_sativum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-193.jpg",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/Coriandrum_sativum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-193.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ]
   },
   {
     "id": "caraway",
@@ -619,14 +1161,13 @@
     "taxonRankId": "Q7432",
     "parentTaxonId": "Q149079",
     "verifiedAt": "2026-12-09T11:37:52.996Z",
-    "image": "/food/images/wiki/caraway.jpg",
+    "image": "/food/images/wiki/caraway-whole.jpg",
     "imageAttribution": {
-      "filename": "Carum_carvi_-_Köhler–s_Medizinal-Pflanzen-172.jpg",
-      "author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+      "filename": "CarawaySeeds.jpg",
+      "author": "Me.",
       "license": "Public domain",
       "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carum_carvi_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-172.jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/Carum_carvi_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-172.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CarawaySeeds.jpg",
       "modifications": "按页面宽度缩放显示。"
     },
     "wikiSummary": "葛缕子，伞形科两年生草本植物，原产于欧洲和西亚。其果实是一种香料，可用于烹调，也可以入药。",
@@ -654,7 +1195,37 @@
       ]
     },
     "taxonRank": "种",
-    "parentTaxon": "葛缕子属"
+    "parentTaxon": "葛缕子属",
+    "images": [
+      {
+        "src": "/food/images/wiki/caraway-whole.jpg",
+        "role": "culinary",
+        "form": "whole",
+        "label": "葛缕子籽（整粒）",
+        "attribution": {
+          "filename": "CarawaySeeds.jpg",
+          "author": "Me.",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:CarawaySeeds.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/caraway.jpg",
+        "role": "illustration",
+        "label": "植物学插画",
+        "attribution": {
+          "filename": "Carum_carvi_-_Köhler–s_Medizinal-Pflanzen-172.jpg",
+          "author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carum_carvi_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-172.jpg",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/Carum_carvi_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-172.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ]
   },
   {
     "id": "cardamom",
@@ -690,6 +1261,44 @@
           "text": "豆蔻（英语：cardamom）指多种姜科植物的果实，是一种常见的香辛料和药材。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/cardamom-whole.jpg",
+        "role": "culinary",
+        "form": "whole",
+        "label": "小豆蔻荚与籽",
+        "attribution": {
+          "filename": "Elettaria_cardamomum_Capsules_and_seeds.jpg",
+          "author": "Didier Descouens",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elettaria_cardamomum_Capsules_and_seeds.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/cardamom-illustration.jpg",
+        "role": "illustration",
+        "label": "植物学插画",
+        "attribution": {
+          "filename": "Elettaria_cardamomum_-_Köhler–s_Medizinal-Pflanzen-057.jpg",
+          "author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elettaria_cardamomum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-057.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/cardamom-whole.jpg",
+    "imageAttribution": {
+      "filename": "Elettaria_cardamomum_Capsules_and_seeds.jpg",
+      "author": "Didier Descouens",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elettaria_cardamomum_Capsules_and_seeds.jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -731,7 +1340,46 @@
       ]
     },
     "taxonRank": "种",
-    "parentTaxon": "豆蔻属"
+    "parentTaxon": "豆蔻属",
+    "images": [
+      {
+        "src": "/food/images/wiki/black-cardamom-whole.jpg",
+        "role": "culinary",
+        "form": "whole",
+        "label": "南亚黑豆蔻干荚",
+        "attribution": {
+          "filename": "BlackCardamom.jpg",
+          "author": "Brian Arthur",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:BlackCardamom.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/black-cardamom-dried.jpg",
+        "role": "culinary",
+        "form": "dried",
+        "label": "烟熏黑豆蔻干荚",
+        "attribution": {
+          "filename": "Black_cardamom_pods.jpg",
+          "author": "CNEcija12345",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_cardamom_pods.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/black-cardamom-whole.jpg",
+    "imageAttribution": {
+      "filename": "BlackCardamom.jpg",
+      "author": "Brian Arthur",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BlackCardamom.jpg",
+      "modifications": "按页面宽度缩放显示。"
+    }
   },
   {
     "id": "turmeric",
@@ -772,7 +1420,59 @@
       ]
     },
     "taxonRank": "种",
-    "parentTaxon": "姜黄属"
+    "parentTaxon": "姜黄属",
+    "images": [
+      {
+        "src": "/food/images/wiki/turmeric-fresh.jpg",
+        "role": "culinary",
+        "form": "fresh",
+        "label": "鲜姜黄根茎与姜黄粉",
+        "attribution": {
+          "filename": "Curcuma_longa_roots.jpg",
+          "author": "Simon A. Eugster",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Curcuma_longa_roots.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/turmeric-ground.jpg",
+        "role": "culinary",
+        "form": "ground",
+        "label": "姜黄粉（研磨）",
+        "attribution": {
+          "filename": "Turmeric-powder.jpg",
+          "author": "Sanjay Acharya",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turmeric-powder.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/turmeric-illustration.jpg",
+        "role": "illustration",
+        "label": "植物学插画",
+        "attribution": {
+          "filename": "Curcuma_longa_-_Köhler–s_Medizinal-Pflanzen-199.jpg",
+          "author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Curcuma_longa_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-199.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/turmeric-fresh.jpg",
+    "imageAttribution": {
+      "filename": "Curcuma_longa_roots.jpg",
+      "author": "Simon A. Eugster",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Curcuma_longa_roots.jpg",
+      "modifications": "按页面宽度缩放显示。"
+    }
   },
   {
     "id": "ginger",
@@ -813,7 +1513,72 @@
       ]
     },
     "taxonRank": "种",
-    "parentTaxon": "姜属"
+    "parentTaxon": "姜属",
+    "images": [
+      {
+        "src": "/food/images/wiki/ginger-fresh.jpg",
+        "role": "culinary",
+        "form": "fresh",
+        "label": "鲜姜块",
+        "attribution": {
+          "filename": "Ginger_rhizome.jpg",
+          "author": "Mk2010",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ginger_rhizome.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/ginger-dried.jpg",
+        "role": "culinary",
+        "form": "dried",
+        "label": "干姜片",
+        "attribution": {
+          "filename": "Dried_ginger_slices.jpg",
+          "author": "Fumikas Sagisavas",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dried_ginger_slices.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/ginger-botanical.jpg",
+        "role": "botanical",
+        "label": "生姜田间植株",
+        "attribution": {
+          "filename": "Ginger_-_ഇഞ്ചി_03.JPG",
+          "author": "കാക്കര",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ginger_-_%E0%B4%87%E0%B4%9E%E0%B5%8D%E0%B4%9A%E0%B4%BF_03.JPG",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/ginger-illustration.jpg",
+        "role": "illustration",
+        "label": "植物学插画",
+        "attribution": {
+          "filename": "Zingiber_officinale_-_Köhler–s_Medizinal-Pflanzen-146.jpg",
+          "author": "Franz Eugen Köhler",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zingiber_officinale_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-146.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/ginger-fresh.jpg",
+    "imageAttribution": {
+      "filename": "Ginger_rhizome.jpg",
+      "author": "Mk2010",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ginger_rhizome.jpg",
+      "modifications": "按页面宽度缩放显示。"
+    }
   },
   {
     "id": "galangal",
@@ -889,6 +1654,44 @@
           "text": "凹唇姜：Boesenbergia pandurata。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/galangal-fresh.png",
+        "role": "culinary",
+        "form": "fresh",
+        "label": "鲜高良姜根茎",
+        "attribution": {
+          "filename": "Galangal_ready_for_preparation.png",
+          "author": "Piano non troppo (talk)",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galangal_ready_for_preparation.png",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/galangal-botanical.jpg",
+        "role": "botanical",
+        "label": "高良姜切片与植株",
+        "attribution": {
+          "filename": "Galangal.web.jpg",
+          "author": "Public domain",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galangal.web.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/galangal-fresh.png",
+    "imageAttribution": {
+      "filename": "Galangal_ready_for_preparation.png",
+      "author": "Piano non troppo (talk)",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galangal_ready_for_preparation.png",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -925,6 +1728,45 @@
           "text": "番红花或称西红花、藏红花，是番红花的雌蕊柱头所制作的香料，因为其重量非常之低，所以若用重量衡量，番红花会是世界上最昂贵的香料。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/saffron-dried.jpg",
+        "role": "culinary",
+        "form": "dried",
+        "label": "藏红花花丝",
+        "attribution": {
+          "filename": "Saffron_-_premium_spice.jpg",
+          "author": "Shaharbano",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saffron_-_premium_spice.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/saffron-other.jpg",
+        "role": "culinary",
+        "form": "other",
+        "label": "藏红花零售小罐装",
+        "attribution": {
+          "filename": "Safran-Weinviertel_Niederreiter_2_Gramm_8285.jpg",
+          "author": "Hubertl",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Safran-Weinviertel_Niederreiter_2_Gramm_8285.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/saffron-dried.jpg",
+    "imageAttribution": {
+      "filename": "Saffron_-_premium_spice.jpg",
+      "author": "Shaharbano",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saffron_-_premium_spice.jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -994,7 +1836,45 @@
         }
       ]
     },
-    "scopeNote": "此处指用作调味的漆树果实，所关联百科为盐肤木属。该属还包含其他成员，具体可食物种应按食用产品标示区分。"
+    "scopeNote": "此处指用作调味的漆树果实，所关联百科为盐肤木属。该属还包含其他成员，具体可食物种应按食用产品标示区分。",
+    "images": [
+      {
+        "src": "/food/images/wiki/sumac-ground.jpg",
+        "role": "culinary",
+        "form": "ground",
+        "label": "漆树粉（研磨成品）",
+        "attribution": {
+          "filename": "Sumak_powder.JPG",
+          "author": "Miansari66",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sumak_powder.JPG",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/sumac-botanical.jpg",
+        "role": "botanical",
+        "label": "漆树果穗原貌",
+        "attribution": {
+          "filename": "Sumac_fruit_cluster_in_snowfall.jpg",
+          "author": "Tessa Bury",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sumac_fruit_cluster_in_snowfall.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/sumac-ground.jpg",
+    "imageAttribution": {
+      "filename": "Sumak_powder.JPG",
+      "author": "Miansari66",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sumak_powder.JPG",
+      "modifications": "按页面宽度缩放显示。"
+    }
   },
   {
     "id": "allspice",
@@ -1007,14 +1887,13 @@
     "wikidataId": "Q1963621",
     "entityDescription": "spice; for the species, use Q158468",
     "verifiedAt": "2026-12-09T11:38:08.253Z",
-    "image": "/food/images/wiki/allspice.jpg",
+    "image": "/food/images/wiki/allspice-whole.jpg",
     "imageAttribution": {
-      "filename": "Pimenta_dioica_-_Köhler–s_Medizinal-Pflanzen-239.jpg",
-      "author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
-      "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pimenta_dioica_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-239.jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Pimenta_dioica_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-239.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "filename": "AllspiceBowl.JPG",
+      "author": "Jonathunder",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AllspiceBowl.JPG",
       "modifications": "按页面宽度缩放显示。"
     },
     "wikiSummary": "Allspice, also known as Jamaica pepper, myrtle pepper, pimenta, or pimento, is the dried unripe berry of Pimenta dioica, a midcanopy tree native to the Greater Antilles, southern Mexico (in Nahuatl: xocoxochitl), and Central America, now cultivated in many warm parts of the world.\n\nThe name allspice was coined as early as 1621 by the English, who valued it as a spice that combined the flavours of cinnamon, nutmeg, and clove. Contrary to common misconception, it is not a mixture of spices. In West Indian, Middle Eastern, and Northern European cuisines the spice is frequently used as part of sav",
@@ -1056,7 +1935,37 @@
           "text": "Several unrelated fragrant shrubs are called \"Carolina allspice\" (Calycanthus floridus), \"Japanese allspice\" (Chimonanthus praecox), or \"wild allspice\" (Lindera benzoin)."
         }
       ]
-    }
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/allspice-whole.jpg",
+        "role": "culinary",
+        "form": "whole",
+        "label": "多香果干果（整粒）",
+        "attribution": {
+          "filename": "AllspiceBowl.JPG",
+          "author": "Jonathunder",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:AllspiceBowl.JPG",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/allspice.jpg",
+        "role": "illustration",
+        "label": "植物学插画",
+        "attribution": {
+          "filename": "Pimenta_dioica_-_Köhler–s_Medizinal-Pflanzen-239.jpg",
+          "author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pimenta_dioica_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-239.jpg",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Pimenta_dioica_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-239.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ]
   },
   {
     "id": "juniper",
@@ -1092,6 +2001,71 @@
           "text": "杜松子（英语：Juniper berry），数种刺柏属中的植物所产生的雌性松球皆可称作杜松子，通常为分布最广的欧刺柏（学名：Juniperus communis），亦可能是来自杜松（Juniperus rigida）、台湾刺柏（Juniperus formosana）、西伯利亚刺柏（Juniperus sibirica）...等。但是有明确研究叉子圆柏（Juniperus sabina）具有毒素，会伤害胃及肾脏不可食用。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/juniper-dried.jpg",
+        "role": "culinary",
+        "form": "dried",
+        "label": "干燥食用杜松子",
+        "attribution": {
+          "filename": "Dried_Juniper_Berries.jpg",
+          "author": "444sunshine444",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dried_Juniper_Berries.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/juniper-whole.jpg",
+        "role": "culinary",
+        "form": "whole",
+        "label": "压碎干杜松子",
+        "attribution": {
+          "filename": "Juniperi_pseudo-fructus_196159.jpg",
+          "author": "Rillke",
+          "license": "CC BY-SA 3.0 de",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juniperi_pseudo-fructus_196159.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/juniper-botanical.jpg",
+        "role": "botanical",
+        "label": "枝头杜松果（带针叶）",
+        "attribution": {
+          "filename": "Juniperus_communis_cones.jpg",
+          "author": "MPF",
+          "license": "CC BY 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juniperus_communis_cones.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/juniper-botanical-2.jpg",
+        "role": "botanical",
+        "label": "树枝生果原貌",
+        "attribution": {
+          "filename": "Juniperus_communis_fruits_-_Keila.jpg",
+          "author": "Ivar Leidus",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juniperus_communis_fruits_-_Keila.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/juniper-dried.jpg",
+    "imageAttribution": {
+      "filename": "Dried_Juniper_Berries.jpg",
+      "author": "444sunshine444",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dried_Juniper_Berries.jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -1149,7 +2123,60 @@
       ]
     },
     "taxonRank": "种",
-    "parentTaxon": "胡卢巴属"
+    "parentTaxon": "胡卢巴属",
+    "images": [
+      {
+        "src": "/food/images/wiki/fenugreek-whole.jpg",
+        "role": "culinary",
+        "form": "whole",
+        "label": "葫芦巴籽（整粒）",
+        "attribution": {
+          "filename": "Fenugreek_in_a_Heart_Shaped_Dish_(50191695161).jpg",
+          "author": "Formulate Health",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fenugreek_in_a_Heart_Shaped_Dish_(50191695161).jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/fenugreek-dried.jpg",
+        "role": "culinary",
+        "form": "dried",
+        "label": "干葫芦巴叶（Kasuri Methi）",
+        "attribution": {
+          "filename": "Dried_leaves_of_Fenugreek-Kasuri_Methi.jpg",
+          "author": "Thamizhpparithi Maari",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dried_leaves_of_Fenugreek-Kasuri_Methi.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/fenugreek-fresh.jpg",
+        "role": "culinary",
+        "form": "fresh",
+        "label": "新鲜葫芦巴叶",
+        "attribution": {
+          "filename": "Aesthetic_bunch_of_fenugreek_greens.jpg",
+          "author": "Thamizhpparithi Maari",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aesthetic_bunch_of_fenugreek_greens.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/fenugreek-whole.jpg",
+    "imageAttribution": {
+      "filename": "Fenugreek_in_a_Heart_Shaped_Dish_(50191695161).jpg",
+      "author": "Formulate Health",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fenugreek_in_a_Heart_Shaped_Dish_(50191695161).jpg",
+      "modifications": "按页面宽度缩放显示。"
+    }
   },
   {
     "id": "nigella",
@@ -1190,7 +2217,59 @@
       ]
     },
     "taxonRank": "种",
-    "parentTaxon": "黑种草属"
+    "parentTaxon": "黑种草属",
+    "images": [
+      {
+        "src": "/food/images/wiki/nigella-whole.jpg",
+        "role": "culinary",
+        "form": "whole",
+        "label": "黑种草籽（整粒）",
+        "attribution": {
+          "filename": "Nigella_Sativa_Seed.jpg",
+          "author": "No machine-readable author provided. TheGoblin~commonswiki assumed (based on copyright claims).",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nigella_Sativa_Seed.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/nigella-ground.jpg",
+        "role": "culinary",
+        "form": "ground",
+        "label": "黑种草籽粉",
+        "attribution": {
+          "filename": "Black_seed_powder.jpg",
+          "author": "Mary Loor",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_seed_powder.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/nigella-illustration.jpg",
+        "role": "illustration",
+        "label": "植物学插画",
+        "attribution": {
+          "filename": "Nigella_sativa_-_Köhler–s_Medizinal-Pflanzen-227.jpg",
+          "author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nigella_sativa_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-227.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/nigella-whole.jpg",
+    "imageAttribution": {
+      "filename": "Nigella_Sativa_Seed.jpg",
+      "author": "No machine-readable author provided. TheGoblin~commonswiki assumed (based on copyright claims).",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nigella_Sativa_Seed.jpg",
+      "modifications": "按页面宽度缩放显示。"
+    }
   },
   {
     "id": "poppy-seed",
@@ -1234,6 +2313,31 @@
           "text": "罂粟籽的形状如肾脏，长度通常少于一毫米。除制作鸦片的罂粟外，其他罂粟目植物的种子一般不会作为食物用途。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/poppy-seed-whole.jpg",
+        "role": "culinary",
+        "form": "whole",
+        "label": "罂粟籽（烘焙用）",
+        "attribution": {
+          "filename": "Poppy_seeds.jpg",
+          "author": "Odedr",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poppy_seeds.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/poppy-seed-whole.jpg",
+    "imageAttribution": {
+      "filename": "Poppy_seeds.jpg",
+      "author": "Odedr",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poppy_seeds.jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -1250,14 +2354,13 @@
     "taxonRankId": "Q7432",
     "parentTaxonId": "Q47334",
     "verifiedAt": "2026-12-09T11:38:19.570Z",
-    "image": "/food/images/wiki/sesame.jpg",
+    "image": "/food/images/wiki/sesame-whole.jpg",
     "imageAttribution": {
-      "filename": "Sesamum_indicum_-_Köhler–s_Medizinal-Pflanzen-129.jpg",
-      "author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
-      "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sesamum_indicum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-129.jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/Sesamum_indicum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-129.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "filename": "Sa_white_sesame_seeds.jpg",
+      "author": "Sanjay ach",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sa_white_sesame_seeds.jpg",
       "modifications": "按页面宽度缩放显示。"
     },
     "wikiSummary": "脂麻（学名：Sesamum indicum），俗作芝麻，别名巨胜、苣蕂、油麻、胡麻，是脂麻科脂麻属植物。它遍布世界上的热带地区，在温带地区也有种植。因为它的种子含油率较高并是可食用的，所以它被大量种植。由于品种差异，芝麻有黑、白等不同颜色的区别。芝麻既可食用又可作为油料。",
@@ -1285,7 +2388,51 @@
       ]
     },
     "taxonRank": "种",
-    "parentTaxon": "芝麻属"
+    "parentTaxon": "芝麻属",
+    "images": [
+      {
+        "src": "/food/images/wiki/sesame-whole.jpg",
+        "role": "culinary",
+        "form": "whole",
+        "label": "白芝麻粒",
+        "attribution": {
+          "filename": "Sa_white_sesame_seeds.jpg",
+          "author": "Sanjay ach",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sa_white_sesame_seeds.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/sesame-other.jpg",
+        "role": "culinary",
+        "form": "other",
+        "label": "白芝麻与黑芝麻",
+        "attribution": {
+          "filename": "Sesame.JPG",
+          "author": "Sugeesh",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sesame.JPG",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/sesame.jpg",
+        "role": "illustration",
+        "label": "植物学插画",
+        "attribution": {
+          "filename": "Sesamum_indicum_-_Köhler–s_Medizinal-Pflanzen-129.jpg",
+          "author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sesamum_indicum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-129.jpg",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/Sesamum_indicum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-129.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ]
   },
   {
     "id": "vanilla",
@@ -1345,6 +2492,58 @@
           "text": "由于香荚兰的种植和豆荚处理需要大量人力，香草成为了全球第二贵的香料，仅次于藏红花。尽管如此，香草仍被广泛应用于烘焙、香水制作和芳香疗法等领域，成为商业和日常生活中的重要原料。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/vanilla-whole.jpg",
+        "role": "culinary",
+        "form": "whole",
+        "label": "干燥香草荚",
+        "attribution": {
+          "filename": "Vanilla_6beans.JPG",
+          "author": "B.navez",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vanilla_6beans.JPG",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/vanilla-liquid.png",
+        "role": "culinary",
+        "form": "liquid",
+        "label": "香草精（提取液）",
+        "attribution": {
+          "filename": "VanillaExtract.png",
+          "author": "Itineranttrader",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:VanillaExtract.png",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/vanilla-botanical.jpg",
+        "role": "botanical",
+        "label": "香草兰花",
+        "attribution": {
+          "filename": "Vanilla_planifolia_(6998639597).jpg",
+          "author": "Malcolm Manners from Lakeland FL, USA",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vanilla_planifolia_(6998639597).jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/vanilla-whole.jpg",
+    "imageAttribution": {
+      "filename": "Vanilla_6beans.JPG",
+      "author": "B.navez",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vanilla_6beans.JPG",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -1386,7 +2585,32 @@
       ]
     },
     "taxonRank": "种",
-    "parentTaxon": "香豆树属"
+    "parentTaxon": "香豆树属",
+    "images": [
+      {
+        "src": "/food/images/wiki/tonka-whole.jpg",
+        "role": "culinary",
+        "form": "whole",
+        "label": "零陵香豆（整颗）",
+        "attribution": {
+          "filename": "Tonka_Beans.jpg",
+          "author": "Mecredis / Fred Benenson",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tonka_Beans.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/tonka-whole.jpg",
+    "imageAttribution": {
+      "filename": "Tonka_Beans.jpg",
+      "author": "Mecredis / Fred Benenson",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tonka_Beans.jpg",
+      "modifications": "按页面宽度缩放显示。"
+    }
   },
   {
     "id": "grains-paradise",
@@ -1428,7 +2652,32 @@
       ]
     },
     "taxonRank": "种",
-    "parentTaxon": "椒蔻属"
+    "parentTaxon": "椒蔻属",
+    "images": [
+      {
+        "src": "/food/images/wiki/grains-paradise-whole.jpg",
+        "role": "culinary",
+        "form": "whole",
+        "label": "天堂椒籽（整粒）",
+        "attribution": {
+          "filename": "Grains_of_paradise_(Aframomum_melegueta).jpg",
+          "author": "Shaddiii",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grains_of_paradise_(Aframomum_melegueta).jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/grains-paradise-whole.jpg",
+    "imageAttribution": {
+      "filename": "Grains_of_paradise_(Aframomum_melegueta).jpg",
+      "author": "Shaddiii",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grains_of_paradise_(Aframomum_melegueta).jpg",
+      "modifications": "按页面宽度缩放显示。"
+    }
   },
   {
     "id": "long-pepper",
@@ -1469,7 +2718,45 @@
       ]
     },
     "taxonRank": "种",
-    "parentTaxon": "胡椒属"
+    "parentTaxon": "胡椒属",
+    "images": [
+      {
+        "src": "/food/images/wiki/long-pepper-whole.jpg",
+        "role": "culinary",
+        "form": "whole",
+        "label": "干荜茇果穗",
+        "attribution": {
+          "filename": "Dipli.jpg",
+          "author": "Takeaway",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dipli.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/long-pepper-botanical.jpg",
+        "role": "botanical",
+        "label": "荜茇叶与果实",
+        "attribution": {
+          "filename": "Blätter_und_Früchte_vom_Langen_Pfeffer,_Piper_Longum.jpg",
+          "author": "Myrmux",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bl%C3%A4tter_und_Fr%C3%BCchte_vom_Langen_Pfeffer,_Piper_Longum.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/long-pepper-whole.jpg",
+    "imageAttribution": {
+      "filename": "Dipli.jpg",
+      "author": "Takeaway",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dipli.jpg",
+      "modifications": "按页面宽度缩放显示。"
+    }
   },
   {
     "id": "cubeb",
@@ -1519,7 +2806,32 @@
       ]
     },
     "taxonRank": "种",
-    "parentTaxon": "胡椒属"
+    "parentTaxon": "胡椒属",
+    "images": [
+      {
+        "src": "/food/images/wiki/cubeb-whole.jpg",
+        "role": "culinary",
+        "form": "whole",
+        "label": "干爪哇胡椒（整粒）",
+        "attribution": {
+          "filename": "Cubeb.JPG",
+          "author": "Miansari66",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cubeb.JPG",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/cubeb-whole.jpg",
+    "imageAttribution": {
+      "filename": "Cubeb.JPG",
+      "author": "Miansari66",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cubeb.JPG",
+      "modifications": "按页面宽度缩放显示。"
+    }
   },
   {
     "id": "annatto",
@@ -1571,6 +2883,44 @@
           "text": "红木原产自南美洲，传播到了亚洲的许多地区。在拉丁美洲和加勒比地区，经常需要用到胭脂树红来制作菜肴。中南美洲的一些土著居民用它来制作人体彩绘和口红。因此有时红木也被叫做“口红树”。成熟的红木果实呈褐色或红褐色，外面覆盖着坚硬的短毛，果实完全成熟后就会裂开，露出里面深红色的种子。虽然可以产生可食用的胭脂树红，但是果实本身并不可食用。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/annatto-whole.jpg",
+        "role": "culinary",
+        "form": "whole",
+        "label": "胭脂树籽成品",
+        "attribution": {
+          "filename": "Mercado_de_Pacajus_-_colorau.jpg",
+          "author": "Porto Neto",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercado_de_Pacajus_-_colorau.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/annatto-botanical.jpg",
+        "role": "botanical",
+        "label": "新鲜开裂果荚",
+        "attribution": {
+          "filename": "Bixa_orellana_fruit_open.jpg",
+          "author": "Leonardo Ré-Jorge",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bixa_orellana_fruit_open.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/annatto-whole.jpg",
+    "imageAttribution": {
+      "filename": "Mercado_de_Pacajus_-_colorau.jpg",
+      "author": "Porto Neto",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercado_de_Pacajus_-_colorau.jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -1607,6 +2957,31 @@
           "text": "阿魏（东汉汉语：[*ʔɑ ŋwəs]），别译阿䭳、阿虞、央匮（龟兹语：aṅkwaṣ），是某些阿魏属植物根、茎分泌的油胶树脂，具有强烈的葱蒜臭味，用作香辛料或药材。又名阿虞截（中古波斯语：angužad）；形虞、形具、兴瞿、兴渠、薰渠（梵语：हिङ्गु，罗马化：hiṅgu）；哈昔泥（波斯语：کسنی，罗马化：kasni）；黑黎提提（阿拉伯语：حلتيت，罗马化：ḥiltīt）。在古代一度误传成芸薹或芫荽。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/asafoetida-other.jpg",
+        "role": "culinary",
+        "form": "other",
+        "label": "阿魏树脂块",
+        "attribution": {
+          "filename": "Asafoetida2.jpg",
+          "author": "Toyah",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asafoetida2.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/asafoetida-other.jpg",
+    "imageAttribution": {
+      "filename": "Asafoetida2.jpg",
+      "author": "Toyah",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asafoetida2.jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -1648,7 +3023,32 @@
       ]
     },
     "taxonRank": "种",
-    "parentTaxon": "甘草属"
+    "parentTaxon": "甘草属",
+    "images": [
+      {
+        "src": "/food/images/wiki/liquorice-dried.jpg",
+        "role": "culinary",
+        "form": "dried",
+        "label": "干甘草根",
+        "attribution": {
+          "filename": "Glycyrrhiza_glabra_(liquorice),_roots_(SaatPilot).jpg",
+          "author": "Steffen Bauer (www.saatpilot.de)",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glycyrrhiza_glabra_(liquorice),_roots_(SaatPilot).jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/liquorice-dried.jpg",
+    "imageAttribution": {
+      "filename": "Glycyrrhiza_glabra_(liquorice),_roots_(SaatPilot).jpg",
+      "author": "Steffen Bauer (www.saatpilot.de)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glycyrrhiza_glabra_(liquorice),_roots_(SaatPilot).jpg",
+      "modifications": "按页面宽度缩放显示。"
+    }
   },
   {
     "id": "thyme",
@@ -1694,7 +3094,37 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thyme-Bundle.jpg",
       "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Thyme-Bundle.jpg/960px-Thyme-Bundle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "modifications": "按页面宽度缩放显示。"
-    }
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/thyme.jpg",
+        "role": "culinary",
+        "form": "fresh",
+        "label": "新鲜百里香枝叶",
+        "attribution": {
+          "filename": "Thyme-Bundle.jpg",
+          "author": "Evan-Amos",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thyme-Bundle.jpg",
+          "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Thyme-Bundle.jpg/960px-Thyme-Bundle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/thyme-botanical.jpg",
+        "role": "botanical",
+        "label": "田间百里香",
+        "attribution": {
+          "filename": "Agriculture_Research_Service_(ARS)_(8411805215).jpg",
+          "author": "USDAgov",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agriculture_Research_Service_(ARS)_(8411805215).jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ]
   },
   {
     "id": "oregano",
@@ -1744,16 +3174,59 @@
     },
     "taxonRank": "种",
     "parentTaxon": "牛至属",
-    "image": "/food/images/wiki/oregano.jpg",
+    "image": "/food/images/wiki/oregano-dried.jpg",
     "imageAttribution": {
-      "filename": "Origanum_vulgare_-_harilik_pune.jpg",
-      "author": "Ivar Leidus",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Origanum_vulgare_-_harilik_pune.jpg",
-      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Origanum_vulgare_-_harilik_pune.jpg/960px-Origanum_vulgare_-_harilik_pune.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "filename": "Oregano_(অরেগানো).JPG",
+      "author": "Atudu",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oregano_(%E0%A6%85%E0%A6%B0%E0%A7%87%E0%A6%97%E0%A6%BE%E0%A6%A8%E0%A7%8B).JPG",
       "modifications": "按页面宽度缩放显示。"
-    }
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/oregano-dried.jpg",
+        "role": "culinary",
+        "form": "dried",
+        "label": "干牛至碎叶",
+        "attribution": {
+          "filename": "Oregano_(অরেগানো).JPG",
+          "author": "Atudu",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oregano_(%E0%A6%85%E0%A6%B0%E0%A7%87%E0%A6%97%E0%A6%BE%E0%A6%A8%E0%A7%8B).JPG",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/oregano-fresh.png",
+        "role": "culinary",
+        "form": "fresh",
+        "label": "新鲜牛至叶束",
+        "attribution": {
+          "filename": "S_oregano.png",
+          "author": "Akhil Madhu",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:S_oregano.png",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/oregano.jpg",
+        "role": "botanical",
+        "label": "花序原貌",
+        "attribution": {
+          "filename": "Origanum_vulgare_-_harilik_pune.jpg",
+          "author": "Ivar Leidus",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Origanum_vulgare_-_harilik_pune.jpg",
+          "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Origanum_vulgare_-_harilik_pune.jpg/960px-Origanum_vulgare_-_harilik_pune.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ]
   },
   {
     "id": "basil",
@@ -1803,16 +3276,45 @@
     },
     "taxonRank": "种",
     "parentTaxon": "罗勒属",
-    "image": "/food/images/wiki/basil.jpg",
+    "image": "/food/images/wiki/basil-fresh.jpg",
     "imageAttribution": {
-      "filename": "Ocimum_basilicum_8zz.jpg",
-      "author": "Photo by David J. Stang",
+      "filename": "Albahaca_basilic_hojas_pesto.jpg",
+      "author": "Crista Castellanos",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ocimum_basilicum_8zz.jpg",
-      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Ocimum_basilicum_8zz.jpg/960px-Ocimum_basilicum_8zz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albahaca_basilic_hojas_pesto.jpg",
       "modifications": "按页面宽度缩放显示。"
-    }
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/basil-fresh.jpg",
+        "role": "culinary",
+        "form": "fresh",
+        "label": "新鲜罗勒叶",
+        "attribution": {
+          "filename": "Albahaca_basilic_hojas_pesto.jpg",
+          "author": "Crista Castellanos",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albahaca_basilic_hojas_pesto.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/basil.jpg",
+        "role": "botanical",
+        "label": "植株原貌",
+        "attribution": {
+          "filename": "Ocimum_basilicum_8zz.jpg",
+          "author": "Photo by David J. Stang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ocimum_basilicum_8zz.jpg",
+          "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Ocimum_basilicum_8zz.jpg/960px-Ocimum_basilicum_8zz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ]
   },
   {
     "id": "rosemary",
@@ -1854,16 +3356,45 @@
     },
     "taxonRank": "种",
     "parentTaxon": "鼠尾草属",
-    "image": "/food/images/wiki/rosemary.jpg",
+    "image": "/food/images/wiki/rosemary-fresh.jpg",
     "imageAttribution": {
-      "filename": "Rosemary_in_bloom.JPG",
-      "author": "Margalob",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosemary_in_bloom.JPG",
-      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Rosemary_in_bloom.JPG/960px-Rosemary_in_bloom.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "filename": "Rosemary_white_bg.jpg",
+      "author": "User:Fir0002",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosemary_white_bg.jpg",
       "modifications": "按页面宽度缩放显示。"
-    }
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/rosemary-fresh.jpg",
+        "role": "culinary",
+        "form": "fresh",
+        "label": "新鲜迷迭香嫩枝",
+        "attribution": {
+          "filename": "Rosemary_white_bg.jpg",
+          "author": "User:Fir0002",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosemary_white_bg.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/rosemary.jpg",
+        "role": "botanical",
+        "label": "开花植株原貌",
+        "attribution": {
+          "filename": "Rosemary_in_bloom.JPG",
+          "author": "Margalob",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosemary_in_bloom.JPG",
+          "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Rosemary_in_bloom.JPG/960px-Rosemary_in_bloom.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ]
   },
   {
     "id": "sage",
@@ -1928,7 +3459,45 @@
       ]
     },
     "taxonRank": "种",
-    "parentTaxon": "鼠尾草属"
+    "parentTaxon": "鼠尾草属",
+    "images": [
+      {
+        "src": "/food/images/wiki/sage-fresh.jpg",
+        "role": "culinary",
+        "form": "fresh",
+        "label": "新鲜鼠尾草叶",
+        "attribution": {
+          "filename": "Big_sage_leaf.jpg",
+          "author": "SWT666",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Big_sage_leaf.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/sage-botanical.jpg",
+        "role": "botanical",
+        "label": "鼠尾草植株",
+        "attribution": {
+          "filename": "Sage_-_Salvia_officinalis.jpg",
+          "author": "Takkk",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sage_-_Salvia_officinalis.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/sage-fresh.jpg",
+    "imageAttribution": {
+      "filename": "Big_sage_leaf.jpg",
+      "author": "SWT666",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Big_sage_leaf.jpg",
+      "modifications": "按页面宽度缩放显示。"
+    }
   },
   {
     "id": "parsley",
@@ -1969,7 +3538,45 @@
       ]
     },
     "taxonRank": "种",
-    "parentTaxon": "欧芹属"
+    "parentTaxon": "欧芹属",
+    "images": [
+      {
+        "src": "/food/images/wiki/parsley-fresh.jpg",
+        "role": "culinary",
+        "form": "fresh",
+        "label": "切碎的鲜欧芹叶",
+        "attribution": {
+          "filename": "Chopping_parsley-01.jpg",
+          "author": "katerha",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chopping_parsley-01.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/parsley-botanical.jpg",
+        "role": "botanical",
+        "label": "平叶欧芹",
+        "attribution": {
+          "filename": "Parsley_Flat.jpg",
+          "author": "Donovan Govan.",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parsley_Flat.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/parsley-fresh.jpg",
+    "imageAttribution": {
+      "filename": "Chopping_parsley-01.jpg",
+      "author": "katerha",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chopping_parsley-01.jpg",
+      "modifications": "按页面宽度缩放显示。"
+    }
   },
   {
     "id": "dill",
@@ -2011,16 +3618,72 @@
     },
     "taxonRank": "种",
     "parentTaxon": "莳萝属",
-    "image": "/food/images/wiki/dill.jpg",
+    "image": "/food/images/wiki/dill-fresh.jpg",
     "imageAttribution": {
-      "filename": "Illustration_Anethum_graveolens_clean.jpg",
-      "author": "Illustration_Anethum_graveolens0.jpg: Prof. Dr. Otto Wilhelm Thomé\nderivative work: Aroche (talk)",
+      "filename": "Fresh_Dill_Leaves.JPG",
+      "author": "Miansari66",
       "license": "Public domain",
       "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Illustration_Anethum_graveolens_clean.jpg",
-      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Illustration_Anethum_graveolens_clean.jpg/960px-Illustration_Anethum_graveolens_clean.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fresh_Dill_Leaves.JPG",
       "modifications": "按页面宽度缩放显示。"
-    }
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/dill-fresh.jpg",
+        "role": "culinary",
+        "form": "fresh",
+        "label": "采摘鲜莳萝叶",
+        "attribution": {
+          "filename": "Fresh_Dill_Leaves.JPG",
+          "author": "Miansari66",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fresh_Dill_Leaves.JPG",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/dill-whole.jpg",
+        "role": "culinary",
+        "form": "whole",
+        "label": "莳萝籽",
+        "attribution": {
+          "filename": "Anethum_graveolens_seeds.JPG",
+          "author": "Reaperman",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anethum_graveolens_seeds.JPG",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/dill-botanical.jpg",
+        "role": "botanical",
+        "label": "田间开花植株",
+        "attribution": {
+          "filename": "Dill_Anethum_graveolens.jpg",
+          "author": "MarkusHagenlocher at de.wikipedia",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dill_Anethum_graveolens.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/dill.jpg",
+        "role": "illustration",
+        "label": "植物学插画",
+        "attribution": {
+          "filename": "Illustration_Anethum_graveolens_clean.jpg",
+          "author": "Illustration_Anethum_graveolens0.jpg: Prof. Dr. Otto Wilhelm Thomé\nderivative work: Aroche (talk)",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Illustration_Anethum_graveolens_clean.jpg",
+          "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Illustration_Anethum_graveolens_clean.jpg/960px-Illustration_Anethum_graveolens_clean.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ]
   },
   {
     "id": "tarragon",
@@ -2036,14 +3699,13 @@
     "taxonRankId": "Q7432",
     "parentTaxonId": "Q156421",
     "verifiedAt": "2026-12-09T11:38:51.453Z",
-    "image": "/food/images/wiki/tarragon.jpg",
+    "image": "/food/images/wiki/tarragon-dried.jpg",
     "imageAttribution": {
-      "filename": "Estragon_1511.jpg",
-      "author": "No machine-readable author provided. Ies assumed (based on copyright claims).",
-      "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Estragon_1511.jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Estragon_1511.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "filename": "Tarragon_spice.jpg",
+      "author": "Dominikmatus",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tarragon_spice.jpg",
       "modifications": "按页面宽度缩放显示。"
     },
     "wikiSummary": "龙蒿（学名：Artemisia dracunculus）又称香艾菊、狭叶青蒿、蛇蒿、椒蒿、青蒿、他拉根香草，菊科多年生草本植物，原产于西伯利亚和西亚。阿拉伯人统治西班牙时期，才引入欧洲。中文圈里，俗误称为茵陈蒿。",
@@ -2071,7 +3733,51 @@
       ]
     },
     "taxonRank": "种",
-    "parentTaxon": "蒿属"
+    "parentTaxon": "蒿属",
+    "images": [
+      {
+        "src": "/food/images/wiki/tarragon-dried.jpg",
+        "role": "culinary",
+        "form": "dried",
+        "label": "干龙蒿叶（调味罐装）",
+        "attribution": {
+          "filename": "Tarragon_spice.jpg",
+          "author": "Dominikmatus",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tarragon_spice.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/tarragon-fresh.jpg",
+        "role": "culinary",
+        "form": "fresh",
+        "label": "新鲜龙蒿枝叶",
+        "attribution": {
+          "filename": "Artemisia_dracunculus_(tarragon),_closer_view_of_the_narrow_tarragon_leaves_(SaatPilot).jpg",
+          "author": "Steffen Bauer (www.saatpilot.de)",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Artemisia_dracunculus_(tarragon),_closer_view_of_the_narrow_tarragon_leaves_(SaatPilot).jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/tarragon.jpg",
+        "role": "illustration",
+        "label": "植物学插画",
+        "attribution": {
+          "filename": "Estragon_1511.jpg",
+          "author": "No machine-readable author provided. Ies assumed (based on copyright claims).",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Estragon_1511.jpg",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Estragon_1511.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ]
   },
   {
     "id": "chervil",
@@ -2112,7 +3818,45 @@
       ]
     },
     "taxonRank": "种",
-    "parentTaxon": "峨参属"
+    "parentTaxon": "峨参属",
+    "images": [
+      {
+        "src": "/food/images/wiki/chervil-fresh.jpg",
+        "role": "culinary",
+        "form": "fresh",
+        "label": "集市鲜细叶芹",
+        "attribution": {
+          "filename": "Farmer's_Market_-_Chervil_(3497853296).jpg",
+          "author": "Edsel Little",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Farmer%27s_Market_-_Chervil_(3497853296).jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/chervil-illustration.jpg",
+        "role": "illustration",
+        "label": "植物学插画",
+        "attribution": {
+          "filename": "Illustration_Anthriscus_cerefolium0.jpg",
+          "author": "Otto Wilhelm Thomé",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Illustration_Anthriscus_cerefolium0.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/chervil-fresh.jpg",
+    "imageAttribution": {
+      "filename": "Farmer's_Market_-_Chervil_(3497853296).jpg",
+      "author": "Edsel Little",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Farmer%27s_Market_-_Chervil_(3497853296).jpg",
+      "modifications": "按页面宽度缩放显示。"
+    }
   },
   {
     "id": "marjoram",
@@ -2177,7 +3921,45 @@
       ]
     },
     "taxonRank": "种",
-    "parentTaxon": "牛至属"
+    "parentTaxon": "牛至属",
+    "images": [
+      {
+        "src": "/food/images/wiki/marjoram-dried.jpg",
+        "role": "culinary",
+        "form": "dried",
+        "label": "干墨角兰瓶装",
+        "attribution": {
+          "filename": "Majoram_spice.jpg",
+          "author": "Rfc1394 at English Wikipedia",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Majoram_spice.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/marjoram-botanical.jpg",
+        "role": "botanical",
+        "label": "墨角兰植株",
+        "attribution": {
+          "filename": "Majeranek2.jpg",
+          "author": "Dobromila",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Majeranek2.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/marjoram-dried.jpg",
+    "imageAttribution": {
+      "filename": "Majoram_spice.jpg",
+      "author": "Rfc1394 at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Majoram_spice.jpg",
+      "modifications": "按页面宽度缩放显示。"
+    }
   },
   {
     "id": "mint",
@@ -2234,7 +4016,32 @@
       ]
     },
     "taxonRank": "属",
-    "parentTaxon": "薄荷亚族"
+    "parentTaxon": "薄荷亚族",
+    "images": [
+      {
+        "src": "/food/images/wiki/mint-fresh.jpg",
+        "role": "culinary",
+        "form": "fresh",
+        "label": "新鲜薄荷叶",
+        "attribution": {
+          "filename": "Mint-leaves-2007.jpg",
+          "author": "Kham Tran - www.khamtran.com",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mint-leaves-2007.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/mint-fresh.jpg",
+    "imageAttribution": {
+      "filename": "Mint-leaves-2007.jpg",
+      "author": "Kham Tran - www.khamtran.com",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mint-leaves-2007.jpg",
+      "modifications": "按页面宽度缩放显示。"
+    }
   },
   {
     "id": "peppermint",
@@ -2283,7 +4090,45 @@
       ]
     },
     "taxonRank": "杂交种",
-    "parentTaxon": "薄荷属"
+    "parentTaxon": "薄荷属",
+    "images": [
+      {
+        "src": "/food/images/wiki/peppermint-fresh.jpg",
+        "role": "culinary",
+        "form": "fresh",
+        "label": "新鲜胡椒薄荷茎叶",
+        "attribution": {
+          "filename": "Pieds_de_menthe_poivrée_avec_racines,_feuilles_et_tiges_lavés.jpg",
+          "author": "Myosotis alpestre",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pieds_de_menthe_poivr%C3%A9e_avec_racines,_feuilles_et_tiges_lav%C3%A9s.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/peppermint-illustration.jpg",
+        "role": "illustration",
+        "label": "植物学插画",
+        "attribution": {
+          "filename": "Mentha_×_piperita_-_Köhler–s_Medizinal-Pflanzen-095.jpg",
+          "author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mentha_%C3%97_piperita_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-095.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/peppermint-fresh.jpg",
+    "imageAttribution": {
+      "filename": "Pieds_de_menthe_poivrée_avec_racines,_feuilles_et_tiges_lavés.jpg",
+      "author": "Myosotis alpestre",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pieds_de_menthe_poivr%C3%A9e_avec_racines,_feuilles_et_tiges_lav%C3%A9s.jpg",
+      "modifications": "按页面宽度缩放显示。"
+    }
   },
   {
     "id": "spearmint",
@@ -2324,7 +4169,32 @@
       ]
     },
     "taxonRank": "种",
-    "parentTaxon": "薄荷属"
+    "parentTaxon": "薄荷属",
+    "images": [
+      {
+        "src": "/food/images/wiki/spearmint-fresh.jpg",
+        "role": "culinary",
+        "form": "fresh",
+        "label": "鲜留兰香叶束",
+        "attribution": {
+          "filename": "FreshMint.jpg",
+          "author": "Jonathunder",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:FreshMint.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/spearmint-fresh.jpg",
+    "imageAttribution": {
+      "filename": "FreshMint.jpg",
+      "author": "Jonathunder",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FreshMint.jpg",
+      "modifications": "按页面宽度缩放显示。"
+    }
   },
   {
     "id": "bay-leaf",
@@ -2361,7 +4231,46 @@
         }
       ]
     },
-    "scopeNote": "月桂叶为叶片调味料，百科包含多种被用于烹饪的月桂叶来源。"
+    "scopeNote": "月桂叶为叶片调味料，百科包含多种被用于烹饪的月桂叶来源。",
+    "images": [
+      {
+        "src": "/food/images/wiki/bay-leaf-dried.jpg",
+        "role": "culinary",
+        "form": "dried",
+        "label": "干月桂叶（香叶）",
+        "attribution": {
+          "filename": "Bay_Leaves.JPG",
+          "author": "Miansari66",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bay_Leaves.JPG",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/bay-leaf-fresh.png",
+        "role": "culinary",
+        "form": "fresh",
+        "label": "新鲜月桂叶片",
+        "attribution": {
+          "filename": "Laurus_nobilis_leaves.png",
+          "author": "Χρήστης:Andrikkos / The original uploader was Andrikkos at Greek Wikipedia.",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laurus_nobilis_leaves.png",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/bay-leaf-dried.jpg",
+    "imageAttribution": {
+      "filename": "Bay_Leaves.JPG",
+      "author": "Miansari66",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bay_Leaves.JPG",
+      "modifications": "按页面宽度缩放显示。"
+    }
   },
   {
     "id": "lemongrass",
@@ -2402,7 +4311,59 @@
       ]
     },
     "taxonRank": "属",
-    "parentTaxon": "须芒草亚族"
+    "parentTaxon": "须芒草亚族",
+    "images": [
+      {
+        "src": "/food/images/wiki/lemongrass-fresh.jpg",
+        "role": "culinary",
+        "form": "fresh",
+        "label": "采收鲜香茅茎",
+        "attribution": {
+          "filename": "Cymbopogon_flexuosus_(East_Indian_lemongrass),_harvested_stalks_(SaatPilot).jpg",
+          "author": "Steffen Bauer (www.saatpilot.de)",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cymbopogon_flexuosus_(East_Indian_lemongrass),_harvested_stalks_(SaatPilot).jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/lemongrass-dried.jpg",
+        "role": "culinary",
+        "form": "dried",
+        "label": "干燥香茅束",
+        "attribution": {
+          "filename": "Dried_lemon_grasses.jpg",
+          "author": "Halima Waziri",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dried_lemon_grasses.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/lemongrass-botanical.jpg",
+        "role": "botanical",
+        "label": "成株柠檬草",
+        "attribution": {
+          "filename": "Growing_Lemongrass.jpg",
+          "author": "Nabunje Leticia",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Growing_Lemongrass.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/lemongrass-fresh.jpg",
+    "imageAttribution": {
+      "filename": "Cymbopogon_flexuosus_(East_Indian_lemongrass),_harvested_stalks_(SaatPilot).jpg",
+      "author": "Steffen Bauer (www.saatpilot.de)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cymbopogon_flexuosus_(East_Indian_lemongrass),_harvested_stalks_(SaatPilot).jpg",
+      "modifications": "按页面宽度缩放显示。"
+    }
   },
   {
     "id": "makrut-lime",
@@ -2444,7 +4405,58 @@
       ]
     },
     "taxonRank": "种",
-    "parentTaxon": "柑桔属"
+    "parentTaxon": "柑桔属",
+    "images": [
+      {
+        "src": "/food/images/wiki/makrut-lime-fresh.jpg",
+        "role": "culinary",
+        "form": "fresh",
+        "label": "泰国柠檬叶（双叶）",
+        "attribution": {
+          "filename": "Citrus_hystrix_leaf.jpg",
+          "author": "Fatrabbit",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Citrus_hystrix_leaf.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/makrut-lime-botanical.jpg",
+        "role": "botanical",
+        "label": "箭叶橙果实与叶片",
+        "attribution": {
+          "filename": "C_hystrix_kaffir_lime_leaves.jpg",
+          "author": "Jpbrigand2",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:C_hystrix_kaffir_lime_leaves.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/makrut-lime-botanical-2.jpg",
+        "role": "botanical",
+        "label": "盆栽植株",
+        "attribution": {
+          "filename": "Citrus_hystrix_-_Thai_lime.jpg",
+          "author": "James Steakley",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Citrus_hystrix_-_Thai_lime.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/makrut-lime-fresh.jpg",
+    "imageAttribution": {
+      "filename": "Citrus_hystrix_leaf.jpg",
+      "author": "Fatrabbit",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Citrus_hystrix_leaf.jpg",
+      "modifications": "按页面宽度缩放显示。"
+    }
   },
   {
     "id": "curry-leaf",
@@ -2493,7 +4505,59 @@
       ]
     },
     "taxonRank": "种",
-    "parentTaxon": "九里香属"
+    "parentTaxon": "九里香属",
+    "images": [
+      {
+        "src": "/food/images/wiki/curry-leaf-fresh.jpg",
+        "role": "culinary",
+        "form": "fresh",
+        "label": "采摘新鲜咖喱叶",
+        "attribution": {
+          "filename": "Curry_Leaves_(5194454978).jpg",
+          "author": "Leslie Seaton from Seattle, WA, USA",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Curry_Leaves_(5194454978).jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/curry-leaf-dried.jpg",
+        "role": "culinary",
+        "form": "dried",
+        "label": "干燥咖喱叶",
+        "attribution": {
+          "filename": "CIC_Farm_Hingurakgoda_(Sri_Lanka)_en2015_(5).jpg",
+          "author": "Pierre André Leclercq",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:CIC_Farm_Hingurakgoda_(Sri_Lanka)_en2015_(5).jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/curry-leaf-botanical.jpg",
+        "role": "botanical",
+        "label": "咖喱叶植株",
+        "attribution": {
+          "filename": "A_Curry_leaf_plant.JPG",
+          "author": "Thamizhpparithi Maari",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Curry_leaf_plant.JPG",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/curry-leaf-fresh.jpg",
+    "imageAttribution": {
+      "filename": "Curry_Leaves_(5194454978).jpg",
+      "author": "Leslie Seaton from Seattle, WA, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Curry_Leaves_(5194454978).jpg",
+      "modifications": "按页面宽度缩放显示。"
+    }
   },
   {
     "id": "shiso",
@@ -2558,7 +4622,32 @@
       ]
     },
     "taxonRank": "种",
-    "parentTaxon": "紫苏属"
+    "parentTaxon": "紫苏属",
+    "images": [
+      {
+        "src": "/food/images/wiki/shiso-fresh.jpg",
+        "role": "culinary",
+        "form": "fresh",
+        "label": "新鲜紫苏叶",
+        "attribution": {
+          "filename": "Perilla_frutescens_frutescens_732814283.jpg",
+          "author": "Alex Abair",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Perilla_frutescens_frutescens_732814283.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/shiso-fresh.jpg",
+    "imageAttribution": {
+      "filename": "Perilla_frutescens_frutescens_732814283.jpg",
+      "author": "Alex Abair",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Perilla_frutescens_frutescens_732814283.jpg",
+      "modifications": "按页面宽度缩放显示。"
+    }
   },
   {
     "id": "lovage",
@@ -2599,7 +4688,45 @@
       ]
     },
     "taxonRank": "种",
-    "parentTaxon": "欧当归属"
+    "parentTaxon": "欧当归属",
+    "images": [
+      {
+        "src": "/food/images/wiki/lovage-fresh.jpg",
+        "role": "culinary",
+        "form": "fresh",
+        "label": "市集鲜独活草叶",
+        "attribution": {
+          "filename": "2018.11.20_Two_Ribbed_Winter_Cucurbita_Squashes_Pumpkins_and_Lovage_Leaves_on_Gomel_Market.jpg",
+          "author": "Tess Mattew",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018.11.20_Two_Ribbed_Winter_Cucurbita_Squashes_Pumpkins_and_Lovage_Leaves_on_Gomel_Market.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/lovage-botanical.jpg",
+        "role": "botanical",
+        "label": "植株原貌",
+        "attribution": {
+          "filename": "Liebstöckel.JPG",
+          "author": "4028mdk09",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liebst%C3%B6ckel.JPG",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/lovage-fresh.jpg",
+    "imageAttribution": {
+      "filename": "2018.11.20_Two_Ribbed_Winter_Cucurbita_Squashes_Pumpkins_and_Lovage_Leaves_on_Gomel_Market.jpg",
+      "author": "Tess Mattew",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018.11.20_Two_Ribbed_Winter_Cucurbita_Squashes_Pumpkins_and_Lovage_Leaves_on_Gomel_Market.jpg",
+      "modifications": "按页面宽度缩放显示。"
+    }
   },
   {
     "id": "savory",
@@ -2615,14 +4742,13 @@
     "taxonRankId": "Q34740",
     "parentTaxonId": "Q12248709",
     "verifiedAt": "2026-12-09T11:39:17.235Z",
-    "image": "/food/images/wiki/savory.jpg",
+    "image": "/food/images/wiki/savory-dried.jpg",
     "imageAttribution": {
-      "filename": "Satureja_montana0.jpg",
-      "author": "Kurt Stüber [1]",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Satureja_montana0.jpg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Satureja_montana0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "filename": "Bohnenkraut_(Saturea)_getrocknetes_Gewürzkraut.-Josef_Schlaghecken.jpg",
+      "author": "Schlaghecken Josef",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bohnenkraut_(Saturea)_getrocknetes_Gew%C3%BCrzkraut.-Josef_Schlaghecken.jpg",
       "modifications": "按页面宽度缩放显示。"
     },
     "wikiSummary": "香薄荷属又名风轮草属或豆草属，大约有30种，都是芳香植物，和迷迭香及百里香亲缘关系较近，其中最重要的是冬香薄荷和夏香薄荷。\n\n香薄荷属植物主要生长在温带地区，有一年生草本或多年生品种，也有一些品种为灌木，高可达15-50厘米，单叶1-3厘米长；花为白色、粉红色或淡紫色；栽培需要充足的阳光和排水良好的土壤。",
@@ -2658,7 +4784,37 @@
       ]
     },
     "taxonRank": "属",
-    "parentTaxon": "薄荷亚族"
+    "parentTaxon": "薄荷亚族",
+    "images": [
+      {
+        "src": "/food/images/wiki/savory-dried.jpg",
+        "role": "culinary",
+        "form": "dried",
+        "label": "干香薄荷碎叶",
+        "attribution": {
+          "filename": "Bohnenkraut_(Saturea)_getrocknetes_Gewürzkraut.-Josef_Schlaghecken.jpg",
+          "author": "Schlaghecken Josef",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bohnenkraut_(Saturea)_getrocknetes_Gew%C3%BCrzkraut.-Josef_Schlaghecken.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/savory.jpg",
+        "role": "botanical",
+        "label": "植株原貌",
+        "attribution": {
+          "filename": "Satureja_montana0.jpg",
+          "author": "Kurt Stüber [1]",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Satureja_montana0.jpg",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Satureja_montana0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ]
   },
   {
     "id": "lemon-balm",
@@ -2716,7 +4872,45 @@
       ]
     },
     "taxonRank": "种",
-    "parentTaxon": "蜜蜂花属"
+    "parentTaxon": "蜜蜂花属",
+    "images": [
+      {
+        "src": "/food/images/wiki/lemon-balm-dried.jpg",
+        "role": "culinary",
+        "form": "dried",
+        "label": "干燥香蜂草叶",
+        "attribution": {
+          "filename": "Melissae_folium_005179.jpg",
+          "author": "Rillke",
+          "license": "CC BY-SA 3.0 de",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Melissae_folium_005179.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/lemon-balm-botanical.jpg",
+        "role": "botanical",
+        "label": "庭院香蜂草植株",
+        "attribution": {
+          "filename": "Lemon_balm_plant.jpg",
+          "author": "Amitchell125",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lemon_balm_plant.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/lemon-balm-dried.jpg",
+    "imageAttribution": {
+      "filename": "Melissae_folium_005179.jpg",
+      "author": "Rillke",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Melissae_folium_005179.jpg",
+      "modifications": "按页面宽度缩放显示。"
+    }
   },
   {
     "id": "chives",
@@ -2757,7 +4951,46 @@
       ]
     },
     "taxonRank": "种",
-    "parentTaxon": "葱属"
+    "parentTaxon": "葱属",
+    "images": [
+      {
+        "src": "/food/images/wiki/chives-fresh.jpg",
+        "role": "culinary",
+        "form": "fresh",
+        "label": "切碎的鲜细香葱",
+        "attribution": {
+          "filename": "Kräuterschere-0861.jpg",
+          "author": "Raimond Spekking",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kr%C3%A4uterschere-0861.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/chives-whole.jpg",
+        "role": "culinary",
+        "form": "whole",
+        "label": "整束细香葱",
+        "attribution": {
+          "filename": "Ciboulette.JPG",
+          "author": "Symac at French Wikipedia",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ciboulette.JPG",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/chives-fresh.jpg",
+    "imageAttribution": {
+      "filename": "Kräuterschere-0861.jpg",
+      "author": "Raimond Spekking",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kr%C3%A4uterschere-0861.jpg",
+      "modifications": "按页面宽度缩放显示。"
+    }
   },
   {
     "id": "garlic-chives",
@@ -2806,7 +5039,45 @@
       ]
     },
     "taxonRank": "种",
-    "parentTaxon": "葱属"
+    "parentTaxon": "葱属",
+    "images": [
+      {
+        "src": "/food/images/wiki/garlic-chives-fresh.jpg",
+        "role": "culinary",
+        "form": "fresh",
+        "label": "切段鲜韭菜",
+        "attribution": {
+          "filename": "Cut_Garlic_Chives.jpg",
+          "author": "FotoosVanRobin from Netherlands",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cut_Garlic_Chives.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/garlic-chives-botanical.jpg",
+        "role": "botanical",
+        "label": "韭菜开花植株",
+        "attribution": {
+          "filename": "Allium_tuberosum_-_02.jpg",
+          "author": "Jeangagnon",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Allium_tuberosum_-_02.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/garlic-chives-fresh.jpg",
+    "imageAttribution": {
+      "filename": "Cut_Garlic_Chives.jpg",
+      "author": "FotoosVanRobin from Netherlands",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cut_Garlic_Chives.jpg",
+      "modifications": "按页面宽度缩放显示。"
+    }
   },
   {
     "id": "paprika",
@@ -2852,7 +5123,24 @@
           "text": "红菜椒粉（英语：Paprika），亦称为红椒粉、辣椒粉或干辣椒粉，是一种以红辣椒或红椒研磨而成的香料。在许多欧洲国家中，又特指以菜椒研磨成的粉末。辣椒粉多用于增加食物的颜色和味道。辣椒粉的味道亦随着国与国之间的不同而产生变化（匈牙利的红椒粉传统上是相当香甜的）。"
         }
       ]
-    }
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/paprika.jpg",
+        "role": "culinary",
+        "form": "ground",
+        "label": "红椒粉（研磨成品）",
+        "attribution": {
+          "filename": "Pimentón_Tap_de_Cortí_(cropped).jpg",
+          "author": "Marcosgarrido88",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piment%C3%B3n_Tap_de_Cort%C3%AD_(cropped).jpg",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/Piment%C3%B3n_Tap_de_Cort%C3%AD_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ]
   },
   {
     "id": "cayenne",
@@ -2888,6 +5176,45 @@
           "text": "卡宴辣椒（cayenne）是一种一年生辣椒，通常用于给菜肴调味，也被用作草本补品。卡宴辣椒是一种由粗渐细的辣椒，长10-25厘米，多为红色，通常带有弯曲的尖端和波纹状的外皮，悬挂于灌木丛上而非直立生长。大多数品种的辣度通常为30,000-50,000斯科维尔。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/cayenne-ground.jpg",
+        "role": "culinary",
+        "form": "ground",
+        "label": "卡宴辣椒粉",
+        "attribution": {
+          "filename": "Cayenne_Pepper.jpg",
+          "author": "Alabama Extension",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cayenne_Pepper.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/cayenne-whole.jpg",
+        "role": "culinary",
+        "form": "whole",
+        "label": "市集卡宴红椒",
+        "attribution": {
+          "filename": "Cayenne_Pepper_at_the_market.jpg",
+          "author": "Ivykas",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cayenne_Pepper_at_the_market.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/cayenne-ground.jpg",
+    "imageAttribution": {
+      "filename": "Cayenne_Pepper.jpg",
+      "author": "Alabama Extension",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cayenne_Pepper.jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -2924,6 +5251,31 @@
           "text": "墨西哥辣椒（西班牙语：Jalapeño，发音：[xalaˈpeɲo] ；学名：Capsicum annuum），又称哈拉帕辣椒，是一种中型的栽培品种辣椒，以其辣味及刺激闻名。1999年美国有5500亩土地种植该辣椒，但大多都是在新墨西哥州南部和德克萨斯州西部种植。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/jalapeno-fresh.jpg",
+        "role": "culinary",
+        "form": "fresh",
+        "label": "新鲜墨西哥辣椒",
+        "attribution": {
+          "filename": "20180803-AMS-LSC-0101_(28954648187).jpg",
+          "author": "U.S. Department of Agriculture\n\nLance Cheung/Multimedia PhotoJournalist",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20180803-AMS-LSC-0101_(28954648187).jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/jalapeno-fresh.jpg",
+    "imageAttribution": {
+      "filename": "20180803-AMS-LSC-0101_(28954648187).jpg",
+      "author": "U.S. Department of Agriculture\n\nLance Cheung/Multimedia PhotoJournalist",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20180803-AMS-LSC-0101_(28954648187).jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -2960,6 +5312,31 @@
           "text": "哈瓦那辣椒（西班牙语：Habanero）是茄科茄亚族辣椒属的植物。又有俗名“白色子弹”。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/habanero-fresh.jpg",
+        "role": "culinary",
+        "form": "fresh",
+        "label": "新鲜哈瓦那辣椒",
+        "attribution": {
+          "filename": "Habanero.jpg",
+          "author": "André Karwath aka Aka",
+          "license": "CC BY-SA 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Habanero.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/habanero-fresh.jpg",
+    "imageAttribution": {
+      "filename": "Habanero.jpg",
+      "author": "André Karwath aka Aka",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Habanero.jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -3022,7 +5399,24 @@
           "text": "A closely related variety is the mulato, which is darker in color, sweeter in flavor, and softer in texture. The pasilla pepper is sometimes incorrectly called \"poblano\", particularly in the United States, but they are distinct from true poblano peppers."
         }
       ]
-    }
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/poblano.jpg",
+        "role": "culinary",
+        "form": "fresh",
+        "label": "新鲜波布拉诺辣椒",
+        "attribution": {
+          "filename": "Poblano_Pepper.jpg",
+          "author": "stef yau from Seattle, USA",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poblano_Pepper.jpg",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Poblano_Pepper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ]
   },
   {
     "id": "chipotle",
@@ -3058,6 +5452,31 @@
           "text": "A chipotle ( chih-PO(H)T-lay, Spanish: [tʃiˈpotle]), or chilpotle, is a smoke-dried ripe jalapeño chili pepper used for seasoning. It is used primarily in Mexican and Mexican-inspired cuisines, such as Tex-Mex and Southwestern United States dishes. It comes in different forms, such as chipotles en adobo (stewed in adobo sauce)."
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/chipotle-dried.jpg",
+        "role": "culinary",
+        "form": "dried",
+        "label": "烟熏干辣椒（整颗）",
+        "attribution": {
+          "filename": "Capsicum_annuum_chipotle_dried.jpg",
+          "author": "User:Carstor",
+          "license": "CC BY-SA 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capsicum_annuum_chipotle_dried.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/chipotle-dried.jpg",
+    "imageAttribution": {
+      "filename": "Capsicum_annuum_chipotle_dried.jpg",
+      "author": "User:Carstor",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capsicum_annuum_chipotle_dried.jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -3120,7 +5539,24 @@
           "text": "Although it is a common condiment, its use in Europe and the United States outside Armenian, Syrian and Turkish immigrant communities was rare until the 21st century, with Los Angeles magazine dating its rise in use among the broader U.S. population to the 1994 edition of The Cooking of the Eastern Mediterranean by Paula Wolfert."
         }
       ]
-    }
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/aleppo-pepper.jpg",
+        "role": "culinary",
+        "form": "flake",
+        "label": "阿勒颇辣椒碎",
+        "attribution": {
+          "filename": "Aleppopepper.jpg",
+          "author": "Badagnani",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aleppopepper.jpg",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Aleppopepper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ]
   },
   {
     "id": "chili-powder",
@@ -3166,7 +5602,38 @@
           "text": "辣椒粉，又称辣椒面，是源自中南美洲的调味品，把干燥后的辣椒磨成的碎片或粉末。"
         }
       ]
-    }
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/chili-powder.jpg",
+        "role": "culinary",
+        "form": "ground",
+        "label": "辣椒粉（研磨成品）",
+        "attribution": {
+          "filename": "BolivianChilePowder2.JPG",
+          "author": "User JoeCarrasco on en.wikipedia",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:BolivianChilePowder2.JPG",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/BolivianChilePowder2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/chili-powder-flake.jpg",
+        "role": "culinary",
+        "form": "flake",
+        "label": "安丘干辣椒粉",
+        "attribution": {
+          "filename": "Anchochilipowder.JPG",
+          "author": "Badagnani (talk)",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anchochilipowder.JPG",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ]
   },
   {
     "id": "five-spice",
@@ -3212,7 +5679,38 @@
           "text": "五香粉是常用于中餐烹饪的辛香调味品。由五种辛香料混合而成，因而得名五香粉。"
         }
       ]
-    }
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/five-spice.jpg",
+        "role": "culinary",
+        "form": "blend",
+        "label": "五香粉罐装成品",
+        "attribution": {
+          "filename": "Five_spice_powder.jpg",
+          "author": "w:en:User:Leadehua",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Five_spice_powder.jpg",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Five_spice_powder.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/five-spice-whole.jpg",
+        "role": "culinary",
+        "form": "whole",
+        "label": "五香粉及组成整料",
+        "attribution": {
+          "filename": "Five_spices_detailed.jpg",
+          "author": "Tim Sackton",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Five_spices_detailed.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ]
   },
   {
     "id": "garam-masala",
@@ -3248,6 +5746,45 @@
           "text": "葛拉姆马萨拉（英语：Garam masala、印地语：गरम मसाला，直译为综合辛香料），由多种辛香料磨成粉末混合而成，属于马萨拉的一种，常见于印度北部和南亚烹饪中，可以是单独或配以其他调味料使用。葛拉姆马萨拉是综合多种辛香料的辛辣调味料，但不像辣椒那么强烈。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/garam-masala-blend.jpg",
+        "role": "culinary",
+        "form": "blend",
+        "label": "葛拉姆马萨拉粉",
+        "attribution": {
+          "filename": "Garammasalaphoto.jpg",
+          "author": "Badagnani",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Garammasalaphoto.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/garam-masala-whole.jpg",
+        "role": "culinary",
+        "form": "whole",
+        "label": "马萨拉整粒配料",
+        "attribution": {
+          "filename": "Garam_Masala_1.jpg",
+          "author": "Gaurav Dhwaj Khadka",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Garam_Masala_1.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/garam-masala-blend.jpg",
+    "imageAttribution": {
+      "filename": "Garammasalaphoto.jpg",
+      "author": "Badagnani",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Garammasalaphoto.jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -3284,6 +5821,31 @@
           "text": "咖喱粉是制作咖喱所用到的香料粉末，其最主要的成分为姜黄，亦是令咖喱色水偏黄的重要成分，咖喱粉其他常见的成分还包括姜、蒜、辣椒、孜然、芫茜、葫芦巴等等。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/curry-powder-blend.jpg",
+        "role": "culinary",
+        "form": "blend",
+        "label": "咖喱粉",
+        "attribution": {
+          "filename": "Nahrungsmittel_2012-07-08-9517.jpg",
+          "author": "Slick",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nahrungsmittel_2012-07-08-9517.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/curry-powder-blend.jpg",
+    "imageAttribution": {
+      "filename": "Nahrungsmittel_2012-07-08-9517.jpg",
+      "author": "Slick",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nahrungsmittel_2012-07-08-9517.jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -3344,6 +5906,31 @@
           "text": "过去北非综合香料的配方中还曾使用斑蝥用作春药。但自1990年代起摩洛哥已禁止销售斑蝥。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/ras-el-hanout-blend.jpg",
+        "role": "culinary",
+        "form": "blend",
+        "label": "摩洛哥拉斯哈努特粉",
+        "attribution": {
+          "filename": "Ras.el.hanout.jpg",
+          "author": "Sarefo",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ras.el.hanout.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/ras-el-hanout-blend.jpg",
+    "imageAttribution": {
+      "filename": "Ras.el.hanout.jpg",
+      "author": "Sarefo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ras.el.hanout.jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -3390,7 +5977,24 @@
           "text": "巴哈拉特（阿拉伯语：بَهَارَات，罗马化：bahārāt）是中东、土耳其和希腊美食中使用的香料混合物。巴哈拉特（Bahārāt）在阿拉伯语中就是香料意思。某种香料用于羊肉、鱼肉、鸡肉、牛肉、汤等食品。"
         }
       ]
-    }
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/baharat.png",
+        "role": "culinary",
+        "form": "blend",
+        "label": "巴哈拉特复合香料",
+        "attribution": {
+          "filename": "Baharat.png",
+          "author": "deccanheffalump",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baharat.png",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Baharat.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ]
   },
   {
     "id": "zaatar",
@@ -3434,6 +6038,31 @@
           "text": "The spice blend varies regionally, with Lebanese versions emphasizing sumac's tartness, while Palestinian varieties may include caraway. It flavors iconic dishes like manakish (za'atar flatbread), enhances labneh and hummus, and is mixed with olive oil as a dip (za'atar-wu-zayt). Beyond cuisine, medieval Arabic and Jewish medical texts, including works by Maimonides, documented za'atar's digestive benefits, and Palestinian tradition associates it with mental alertness."
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/zaatar-blend.jpg",
+        "role": "culinary",
+        "form": "blend",
+        "label": "扎塔尔复合香料",
+        "attribution": {
+          "filename": "Closeup_image_of_za'atar,_a_blend_of_origanum_syriacum_(hyssop,_sumac,_sesame_seeds_and_salt.jpg",
+          "author": "Fshadid",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Closeup_image_of_za%27atar,_a_blend_of_origanum_syriacum_(hyssop,_sumac,_sesame_seeds_and_salt.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/zaatar-blend.jpg",
+    "imageAttribution": {
+      "filename": "Closeup_image_of_za'atar,_a_blend_of_origanum_syriacum_(hyssop,_sumac,_sesame_seeds_and_salt.jpg",
+      "author": "Fshadid",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Closeup_image_of_za%27atar,_a_blend_of_origanum_syriacum_(hyssop,_sumac,_sesame_seeds_and_salt.jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -3479,6 +6108,31 @@
           "text": "Pre-made versions of duqqa can be bought in the spice markets of Cairo, where they are sold in paper cones, with the simplest version being crushed mint, salt, and pepper. The packaged variety that is found in markets is composed of parched wheat flour mixed with cumin and caraway. In the Hejaz region, it has been part of the regional cuisine for decades."
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/dukkah-blend.jpg",
+        "role": "culinary",
+        "form": "blend",
+        "label": "埃及杜卡坚果香料",
+        "attribution": {
+          "filename": "Du'ah_(dukkah)_-_Egyptian_spice_mix.JPG",
+          "author": "Abissada",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Du%27ah_(dukkah)_-_Egyptian_spice_mix.JPG",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/dukkah-blend.jpg",
+    "imageAttribution": {
+      "filename": "Du'ah_(dukkah)_-_Egyptian_spice_mix.JPG",
+      "author": "Abissada",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Du%27ah_(dukkah)_-_Egyptian_spice_mix.JPG",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -3515,6 +6169,31 @@
           "text": "Herbes de Provence (French: [ɛʁb də pʁɔvɑ̃s]; Provençal: èrbas de Provença, [ˈɛr.bas də pɾoˈvɛn.sa]) is a mixture of dried herbs considered typical of the Provence region of southwestern France. Formerly simply a descriptive term, commercial blends started to be sold under this name in the 1970s. These blends often contain savory, marjoram, rosemary, thyme, oregano, tarragon, basil, bay leaves, and black pepper. Lavender leaves or buds are also sometimes included in North American formulations. The herb mixture is typically used with grilled foods, stews, and soups."
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/herbes-provence-dried.jpg",
+        "role": "culinary",
+        "form": "dried",
+        "label": "普罗旺斯干香草碎",
+        "attribution": {
+          "filename": "Herbes_de_Provence_02.jpg",
+          "author": "Arnaud 25",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Herbes_de_Provence_02.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/herbes-provence-dried.jpg",
+    "imageAttribution": {
+      "filename": "Herbes_de_Provence_02.jpg",
+      "author": "Arnaud 25",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Herbes_de_Provence_02.jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -3561,7 +6240,24 @@
           "text": "七味唐辛子（日语：七味唐辛子/しちみとうがらし，罗马化：Shichimi tōgarashi），又称七味或七味粉，是日本料理中一种以辣椒（唐辛子）为主材料的调味料，是由辣椒和其他六种不同的香辛料配制的。而在以前的江户，亦有称之为七色唐辛子或七种唐辛子。通常七味粉用于乌冬面或荞麦面的调味。除了七味唐辛子，还有一种一味唐辛子，是单一的干辣椒粉。"
         }
       ]
-    }
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/shichimi.jpg",
+        "role": "culinary",
+        "form": "blend",
+        "label": "七味唐辛子",
+        "attribution": {
+          "filename": "Shichimi_002.jpg",
+          "author": "http://www.recipelab.jp/sozai/detail/1779/",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shichimi_002.jpg",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Shichimi_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ]
   },
   {
     "id": "berbere",
@@ -3605,6 +6301,31 @@
           "text": "Berbere sometimes encompasses herbs and spices that are less well known internationally. These include both cultivated plants and those that grow wild in Ethiopia, such as korarima (Aframomum corrorima)."
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/berbere-blend.jpg",
+        "role": "culinary",
+        "form": "blend",
+        "label": "埃塞俄比亚柏柏尔香料粉",
+        "attribution": {
+          "filename": "Berberespice.jpg",
+          "author": "Badagnani",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berberespice.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/berbere-blend.jpg",
+    "imageAttribution": {
+      "filename": "Berberespice.jpg",
+      "author": "Badagnani",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berberespice.jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -3657,6 +6378,31 @@
           "text": "目前酱油的雏形被认为产生于西汉，并广泛传播至东亚及东南亚，用于烹饪及调味。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/soy-sauce-liquid.jpg",
+        "role": "culinary",
+        "form": "liquid",
+        "label": "酱油（小碟液态）",
+        "attribution": {
+          "filename": "Bowl_of_soy_sauce.jpg",
+          "author": "Bodhi Peace",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bowl_of_soy_sauce.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/soy-sauce-liquid.jpg",
+    "imageAttribution": {
+      "filename": "Bowl_of_soy_sauce.jpg",
+      "author": "Bodhi Peace",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bowl_of_soy_sauce.jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -3701,6 +6447,45 @@
           "text": "日本长野县松本市是酿造味噌历史最久的地方，出产的“信州味噌”非常知名。其他著名的味噌产地还包括宫城县仙台市、京都、爱知县冈崎市，以及九州等地。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/miso-paste.jpg",
+        "role": "culinary",
+        "form": "paste",
+        "label": "味噌酱体",
+        "attribution": {
+          "filename": "Miso_001.jpg",
+          "author": "https://publicdomainq.net/miso-0018849/",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Miso_001.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/miso-other.jpg",
+        "role": "culinary",
+        "form": "other",
+        "label": "红味噌",
+        "attribution": {
+          "filename": "Miso_003.jpg",
+          "author": "http://www.oofree.net/photo_food/p1/miso1.html",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Miso_003.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/miso-paste.jpg",
+    "imageAttribution": {
+      "filename": "Miso_001.jpg",
+      "author": "https://publicdomainq.net/miso-0018849/",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Miso_001.jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -3745,6 +6530,31 @@
           "text": "鱼露闻起来有刺鼻酸臭味，当佐料食用则鲜美提味。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/fish-sauce-liquid.jpg",
+        "role": "culinary",
+        "form": "liquid",
+        "label": "鱼露（小碗液态）",
+        "attribution": {
+          "filename": "Sauce_de_poisson.jpg",
+          "author": "Assassas77",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sauce_de_poisson.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/fish-sauce-liquid.jpg",
+    "imageAttribution": {
+      "filename": "Sauce_de_poisson.jpg",
+      "author": "Assassas77",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sauce_de_poisson.jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -3797,6 +6607,31 @@
           "text": "市面上所见多是虾膏，难见虾酱成品。由于“酱”与“膏”字在文字表达上本就混淆，有些纯虾膏产品亦标示为虾酱，以致消费者常有误解及误购。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/shrimp-paste-paste.jpg",
+        "role": "culinary",
+        "form": "paste",
+        "label": "虾酱砖（发酵膏体）",
+        "attribution": {
+          "filename": "A_square_of_shrimp_paste_from_Hung_Kee_store.jpg",
+          "author": "Peachyeung316",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_square_of_shrimp_paste_from_Hung_Kee_store.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/shrimp-paste-paste.jpg",
+    "imageAttribution": {
+      "filename": "A_square_of_shrimp_paste_from_Hung_Kee_store.jpg",
+      "author": "Peachyeung316",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_square_of_shrimp_paste_from_Hung_Kee_store.jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -3833,6 +6668,31 @@
           "text": "苦椒酱（韩语：고추장）又称韩式辣酱，是一种具有鲜味与辣味的韩式酱料.，颜色呈深红色。传统上，辣酱需置于户外的瓮里发酵多年。主成分有红辣椒粉、糯米粉、磨成粉状的发酵黄豆、食盐，也会加入少许的糖。其为朝鲜拌饭与辣炒年糕主要使用的酱料。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/gochujang-paste.jpg",
+        "role": "culinary",
+        "form": "paste",
+        "label": "韩式辣椒酱",
+        "attribution": {
+          "filename": "Gochujang_by_ayustety_in_Seoul.jpg",
+          "author": "ayustety from Seoul",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gochujang_by_ayustety_in_Seoul.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/gochujang-paste.jpg",
+    "imageAttribution": {
+      "filename": "Gochujang_by_ayustety_in_Seoul.jpg",
+      "author": "ayustety from Seoul",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gochujang_by_ayustety_in_Seoul.jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -3885,6 +6745,31 @@
           "text": "朝鲜中央通讯社表示，大酱富含营养，对人体有益，是世界级保健食品，朝鲜政府于2013年11月将大酱制作技艺列入朝鲜国家非物质文化遗产目录。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/doenjang-paste.jpg",
+        "role": "culinary",
+        "form": "paste",
+        "label": "韩式大酱",
+        "attribution": {
+          "filename": "Doenjangwithbeans.jpg",
+          "author": "Badagnani",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Doenjangwithbeans.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/doenjang-paste.jpg",
+    "imageAttribution": {
+      "filename": "Doenjangwithbeans.jpg",
+      "author": "Badagnani",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Doenjangwithbeans.jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -3921,6 +6806,31 @@
           "text": "豆瓣酱是一种以黄豆（或蚕豆）、面粉、红辣椒和食用盐等原料发酵酿造而成的辣椒酱，也是川菜的常用调料。豆瓣酱通常呈红褐色。常用于炒菜，可以提色增香。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/doubanjiang-paste.jpg",
+        "role": "culinary",
+        "form": "paste",
+        "label": "郫县豆瓣酱",
+        "attribution": {
+          "filename": "Doubanjiang.jpg",
+          "author": "Badagnani",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Doubanjiang.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/doubanjiang-paste.jpg",
+    "imageAttribution": {
+      "filename": "Doubanjiang.jpg",
+      "author": "Badagnani",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Doubanjiang.jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -3957,6 +6867,31 @@
           "text": "豆豉（chǐ），又称为大苦、幽菽、嗜，亦有豆豉颗（贵阳）、豆发（雷州）、荫豉（闽南、台湾，台闽汉字：蔭豉仔，白话字：ìm-sīⁿ-á，台罗：ìm-sīnn-á）、豆咸（厦门）等名称，是一种发酵过的豆制品，在中华料理中用来调味。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/douchi-whole.jpg",
+        "role": "culinary",
+        "form": "whole",
+        "label": "豆豉（发酵黑豆）",
+        "attribution": {
+          "filename": "2015_1012_Preserved_black_beans_douchi_close-up.jpg",
+          "author": "Takeaway",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015_1012_Preserved_black_beans_douchi_close-up.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/douchi-whole.jpg",
+    "imageAttribution": {
+      "filename": "2015_1012_Preserved_black_beans_douchi_close-up.jpg",
+      "author": "Takeaway",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015_1012_Preserved_black_beans_douchi_close-up.jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -3993,6 +6928,45 @@
           "text": "醋，旧称为醯（xī）、苦酒等，是烹饪中常用的一种液体酸味调味料。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/vinegar-liquid.jpg",
+        "role": "culinary",
+        "form": "liquid",
+        "label": "中式香醋 / 糙米醋",
+        "attribution": {
+          "filename": "Chinese_Vinegar.jpg",
+          "author": "Brücke-Osteuropa",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinese_Vinegar.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/vinegar-other.jpg",
+        "role": "culinary",
+        "form": "other",
+        "label": "雪莉酒醋（瓶与碗）",
+        "attribution": {
+          "filename": "Sherryvinegar.jpg",
+          "author": "Badagnani",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sherryvinegar.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/vinegar-liquid.jpg",
+    "imageAttribution": {
+      "filename": "Chinese_Vinegar.jpg",
+      "author": "Brücke-Osteuropa",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinese_Vinegar.jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -4045,6 +7019,31 @@
           "text": "香脂醋通常与适量的油配合用作沙拉酱。balsamico一词意味“像香脂一样的”，用以描述香脂醋具备一定的疗效，并非含有香脂。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/balsamic-liquid.jpg",
+        "role": "culinary",
+        "form": "liquid",
+        "label": "巴萨米克黑醋",
+        "attribution": {
+          "filename": "Balsamic_vinegar_(drops).jpg",
+          "author": "Andrea Levers",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Balsamic_vinegar_(drops).jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/balsamic-liquid.jpg",
+    "imageAttribution": {
+      "filename": "Balsamic_vinegar_(drops).jpg",
+      "author": "Andrea Levers",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Balsamic_vinegar_(drops).jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -4081,6 +7080,31 @@
           "text": "辣酱油（英語：Worcestershire sauce），或称为喼汁（粵拼：gip1 zap1；拼音：jiēzhī）、伍斯特酱、猪排酱、伍斯特醋、英国黑醋，是一种英国酱料型调味料，味道酸甜及带有微辣，色泽黑褐透亮，在香港菜、上海菜、日本洋食和台湾菜中也被广泛使用。世界上最早且最著名的辣酱油品牌是英国的李派林（Lea & Perrins），于1838年始起发售至今。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/worcestershire-liquid.jpg",
+        "role": "culinary",
+        "form": "liquid",
+        "label": "伍斯特酱",
+        "attribution": {
+          "filename": "Worcester_Sauce_001.jpg",
+          "author": "Ocdp",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Worcester_Sauce_001.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/worcestershire-liquid.jpg",
+    "imageAttribution": {
+      "filename": "Worcester_Sauce_001.jpg",
+      "author": "Ocdp",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Worcester_Sauce_001.jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -4118,7 +7142,46 @@
         }
       ]
     },
-    "scopeNote": "黄芥末酱属于调制芥末酱。本页百科资料涵盖多种调制芥末酱，所关联实体为调味成品。"
+    "scopeNote": "黄芥末酱属于调制芥末酱。本页百科资料涵盖多种调制芥末酱，所关联实体为调味成品。",
+    "images": [
+      {
+        "src": "/food/images/wiki/yellow-mustard-paste.jpg",
+        "role": "culinary",
+        "form": "paste",
+        "label": "美式黄芥末酱",
+        "attribution": {
+          "filename": "Mustard.JPG",
+          "author": "fuji01",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mustard.JPG",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/yellow-mustard-other.jpg",
+        "role": "culinary",
+        "form": "other",
+        "label": "第戎芥末酱",
+        "attribution": {
+          "filename": "Dijon_mustard_on_a_spoon_-_20051218.jpg",
+          "author": "Rainer Zenz.",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dijon_mustard_on_a_spoon_-_20051218.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/yellow-mustard-paste.jpg",
+    "imageAttribution": {
+      "filename": "Mustard.JPG",
+      "author": "fuji01",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mustard.JPG",
+      "modifications": "按页面宽度缩放显示。"
+    }
   },
   {
     "id": "mayonnaise",
@@ -4194,6 +7257,31 @@
           "text": "嘉义白雪食品(佳味珍)贩售的沙拉酱别称为白醋，“白”意指白砂糖或蛋白，再加上原材料中的醋而在当地有此称呼。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/mayonnaise-paste.jpg",
+        "role": "culinary",
+        "form": "paste",
+        "label": "美乃滋（蛋黄酱）",
+        "attribution": {
+          "filename": "Mayonnaise_(1).jpg",
+          "author": "jules",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mayonnaise_(1).jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/mayonnaise-paste.jpg",
+    "imageAttribution": {
+      "filename": "Mayonnaise_(1).jpg",
+      "author": "jules",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mayonnaise_(1).jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -4230,6 +7318,31 @@
           "text": "番茄酱（英语：ketchup），是一种用番茄制作的调味品，味道酸、甜、咸。现代番茄酱的基本原料是番茄、醋、糖、盐、众香子、丁子香、肉桂、洋葱、芹菜，其它蔬菜油也常被加入。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/ketchup-paste.jpg",
+        "role": "culinary",
+        "form": "paste",
+        "label": "番茄酱",
+        "attribution": {
+          "filename": "Ketchup_20160918_181342_(cropped).jpg",
+          "author": "Kim Holger Kelting",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ketchup_20160918_181342_(cropped).jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/ketchup-paste.jpg",
+    "imageAttribution": {
+      "filename": "Ketchup_20160918_181342_(cropped).jpg",
+      "author": "Kim Holger Kelting",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ketchup_20160918_181342_(cropped).jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -4290,6 +7403,31 @@
           "text": "突尼斯是哈里萨辣椒酱的最大出口国。哈里萨辣酱也是突尼斯人类非物质文化遗产之一。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/harissa-paste.jpg",
+        "role": "culinary",
+        "form": "paste",
+        "label": "哈里萨辣椒酱",
+        "attribution": {
+          "filename": "Harissa_053_-_stonesoup.jpg",
+          "author": "jules / stonesoup",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harissa_053_-_stonesoup.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/harissa-paste.jpg",
+    "imageAttribution": {
+      "filename": "Harissa_053_-_stonesoup.jpg",
+      "author": "jules / stonesoup",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harissa_053_-_stonesoup.jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -4326,6 +7464,31 @@
           "text": "叁巴酱（马来语：Sambal），也作叁峇酱，是一种广泛流行于东南亚（马来世界）以至南亚地区的特殊辣椒酱，其经常运用于娘惹菜以及街边小吃之中（例如咖喱叻沙）。由于叁巴酱源自家常菜的调味方式，因此在制作酱料时所采用的香辛料及食材也因个人喜好与烹饪用途而各有不同，具体差异可达十多种口味类型。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/sambal-paste.jpg",
+        "role": "culinary",
+        "form": "paste",
+        "label": "石臼研磨叁巴酱",
+        "attribution": {
+          "filename": "Sambal_cobek.JPG",
+          "author": "Midori",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sambal_cobek.JPG",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/sambal-paste.jpg",
+    "imageAttribution": {
+      "filename": "Sambal_cobek.JPG",
+      "author": "Midori",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sambal_cobek.JPG",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -4370,6 +7533,31 @@
           "text": "是拉差（Si Racha 或 Sriracha，泰语：ศรีราชา，发音：[sǐːrāːtɕʰāː] ）指的是泰国春武里府的一个小城，而是拉差辣酱最于是拉差当地属于餐馆用于海鲜菜肴的辣椒酱。目前美国市场上最常看到的是拉差辣椒酱，是汇丰食品公司生产的是拉差香甜辣椒酱，其最初的市场目标是卖给贩售越南河粉的餐厅，用作河粉中牛肉的沾酱；目前是拉差香甜辣椒酱已经被美国市场广泛接受，有许多用途，甚至有鸡尾酒用它进行调味。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/sriracha-liquid.jpg",
+        "role": "culinary",
+        "form": "liquid",
+        "label": "是拉差辣椒酱",
+        "attribution": {
+          "filename": "Siracha_sauce.jpg",
+          "author": "Takeaway",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siracha_sauce.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/sriracha-liquid.jpg",
+    "imageAttribution": {
+      "filename": "Siracha_sauce.jpg",
+      "author": "Takeaway",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siracha_sauce.jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -4406,6 +7594,31 @@
           "text": "芝麻酱，简称麻酱，也称麻汁，是一种把芝麻磨成粉末并调制的酱料，通常和香油同时产出。根据采用的芝麻材料颜色，可分为白芝麻酱和黑芝麻酱。也分为生芝麻酱（芝麻磨粉前不炒熟）和熟芝麻酱（芝麻磨粉前炒熟）。是较为黏稠的半固体，上面往往覆盖一层香油，也使得芝麻酱不易变质。芝麻酱开封后应该冷藏。超高温会使芝麻酱变较不好吃。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/tahini-paste.jpg",
+        "role": "culinary",
+        "form": "paste",
+        "label": "中东白芝麻酱",
+        "attribution": {
+          "filename": "Tahina.JPG",
+          "author": "Gilabrand",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tahina.JPG",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/tahini-paste.jpg",
+    "imageAttribution": {
+      "filename": "Tahina.JPG",
+      "author": "Gilabrand",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tahina.JPG",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -4442,6 +7655,31 @@
           "text": "香蒜酱（意大利语：pesto，意大利语发音：[ˈpesto]，热那亚：[ˈpestu]），又译青酱、罗勒酱，是起源于北意大利热那亚和利古里亚地区的调味酱，以蒜泥、罗勒和松子，拌入橄榄油和奶酪制成。它的名称是热那亚字词“pestâ”（pestare）过去分词的简写，意为“捣碎、碾压”，用来彰示香蒜酱以大理石钵与木杵人工碾碎大蒜的传统制作过程。现今则是以类似刨刀的圆形基状装置取代杵钵。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/pesto-paste.jpg",
+        "role": "culinary",
+        "form": "paste",
+        "label": "罗勒青酱",
+        "attribution": {
+          "filename": "BasilPesto.JPG",
+          "author": "Ɱ",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:BasilPesto.JPG",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/pesto-paste.jpg",
+    "imageAttribution": {
+      "filename": "BasilPesto.JPG",
+      "author": "Ɱ",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BasilPesto.JPG",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -4502,6 +7740,45 @@
           "text": "在全球，盐的年产量约3亿吨，其中只有6%供人类食用（食盐），其余用途包括水处理、公路除冰、农业用途等。不少加工食品亦含有食盐。盐也用于保存食品。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/salt-other.jpg",
+        "role": "culinary",
+        "form": "other",
+        "label": "精制食盐",
+        "attribution": {
+          "filename": "Table_salt_with_salt_shaker_V1.jpg",
+          "author": "Poyraz 72",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Table_salt_with_salt_shaker_V1.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/salt-whole.jpg",
+        "role": "culinary",
+        "form": "whole",
+        "label": "盐晶特写",
+        "attribution": {
+          "filename": "Salt_-_close-up.jpg",
+          "author": "André Karwath aka Aka",
+          "license": "CC BY-SA 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salt_-_close-up.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/salt-other.jpg",
+    "imageAttribution": {
+      "filename": "Table_salt_with_salt_shaker_V1.jpg",
+      "author": "Poyraz 72",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Table_salt_with_salt_shaker_V1.jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -4562,6 +7839,31 @@
           "text": "全世界在2011年消耗了1.68亿吨的糖，每人每年平均消耗24公斤的糖（若在工业化国家中，每人年均消耗量则为33.1公斤），相当每人每天从糖摄取了260卡路里。在二十世纪后期开始质疑高糖分（特别是精制糖分）的饮食到底对人类是否有益。食糖已确定和肥胖有关，也怀疑和糖尿病、心血管疾病、痴呆有关联。各种研究都试着找出其中的关系，但结果各有不同，原因是很难找到完全不摄取糖，或是几乎不摄取糖的控制组种群。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/sugar-other.jpg",
+        "role": "culinary",
+        "form": "other",
+        "label": "白砂糖与蔗糖对比",
+        "attribution": {
+          "filename": "Sucre_blanc_cassonade_complet_rapadura.jpg",
+          "author": "Romain Behar",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sucre_blanc_cassonade_complet_rapadura.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/sugar-other.jpg",
+    "imageAttribution": {
+      "filename": "Sucre_blanc_cassonade_complet_rapadura.jpg",
+      "author": "Romain Behar",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sucre_blanc_cassonade_complet_rapadura.jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -4638,6 +7940,45 @@
           "text": "另外因为野生蜂类所酿的蜂蜜的蜜源是来自不明的野花，可能因为蜂群的口味偏好或蜂巢所在位置用上一些对人有毒的花蜜，一般不建议食用这些蜂蜜。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/honey-liquid.jpg",
+        "role": "culinary",
+        "form": "liquid",
+        "label": "液态蜂蜜",
+        "attribution": {
+          "filename": "Runny_hunny.jpg",
+          "author": "Scott Bauer, USDA ARS",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Runny_hunny.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      },
+      {
+        "src": "/food/images/wiki/honey-other.jpg",
+        "role": "culinary",
+        "form": "other",
+        "label": "结晶蜂蜜",
+        "attribution": {
+          "filename": "Crystallized_honey_with_close-up.jpg",
+          "author": "Zaereth",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crystallized_honey_with_close-up.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/honey-liquid.jpg",
+    "imageAttribution": {
+      "filename": "Runny_hunny.jpg",
+      "author": "Scott Bauer, USDA ARS",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Runny_hunny.jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -4674,6 +8015,31 @@
           "text": "橄榄油是植物油的一种，由木犀科油橄榄（学名：Olea europaea L.；又被称为“洋橄榄”或“齐墩果”）的果实压榨而成，是一种常用的食油，也可用以制作化妆品、药物及油灯燃料等。地中海国家的居民所说的“油”，指的总是“橄榄油”。西班牙语的“油”（aceite），是来自阿拉伯语阿泽特（azzáyt）一词，这个词的字面意思是“橄榄汁”。新鲜的橄榄油，可直接用于凉拌菜，比如沙拉。虽然橄榄油是一种较好的食用油，但并没有可靠的科学研究表明橄榄油比其它食用油营养价值更高或对人体与预防疾病有着特殊的价值。"
         }
       ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/olive-oil-liquid.jpg",
+        "role": "culinary",
+        "form": "liquid",
+        "label": "橄榄油",
+        "attribution": {
+          "filename": "Oliven_V1.jpg",
+          "author": "Poyraz 72",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oliven_V1.jpg",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ],
+    "image": "/food/images/wiki/olive-oil-liquid.jpg",
+    "imageAttribution": {
+      "filename": "Oliven_V1.jpg",
+      "author": "Poyraz 72",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oliven_V1.jpg",
+      "modifications": "按页面宽度缩放显示。"
     }
   },
   {
@@ -4720,6 +8086,95 @@
           "text": "芝麻油（或称麻油、香油，英语：Sesame oil）是以芝麻为原料提炼制作的食用油。高温制程之纯芝麻油气味浓香，常呈淡红色或红中带黄。根据加工制作工艺的不同，分为小磨香油、机制香油和大槽香油三类 。"
         }
       ]
-    }
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/sesame-oil.png",
+        "role": "culinary",
+        "form": "liquid",
+        "label": "芝麻油",
+        "attribution": {
+          "filename": "SesameSeedOil.png",
+          "author": "Itineranttrader",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:SesameSeedOil.png",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/SesameSeedOil.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sichuan-pepper",
+    "name": "花椒",
+    "nameEn": "Sichuan pepper",
+    "category": "植物香料",
+    "botanical": true,
+    "enTitle": "Sichuan pepper",
+    "scopeNote": "中文维基条目《四川胡椒》目前重定向至不同 Wikidata 实体的植物条目，本页百科资料取自英文维基《Sichuan pepper》（Q756800）。",
+    "zhTitle": null,
+    "wikidataId": "Q756800",
+    "entityDescription": "spice, crude drug",
+    "verifiedAt": "2026-12-10T02:59:41.663Z",
+    "image": "/food/images/wiki/sichuan-pepper.jpg",
+    "imageAttribution": {
+      "filename": "Sichuan_pepper.jpg",
+      "author": "Matt K",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sichuan_pepper.jpg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Sichuan_pepper.jpg/960px-Sichuan_pepper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "modifications": "按页面宽度缩放显示。"
+    },
+    "wikiSummary": "Sichuan pepper (Chinese: 花椒; pinyin: huājiāo) is a spice made from the dried pericarp (outer shell of the fruit) of a plant of the genus Zanthoxylum in the family Rutaceae. It is commonly used in Sichuan cuisine of China and in the cuisines of the Himalayas. Despite its name, Sichuan pepper is not closely related to black pepper or chili pepper. Instead, Zanthoxylum plants are in the same family as citrus and rue.\n\nWhen eaten, Sichuan pepper produces a tingling, numbing effect due to the presence of hydroxy-alpha sanshool. It is used in Sichuan dishes such as mapo doufu, Kung Pao chicken and C",
+    "wiki": {
+      "language": "en",
+      "title": "Sichuan pepper",
+      "revisionId": 1384417494,
+      "revisionAt": "2026-11-08T03:41:40Z",
+      "url": "https://en.wikipedia.org/wiki/Sichuan_pepper",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "节选英文正文，移除导航、表格及编辑控件。",
+      "fetchedAt": "2026-12-10T02:59:42.401Z",
+      "intro": [
+        {
+          "type": "paragraph",
+          "text": "Sichuan pepper (Chinese: 花椒; pinyin: huājiāo) is a spice made from the dried pericarp (outer shell of the fruit) of a plant of the genus Zanthoxylum in the family Rutaceae. It is commonly used in Sichuan cuisine of China and in the cuisines of the Himalayas. Despite its name, Sichuan pepper is not closely related to black pepper or chili pepper. Instead, Zanthoxylum plants are in the same family as citrus and rue."
+        },
+        {
+          "type": "paragraph",
+          "text": "When eaten, Sichuan pepper produces a tingling, numbing effect due to the presence of hydroxy-alpha sanshool. It is used in Sichuan dishes such as mapo doufu, Kung Pao chicken and Chongqing hot pot, and is often added to chili peppers to create a flavor known as málà (Chinese: 麻辣; 'numb-spiciness')."
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sichuan pepper (Chinese: 花椒; pinyin: huājiāo) is a spice made from the dried pericarp (outer shell of the fruit) of a plant of the genus Zanthoxylum in the family Rutaceae. It is commonly used in Sichuan cuisine of China and in the cuisines of the Himalayas. Despite its name, Sichuan pepper is not closely related to black pepper or chili pepper. Instead, Zanthoxylum plants are in the same family as citrus and rue."
+        },
+        {
+          "type": "paragraph",
+          "text": "When eaten, Sichuan pepper produces a tingling, numbing effect due to the presence of hydroxy-alpha sanshool. It is used in Sichuan dishes such as mapo doufu, Kung Pao chicken and Chongqing hot pot, and is often added to chili peppers to create a flavor known as málà (Chinese: 麻辣; 'numb-spiciness')."
+        }
+      ]
+    },
+    "images": [
+      {
+        "src": "/food/images/wiki/sichuan-pepper.jpg",
+        "role": "culinary",
+        "form": "whole",
+        "label": "汉源红花椒粒（整粒）",
+        "attribution": {
+          "filename": "Sichuan_pepper.jpg",
+          "author": "Matt K",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sichuan_pepper.jpg",
+          "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Sichuan_pepper.jpg/960px-Sichuan_pepper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "modifications": "按页面宽度缩放显示。"
+        }
+      }
+    ]
   }
 ]
