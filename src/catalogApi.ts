@@ -5,7 +5,7 @@ export type BookMatch = { id: string; title: string; author?: string; year?: num
 
 export async function searchCatalog<T>(provider: "tmdb" | "books", query: string, signal: AbortSignal): Promise<T[]> {
   const params = new URLSearchParams({ provider, q: query });
-  const response = await fetch(`/.netlify/functions/catalog-search?${params}`, { signal });
+  const response = await fetch(`/api/catalog-search?${params}`, { signal });
   if (!response.headers.get("content-type")?.includes("application/json")) {
     throw new Error("搜索服务暂时不可用，可以手动添加。");
   }

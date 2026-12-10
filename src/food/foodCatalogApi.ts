@@ -255,7 +255,7 @@ export async function loadWorldWikiArticle(
   }
 
   if (!dish.wikidataId) return undefined;
-  const proxyRes = await fetch(`/.netlify/functions/food-world-wiki?qid=${encodeURIComponent(dish.wikidataId)}`, {
+  const proxyRes = await fetch(`/api/food-world-wiki?qid=${encodeURIComponent(dish.wikidataId)}`, {
     signal: signal ? AbortSignal.any([signal, AbortSignal.timeout(10000)]) : AbortSignal.timeout(10000),
   });
   if (!proxyRes.ok) return undefined;
@@ -269,7 +269,7 @@ export async function queryTheMealDb(
   signal: AbortSignal,
 ): Promise<{ configured: boolean; rows: WorldDish[] }> {
   const search = new URLSearchParams({ provider: "themealdb", action: params.action, q: params.q });
-  const response = await fetch(`/.netlify/functions/food-catalog?${search}`, { signal });
+  const response = await fetch(`/api/food-catalog?${search}`, { signal });
   if (!response.headers.get("content-type")?.includes("application/json")) {
     return { configured: false, rows: [] };
   }

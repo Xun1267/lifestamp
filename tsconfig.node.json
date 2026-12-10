@@ -4,9 +4,11 @@
     "target": "ES2022",
     "strict": true,
     "skipLibCheck": true,
+    "allowJs": true,
+    "resolveJsonModule": true,
     "module": "ESNext",
     "moduleResolution": "Bundler",
     "allowSyntheticDefaultImports": true
   },
-  "include": ["vite.config.ts", "scripts/recipe-markdown.ts", "src/food/foodTypes.ts"]
+  "include": ["vite.config.ts", "scripts/recipe-markdown.ts", "src/food/foodTypes.ts", "api/**/*.ts", "shared/**/*.ts"]
 }

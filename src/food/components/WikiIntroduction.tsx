@@ -35,7 +35,7 @@ export function WikiIntroduction({ spice, active }: { spice: SpiceEntry; active:
         if (!controller.signal.aborted && !fresh) setArticle(snapshot);
       })
       .catch(() => {});
-    fetch(`/.netlify/functions/food-wiki?id=${encodeURIComponent(spice.id)}`, { signal: controller.signal })
+    fetch(`/api/food-wiki?id=${encodeURIComponent(spice.id)}`, { signal: controller.signal })
       .then(response => {
         if (!response.ok) throw new Error("Update unavailable");
         return response.json();

@@ -67,7 +67,7 @@ try {
       if (request.url().includes("food-wiki")) wikiRequests.push(request.url());
     });
 
-    await page.route("**/.netlify/functions/food-wiki?*", route => route.fulfill({ status: 502, json: { error: "QA offline" } }));
+    await page.route("**/api/food-wiki?*", route => route.fulfill({ status: 502, json: { error: "QA offline" } }));
     await page.goto(base + "/#/food/spices", { waitUntil: "domcontentloaded" });
     await page.getByRole("heading", { name: "香料图鉴", exact: true, level: 1 }).waitFor();
     assert.equal(wikiRequests.length, 0);
@@ -159,7 +159,7 @@ try {
 
   // Test global FoodSearch alias/searchTerm support + recipe back scroll + map focus
   const page = await browser.newPage({ reducedMotion: "reduce" });
-  await page.route("**/.netlify/functions/food-wiki?*", async route => {
+  await page.route("**/api/food-wiki?*", async route => {
     const id = new URL(route.request().url()).searchParams.get("id");
     const data = JSON.parse(await readFile(path.join(root, `public/food/wiki/${id}.json`), "utf8"));
     return route.fulfill({ json: data });
